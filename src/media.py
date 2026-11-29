@@ -697,8 +697,11 @@ def steam_candidates(app_id,wanted):
                     if low.endswith(STREAM_EXTS+VIDEO_EXTS) and 'steamstatic.com/store_trailers/' in low:
                         candidates.append((u,'steam_official_app_announcement_cdn',page))
                     elif 'youtube.com/watch' in low or 'youtube.com/embed/' in low or 'youtu.be/' in low:
-                        # Apenas embeds presentes no feed oficial do app; downloader/QA valida o arquivo.
-                        candidates.append((u,'steam_official_app_announcement_embed',page))
+                        # Não transformar embeds de YouTube do feed Steam em mídia prioritária:
+                        # runners do Actions não têm sessão autenticada e podem ficar presos
+                        # em vídeos com restrição de idade. O briefing ainda pode aprovar
+                        # explicitamente um vídeo externo quando isso for realmente necessário.
+                        print('steam announcement YouTube embed skipped; direct official CDN preferred',u[:180],flush=True)
             for u,evidence,label in candidates:
                 out.append((u,evidence,label))
             if candidates:

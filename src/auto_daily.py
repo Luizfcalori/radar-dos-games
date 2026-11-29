@@ -794,7 +794,7 @@ def fetch_manual_media(brief):
             f"{len(steam_videos)} official video candidates, {min(len(steam_images), 10)} screenshots",
             flush=True,
         )
-    curated = steam_video_curated + curated + steam_image_curated
+    # No briefing manual, os vídeos diretos aprovados pelo editor vêm primeiro.\n    # Só depois entram outros streams oficiais do mesmo app e, por último, imagens.\n    curated = curated + steam_video_curated + steam_image_curated
 
     # Recover direct media from the exact official source pages named in the brief.
     # YouTube embeds are not treated as downloadable media here: GitHub runners can
