@@ -1,16 +1,10 @@
 {
   "channel": "https://www.youtube.com/@Radardosgamesbr",
   "shorts_url": "https://www.youtube.com/@Radardosgamesbr/shorts",
-  "updated_at": "2026-11-29T16:25:36.061151+00:00",
+  "updated_at": "2026-11-29T16:30:32.662Z",
   "total_discovered": 239,
   "ready_for_tiktok": 30,
-  "waiting_media": [
-    {
-      "youtube_id": "hvNGrAlPfWA",
-      "title": "🎮 GTA 6 promete elevar a experiência a outro nível!",
-      "reason": "original_media_not_recovered_yet"
-    }
-  ],
+  "waiting_media": [],
   "items": [
     {
       "youtube_id": "l-aMRd0VFig",
@@ -1439,12 +1433,6 @@
       "youtube_url": "https://www.youtube.com/shorts/krjnB6c0KvE",
       "title": "MARCUS E DOM ESTÃO DE VOLTA! 🔥 Gears of War: E-Day",
       "status": "published"
-    },
-    {
-      "youtube_id": "hvNGrAlPfWA",
-      "youtube_url": "https://www.youtube.com/shorts/hvNGrAlPfWA",
-      "title": "🎮 GTA 6 promete elevar a experiência a outro nível!",
-      "status": "waiting_media"
     }
   ]
 }
