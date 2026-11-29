@@ -177,6 +177,22 @@ def main():
         matches=picks.get("semantic_matches") or []
         if len(matches)!=3:
             raise RuntimeError("QUALITY_BLOCK: seleção semântica dos Shorts incompleta")
+        required_terms=plan.get("short_hook_required_terms") or []
+        if required_terms:
+            if len(required_terms)!=3:
+                raise RuntimeError("QUALITY_BLOCK: short_hook_required_terms deve conter exatamente 3 listas")
+            voice_timings=load("output/voice-timings.json")
+            voice_segments=voice_timings.get("segments") or []
+            for i,(match,terms) in enumerate(zip(matches,required_terms),1):
+                idx=int(match.get("scene_index",-1))
+                if idx<0 or idx>=len(voice_segments):
+                    raise RuntimeError(f"QUALITY_BLOCK: índice de narração inválido no Short {i}: {idx}")
+                narration=norm_short_title(voice_segments[idx].get("text") or "")
+                missing=[str(term) for term in terms if norm_short_title(term) not in narration]
+                if missing:
+                    raise RuntimeError(f"QUALITY_BLOCK: hook do Short {i} não corresponde ao trecho narrado; faltam termos: {missing}")
+                if match.get("required_terms_verified") is not True:
+                    raise RuntimeError(f"QUALITY_BLOCK: Diretor V4 não confirmou os termos obrigatórios do Short {i}")
         for i,(row,hook,match) in enumerate(zip(srows,expected_hooks,matches),1):
             if row.get("layout_profile") != "RADAR_PREMIUM_CONVERSAO_V1":
                 raise RuntimeError(f"QUALITY_BLOCK: Short {i} não usa o padrão Premium Conversão")

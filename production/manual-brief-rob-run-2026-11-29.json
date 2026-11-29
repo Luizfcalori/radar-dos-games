@@ -20,9 +20,9 @@
   ],
   "steam_app_id": 4262460,
   "short_hooks": [
-    "AGORA DÁ PARA USAR O NOTEBOOK DURANTE UMA RAID NO ROB RUN!",
-    "ROB RUN COMEÇOU A TESTAR BANIMENTO POR HARDWARE — E MOD VISUAL TAMBÉM PODE DAR BAN!",
-    "SEUS AMIGOS ONLINE AGORA APARECEM NA LISTA DE SERVIDORES DO ROB RUN!"
+    "LAPTOP LIBERADO DURANTE UMA RAID NO ROB RUN!",
+    "HARDWARE BAN CONTRA REINCIDENTES: TESTES COMEÇARAM NO ROB RUN!",
+    "AMIGOS ONLINE NA LISTA DE SERVIDORES DO ROB RUN!"
   ],
   "approved_for_publish": true,
   "editorial_rules": [
@@ -55,13 +55,29 @@
   "minimum_video_assets": 1,
   "minimum_unique_video_seconds": 120,
   "short_scene_numbers": [
+    5,
     2,
-    4,
     6
   ],
   "max_video_assets": 4,
   "max_image_assets": 0,
   "minimum_image_assets": 0,
   "allow_same_source_role_fallback": true,
-  "production_note": "Brief editorial preparado em 29/11/2026. Novidade de 27/11 sobre hardware-ban testing e client mods foi divulgada pela Kefir no Discord oficial e é reportada por fontes de acompanhamento; os anúncios Steam de 25/11 e 20/11 e o comunicado Steam de 23/11 são usados para ancorar as mudanças verificáveis. Não apresentar hardware bans como implantação geral. Mídia de gameplay exclusivamente da página Steam oficial do AppID 4262460."
+  "production_note": "Brief editorial preparado em 29/11/2026. Novidade de 27/11 sobre hardware-ban testing e client mods foi divulgada pela Kefir no Discord oficial e é reportada por fontes de acompanhamento; os anúncios Steam de 25/11 e 20/11 e o comunicado Steam de 23/11 são usados para ancorar as mudanças verificáveis. Não apresentar hardware bans como implantação geral. Mídia de gameplay exclusivamente da página Steam oficial do AppID 4262460.",
+  "short_hook_required_terms": [
+    [
+      "laptop",
+      "raid"
+    ],
+    [
+      "hardware",
+      "reincidentes",
+      "testar"
+    ],
+    [
+      "amigos",
+      "online",
+      "servidores"
+    ]
+  ]
 }

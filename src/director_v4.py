@@ -34,7 +34,8 @@ HOOK_TOKENS = (
 SHORT_STOP = {
     "radar","games","game","battlefield","shorts","short","dos","das","de","do","da",
     "em","no","na","nos","nas","e","o","a","os","as","um","uma","para","por","com",
-    "que","voce","você","vai","vem","agora","mais","sobre"
+    "que","voce","você","vai","vem","agora","mais","sobre","rob","run","durante","usar",
+    "tambem","pode","dar","liberado","comecou","contra","testes"
 }
 
 def load(path):
@@ -283,24 +284,41 @@ def hook_scene_score(hook, scene):
     return score, overlap, stem_overlap
 
 
-def pick_shorts_for_hooks(scenes, hooks):
+def pick_shorts_for_hooks(scenes, hooks, segments=None, required_terms=None):
     if len(hooks) != 3:
         raise RuntimeError(f"QUALITY_BLOCK: Diretor V4 exige exatamente 3 hooks aprovados; recebeu {len(hooks)}")
+    segments = segments or []
+    required_terms = required_terms or []
+    if required_terms and len(required_terms) != 3:
+        raise RuntimeError("QUALITY_BLOCK: short_hook_required_terms deve conter exatamente 3 listas")
     def scene_duration(scene):
         return sum(float(b.get("duration") or 0) for b in (scene.get("beats") or []))
     eligible_indexes=[i for i,s in enumerate(scenes) if 8.0 <= scene_duration(s) <= 60.0]
     pool=eligible_indexes if len(eligible_indexes)>=3 else list(range(len(scenes)))
     picks=[]
     matches=[]
-    for hook in hooks:
-        ranked=[]
+    for hook_index, hook in enumerate(hooks):
+        required=[str(x).strip() for x in (required_terms[hook_index] if required_terms else []) if str(x).strip()]
+        candidates=[]
         for idx in pool:
             if idx in picks:
                 continue
+            if required:
+                if idx >= len(segments):
+                    continue
+                narration=str(segments[idx].get("text") or "")
+                narration_tokens=set(canonical_hook_tokens(narration))
+                required_tokens=[canonical_hook_tokens(term) for term in required]
+                if not all(tokens and tokens[0] in narration_tokens for tokens in required_tokens):
+                    continue
+            candidates.append(idx)
+        if not candidates:
+            detail=f"; termos exigidos: {required}" if required else ""
+            raise RuntimeError(f"QUALITY_BLOCK: nenhum trecho de narração corresponde ao hook aprovado: {hook}{detail}")
+        ranked=[]
+        for idx in candidates:
             score,overlap,stems=hook_scene_score(hook,scenes[idx])
             ranked.append((score,short_score(scenes[idx],idx,len(scenes)),-idx,idx,overlap,stems))
-        if not ranked:
-            raise RuntimeError(f"QUALITY_BLOCK: sem cena disponível para o hook aprovado: {hook}")
         ranked.sort(reverse=True)
         score,editorial_score,_,idx,overlap,stems=ranked[0]
         if score <= 0:
@@ -313,6 +331,8 @@ def pick_shorts_for_hooks(scenes, hooks):
             "semantic_score":score,
             "overlap_terms":overlap,
             "overlap_stems":stems,
+            "required_terms":required,
+            "required_terms_verified":bool(required),
             "editorial_score":editorial_score,
         })
     return picks,matches
@@ -783,7 +803,7 @@ def main(plan_path="output/auto-media-plan.json", clips_path="output/clips.json"
         })
 
     hooks=[str(x or "").strip() for x in (plan.get("short_hooks") or []) if str(x or "").strip()]
-    picks,short_matches=pick_shorts_for_hooks(scenes,hooks)
+    picks,short_matches=pick_shorts_for_hooks(scenes,hooks,timings.get("segments") or [],plan.get("short_hook_required_terms") or [])
 
     # Persist generated still frames in both manifests so semantic and final QA
     # can resolve every selected media index; keep all original approved assets.
