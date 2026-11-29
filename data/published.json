@@ -394,6 +394,13 @@
       "url": "https://steamcommunity.com/app/4262460/allnews/",
       "published_at": "2026-11-29T13:16:45.883603+00:00",
       "scheduled": false
+    },
+    {
+      "content_id": "phantom-blade-zero-update-1-0304629-2026-11-29",
+      "title": "Phantom Blade Zero — atualização 1.0304629 melhora desempenho, câmera e combate",
+      "url": "https://pbz.s-game.com/pt-BR/news/patch-notes-1-0304629/",
+      "published_at": "2026-11-30T13:00:00Z",
+      "scheduled": true
     }
   ]
 }
