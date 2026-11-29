@@ -1,9 +1,9 @@
 {
   "channel": "https://www.youtube.com/@Radardosgamesbr",
   "shorts_url": "https://www.youtube.com/@Radardosgamesbr/shorts",
-  "updated_at": "2026-11-28T11:11:22.165289+00:00",
-  "total_discovered": 236,
-  "ready_for_tiktok": 27,
+  "updated_at": "2026-11-29T16:25:36.061151+00:00",
+  "total_discovered": 239,
+  "ready_for_tiktok": 30,
   "waiting_media": [
     {
       "youtube_id": "hvNGrAlPfWA",
@@ -12,6 +12,24 @@
     }
   ],
   "items": [
+    {
+      "youtube_id": "l-aMRd0VFig",
+      "youtube_url": "https://www.youtube.com/shorts/l-aMRd0VFig",
+      "title": "THE WITCHER 4 FECHA PARCERIA COM A SONY: O QUE ISSO SIGNIFICA?",
+      "status": "approved"
+    },
+    {
+      "youtube_id": "Ok6enVJ746g",
+      "youtube_url": "https://www.youtube.com/shorts/Ok6enVJ746g",
+      "title": "CDPR PROMETE UM SALTO DE THE WITCHER 3 PARA O 4 COMPARÁVEL A GTA 5 E GTA 6!",
+      "status": "approved"
+    },
+    {
+      "youtube_id": "8zdREJF2B1s",
+      "youtube_url": "https://www.youtube.com/shorts/8zdREJF2B1s",
+      "title": "THE WITCHER 4 TEM 513 DESENVOLVEDORES E MIRA 2028!",
+      "status": "approved"
+    },
     {
       "youtube_id": "rM_AwaG5HnU",
       "youtube_url": "https://www.youtube.com/shorts/rM_AwaG5HnU",
