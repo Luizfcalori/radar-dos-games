@@ -53,14 +53,14 @@ SCENE_WORDS = {
     "shield": ("escudo", "shield", "bloqueio", "aparar", "parry", "defesa"),
     "arena": ("slaughter mode", "arena", "horda", "ondas", "rodadas", "wave", "sobrevivencia", "enxame"),
     "vehicle_combat": ("veiculo", "veicular", "tanque", "montaria", "pilotando"),
-    "exploration": ("exploracao", "explorar", "caminho", "caverna", "corredor", "ambiente"),
+    "exploration": ("exploracao", "explorar", "caminho", "caverna", "corredor", "vasculhar", "descobrir", "mapa"),
     "airship": ("frigate", "nave", "aerea", "ceu"),
     "settlement": ("vila", "cidade", "metropole", "arranha", "beco", "bairro", "praca", "outpost", "observatorio", "predio"),
     "weapons": ("arma", "revolver", "fuzil", "bantam", "stiletto", "arsenal"),
     "equipment": ("gancho", "grappling", "corda", "tether", "granada"),
     "interface": ("habilidade", "inventario", "recompens", "skill", "passe", "pass"),
-    "platformer": ("plataforma", "plataformas", "pular", "pulo", "salto", "fase", "personagem"),
-    "cooperative_puzzle": ("cooper", "equipe", "jogadores", "obstac", "coorden", "saida", "objetivo"),
+    "platformer": ("plataforma", "plataformas", "pular", "pulo", "salto"),
+    "cooperative_puzzle": ("cooper", "obstac", "coorden", "saida", "puzzle", "enigmas"),
 }
 
 
