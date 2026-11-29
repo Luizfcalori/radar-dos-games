@@ -64,7 +64,7 @@
   "minimum_video_assets": 2,
   "minimum_unique_video_seconds": 120,
   "minimum_image_assets": 1,
-  "narration_revision": "2026-11-29: incluída Painter Demo gratuita de 26/11, The Last Stand, acesso antecipado Commander Edition e lançamento global em 03/12.",
+  "narration_revision": "2026-11-29: incluída Painter Demo gratuita de 26/11, The Last Stand, acesso antecipado Commander Edition e lançamento global em 03/12. | produção solicitada em 29/11",
   "allow_same_source_role_fallback": true,
   "allow_official_subject_fallback": true
 }
