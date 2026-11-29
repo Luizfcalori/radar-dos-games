@@ -432,3 +432,5 @@ jobs:
 # Manual import trigger: Pirate Yakuza approved production run 45477449795.
 
 # Immediate approved-short import check: ROB RUN successful package 46264516167 (2026-11-29).
+
+# Manual dispatch refresh: import newly approved, QA-passed Shorts into TikTok Helper.
