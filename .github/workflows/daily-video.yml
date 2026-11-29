@@ -137,7 +137,7 @@ jobs:
           set -euo pipefail
           archive=/tmp/ffmpeg-full.tar.xz
           curl -fL --retry 3 --retry-all-errors --connect-timeout 20 \
-            https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-n9.0-latest-linux64-gpl-9.0.tar.xz \
+            https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/latest/ffmpeg-n9.1-latest-linux64-gpl-9.1.tar.xz \
             -o "$archive"
           mkdir -p /tmp/ffmpeg-full
           tar -xJf "$archive" -C /tmp/ffmpeg-full
@@ -177,7 +177,7 @@ jobs:
           set -euo pipefail
           archive=/tmp/ffmpeg-full.tar.xz
           curl -fL --retry 3 --retry-all-errors --connect-timeout 20 \
-            https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-n9.0-latest-linux64-gpl-9.0.tar.xz \
+            https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/latest/ffmpeg-n9.1-latest-linux64-gpl-9.1.tar.xz \
             -o "$archive"
           mkdir -p /tmp/ffmpeg-full
           tar -xJf "$archive" -C /tmp/ffmpeg-full
