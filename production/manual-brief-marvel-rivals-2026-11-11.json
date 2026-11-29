@@ -1,69 +1,68 @@
 {
-  "valid_until": "2026-11-18T23:59:00Z",
-  "content_id": "manual-marvel-rivals-season-11-doomsday-2026-11-11",
-  "title": "Marvel Rivals — Temporada 11 Doomsday: Noturno, Drácula e modo 18v18",
-  "headline": "MARVEL RIVALS VAI MUDAR COM A TEMPORADA 11!",
-  "primary_source": "https://www.gamespress.com/it/BAMF-Nightcrawler-and-Dracula-Join-the-Marvel-Rivals-Battle-as-Season-",
-  "media_source_urls": [
+  "valid_until": "2026-12-03T23:59:00Z",
+  "content_id": "marvel-rivals-incursion-point-ghostworks-arcade-anniversary-2026-11-29",
+  "title": "Marvel Rivals — Incursion Point 18v18, Ghostworks Arcade e recompensas de aniversário",
+  "headline": "MARVEL RIVALS AGORA TEM BATALHAS 18 CONTRA 18 E RECOMPENSAS GRÁTIS!",
+  "primary_source": "https://www.marvelrivals.com/gameupdate/20261125/41548_1320745.html",
+  "source_urls": [
+    "https://www.marvelrivals.com/gameupdate/20261125/41548_1320745.html",
+    "https://www.marvelrivals.com/m/gameupdate/20261118/41548_1319867.html",
+    "https://www.marvelrivals.com/gameupdate/20261111/41548_1319332.html",
+    "https://www.marvelrivals.com/news/",
     "https://store.steampowered.com/app/2767030/Marvel_Rivals/"
   ],
-  "source_urls": [
-    "https://www.gamespress.com/it/BAMF-Nightcrawler-and-Dracula-Join-the-Marvel-Rivals-Battle-as-Season-",
-    "https://www.marvelrivals.com/news/",
-    "https://www.marvelrivals.com/gameupdate/",
+  "media_source_urls": [
     "https://store.steampowered.com/app/2767030/Marvel_Rivals/",
-    "https://marvelrivals.gg/marvel-rivals-dev-vision-vol-23-season-11/",
-    "https://gameriv.com/marvel-rivals-season-11-balance-patch-notes/"
+    "https://www.marvelrivals.com/gameupdate/20261125/41548_1320745.html"
   ],
-  "video_urls": [],
+  "video_urls": [
+    "https://video.fastly.steamstatic.com/store_trailers/2767030/939583933/01541fd34543f56392e7c86c471ab51ee24ffc4a/1794557148/microtrailer.mp4",
+    "https://video.fastly.steamstatic.com/store_trailers/2767030/597643665/142c762c7e15991de701408ea94cca405649ae1c/1795075257/microtrailer.mp4",
+    "https://www.youtube.com/watch?v=0oOipRDIynI",
+    "https://www.youtube.com/watch?v=8VK6tmpKer4",
+    "https://www.youtube.com/watch?v=xkvTkS7xnw4"
+  ],
   "video_fallback_urls": [],
-  "short_hooks": [
-    "NOTURNO CHEGA AO MARVEL RIVALS EM 13 DE NOVEMBRO!",
-    "DRÁCULA TAMBÉM VAI ENTRAR NO ELENCO DE MARVEL RIVALS!",
-    "MARVEL RIVALS VAI TER BATALHAS 18 CONTRA 18!"
-  ],
+  "steam_app_id": "2767030",
   "approved_for_publish": true,
+  "short_hooks": [
+    "MARVEL RIVALS AGORA TEM UMA GUERRA 18 CONTRA 18!",
+    "SEIS MINIGAMES E 400 UNITS: O NOVO FLIPERAMA DE MARVEL RIVALS!",
+    "DEADPOOL LENDÁRIO DE GRAÇA? VEJA COMO CONSEGUIR NO EVENTO!"
+  ],
   "editorial_rules": [
-    "Tema travado: Marvel Rivals. Não substituir por outro jogo.",
-    "Foco editorial: Temporada 11: Doomsday, anunciada oficialmente para 13 de novembro de 2026.",
-    "Nightcrawler (Noturno) entra no lançamento da Temporada 11 como Strategist. Destacar teleporte, mobilidade, apoio aos aliados e combate com espada, sem inventar números de dano ou cooldown.",
-    "Dracula está confirmado para a segunda metade da Temporada 11; não afirmar uma data exata de lançamento para ele.",
-    "O modo Chrono-Annihilation 18 contra 18, com mapa Incursion Point, está previsto para a atualização de 26 de novembro de 2026.",
-    "O segundo aniversário começa a receber conteúdo em 19 de novembro: eventos com recompensas que somam até 2.500 Units e uma skin lendária gratuita do Deadpool; Galacta's Galaxy Center abre em 19 de novembro e terá seis minijogos.",
-    "O circuito Marvel Rivals Ignite 2026 terá finais em Estocolmo de 23 a 29 de novembro, com premiação total anunciada de US$ 1 milhão.",
-    "A atualização de equilíbrio da Temporada 11 mexe em vários heróis e habilidades. Não listar buffs/nerfs não verificados; separar mudanças confirmadas de opinião sobre o meta.",
-    "Usar somente gameplay e vídeos oficiais de Marvel Rivals obtidos pela página Steam oficial do jogo (AppID 2767030) ou pelos canais oficiais da NetEase/Marvel Rivals. Não usar gameplay de outros jogos Marvel.",
-    "Se a mídia oficial em movimento do jogo não atingir os mínimos de duração e variedade, interromper no QA e registrar o bloqueio; nunca preencher com material genérico.",
-    "Master 16:9 Full HD, narração natural PT-BR com Thalita Multilingual PT-BR V3; exatamente três Shorts 9:16 com capas próprias.",
-    "Shorts independentes, com ganchos distintos e cenas principais diferentes; mostrar capa nos primeiros segundos.",
+    "Pauta bloqueada exclusivamente em Marvel Rivals e nas novidades oficiais da atualização 20261126 e dos eventos de aniversário. Não trocar o jogo nem misturar notícias de outros títulos.",
+    "Priorizar o update de 26/11/2026: mapa Incursion Point e modo Chrono Annihilation 18 contra 18, Ghostworks Arcade com seis minijogos e as atividades de aniversário.",
+    "Informar que Incursion Point e Chrono Annihilation não estão disponíveis no PS4 por limitações de hardware. Não generalizar a restrição para PS5, Xbox Series X|S ou PC.",
+    "O Ghostworks Arcade tem seis minijogos. Os desafios rendem Sprays e Títulos; coletar Arcade Stamps permite obter mais 400 Units e o título Arcade Ace. Não dizer que os 400 Units são concedidos automaticamente sem cumprir os desafios.",
+    "Van Dyne's: Idea Matrix é um minijogo de criação de trajes. A moeda obtida pode ser trocada pela roupa Lendária Deadpool - Moment Stealer e outros itens; completar Shining Compendium concede o acessório Shining Galacta. Evento até 21/01/2027 às 09:00 UTC.",
+    "A atualização de 19/11 informou que o evento de check-in de aniversário pode render até 1.900 Units entre 19/11 e 11/12/2026. Tratar isso separadamente dos 400 Units do Arcade; não somar nem prometer um total geral sem fonte oficial.",
+    "A atualização 20261126 entrou em 26/11/2026 às 09:00 UTC sem downtime. Não chamar o conteúdo de futuro ou ainda não lançado.",
+    "A promoção Black Friday termina em 01/12/2026 às 08:00 UTC (05:00 em Brasília); como o conteúdo pode ser publicado na terça-feira, não usar essa promoção como chamada principal nem sugerir que estará ativa durante todo o dia.",
+    "Usar somente gameplay, trailers e vídeos oficiais de Marvel Rivals fornecidos nas URLs explícitas, no Steam AppID 2767030 ou nos canais oficiais da NetEase/Marvel Rivals. Não usar gameplay de outros jogos Marvel nem conteúdo genérico.",
+    "Se a mídia oficial em movimento não atingir variedade e duração suficientes, interromper no QA e registrar o bloqueio; nunca preencher com gameplay de outro jogo ou repetir artificialmente os mesmos trechos.",
+    "Master Full HD 16:9, narração natural PT-BR com Thalita Multilingual PT-BR V3, apresentação premium cinematográfica, duração natural e roteiro com pelo menos 450 palavras.",
+    "Exatamente três Shorts verticais 9:16, derivados do Master, cada um com pelo menos 60 segundos, com ganchos editoriais distintos e sem cortar frases.",
+    "As cenas de cada Short devem ser diferentes e coerentes com seu assunto: Incursion Point/18v18; Ghostworks Arcade/minigames; Van Dyne's Idea Matrix/Deadpool. Mostrar a capa nos primeiros segundos.",
+    "Capas oficiais/contextuais do jogo no padrão Radar dos Games, com logo pequeno sobre arte do jogo. CTA final: inscreva-se no Radar dos Games. Não usar 'ative o sininho' nem @radardosgamesbr.",
     "TikTok Helper: máximo de cinco hashtags fortes e relevantes por descrição; não usar #RadarDosGames nem #Shorts.",
-    "Enviar Master e exatamente três Shorts ao YouTube como privados, sem agendamento público; importar exatamente os três Shorts aprovados para TikTok Helper.",
-    "Antes de aprovar, verificar áudio completo, sincronização narração/imagem, ausência de repetição artificial, capas, gameplay pertinente e duração final."
+    "Enviar Master e exatamente três Shorts ao YouTube como privados, sem agendamento público; importar exatamente os três Shorts aprovados para o TikTok Helper.",
+    "Validar os quatro arquivos finais, duração mínima de 60 segundos por Short, áudio completo, sincronização narração/imagem, ausência de repetição artificial, capas, gameplay pertinente e QA audiovisual antes de qualquer upload."
   ],
   "script_blocks": [
-    "Marvel Rivals está prestes a entrar em uma das temporadas mais movimentadas desde o lançamento. A NetEase e a Marvel Games apresentaram a Temporada 11: Doomsday, marcada para 13 de novembro de 2026. O novo capítulo traz personagens aguardados, mudanças de equilíbrio, um modo de batalha em larga escala e uma comemoração especial de aniversário. E a primeira grande atração tem nome conhecido dos fãs dos X-Men: Noturno, ou Nightcrawler, chega ao elenco como um novo estrategista, com habilidades construídas em torno de teletransporte e movimentação rápida pelo campo de batalha.",
-    "Noturno será o primeiro dos novos personagens a entrar na temporada. Sua função é de Strategist, papel voltado ao suporte da equipe. O diferencial está na capacidade de desaparecer e reaparecer em diferentes pontos do combate, aproximar-se de aliados e ajudar a reposicionar o grupo. A apresentação oficial também destaca seu estilo de luta com espada e recursos que podem apoiar companheiros enquanto pressionam os adversários. Isso abre possibilidades táticas interessantes: escapar de uma situação perigosa, acompanhar um aliado que avançou demais ou reorganizar a equipe no momento decisivo. A chegada está prevista junto com o início da Temporada 11, em 13 de novembro.",
-    "Mas Noturno não será a única novidade no elenco. A equipe também confirmou Dracula para a segunda metade da Temporada 11. A revelação chama atenção porque o nome da temporada, Doomsday, levou parte da comunidade a especular sobre a chegada de Doutor Destino como personagem jogável. Em vez disso, o trailer termina apontando para o despertar do lendário vampiro. A desenvolvedora ainda não apresentou todos os detalhes de suas habilidades ou uma data específica para sua estreia. Por isso, o que podemos afirmar é que Dracula está confirmado para a segunda parte da temporada, enquanto seu estilo de jogo e sua função ainda dependem de uma apresentação mais completa.",
-    "Outra mudança de escala chega em 26 de novembro. A atualização programada para essa data vai introduzir Chrono-Annihilation, um modo dezoito contra dezoito acompanhado de um mapa próprio chamado Incursion Point. A proposta coloca duas equipes enormes em lados opostos de um conflito entre realidades, com canhões de antimatéria no centro da disputa. É uma mudança importante em relação às partidas tradicionais de seis contra seis. Um confronto com tantos jogadores pode alterar a leitura do mapa, a coordenação das equipes e o peso das habilidades de área. A novidade amplia a variedade de modos e oferece uma experiência diferente para quem acompanha o jogo desde as primeiras temporadas.",
-    "Novembro também marca dois anos de Marvel Rivals, e a comemoração terá recompensas dentro do jogo. A partir de 19 de novembro, os eventos de aniversário vão permitir que os jogadores obtenham até 2.500 Units ao completar atividades, incluindo recompensas de login. A equipe também confirmou uma skin lendária gratuita do Deadpool como parte das celebrações. No mesmo dia, Galacta's Galaxy Center abre as portas em Times Square, com seis minijogos para os jogadores explorarem. Além disso, estão previstas roupas comemorativas com temas de momentos marcantes e da vida gamer. É uma celebração que mistura itens cosméticos, atividades e recompensas para quem entrar durante o período especial.",
-    "A Temporada 11 também chega acompanhada de uma nova rodada de ajustes de equilíbrio. A publicação oficial de balanceamento apresenta mudanças para diversos heróis, com alterações em habilidades, dano, resistência e combinações de equipe. Isso importa porque a chegada de um novo estrategista e a revisão de personagens já conhecidos podem mudar quais composições funcionam melhor nas partidas competitivas. Em vez de cravar agora qual herói será dominante, vale acompanhar como essas mudanças se comportam depois que a atualização estiver disponível e os jogadores começarem a testar as novas combinações.",
-    "E a cena competitiva também terá um grande momento neste mês. As finais do Marvel Rivals Ignite 2026 estão marcadas para acontecer em Estocolmo, entre 23 e 29 de novembro, reunindo doze equipes de diferentes regiões e uma premiação total anunciada de um milhão de dólares. O torneio chega justamente durante o período de aniversário e das novidades da Temporada 11, aumentando a atenção sobre o jogo. Entre a chegada de Noturno, a confirmação de Dracula, o novo modo dezoito contra dezoito e as recompensas de aniversário, Marvel Rivals tem uma sequência de assuntos que deve movimentar a comunidade durante todo o mês.",
-    "A Temporada 11: Doomsday começa em 13 de novembro. Noturno chega primeiro, Dracula aparece na segunda metade, Chrono-Annihilation estreia em 26 de novembro e as comemorações de aniversário começam em 19 de novembro. Qual dessas novidades mais chamou sua atenção: o novo estrategista, a chegada de Dracula ou as batalhas de dezoito contra dezoito? Conta nos comentários e se inscreva no Radar dos Games para acompanhar as próximas atualizações."
+    "Marvel Rivals acaba de ganhar uma das mudanças de escala mais chamativas de sua história recente: agora existe um confronto de dezoito contra dezoito jogadores, em um mapa que coloca duas realidades em colisão. E essa não é a única novidade. A atualização lançada em 26 de novembro também abriu um fliperama com seis minijogos, trouxe novas atividades para o segundo aniversário e colocou recompensas importantes ao alcance de quem participar dos eventos. Neste vídeo, o Radar dos Games vai mostrar o que já está disponível, como funcionam as novidades e quais detalhes você precisa conhecer antes de entrar no jogo.",
+    "A grande atração é Incursion Point, o novo mapa criado para o modo Chrono Annihilation. Em vez das equipes tradicionais de seis jogadores, aqui o confronto coloca dezoito contra dezoito em uma batalha de larga escala. A história do mapa acompanha a invasão de Doom 2099 à linha do tempo atual, tentando destruir uma Terra para garantir a sobrevivência de outra. O cenário mistura elementos de dois mundos que estão entrando em colisão, e a proposta é transformar o campo de batalha em uma disputa muito maior. A atualização chegou em 26 de novembro, às nove da manhã no horário UTC, sem manutenção dos servidores. Mas existe uma limitação importante: por questões de desempenho de hardware, Incursion Point e esse modo não estão disponíveis no PlayStation 4. A restrição citada pela desenvolvedora vale para esse mapa e modo, não para o jogo inteiro.",
+    "A segunda novidade é para quem gosta de atividades mais descontraídas. O Ghostworks Arcade abriu dentro do Galactic Center, em Times Square, e reúne seis minijogos inspirados nos heróis do universo Marvel. Entre eles estão Jeff's Chomping Chain, Land Shark Snacker, Big Shot Rivals, Rocket's Joyride, Hulk Can Jump! e Galactic Beats. Cada desafio tem sua própria proposta, então não é simplesmente entrar em uma partida normal e repetir o mesmo objetivo. Ao completar os desafios, os jogadores podem receber Sprays temáticos e Títulos exclusivos. E existe uma recompensa adicional: juntando Arcade Stamps, é possível resgatar mais quatrocentas Units e o título Arcade Ace. Atenção: essas Units dependem da participação e da coleta dos selos, não são um bônus automático apenas por abrir o fliperama.",
+    "O aniversário também trouxe uma atividade que chama atenção de quem gosta de cosméticos. Em Van Dyne's: Idea Matrix, o jogador participa de um minijogo de criação de trajes. A qualidade dos projetos gera moedas de troca, que podem ser usadas na loja do evento para conseguir a roupa lendária Deadpool - Moment Stealer e outros itens. Quem completar a coleção Shining Compendium também recebe o acessório Shining Galacta. A atividade começou em 26 de novembro e permanece disponível até 21 de janeiro de 2027, às nove da manhã UTC. Isso dá tempo para participar, experimentar o minijogo e acompanhar o progresso da coleção, sem depender de comprar diretamente a roupa na loja tradicional.",
+    "E tem mais recompensa ligada ao segundo aniversário. Na atualização de 19 de novembro, a NetEase anunciou um evento de check-in que permite obter até mil e novecentas Units durante o período informado, de 19 de novembro até 11 de dezembro de 2026. Esse evento é separado das recompensas do Ghostworks Arcade. Portanto, vale conferir cada atividade no próprio jogo e acompanhar os requisitos de cada uma, em vez de imaginar que todas as moedas serão entregues de uma só vez. O Galactic Center funciona como ponto de encontro das comemorações e reúne as atividades especiais que foram sendo liberadas ao longo do aniversário.",
+    "A atualização 20261126 também trouxe novos pacotes e ajustes menores. Entre os itens da loja estão os trajes Envious Emerald para Lady Loki, Virtual Insanity para Scarlet Witch e Moonjack Hacker para Moon Knight, além de opções de cores e efeitos visuais para alguns cosméticos. Nas correções, a equipe resolveu problemas envolvendo as paredes do Groot, a habilidade Suprema do Moon Knight contra barreiras de energia e o ganho excessivo de carga de habilidade Suprema quando Loki se transformava em outro herói. Também foram corrigidas situações em que habilidades de deslocamento ou ressuscitação podiam deixar personagens em posições anormais em alguns mapas. São mudanças menores do que o modo 18 contra 18, mas ajudam a polir a experiência.",
+    "O resumo é que Marvel Rivals está usando o segundo aniversário para oferecer mais do que roupas novas. Incursion Point amplia o tamanho das batalhas, Ghostworks Arcade acrescenta seis atividades diferentes e Van Dyne's: Idea Matrix coloca uma roupa lendária do Deadpool entre as recompensas que podem ser conquistadas jogando. Para aproveitar tudo, confira os eventos ativos no Galactic Center, veja os requisitos de cada recompensa e lembre-se da limitação de PS4 para o mapa e o modo 18 contra 18. Agora queremos saber: qual dessas novidades você vai testar primeiro? A batalha de trinta e seis jogadores, os minijogos ou a chance de conseguir o Deadpool lendário? Conta nos comentários, compartilha com seu esquadrão e inscreva-se no Radar dos Games para acompanhar as próximas novidades."
   ],
-  "minimum_assets": 2,
-  "minimum_video_assets": 1,
-  "minimum_unique_video_seconds": 75,
-  "steam_app_id": "2767030",
-  "narration_revision": "2026-11-11: pauta especial da Temporada 11 Doomsday com anúncios oficiais de 10/11 e 11/11.",
-  "editorial_note": "Master narration exceeds the workflow's 450-word minimum. Do not add an artificial duration target.",
-  "retry_after_director_fix": "729403954fa0dc4451513c08acd247dd73c34fca",
-  "retry_after_runner_network_fix": "0932e7f2b58c3852933e16d2eb964a780ec024cc",
-  "retry_after_ffmpeg_action_fix": "78c5005d182ce7ad3478faf9cfef3d2c2a79804a",
+  "minimum_assets": 3,
+  "minimum_video_assets": 2,
+  "minimum_unique_video_seconds": 120,
+  "minimum_image_assets": 1,
+  "narration_revision": "2026-11-29: atualização oficial 20261126 e eventos de aniversário; roteiro corrigido para separar 400 Units do Arcade e até 1.900 Units do check-in.",
   "allow_same_source_role_fallback": true,
-  "retry_after_full_ffmpeg_fix": "df502aa1fd2e21ca69ff74ef9817df4cdc3fa88c",
-  "retry_after_scoped_director_fallback_fix": "7f1d89b9e4b736dce361a825d8e41237284eeebe",
-  "retry_after_scoped_fallback_and_ffmpeg_build": "3d5eeb0f957f942aa58ea8a43a3b5b04dd6f10aa",
-  "retry_after_btbN_ffmpeg_full_build": "93b31258419ebf05892bffad4136e84b20ca1318",
-  "allow_official_subject_fallback": true,
-  "retry_after_named_subject_fallback_fix": "116ecf143d377e6264803bad63f69a453717a101"
+  "allow_official_subject_fallback": true
 }
