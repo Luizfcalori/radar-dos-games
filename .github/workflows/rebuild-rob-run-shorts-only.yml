@@ -1,0 +1,258 @@
+name: ROB RUN — corrigir e substituir os 3 Shorts
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/rebuild-rob-run-shorts-only.yml"
+  workflow_dispatch:
+
+permissions:
+  actions: read
+  contents: write
+
+concurrency:
+  group: rob-run-shorts-only-rebuild
+  cancel-in-progress: false
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      RADAR_TOPIC: ROB RUN
+      PUBLISH_PRIVACY: private
+      HF_HUB_DISABLE_TELEMETRY: "1"
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Instalar FFmpeg e dependências
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Recuperar artefato aprovado do Master original
+        uses: actions/download-artifact@v4
+        with:
+          name: radar-daily-auto-46264516167
+          run-id: 46264516167
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: base-approved
+
+      - name: Preparar pasta de trabalho e brief corrigido
+        run: |
+          mkdir -p output
+          cp -a base-approved/. output/
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          brief=json.loads(Path("production/manual-brief-rob-run-2026-11-29.json").read_text(encoding="utf-8"))
+          plan_path=Path("output/auto-media-plan.json")
+          plan=json.loads(plan_path.read_text(encoding="utf-8"))
+          plan["short_hooks"]=brief["short_hooks"]
+          plan["short_hook_required_terms"]=brief["short_hook_required_terms"]
+          plan["short_hook_policy"]="exact_approved_hook; narration_terms_verified; semantic_scene_match; qa_block_on_mismatch"
+          plan_path.write_text(json.dumps(plan,ensure_ascii=False,indent=2),encoding="utf-8")
+          print(json.dumps({"hooks":plan["short_hooks"],"required_terms":plan["short_hook_required_terms"]},ensure_ascii=False))
+          PY
+
+      - name: Baixar novamente somente a mídia oficial do ROB RUN
+        timeout-minutes: 15
+        run: python src/media.py output/auto-media-plan.json
+
+      - name: Reconstruir arquivos de voz segmentados do Master aprovado
+        run: |
+          mkdir -p output/voice_segments
+          python - <<'PY'
+          import json, subprocess
+          from pathlib import Path
+          timings=json.loads(Path("output/voice-timings.json").read_text(encoding="utf-8"))
+          voice=Path("output/voice.mp3")
+          assert voice.exists() and voice.stat().st_size>10000, "Master voice track missing"
+          segments=timings.get("segments") or []
+          assert len(segments)>=3, "Voice segment timing map missing"
+          for n,seg in enumerate(segments,1):
+              start=float(seg["start"])
+              duration=float(seg["end"])-start
+              assert duration>0, seg
+              target=Path(seg.get("file") or f"output/voice_segments/segment_{n:02d}.mp3")
+              target.parent.mkdir(parents=True,exist_ok=True)
+              subprocess.run([
+                  "ffmpeg","-hide_banner","-loglevel","error","-y",
+                  "-ss",str(start),"-i",str(voice),"-t",str(duration),
+                  "-vn","-acodec","libmp3lame","-q:a","2",str(target)
+              ],check=True)
+              seg["file"]=str(target)
+          timings["segments"]=segments
+          Path("output/voice-timings.json").write_text(json.dumps(timings,ensure_ascii=False,indent=2),encoding="utf-8")
+          print(json.dumps({"voice_segments_rebuilt":len(segments)},ensure_ascii=False))
+          PY
+
+      - name: Diretor V4 — selecionar cenas pelos termos reais da narração
+        run: python src/director_v4.py output/auto-media-plan.json output/clips.json
+
+      - name: Gate semântico fala para imagem
+        run: python src/semantic_gate.py output/auto-media-plan.json output/clips.json output/semantic-visual-qa.json
+
+      - name: Gate antirrepetição
+        run: python src/repetition_policy.py output/auto-media-plan.json output/clips.json
+
+      - name: Renderizar exatamente 3 Shorts independentes
+        timeout-minutes: 60
+        run: python src/shorts_v4.py
+
+      - name: Atualizar metadados dos três Shorts corrigidos
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          titles=[
+            "LAPTOP LIBERADO DURANTE UMA RAID NO ROB RUN!",
+            "HARDWARE BAN CONTRA REINCIDENTES: TESTES COMEÇARAM NO ROB RUN!",
+            "AMIGOS ONLINE NA LISTA DE SERVIDORES DO ROB RUN!"
+          ]
+          descriptions=[
+            "A atualização de 23 de novembro liberou o uso do laptop durante raids em ROB RUN. Veja o que muda para quem entra em Looty Bay.\n\n#RobRun #LootyBay #Raid #Gameplay #Gaming",
+            "A Kefir começou a testar hardware bans contra reincidentes em ROB RUN. Os testes ainda não significam uma implantação geral para todos.\n\n#RobRun #AntiCheat #HardwareBan #Gaming #GameTok",
+            "Agora a lista de servidores de ROB RUN mostra quais amigos estão online e em qual servidor estão jogando.\n\n#RobRun #Multiplayer #LootyBay #Gaming #Gameplay"
+          ]
+          tags=[
+            ["RobRun","LootyBay","Raid","Gameplay","Gaming"],
+            ["RobRun","AntiCheat","HardwareBan","Gaming","GameTok"],
+            ["RobRun","Multiplayer","LootyBay","Gaming","Gameplay"]
+          ]
+          for i in range(1,4):
+              p=Path(f"output/short-{i}-youtube.json")
+              meta=json.loads(p.read_text(encoding="utf-8"))
+              meta["title"]=titles[i-1]
+              meta["description"]=descriptions[i-1]
+              meta["tags"]=tags[i-1]
+              meta["privacy_status"]="private"
+              meta["privacyStatus"]="private"
+              p.write_text(json.dumps(meta,ensure_ascii=False,indent=2),encoding="utf-8")
+          print(json.dumps({"titles":titles,"privacy":"private"},ensure_ascii=False))
+          PY
+
+      - name: QA Premium V4 — bloquear divergência entre hook e fala
+        run: python src/premium_v4_qa.py
+
+      - name: Gerar capas próprias dos Shorts corrigidos
+        run: python src/premium_covers.py
+
+      - name: QA das capas
+        run: python src/cover_qa.py
+
+      - name: PRO SCORE
+        run: python src/pro_score.py
+
+      - name: Verificar os três arquivos antes do upload
+        run: |
+          python - <<'PY'
+          import json, subprocess
+          from pathlib import Path
+          picks=json.loads(Path("output/short-picks.json").read_text(encoding="utf-8"))
+          manifest=json.loads(Path("output/shorts/manifest.json").read_text(encoding="utf-8"))
+          timings=json.loads(Path("output/voice-timings.json").read_text(encoding="utf-8"))
+          hooks=[
+            "LAPTOP LIBERADO DURANTE UMA RAID NO ROB RUN!",
+            "HARDWARE BAN CONTRA REINCIDENTES: TESTES COMEÇARAM NO ROB RUN!",
+            "AMIGOS ONLINE NA LISTA DE SERVIDORES DO ROB RUN!"
+          ]
+          required=[["laptop","raid"],["hardware","reincidentes","testar"],["amigos","online","servidores"]]
+          rows=manifest.get("shorts") or []
+          matches=picks.get("semantic_matches") or []
+          assert len(rows)==3 and len(matches)==3, (len(rows),len(matches))
+          for i,(row,match,terms) in enumerate(zip(rows,matches,required),1):
+              assert row.get("title")==hooks[i-1], (i,row.get("title"))
+              idx=int(match["scene_index"])
+              text=(timings["segments"][idx].get("text") or "").casefold()
+              assert all(term in text for term in terms), (i,idx,terms,text)
+              assert int(row.get("scene_index",-1))==idx, (i,row.get("scene_index"),idx)
+              media=Path(f"output/shorts/short_{i}.mp4")
+              info=json.loads(subprocess.check_output(["ffprobe","-v","error","-show_streams","-show_format","-of","json",str(media)],text=True))
+              video=next(x for x in info["streams"] if x["codec_type"]=="video")
+              duration=float(info["format"]["duration"])
+              assert (int(video["width"]),int(video["height"]))==(1080,1920), (i,video["width"],video["height"])
+              assert duration>=60.0, (i,duration)
+              assert Path(f"output/shorts/short_{i}_cover.jpg").exists()
+          print(json.dumps({"status":"APPROVED","shorts":3,"minimum_seconds":60,"hooks_match_narration":True},ensure_ascii=False))
+          PY
+
+      - name: Enviar os três Shorts corrigidos ao YouTube como privados
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_CHANNEL_ID: ${{ secrets.YT_CHANNEL_ID }}
+        run: |
+          python src/youtube.py output/shorts/short_1.mp4 output/short-1-youtube.json | tee output/youtube-short-1-result.json
+          python src/youtube.py output/shorts/short_2.mp4 output/short-2-youtube.json | tee output/youtube-short-2-result.json
+          python src/youtube.py output/shorts/short_3.mp4 output/short-3-youtube.json | tee output/youtube-short-3-result.json
+
+      - name: Substituir os três arquivos aprovados no TikTok Helper
+        run: |
+          mkdir -p replacement-assets
+          python - <<'PY'
+          import json, shutil
+          from pathlib import Path
+          from urllib.parse import urlparse
+          queue=json.loads(Path("data/tiktok_queue.json").read_text(encoding="utf-8"))
+          items=[x for x in (queue.get("items") or []) if str(x.get("source_run_id"))=="46264516167"]
+          assert len(items)==3, f"Esperava 3 itens existentes no TikTok Helper; encontrei {len(items)}"
+          titles=[
+            "LAPTOP LIBERADO DURANTE UMA RAID NO ROB RUN!",
+            "HARDWARE BAN CONTRA REINCIDENTES: TESTES COMEÇARAM NO ROB RUN!",
+            "AMIGOS ONLINE NA LISTA DE SERVIDORES DO ROB RUN!"
+          ]
+          captions=[
+            "LAPTOP LIBERADO DURANTE UMA RAID NO ROB RUN!\n\n🎮 Curtiu? Siga o Radar dos Games para mais.\n\n#RobRun #LootyBay #Raid #Gameplay #Gaming",
+            "HARDWARE BAN CONTRA REINCIDENTES: TESTES COMEÇARAM NO ROB RUN!\n\n🎮 Curtiu? Siga o Radar dos Games para mais.\n\n#RobRun #AntiCheat #HardwareBan #Gaming #GameTok",
+            "AMIGOS ONLINE NA LISTA DE SERVIDORES DO ROB RUN!\n\n🎮 Curtiu? Siga o Radar dos Games para mais.\n\n#RobRun #Multiplayer #LootyBay #Gaming #Gameplay"
+          ]
+          for item in items:
+              n=int(item["short_number"])
+              mp4_name=Path(urlparse(item["media_url"]).path).name
+              jpg_name=Path(urlparse(item["thumbnail_url"]).path).name
+              shutil.copy2(f"output/shorts/short_{n}.mp4",Path("replacement-assets")/mp4_name)
+              shutil.copy2(f"output/shorts/short_{n}_cover.jpg",Path("replacement-assets")/jpg_name)
+              item["title"]=titles[n-1]
+              item["post_text"]=captions[n-1]
+              item["status"]="approved"
+              item["updated_at"]="2026-11-29"
+          Path("data/tiktok_queue.json").write_text(json.dumps(queue,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+          print(json.dumps({"replaced_existing_queue_items":len(items)},ensure_ascii=False))
+          PY
+          gh release upload tiktok-approved-assets replacement-assets/* --clobber
+
+      - name: Commitar a fila corrigida do TikTok Helper
+        run: |
+          git config user.name radar-tiktok-bot
+          git config user.email actions@users.noreply.github.com
+          git add data/tiktok_queue.json
+          if git diff --cached --quiet; then
+            echo "Fila já estava atualizada."
+          else
+            git commit -m "bot: replace ROB RUN TikTok Helper Shorts with narration-matched cuts"
+            git pull --rebase origin main
+            git push origin main
+          fi
+
+      - name: Publicar artefato com Master e três Shorts finais
+        uses: actions/upload-artifact@v4
+        with:
+          name: rob-run-final-corrected-46264516167
+          path: output/
+          if-no-files-found: error
+          retention-days: 30
