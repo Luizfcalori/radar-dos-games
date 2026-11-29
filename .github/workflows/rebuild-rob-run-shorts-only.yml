@@ -51,44 +51,27 @@ jobs:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           path: base-approved
 
-      - name: Preparar pasta e preservar a narração já aprovada
+      - name: Preparar pasta e preservar os manifests aprovados
         run: |
           mkdir -p output
           cp -a base-approved/. output/
           cp output/auto-script.txt /tmp/rob-run-original-script.txt
           cp output/voice-timings.json /tmp/rob-run-original-voice-timings.json
+          cp output/auto-media-plan.json /tmp/rob-run-original-plan.json
+          cp output/clips.json /tmp/rob-run-original-clips.json
 
       - name: Baixar novamente somente a mídia oficial do ROB RUN
         timeout-minutes: 15
         run: python src/media.py output/auto-media-plan.json
 
-      - name: Inspecionar novamente todos os frames do material oficial
-        run: python src/visual_inspector.py
-
-      - name: Instalar PyTorch CPU para análise visual
-        timeout-minutes: 20
-        run: python -m pip install --retries 2 --timeout 60 --progress-bar off torch==2.5.1+cpu torchvision==0.20.1+cpu --index-url https://download.pytorch.org/whl/cpu
-
-      - name: Instalar Transformers para análise visual
-        timeout-minutes: 8
-        run: python -m pip install --retries 2 --timeout 60 --progress-bar off transformers==4.46.3
-
-      - name: Reclassificar os quadros-chave do gameplay oficial
-        env:
-          HF_HUB_DISABLE_TELEMETRY: "1"
-        run: python src/vision_semantics.py
-
-      - name: Refazer a decupagem com o mapa visual atualizado
+      - name: Restaurar os manifests aprovados e corrigir a seleção editorial
         run: |
-          rm -f output/voice-timings.json
-          python src/media_first.py
-
-      - name: Restaurar o roteiro e a narração aprovados e aplicar hooks corrigidos
-        run: |
+          cp /tmp/rob-run-original-plan.json output/auto-media-plan.json
+          cp /tmp/rob-run-original-clips.json output/clips.json
           cp /tmp/rob-run-original-script.txt output/auto-script.txt
           cp /tmp/rob-run-original-voice-timings.json output/voice-timings.json
           python - <<'PY'
-          import json
+          import json, re, subprocess
           from pathlib import Path
           brief=json.loads(Path("production/manual-brief-rob-run-2026-11-29.json").read_text(encoding="utf-8"))
           plan_path=Path("output/auto-media-plan.json")
@@ -97,7 +80,28 @@ jobs:
           plan["short_hook_required_terms"]=brief["short_hook_required_terms"]
           plan["short_hook_policy"]="exact_approved_hook; narration_terms_verified; semantic_scene_match; qa_block_on_mismatch"
           plan_path.write_text(json.dumps(plan,ensure_ascii=False,indent=2),encoding="utf-8")
-          print(json.dumps({"hooks":plan["short_hooks"],"required_terms":plan["short_hook_required_terms"]},ensure_ascii=False))
+          clips_path=Path("output/clips.json")
+          clips=json.loads(clips_path.read_text(encoding="utf-8"))
+          videos={a.get("url"):a.get("path") for a in clips.get("assets",[]) if a.get("type")=="video"}
+          restored=0
+          for asset in clips.get("assets",[]):
+              role=str(asset.get("role") or "")
+              if asset.get("type")!="image" or not role.startswith("official_context_approved_gameplay_frame_"):
+                  continue
+              source=videos.get(asset.get("url"))
+              match=re.search(r"approved_gameplay_frame_\d+_(\d+)\.jpg$",str(asset.get("path") or ""))
+              if not source or not match:
+                  raise RuntimeError(f"Não foi possível mapear frame aprovado: {asset}")
+              target=Path(asset["path"])
+              target.parent.mkdir(parents=True,exist_ok=True)
+              seconds=float(match.group(1))/1000.0
+              subprocess.run([
+                  "ffmpeg","-hide_banner","-loglevel","error","-y",
+                  "-ss",str(seconds),"-i",str(source),"-frames:v","1","-q:v","2",str(target)
+              ],check=True)
+              restored+=1
+          assert restored>=100, f"Frames aprovados insuficientes reconstruídos: {restored}"
+          print(json.dumps({"approved_frames_recreated":restored,"manifest_assets":len(clips.get("assets",[])),"hooks":plan["short_hooks"]},ensure_ascii=False))
           PY
           python src/narration_qa.py output/auto-script.txt
 
