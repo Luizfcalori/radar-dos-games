@@ -935,6 +935,8 @@ def main():
         manual = load_manual_brief("production/manual-brief-metaphor-refantazio-2026-11-08.json")
     elif forced_topic_slug == ascii_slug("Marvel Rivals"):
         manual = load_manual_brief("production/manual-brief-marvel-rivals-2026-11-11.json")
+    elif forced_topic_slug == ascii_slug("Warhammer 40,000: Dawn of War IV"):
+        manual = load_manual_brief("production/manual-brief-dawn-of-war-iv-2026-11-29.json")
     elif forced_topic_slug == ascii_slug("DREADMOOR"):
         manual = load_manual_brief("production/manual-brief-dreadmoor-2026-11-08.json")
     elif forced_topic_slug == ascii_slug("Sonic Pico Park"):
@@ -1049,6 +1051,8 @@ def main():
             manual = load_manual_brief("production/manual-brief-poppy-playtime-2026-11-08.json")
         elif forced_topic_slug == ascii_slug("Lords of the Fallen II"):
             manual = load_manual_brief("production/manual-brief-lords-of-the-fallen-ii-2026-11-08.json")
+        elif forced_topic_slug == ascii_slug("Warhammer 40,000: Dawn of War IV"):
+            manual = load_manual_brief("production/manual-brief-dawn-of-war-iv-2026-11-29.json")
         elif forced_topic_slug == ascii_slug("Sonic Pico Park"):
             manual = load_manual_brief("production/manual-brief-sonic-pico-park-2026-11-12.json")
         elif forced_topic_slug == ascii_slug("DERELIKT"):
@@ -1119,6 +1123,7 @@ def main():
                 "manual-lords-of-the-fallen-ii-steel-and-sorcery-gameplay-2026-11-08": "production/manual-brief-lords-of-the-fallen-ii-2026-11-08.json",
                 "manual-metaphor-refantazio-switch2-demo-price-update-2026-11-08": "production/manual-brief-metaphor-refantazio-2026-11-08.json",
                 "manual-marvel-rivals-season-11-doomsday-2026-11-11": "production/manual-brief-marvel-rivals-2026-11-11.json",
+                "dawn-of-war-iv-launch-painter-demo-last-stand-2026-11-29": "production/manual-brief-dawn-of-war-iv-2026-11-29.json",
                 "sonic-pico-park-launch-2026-11-12": "production/manual-brief-sonic-pico-park-2026-11-12.json",
                 "derelikt-launch-retro-ps1-sci-fi-horror-2026-11-13": "production/manual-brief-derelikt-2026-11-13.json",
                 "roblox-rivals-season-4-standard-2026-11-15": "production/manual-brief-roblox-rivals-season-4-2026-11-15.json",
