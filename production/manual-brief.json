@@ -1,60 +1,47 @@
 {
-  "valid_until": "2026-11-26T23:59:00Z",
-  "content_id": "manual-like-a-dragon-pirate-yakuza-ps-plus-arrival-2026-11-24",
-  "title": "Like a Dragon: Pirate Yakuza in Hawaii — chegada ao PlayStation Plus",
-  "headline": "MAJIMA VIROU PIRATA: A AVENTURA CHEGOU AO PLAYSTATION PLUS!",
-  "primary_source": "https://blog.br.playstation.com/2026/11/10/novidades-de-novembro-para-o-catalogo-de-jogos-playstation-plus-death-stranding-2-on-the-beach-like-a-dragon-pirate-yakuza-in-hawaii-atomfall-dragon-quest-iii-hd-2d-remake-e-muito-mais/",
+  "valid_until": "2026-12-02T23:59:00Z",
+  "content_id": "phantom-blade-zero-update-1-0304629-2026-11-29",
+  "title": "Phantom Blade Zero — atualização 1.0304629 melhora desempenho, câmera e combate",
+  "headline": "PHANTOM BLADE ZERO RECEBE UPDATE DE 7 GB COM GRANDES MELHORIAS!",
+  "primary_source": "https://pbz.s-game.com/pt-BR/news/patch-notes-1-0304629/",
   "source_urls": [
-    "https://blog.br.playstation.com/2026/11/10/novidades-de-novembro-para-o-catalogo-de-jogos-playstation-plus-death-stranding-2-on-the-beach-like-a-dragon-pirate-yakuza-in-hawaii-atomfall-dragon-quest-iii-hd-2d-remake-e-muito-mais/",
-    "https://ryu-ga-gotoku.com/pirate/asia_en/",
-    "https://ryu-ga-gotoku.com/pirate/asia_en/battle/",
-    "https://store.steampowered.com/app/3061810/Like_a_Dragon_Pirate_Yakuza_in_Hawaii/",
-    "https://steamdb.info/app/3061810/depots/"
+    "https://pbz.s-game.com/pt-BR/news/patch-notes-1-0304629/",
+    "https://pbz.s-game.com/en-US/news/patch-notes-1-0304629/"
   ],
   "media_source_urls": [
-    "https://store.steampowered.com/app/3061810/Like_a_Dragon_Pirate_Yakuza_in_Hawaii/",
-    "https://steamdb.info/app/3061810/depots/",
-    "https://video.fastly.steamstatic.com/store_trailers/3061810/819522/06b5c400d509cae1d7136fe872c8d224c124fafc/1750823306/microtrailer.mp4",
-    "https://video.fastly.steamstatic.com/store_trailers/3061810/825876/6e97410adaa13f4465c6416ada550d2a62d8afa4/1750823313/microtrailer.mp4",
-    "https://video.fastly.steamstatic.com/store_trailers/3061810/819525/dbffd05590623fb700b39e6241a96142d336d497/1750823306/microtrailer.mp4"
+    "https://pbz.s-game.com/pt-BR/news/patch-notes-1-0304629/"
   ],
-  "video_urls": [
-    "https://video.fastly.steamstatic.com/store_trailers/3061810/819522/06b5c400d509cae1d7136fe872c8d224c124fafc/1750823306/microtrailer.mp4",
-    "https://video.fastly.steamstatic.com/store_trailers/3061810/825876/6e97410adaa13f4465c6416ada550d2a62d8afa4/1750823313/microtrailer.mp4",
-    "https://video.fastly.steamstatic.com/store_trailers/3061810/819525/dbffd05590623fb700b39e6241a96142d336d497/1750823306/microtrailer.mp4"
-  ],
+  "video_urls": [],
   "approved_for_publish": true,
+  "allow_image_only_master": true,
   "short_hooks": [
-    "GORO MAJIMA VIROU PIRATA E CHEGOU AO PLAYSTATION PLUS!",
-    "DOIS ESTILOS DE LUTA: CACHORRO LOUCO OU PIRATA DO MAR?",
-    "BATALHAS NAVAIS, CANHÕES E MAIS DE 100 TRIPULANTES!"
+    "PHANTOM BLADE ZERO RECEBE UPDATE DE 7 GB: VEJA O QUE MUDOU!",
+    "A CÂMERA DE COMBATE AGORA TEM UMA NOVA OPÇÃO!",
+    "CHEFES, MISSÕES E BUGS: O UPDATE CORRIGE PROBLEMAS IMPORTANTES!"
   ],
   "editorial_rules": [
-    "Pauta bloqueada: Like a Dragon: Pirate Yakuza in Hawaii. Não trocar por outro jogo nem misturar notícias de outros títulos.",
-    "O jogo entrou no Catálogo de Jogos do PlayStation Plus Extra e Premium em 24 de novembro de 2026 nos territórios anunciados pela Sony. Informar que disponibilidade e catálogo variam por região; conferir PS Store brasileira sem afirmar disponibilidade regional não confirmada.",
-    "A aventura acompanha Goro Majima após perder a memória, assumir a identidade de capitão pirata e buscar tesouro e pistas sobre seu passado. Plataformas oficiais incluem PS5, PS4, Xbox Series X|S, Xbox One e PC.",
-    "O combate terrestre tem dois estilos alternáveis: Mad Dog, ágil e focado em ataques rápidos, e Sea Dog, com cutlasses e equipamentos piratas. Não confundir com combate por turnos.",
-    "As batalhas navais envolvem pilotar o Goromaru, manobrar contra disparos, usar canhões, abordar navios inimigos e enfrentar a tripulação adversária no convés.",
-    "A exploração inclui Honolulu, Rich Island, Madlantis e Nele Island. Madlantis abriga o Pirates' Coliseum e batalhas navais entre tripulações.",
-    "O jogo oferece mais de 100 tripulantes recrutáveis segundo a página oficial de batalha; citar apenas se contextualizado e sem inventar que todos são obrigatórios.",
-    "Master cinematográfico 16:9 em Full HD, duração natural, voz Thalita Multilingual PT-BR V3. Exatamente 3 Shorts verticais 9:16 derivados do Master, sem criar vídeos independentes fora dele e sem cortar frases.",
-    "Capas oficiais no padrão Radar dos Games, logo menor sobre arte oficial do jogo; títulos e cards legíveis. CTA final: inscreva-se. Não usar 'ative o sininho' nem @radardosgamesbr.",
-    "Priorizar os três trailers MP4 servidos pelo CDN oficial Steam indicados neste brief. Complementar com imagens oficiais SEGA/Steam. Não reutilizar o mesmo intervalo de vídeo; verificar correspondência entre fala e imagem."
+    "Pauta bloqueada: Phantom Blade Zero, atualização oficial 1.0304629. Não trocar o jogo nem misturar notícias de outros títulos.",
+    "A atualização foi anunciada pela S-GAME em 26/11/2026, com lançamento em 28/11 e download de 7 GB. Não afirmar números de FPS ou percentuais de ganho: a desenvolvedora não publicou benchmarks.",
+    "Diferenciar recursos gerais e opções exclusivas de PC. A sensibilidade da troca de alvo pelo mouse é exclusiva de PC; assistência de câmera está nas configurações.",
+    "Master 16:9 Full HD, narração PT-BR Thalita Multilingual PT-BR V3, duração natural e apresentação premium cinematográfica. Exatamente 3 Shorts verticais 9:16 derivados do Master, cada um com pelo menos 60 segundos, sem cortar frases.",
+    "Capas oficiais/contextuais do jogo no padrão Radar dos Games, logo pequeno sobre arte do jogo. CTA final: inscreva-se. Não usar 'ative o sininho' nem @radardosgamesbr.",
+    "Priorizar material oficial de Phantom Blade Zero. Se não houver gameplay contextual suficiente, usar imagens oficiais/contextuais aprovadas, sem repetir trechos e sem inserir gameplay genérico.",
+    "A narração deve corresponder às imagens. Não apresentar correções de bugs como novos recursos nem prometer que todo engasgo desapareceu.",
+    "Exatamente 1 Master e 3 Shorts. Validar os quatro arquivos, capas, áudio, duração mínima de 60 segundos por Short e QA audiovisual antes de qualquer upload."
   ],
   "script_blocks": [
-    "Goro Majima já enfrentou famílias da Yakuza, criminosos perigosos e situações completamente fora da realidade. Mas desta vez ele foi ainda mais longe: perdeu a memória, acordou longe de casa e acabou se tornando um capitão pirata. Essa é a premissa de Like a Dragon: Pirate Yakuza in Hawaii, uma aventura de ação que mistura pancadaria, exploração, navios de guerra e o humor absurdo que tornou a franquia conhecida. E agora existe um motivo especial para muita gente conhecer essa aventura: o jogo acaba de chegar ao Catálogo de Jogos do PlayStation Plus Extra e Premium, com disponibilização anunciada para 24 de novembro de 2026 em regiões selecionadas.",
-    "A novidade foi confirmada pela própria PlayStation no anúncio oficial do catálogo de novembro. O jogo está listado para PlayStation 5 e PlayStation 4. Como a Sony distribui o catálogo por região, a disponibilidade pode variar: vale conferir a PlayStation Store brasileira antes de procurar o download. Para quem já tem acesso ao catálogo compatível, essa é uma oportunidade de embarcar em uma aventura protagonizada por Goro Majima, um dos personagens mais imprevisíveis da série. A história começa depois que ele perde as lembranças e precisa descobrir quem é, enquanto se envolve com piratas e uma busca por um tesouro lendário.",
-    "A grande diferença está no combate. Em vez do sistema por turnos de alguns capítulos recentes da franquia, Pirate Yakuza retorna à ação em tempo real. Majima pode alternar entre dois estilos. O primeiro é Mad Dog, que aposta na velocidade, em golpes acrobáticos, ataques com faca e sequências aéreas. É o estilo que combina com a personalidade caótica do personagem: entrar no meio dos inimigos, mudar de direção rapidamente e transformar uma briga comum em um espetáculo de golpes.",
-    "O segundo estilo é Sea Dog, feito para a vida de pirata. Nele, Majima usa duas cutlasses e diferentes equipamentos de combate, incluindo armas laterais que ampliam as possibilidades de ataque. A troca entre Mad Dog e Sea Dog permite adaptar o ritmo da luta: velocidade e movimentos acrobáticos de um lado; espadas, ferramentas piratas e ataques de maior alcance do outro. A página oficial da SEGA também destaca ações especiais e equipamentos que ajudam a deixar os confrontos ainda mais exagerados.",
-    "Mas a aventura não acontece apenas nas ruas de Honolulu. Majima também assume o comando do Goromaru e parte para o alto-mar. Nas batalhas navais, é preciso manobrar o navio para escapar dos disparos inimigos e responder com salvas de canhão. Depois de enfraquecer uma embarcação rival, a tripulação pode invadir o convés adversário e transformar o confronto em uma briga coletiva. É uma mudança importante de ritmo: primeiro a disputa acontece entre navios; depois, a batalha continua de perto, com Majima e seus companheiros enfrentando os piratas inimigos.",
-    "A tripulação também faz parte da estratégia. O jogo permite recrutar mais de cem marinheiros, cada um com características próprias, e modificar o Goromaru com melhorias e elementos visuais. Escolher quem acompanha o capitão influencia a preparação para os confrontos. E existe ainda o Pirates' Coliseum, em Madlantis, uma arena dedicada a disputas navais com diferentes regras e formatos. A ilha funciona como um ponto de encontro para organizações criminosas e oferece alguns dos desafios mais extravagantes da aventura.",
-    "A exploração completa o pacote. Além de Honolulu, o jogador visita Rich Island, Nele Island e Madlantis, cada uma com sua identidade e atividades. Há tesouros escondidos, locais para descobrir, personagens excêntricos e minijogos que quebram o ritmo das batalhas. Essa mistura de ação, navegação e atividades paralelas é o que diferencia Pirate Yakuza de uma aventura tradicional de piratas. Tudo acontece dentro do universo de Like a Dragon, onde uma cena séria pode rapidamente dar lugar a uma situação completamente absurda.",
-    "Com a chegada ao PlayStation Plus, Pirate Yakuza in Hawaii ganha uma nova chance de encontrar jogadores que ainda não tinham experimentado a aventura de Majima. O destaque não é apenas vestir o personagem de pirata: é alternar estilos de luta, comandar um navio, montar uma tripulação e explorar diferentes regiões do Havaí em busca de respostas. Agora queremos saber: você começaria pelo combate terrestre ou iria direto para as batalhas navais? Conta nos comentários. Este é o Radar dos Games. Inscreva-se para acompanhar mais novidades."
+    "Phantom Blade Zero acaba de receber uma atualização importante, e ela não é pequena: são aproximadamente sete gigabytes de mudanças que mexem com desempenho, câmera, combate e até problemas que podiam impedir o progresso de algumas missões. A versão 1.0304629 foi anunciada pela S-GAME para 28 de novembro de 2026 e já tem notas oficiais em português. Neste vídeo, o Radar dos Games vai separar o que realmente mudou, quais ajustes podem fazer diferença durante as batalhas e quais problemas foram corrigidos para quem estava tentando completar tudo no jogo.",
+    "Vamos começar pela câmera. A atualização adiciona uma seção chamada Assistência de Combate nas configurações, incluindo a opção Assistência Auto. Reforçada de Câmera. Quando essa opção fica desativada, a assistência mais intensa passa a atuar durante os ataques contra inimigos. Fora desses momentos, a câmera faz apenas pequenos ajustes. Na prática, isso oferece mais controle sobre o enquadramento e permite que o jogador escolha uma experiência menos invasiva enquanto explora o cenário. É uma mudança interessante para quem prefere controlar a câmera sem tantas correções automáticas, mas ainda quer ajuda visual durante a ação.",
+    "No PC existe também um ajuste específico para a troca de alvo com o mouse enquanto a mira está travada. A nova opção permite regular a sensibilidade desse movimento e até colocar o valor em zero para desativar a troca de alvo pelo mouse. É importante destacar que essa configuração é exclusiva de PC. Já a assistência de câmera faz parte das novidades gerais descritas pela desenvolvedora. São ajustes pequenos no menu, mas que podem mudar bastante a sensação de controle durante confrontos com vários inimigos.",
+    "A S-GAME também trabalhou no consumo de memória de vídeo e de memória do sistema. Segundo as notas oficiais, a redução é mais perceptível durante cenas cinematográficas e em áreas com neve. A equipe ainda melhorou o desempenho em determinados locais e lutas contra chefes, além de reduzir engasgos provocados por alguns efeitos visuais. A desenvolvedora não divulgou números de FPS ou percentuais de economia, então não dá para prometer uma taxa específica de desempenho. O que podemos afirmar é que o objetivo declarado é deixar essas situações mais estáveis e reduzir a pressão sobre o hardware.",
+    "O combate recebeu uma série de ajustes. A seleção automática de alvos foi melhorada e a movimentação sobre pedras pequenas, degraus baixos e encostas suaves foi refinada para reduzir solavancos e situações em que o personagem ficava preso. A Espada Flexível da Serpente também teve seus comandos e efeitos atualizados: agora é necessário manter pressionado o botão Executar para usar o Escudo Floral de Espada. Além disso, os passos laterais na Postura de Guarda ganharam mais tempo de invencibilidade. Isso pode fazer diferença para jogadores que dependem de esquivas precisas e janelas curtas para responder aos ataques.",
+    "E tem correção importante para quem enfrentou chefes ou inimigos com comportamento estranho. A atualização resolve situações em que alguns inimigos continuavam invisíveis, mas ainda conseguiam se mover e atacar depois de serem reiniciados por um sino. Também corrige casos em que chefes simplesmente paravam de agir durante o combate. Outros ajustes atingem resistência ao Resfriamento, esquivas consecutivas com certas armas e cálculos de dano de habilidades e acessórios. Um exemplo é o Golpe Estremecedor da Arma-fantasma Carroça de Guerra, que podia acertar repetidamente e acumular dano de forma indevida. Agora, a habilidade deve causar dano apenas uma vez por uso.",
+    "A atualização também mexe no equilíbrio de acessórios. O bônus do Leque da Dançarina podia continuar ativo depois do ataque e se aplicar a habilidades demais, distorcendo os cálculos de dano. A Máscara Nuo também reduzia indevidamente o custo de Armas-fantasma de Artifício, quando o efeito deveria valer apenas para as de Invocação. Esses casos foram corrigidos. Isso significa que algumas combinações de equipamento podem se comportar de maneira diferente depois do update, especialmente aquelas que dependiam desses efeitos que a desenvolvedora classificou como incorretos.",
+    "Talvez as correções mais importantes sejam as de progressão. A S-GAME resolveu problemas que podiam bloquear missões ou impedir a entrega de recompensas, incluindo situações depois de derrotar um chefe e interagir com um sino ou abrir um baú. Também corrigiu um erro em que entregar determinados documentos durante a história podia impedir a coleção de itens de chegar a cem por cento. Segundo a desenvolvedora, os itens ausentes serão restaurados automaticamente quando o jogador carregar o jogo atualizado. No PC, quem já cumpriu os requisitos de todas as outras conquistas e não recebeu Desafie o Destino deverá desbloqueá-la ao iniciar o jogo depois da atualização.",
+    "Há ainda ajustes em missões específicas, incluindo Despertar da Linhagem, Espírito Imortal, Honra entre Ladrões no Novo Jogo+ e objetivos relacionados à Espada e o Caminho. Para quem joga no PC, a S-GAME recomenda remover mods de terceiros antes de atualizar, porque alguns podem ser incompatíveis. Se surgirem travamentos ou encerramentos inesperados depois do patch, as notas oficiais também orientam limpar o cache de shaders na pasta indicada pela desenvolvedora. O resumo é claro: a versão 1.0304629 não adiciona uma nova campanha, mas trabalha em vários pontos que afetam a experiência, desde a câmera e a performance até o equilíbrio e a conclusão de missões. E agora queremos saber: qual dessas mudanças era mais necessária para você? Conta nos comentários, compartilha com aquele amigo que está jogando e inscreva-se no Radar dos Games para acompanhar as próximas novidades."
   ],
-  "production_note": "Brief atualizado em 24/11/2026 após bloqueio do download dos vídeos do YouTube. Fontes de gameplay substituídas por três MP4 de trailers listados para o jogo no Steam CDN (Fastly), além da página oficial Steam e páginas oficiais SEGA/RGG Studio. Notícia atual baseada no anúncio PlayStation Blog BR de novembro de 2026. Validar disponibilidade brasileira sem extrapolar territórios confirmados. Steam exact-app acquisition enabled via steam_app_id 3061810 so the pipeline fetches full publisher-hosted HLS/DASH trailers and official screenshots, rather than relying on short microtrailers.",
-  "minimum_assets": 2,
-  "minimum_video_assets": 2,
-  "minimum_unique_video_seconds": 120,
-  "minimum_image_assets": 0,
-  "steam_app_id": 3061810
+  "minimum_assets": 1,
+  "minimum_video_assets": 0,
+  "minimum_unique_video_seconds": 0,
+  "minimum_image_assets": 1
 }
