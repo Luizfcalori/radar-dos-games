@@ -13,7 +13,6 @@
   ],
   "video_urls": [],
   "approved_for_publish": true,
-  "allow_image_only_master": true,
   "short_hooks": [
     "PHANTOM BLADE ZERO RECEBE UPDATE DE 7 GB: VEJA O QUE MUDOU!",
     "A CÂMERA DE COMBATE AGORA TEM UMA NOVA OPÇÃO!",
@@ -40,8 +39,9 @@
     "Talvez as correções mais importantes sejam as de progressão. A S-GAME resolveu problemas que podiam bloquear missões ou impedir a entrega de recompensas, incluindo situações depois de derrotar um chefe e interagir com um sino ou abrir um baú. Também corrigiu um erro em que entregar determinados documentos durante a história podia impedir a coleção de itens de chegar a cem por cento. Segundo a desenvolvedora, os itens ausentes serão restaurados automaticamente quando o jogador carregar o jogo atualizado. No PC, quem já cumpriu os requisitos de todas as outras conquistas e não recebeu Desafie o Destino deverá desbloqueá-la ao iniciar o jogo depois da atualização.",
     "Há ainda ajustes em missões específicas, incluindo Despertar da Linhagem, Espírito Imortal, Honra entre Ladrões no Novo Jogo+ e objetivos relacionados à Espada e o Caminho. Para quem joga no PC, a S-GAME recomenda remover mods de terceiros antes de atualizar, porque alguns podem ser incompatíveis. Se surgirem travamentos ou encerramentos inesperados depois do patch, as notas oficiais também orientam limpar o cache de shaders na pasta indicada pela desenvolvedora. O resumo é claro: a versão 1.0304629 não adiciona uma nova campanha, mas trabalha em vários pontos que afetam a experiência, desde a câmera e a performance até o equilíbrio e a conclusão de missões. E agora queremos saber: qual dessas mudanças era mais necessária para você? Conta nos comentários, compartilha com aquele amigo que está jogando e inscreva-se no Radar dos Games para acompanhar as próximas novidades."
   ],
-  "minimum_assets": 1,
-  "minimum_video_assets": 0,
-  "minimum_unique_video_seconds": 0,
-  "minimum_image_assets": 1
+  "minimum_assets": 3,
+  "minimum_video_assets": 2,
+  "minimum_unique_video_seconds": 120,
+  "minimum_image_assets": 1,
+  "steam_app_id": 4115450
 }
