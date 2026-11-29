@@ -11,7 +11,10 @@
   "media_source_urls": [
     "https://pbz.s-game.com/pt-BR/news/patch-notes-1-0304629/"
   ],
-  "video_urls": [],
+  "video_urls": [
+    "https://video.fastly.steamstatic.com/store_trailers/4115450/664334575/770d51a385d199e86d14445dfe938539582b6603/1792600747/microtrailer.mp4",
+    "https://video.fastly.steamstatic.com/store_trailers/4115450/2097464690/de412fd1cc18b5b4288311e263912bf428f39301/1786505363/microtrailer.mp4"
+  ],
   "approved_for_publish": true,
   "short_hooks": [
     "PHANTOM BLADE ZERO RECEBE UPDATE DE 7 GB: VEJA O QUE MUDOU!",
@@ -42,6 +45,5 @@
   "minimum_assets": 3,
   "minimum_video_assets": 2,
   "minimum_unique_video_seconds": 120,
-  "minimum_image_assets": 1,
-  "steam_app_id": 4115450
+  "minimum_image_assets": 1
 }
