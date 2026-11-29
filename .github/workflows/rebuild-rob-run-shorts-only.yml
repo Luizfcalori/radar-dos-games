@@ -51,10 +51,34 @@ jobs:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           path: base-approved
 
-      - name: Preparar pasta de trabalho e brief corrigido
+      - name: Preparar pasta e preservar a narração já aprovada
         run: |
           mkdir -p output
           cp -a base-approved/. output/
+          cp output/auto-script.txt /tmp/rob-run-original-script.txt
+          cp output/voice-timings.json /tmp/rob-run-original-voice-timings.json
+
+      - name: Baixar novamente somente a mídia oficial do ROB RUN
+        timeout-minutes: 15
+        run: python src/media.py output/auto-media-plan.json
+
+      - name: Inspecionar novamente todos os frames do material oficial
+        run: python src/visual_inspector.py
+
+      - name: Reclassificar os quadros-chave do gameplay oficial
+        env:
+          HF_HUB_DISABLE_TELEMETRY: "1"
+        run: python src/vision_semantics.py
+
+      - name: Refazer a decupagem com o mapa visual atualizado
+        run: |
+          rm -f output/voice-timings.json
+          python src/media_first.py
+
+      - name: Restaurar o roteiro e a narração aprovados e aplicar hooks corrigidos
+        run: |
+          cp /tmp/rob-run-original-script.txt output/auto-script.txt
+          cp /tmp/rob-run-original-voice-timings.json output/voice-timings.json
           python - <<'PY'
           import json
           from pathlib import Path
@@ -67,10 +91,7 @@ jobs:
           plan_path.write_text(json.dumps(plan,ensure_ascii=False,indent=2),encoding="utf-8")
           print(json.dumps({"hooks":plan["short_hooks"],"required_terms":plan["short_hook_required_terms"]},ensure_ascii=False))
           PY
-
-      - name: Baixar novamente somente a mídia oficial do ROB RUN
-        timeout-minutes: 15
-        run: python src/media.py output/auto-media-plan.json
+          python src/narration_qa.py output/auto-script.txt
 
       - name: Reconstruir arquivos de voz segmentados do Master aprovado
         run: |
