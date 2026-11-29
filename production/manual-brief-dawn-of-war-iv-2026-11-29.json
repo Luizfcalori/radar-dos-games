@@ -13,14 +13,16 @@
   ],
   "media_source_urls": [
     "https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/",
-    "https://www.youtube.com/@DawnofWar4",
-    "https://press.kochmedia.com/pt-BR/FIRST-LOOK-THE-LAST-STAND-RETURNS-IN-DAWN-OF-WAR-IV"
+    "https://press.plaion.com/en-EN/DAWN-OF-WAR-IV-PAINTER-DEMO-OUT-NOW",
+    "https://press.plaion.com/en-EN/News"
   ],
   "video_urls": [
-    "https://www.youtube.com/watch?v=YVmXDMM48zg",
-    "https://www.youtube.com/watch?v=j9btUr13HtQ",
-    "https://www.youtube.com/watch?v=TJXHw9TnOBA",
-    "https://video.fastly.steamstatic.com/store_trailers/2272360/2078597552/2e8eacee4ba4f88ae554abf6d22277822b501b11/1792594747/microtrailer.mp4"
+    "https://video.fastly.steamstatic.com/store_trailers/2272360/782010178/688d7fc650882cf099879735896491b33ae8b2bd/1795689907/microtrailer.mp4",
+    "https://video.fastly.steamstatic.com/store_trailers/2272360/2078597552/2e8eacee4ba4f88ae554abf6d22277822b501b11/1792594747/microtrailer.mp4",
+    "https://video.fastly.steamstatic.com/store_trailers/2272360/3088036/3ca47dcd92a64218f9102b1d14c318a4b8085e32/1789398799/microtrailer.mp4",
+    "https://video.fastly.steamstatic.com/store_trailers/2272360/610088102/77fbfbd0434e56b4262d302b4a3d0610e3452253/1788943090/microtrailer.mp4",
+    "https://video.fastly.steamstatic.com/store_trailers/2272360/997239773/13a9579daf9eb05d5de04791ed47ca76fd6f1534/1785336898/microtrailer.mp4",
+    "https://video.fastly.steamstatic.com/store_trailers/2272360/1894924828/fc63e000ef0f24959cf462144a0b4a2e93d7e439/1778144195/microtrailer.mp4"
   ],
   "video_fallback_urls": [],
   "steam_app_id": "2272360",
@@ -64,7 +66,7 @@
   "minimum_video_assets": 2,
   "minimum_unique_video_seconds": 120,
   "minimum_image_assets": 1,
-  "narration_revision": "2026-11-29: incluída Painter Demo gratuita de 26/11, The Last Stand, acesso antecipado Commander Edition e lançamento global em 03/12. | produção solicitada em 29/11",
+  "narration_revision": "2026-11-29: incluída Painter Demo gratuita de 26/11, The Last Stand, acesso antecipado Commander Edition e lançamento global em 03/12. | produção solicitada em 29/11 | 2026-11-29: removidos embeds do YouTube que exigem login/idade; fontes de vídeo substituídas por trailers oficiais MP4 hospedados na Steam.",
   "allow_same_source_role_fallback": true,
   "allow_official_subject_fallback": true
 }
