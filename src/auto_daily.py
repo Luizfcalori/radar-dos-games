@@ -943,6 +943,8 @@ def main():
         manual = load_manual_brief("production/manual-brief-roblox-rivals-season-4-2026-11-15.json")
     elif forced_topic_slug == ascii_slug("Roblox"):
         manual = load_manual_brief("production/manual-brief-roblox-platform-updates-2026-11-23.json")
+    elif forced_topic_slug == ascii_slug("ROB RUN"):
+        manual = load_manual_brief("production/manual-brief-rob-run-2026-11-29.json")
     elif forced_topic_slug == ascii_slug("DERELIKT"):
         manual = load_manual_brief("production/manual-brief-derelikt-2026-11-13.json")
     elif forced_topic_slug == ascii_slug("Apex Legends"):
@@ -978,6 +980,8 @@ def main():
             manual = load_manual_brief("production/manual-brief-phantom-blade-zero.json")
         elif forced_topic_slug == ascii_slug("Roblox"):
             manual = load_manual_brief("production/manual-brief-roblox-platform-updates-2026-11-23.json")
+        elif forced_topic_slug == ascii_slug("ROB RUN"):
+            manual = load_manual_brief("production/manual-brief-rob-run-2026-11-29.json")
         elif forced_topic_slug == ascii_slug("Animal Hospital"):
             manual = load_manual_brief("production/manual-brief-animal-hospital-roblox-2026-10-25.json")
         elif forced_topic_slug == ascii_slug("Free Fire"):

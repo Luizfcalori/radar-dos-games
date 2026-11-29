@@ -1,0 +1,67 @@
+{
+  "valid_until": "2026-12-06T23:59:00Z",
+  "content_id": "rob-run-anti-cheat-laptop-raids-november-2026",
+  "title": "ROB RUN — combate aos cheaters e novidades nas raids",
+  "headline": "ROB RUN APERTOU O CERCO: BANIMENTO POR HARDWARE EM TESTE E NOTEBOOK LIBERADO NAS RAIDS!",
+  "primary_source": "https://steamcommunity.com/app/4262460/allnews/",
+  "media_source_urls": [
+    "https://store.steampowered.com/app/4262460/ROB_RUN/",
+    "https://steamcommunity.com/app/4262460/allnews/"
+  ],
+  "source_urls": [
+    "https://steamcommunity.com/app/4262460/allnews/",
+    "https://steamcommunity.com/app/4262460/discussions/0/564800414277492637/",
+    "https://robrun.fyi/patch-notes",
+    "https://store.steampowered.com/app/4262460/ROB_RUN/"
+  ],
+  "video_urls": [],
+  "video_fallback_urls": [
+    "https://store.steampowered.com/app/4262460/ROB_RUN/"
+  ],
+  "steam_app_id": 4262460,
+  "short_hooks": [
+    "AGORA DÁ PARA USAR O NOTEBOOK DURANTE UMA RAID NO ROB RUN!",
+    "ROB RUN COMEÇOU A TESTAR BANIMENTO POR HARDWARE — E MOD VISUAL TAMBÉM PODE DAR BAN!",
+    "SEUS AMIGOS ONLINE AGORA APARECEM NA LISTA DE SERVIDORES DO ROB RUN!"
+  ],
+  "approved_for_publish": true,
+  "editorial_rules": [
+    "Pauta bloqueada exclusivamente em ROB RUN (Steam AppID 4262460). Não trocar por outro jogo nem por conteúdo genérico de Roblox.",
+    "Priorizar as novidades mais recentes: aviso de 27/11 sobre início de testes de hardware bans contra reincidentes e proibição de modificações de terceiros no cliente, inclusive alterações visuais; atualização de 25/11 que permite revisar atividade passada e aplicar banimentos por uso anterior de software de trapaça; atualização de 23/11 que corrigiu vulnerabilidades exploradas por cheaters e liberou o uso do laptop durante raids.",
+    "Deixar claro que hardware bans estão em fase de teste, não afirmar que foram implementados para todos. Não inventar critérios técnicos, resultados ou data de lançamento.",
+    "Não apresentar servidores restritos como já disponíveis: o anúncio de 23/11 os descreveu como planejados, com requisitos de Jail Time mínimo OU determinado total de compras, e matchmaking separado.",
+    "O total divulgado em 23/11 foi mais de 200 mil contas bloqueadas. Não somar números de comunicados diferentes nem atribuir esse total ao aviso de 27/11.",
+    "A atualização de 20/11 mostrou amigos online na lista de servidores, verificou vagas para policiais antes da seleção de equipamento, melhorou customização e rede, e adicionou alerta para compra de contrabando sem moradia.",
+    "Master deve explicar o impacto prático das mudanças para quem joga, sem transformar o vídeo em tutorial de burlar anti-cheat ou em propaganda de cheats.",
+    "Usar apenas footage oficial de ROB RUN obtido na página Steam do jogo. Não usar imagens ou vídeos de Roblox, GTA ou outros jogos. Se o trailer oficial não puder ser baixado, interromper a produção e reportar a falha de mídia em vez de preencher com conteúdo alheio.",
+    "Master Full HD 16:9, narração Thalita Multilingual PT-BR V3, português brasileiro natural e termos do jogo em inglês quando necessário. Exatamente três Shorts 9:16, cada um com pelo menos 60 segundos e capa própria.",
+    "Manter intro oficial integral antes do gameplay. Evitar repetição de cenas, loops, travamentos, imagens estáticas longas e falas sobre o processo de produção. Aplicar o Diretor flexível do padrão aprovado.",
+    "A narração deve acompanhar as cenas reais de ROB RUN; revisar o footage do Master antes de fechar a narração. Não descrever laptop em raid, servidores, polícia ou combate se as imagens não mostrarem ou contextualizarem corretamente esses elementos.",
+    "YouTube: enviar Master e os três Shorts como privados, sem agendamento público. TikTok Helper: importar exatamente os três Shorts aprovados, sem sobrescrever nem limitar a fila existente.",
+    "CTA final: pedir para acompanhar o Radar dos Games e se inscrever no canal. Não usar 'ative o sininho' nem @radardosgamesbr. Shorts com no máximo cinco hashtags fortes, sem #RadarDosGames e sem #Shorts."
+  ],
+  "script_blocks": [
+    "ROB RUN está apertando o cerco contra quem tenta ganhar vantagem usando programas externos, mas as mudanças mais recentes não param no anti-cheat. O jogo também recebeu novidades que afetam diretamente as raids, a organização dos servidores e a experiência de quem joga com amigos. E existe um detalhe importante: algumas medidas já estão em vigor, enquanto outras ainda estão em fase de teste ou planejamento. Vamos separar o que realmente mudou e o que você precisa saber antes de entrar em Looty Bay.",
+    "A notícia mais recente, divulgada em 27 de novembro, é que a Kefir começou a testar hardware bans contra reincidentes. A ideia é dificultar que jogadores banidos simplesmente criem outra conta e voltem para o mesmo ambiente. Mas atenção: a desenvolvedora falou em testes, não em uma implantação definitiva para todos. Ainda não foram divulgados critérios técnicos, resultados do teste ou uma data para a aplicação geral do sistema.",
+    "Nesse mesmo aviso, a equipe reforçou que modificações de terceiros no cliente são proibidas, inclusive alterações que alguns jogadores poderiam considerar inofensivas. Isso inclui mexer em texturas, trocar cursor ou mira e alterar configurações de câmera com ferramentas externas. A recomendação é iniciar ROB RUN com o cliente original e fechar programas que modifiquem jogos ou tentem contornar sistemas anti-cheat. A regra pode atingir até ferramentas usadas em outros jogos se estiverem abertas durante a execução.",
+    "Dois dias antes, em 25 de novembro, a equipe já havia explicado outra mudança importante: os novos métodos de detecção conseguem analisar a atividade do jogador durante um período maior. Na prática, alguém que utilizou software proibido dias atrás ainda pode ser identificado e receber uma punição, mesmo que tenha parado de usar o programa. Isso muda a percepção de quem imaginava que bastava remover o cheat para ficar fora do alcance da fiscalização.",
+    "Mas a atualização que mexe diretamente com a rotina de jogo chegou em 23 de novembro. A equipe corrigiu vulnerabilidades nos servidores que estavam sendo exploradas por cheaters e liberou o uso do laptop durante uma raid. Essa possibilidade abre espaço para administrar ações e acompanhar informações sem precisar esperar o fim da invasão. O comunicado não detalhou todas as limitações da função, então não dá para afirmar que qualquer ação do laptop esteja disponível em qualquer situação.",
+    "Outra mudança importante veio no dia 20 de novembro. Agora, a lista de servidores mostra quais amigos estão online e em qual servidor eles estão jogando. Isso facilita encontrar o grupo antes de entrar em Looty Bay. O jogo também verifica se existe uma vaga para policial antes de abrir a tela de escolha de equipamento, evitando que o jogador avance por uma seleção que não poderá concluir.",
+    "O mesmo pacote trouxe melhorias de personalização, novos conjuntos de aparência, ajustes de rede e um aviso para quem tenta comprar contrabando sem ter uma localização residencial. São mudanças menores quando vistas separadamente, mas ajudam a reduzir atritos durante a progressão. E vale lembrar: em 23 de novembro, a Kefir informou que já havia bloqueado mais de 200 mil contas. Esse é o total acumulado divulgado naquele comunicado, não um número novo de banimentos anunciado nesta semana.",
+    "A desenvolvedora também falou em servidores com requisitos de entrada mais rígidos e matchmaking separado. Dependendo do servidor, o acesso poderá exigir um mínimo de Jail Time ou determinado volume de compras dentro do jogo. Porém, isso foi apresentado como plano, sem valores ou data de abertura confirmados. Não confunda essa proposta com os testes de hardware ban, que são outra frente do combate aos trapaceiros.",
+    "No fim, ROB RUN está tentando equilibrar duas necessidades: proteger as partidas contra trapaças e continuar melhorando a experiência de quem joga honestamente. O uso do laptop durante raids e a lista de amigos são mudanças práticas que já chegaram, enquanto o hardware ban segue em avaliação. Agora queremos saber: você acha que essas medidas vão melhorar as disputas em Looty Bay? Conta nos comentários e inscreva-se no Radar dos Games para acompanhar as próximas novidades."
+  ],
+  "minimum_assets": 2,
+  "minimum_video_assets": 1,
+  "minimum_unique_video_seconds": 120,
+  "short_scene_numbers": [
+    2,
+    4,
+    6
+  ],
+  "max_video_assets": 4,
+  "max_image_assets": 0,
+  "minimum_image_assets": 0,
+  "allow_same_source_role_fallback": true,
+  "production_note": "Brief editorial preparado em 29/11/2026. Novidade de 27/11 sobre hardware-ban testing e client mods foi divulgada pela Kefir no Discord oficial e é reportada por fontes de acompanhamento; os anúncios Steam de 25/11 e 20/11 e o comunicado Steam de 23/11 são usados para ancorar as mudanças verificáveis. Não apresentar hardware bans como implantação geral. Mídia de gameplay exclusivamente da página Steam oficial do AppID 4262460."
+}
