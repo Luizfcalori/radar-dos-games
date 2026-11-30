@@ -38,6 +38,7 @@ CATEGORIES = {
     "title_card": "a promotional title card with large text and a logo",
     "platformer": "2D pixel art platform video game with colorful small characters jumping across platforms",
     "cooperative_puzzle": "cooperative multiplayer puzzle platform game with several small characters working together to reach a goal",
+    "monster_hunt": "third person action role playing game hunter tracking and fighting large fantasy monsters in a natural wilderness",
 }
 SCENE_WORDS = {
     "hacking": ("hacking", "hack", "netrunner", "invasao digital"),
@@ -47,7 +48,8 @@ SCENE_WORDS = {
     "snow": ("neve", "congelad", "frio", "montanha", "pendola", "freeze", "geleira"),
     "robot": ("robo", "maquina", "bully", "skulker", "hydra", "emperor", "inimig"),
     "combat": ("combate", "luta", "ataque", "confront", "tiro", "batalha", "disparo", "shoot"),
-    "demon": ("demon", "infernal", "hell", "monstro", "criatura", "demoni"),
+    "demon": ("demon", "infernal", "hell", "demoni"),
+    "monster_hunt": ("cacada", "cacador", "monstro", "criatura", "hunting", "hunter", "monster", "wilds", "fauna"),
     "boss": ("chefao", "boss", "guardiao", "titã", "tita", "colossal"),
     "melee": ("espada", "serra", "motosserra", "machado", "corpo a corpo", "glory kill", "finalizacao", "golpe"),
     "shield": ("escudo", "shield", "bloqueio", "aparar", "parry", "defesa"),
@@ -59,7 +61,7 @@ SCENE_WORDS = {
     "weapons": ("arma", "revolver", "fuzil", "bantam", "stiletto", "arsenal"),
     "equipment": ("gancho", "grappling", "corda", "tether", "granada"),
     "interface": ("habilidade", "inventario", "recompens", "skill", "passe", "pass"),
-    "platformer": ("plataforma", "plataformas", "pular", "pulo", "salto"),
+    "platformer": ("pular", "pulo", "salto", "plataforma 2d", "jogo de plataforma"),
     "cooperative_puzzle": ("cooper", "obstac", "coorden", "saida", "puzzle", "enigmas"),
 }
 
