@@ -79,6 +79,7 @@ on:
       - "production/manual-brief-metaphor-refantazio-2026-11-08.json"
       - "production/manual-brief-marvel-rivals-2026-11-11.json"
       - "production/manual-brief-dawn-of-war-iv-2026-11-29.json"
+      - "production/manual-brief-dragon-quest-monsters-the-withered-world-2026-11-30.json"
       - "production/manual-brief-resident-evil-requiem-2026-11-16.json"
       - "src/thumbnail.py"
       - "src/short_cover.py"
