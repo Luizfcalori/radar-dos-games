@@ -21,6 +21,13 @@ class SceneCategoriesTest(unittest.TestCase):
         self.assertNotIn("settlement", scene_categories("A velocidade melhora no jogo."))
         self.assertNotIn("interface", scene_categories("O tempo passado no jogo."))
 
+    def test_monster_hunting_is_not_mislabeled_as_demon_or_platformer(self):
+        text = "Monster Hunter Wilds chega a uma nova plataforma, com caçadas e monstros gigantes nas Terras Proibidas."
+        categories = scene_categories(text)
+        self.assertIn("monster_hunt", categories)
+        self.assertNotIn("demon", categories)
+        self.assertNotIn("platformer", categories)
+
     def test_real_subject_categories_still_match(self):
         self.assertIn("settlement", scene_categories("A cidade de Night City."))
         self.assertIn("combat", scene_categories("O combate e os inimigos."))
