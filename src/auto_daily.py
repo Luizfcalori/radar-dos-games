@@ -937,6 +937,8 @@ def main():
         manual = load_manual_brief("production/manual-brief-marvel-rivals-2026-11-11.json")
     elif forced_topic_slug == ascii_slug("Dragon Quest Monsters: The Withered World"):
         manual = load_manual_brief("production/manual-brief-dragon-quest-monsters-the-withered-world-2026-11-30.json")
+    elif forced_topic_slug == ascii_slug("Monster Hunter Wilds"):
+        manual = load_manual_brief("production/manual-brief-monster-hunter-wilds-switch-2-2026-11-30.json")
     elif forced_topic_slug == ascii_slug("Warhammer 40,000: Dawn of War IV"):
         manual = load_manual_brief("production/manual-brief-dawn-of-war-iv-2026-11-29.json")
     elif forced_topic_slug == ascii_slug("DREADMOOR"):
