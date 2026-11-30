@@ -1,11 +1,29 @@
 {
   "channel": "https://www.youtube.com/@Radardosgamesbr",
   "shorts_url": "https://www.youtube.com/@Radardosgamesbr/shorts",
-  "updated_at": "2026-11-29T22:46:07.481025+00:00",
-  "total_discovered": 238,
-  "ready_for_tiktok": 30,
+  "updated_at": "2026-11-30T14:44:24.272468+00:00",
+  "total_discovered": 241,
+  "ready_for_tiktok": 33,
   "waiting_media": [],
   "items": [
+    {
+      "youtube_id": "X_fuZmJedOo",
+      "youtube_url": "https://www.youtube.com/shorts/X_fuZmJedOo",
+      "title": "LAPTOP LIBERADO DURANTE UMA RAID NO ROB RUN!",
+      "status": "approved"
+    },
+    {
+      "youtube_id": "Gv7Zjq87THc",
+      "youtube_url": "https://www.youtube.com/shorts/Gv7Zjq87THc",
+      "title": "HARDWARE BAN CONTRA REINCIDENTES: TESTES COMEÇARAM NO ROB RUN!",
+      "status": "approved"
+    },
+    {
+      "youtube_id": "yAVdNkWSV8c",
+      "youtube_url": "https://www.youtube.com/shorts/yAVdNkWSV8c",
+      "title": "AMIGOS ONLINE NA LISTA DE SERVIDORES DO ROB RUN!",
+      "status": "approved"
+    },
     {
       "youtube_id": "l-aMRd0VFig",
       "youtube_url": "https://www.youtube.com/shorts/l-aMRd0VFig",
