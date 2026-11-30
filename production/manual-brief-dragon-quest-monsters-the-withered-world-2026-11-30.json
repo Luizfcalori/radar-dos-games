@@ -62,7 +62,7 @@
     4,
     6
   ],
-  "production_note": "Brief editorial criado em 30/11/2026 com base no site oficial Dragon Quest, anúncios Square Enix e página oficial Steam. O workflow anterior falhou porque o tema Dragon Quest Monsters não tinha brief próprio e a pesquisa geral não encontrou dois vídeos distintos de notícias recentes; este brief fixa o tema e obtém mídia somente do app Steam exato 3681610. O job deve interromper caso o app não forneça vídeo oficial direto suficiente.",
+  "production_note": "Brief editorial criado em 30/11/2026 com base no site oficial Dragon Quest, anúncios Square Enix e página oficial Steam. O workflow anterior falhou porque o tema Dragon Quest Monsters não tinha brief próprio e a pesquisa geral não encontrou dois vídeos distintos de notícias recentes; este brief fixa o tema e obtém mídia somente do app Steam exato 3681610. O job deve interromper caso o app não forneça vídeo oficial direto suficiente. Correção em 30/11: o hook do segundo Short usa o numeral por extenso 'oito', exatamente como aparece na narração; execução privada solicitada novamente.",
   "short_hook_required_terms": [
     [
       "500",
