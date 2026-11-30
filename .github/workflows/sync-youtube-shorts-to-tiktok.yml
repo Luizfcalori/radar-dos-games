@@ -103,6 +103,9 @@ jobs:
 
           for raw in scan.get('entries') or []:
               vid=str(raw.get('id') or raw.get('url') or '').strip()
+              # Permanent suppression: user explicitly requested removal of this stale recovery item.
+              if vid in {'hvNGrAlPfWA'}:
+                  continue
               if not vid or vid in seen:
                   continue
               seen.add(vid)
