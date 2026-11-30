@@ -19,7 +19,7 @@
   "steam_app_id": 3681610,
   "short_hooks": [
     "MAIS DE 500 MONSTROS EM DRAGON QUEST MONSTERS!",
-    "SUA DEMO PODE LEVAR ATÉ 8 MONSTROS PARA O JOGO COMPLETO!",
+    "ATÉ OITO MONSTROS DA DEMO PODEM IR PARA O JOGO COMPLETO!",
     "O NOVO DRAGON QUEST MONSTERS CHEGA EM DEZEMBRO — MAS TEM UM DETALHE NO STEAM!"
   ],
   "approved_for_publish": true,
@@ -70,7 +70,7 @@
     ],
     [
       "demo",
-      "8",
+      "oito",
       "monstros"
     ],
     [
