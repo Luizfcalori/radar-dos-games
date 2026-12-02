@@ -557,7 +557,29 @@ def replace_short_repeats(scene,assets,timeline=None,used_stills=None):
                     if free_hi-free_lo >= duration+0.1:
                         choices.append((idx,free_lo,free_hi,w))
         if not choices:
-            raise RuntimeError("QUALITY_BLOCK: Short sem gameplay inédita compatível para substituir imagem repetida")
+            # Explicit same-game fallback: use a fresh still extracted from a
+            # reviewed window of this exact approved trailer when all moving
+            # intervals are exhausted. The still remains source-traceable and
+            # gets camera motion in the short render; no unrelated footage enters.
+            if scene.get("allow_same_source_role_fallback"):
+                source_keys={str(v.get("source") or v.get("url") or "") for v in videos}
+                still_choices=[
+                    a for a in assets.values()
+                    if _approved_gameplay_frame(a)
+                    and a.get("approved_context_still") is True
+                    and str(a.get("source") or "") in source_keys
+                    and asset_identity(a) not in used_stills
+                    and duration <= (6.5 if a.get("extended_short_context") is True else MAX_STATIC_BEAT_SECONDS) + 0.001
+                ]
+                if still_choices:
+                    still_choices.sort(key=lambda a:int(a["index"]))
+                    still=still_choices[0]
+                    beat["media_index"]=int(still["index"])
+                    beat.pop("source_window",None)
+                    beat["approved_reuse"]=False
+                    used_stills.add(asset_identity(still))
+                    continue
+            raise RuntimeError("QUALITY_BLOCK: Short sem gameplay inédita ou quadro revisado do mesmo jogo para substituir imagem repetida")
         idx,lo,hi,w=max(choices,key=lambda x:(x[2]-x[1],-x[0],-x[1]))
         beat["media_index"]=idx
         beat["source_window"]={"start":lo,"end":hi}
