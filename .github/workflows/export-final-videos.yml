@@ -1,0 +1,65 @@
+name: Radar - Exportar quatro vídeos finais aprovados
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/export-final-videos.yml"
+
+permissions:
+  actions: read
+  contents: read
+
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar artefato aprovado da produção
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          RUN_ID: "46914476298"
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/radar-aot3 /tmp/final
+          gh run download "$RUN_ID" --repo "$REPO" --name "radar-daily-auto-$RUN_ID" --dir /tmp/radar-aot3
+          cp /tmp/radar-aot3/output/master.mp4 /tmp/final/Attack-on-Titan-3_Master_Radar-dos-Games.mp4
+          cp /tmp/radar-aot3/output/shorts/short_1.mp4 /tmp/final/Attack-on-Titan-3_Short-1.mp4
+          cp /tmp/radar-aot3/output/shorts/short_2.mp4 /tmp/final/Attack-on-Titan-3_Short-2.mp4
+          cp /tmp/radar-aot3/output/shorts/short_3.mp4 /tmp/final/Attack-on-Titan-3_Short-3.mp4
+          for f in /tmp/final/*.mp4; do
+            test -s "$f"
+            printf '%s %s bytes\n' "$(basename "$f")" "$(stat -c %s "$f")"
+          done
+
+      - name: Exportar Master
+        uses: actions/upload-artifact@v4
+        with:
+          name: Attack-on-Titan-3-Master
+          path: /tmp/final/Attack-on-Titan-3_Master_Radar-dos-Games.mp4
+          retention-days: 7
+          compression-level: 0
+
+      - name: Exportar Short 1
+        uses: actions/upload-artifact@v4
+        with:
+          name: Attack-on-Titan-3-Short-1
+          path: /tmp/final/Attack-on-Titan-3_Short-1.mp4
+          retention-days: 7
+          compression-level: 0
+
+      - name: Exportar Short 2
+        uses: actions/upload-artifact@v4
+        with:
+          name: Attack-on-Titan-3-Short-2
+          path: /tmp/final/Attack-on-Titan-3_Short-2.mp4
+          retention-days: 7
+          compression-level: 0
+
+      - name: Exportar Short 3
+        uses: actions/upload-artifact@v4
+        with:
+          name: Attack-on-Titan-3-Short-3
+          path: /tmp/final/Attack-on-Titan-3_Short-3.mp4
+          retention-days: 7
+          compression-level: 0
