@@ -494,7 +494,7 @@ def replace_short_repeats(scene,assets,timeline=None,used_stills=None):
                         a for a in assets.values()
                         if a.get("type") == "image"
                         and asset_identity(a) not in used_stills
-                        and duration <= MAX_STATIC_BEAT_SECONDS + 0.001
+                        and duration <= (6.5 if a.get("extended_short_context") is True else MAX_STATIC_BEAT_SECONDS) + 0.001
                         and subject_ok(beat.get("text", ""), a)
                     ]
                 if not still_choices:
