@@ -136,10 +136,18 @@ def compile_storyboard(plan,clips,selected,outline,visual_inventory=None):
             # visual category match may be assigned to this scene.
             matched_videos=[a for a in videos if window_options[int(a["index"])]]
             if expected and not matched_videos and not matched_stills and not image_only:
-                raise RuntimeError(
-                    f"QUALITY_BLOCK: nenhuma gameplay/quadro aprovado corresponde "
-                    f"semanticamente à cena {i}: {text[:180]}"
-                )
+                # Flexible Director: an explicit manual brief may use reviewed
+                # windows from the exact same game's official trailer as contextual
+                # coverage when no frame matches the phrase-level category.
+                # semantic_gate records a warning instead of treating this as a
+                # false visual claim; source identity and reviewed windows remain required.
+                if plan.get("allow_same_source_role_fallback") and videos:
+                    matched_videos = videos
+                else:
+                    raise RuntimeError(
+                        f"QUALITY_BLOCK: nenhuma gameplay/quadro aprovado corresponde "
+                        f"semanticamente à cena {i}: {text[:180]}"
+                    )
         else:
             matched_videos=videos
         picks=[]
