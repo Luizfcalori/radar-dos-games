@@ -1,18 +1,21 @@
 {
-  "valid_until": "2026-11-28T23:59:00Z",
-  "content_id": "manual-attack-on-titan-3-paradis-walls-gameplay-pc-specs-2026-11-25",
-  "title": "Attack on Titan 3 — novo gameplay dentro das muralhas e requisitos de PC",
-  "headline": "ATTACK ON TITAN 3 MOSTRA O QUE EXISTE DENTRO DAS MURALHAS!",
-  "primary_source": "https://www.koeitecmoamerica.com/attackontitan3/us/",
+  "valid_until": "2026-12-05T23:59:00Z",
+  "content_id": "attack-on-titan-3-free-demo-beast-titan-character-creator-2026-12-02",
+  "title": "Attack on Titan 3 — demo gratuita já disponível com confronto contra o Titã Bestial",
+  "headline": "ATTACK ON TITAN 3 LIBEROU UMA DEMO GRATUITA COM O TITÃ BESTIAL!",
+  "primary_source": "https://www.koeitecmoamerica.com/attackontitan3/us/demo/",
   "source_urls": [
-    "https://www.koeitecmoamerica.com/attackontitan3/us/",
-    "https://www.koeitecmoamerica.com/attackontitan3/us/spec/",
-    "https://www.gamespress.com/Discover-Life-Inside-the-Walls-of-Paradis-in-a-New-Gameplay-Video-for-"
+    "https://www.koeitecmoamerica.com/attackontitan3/us/demo/",
+    "https://www.koeitecmoeurope.com/news/step-onto-the-front-lines-of-the-fight-for-freedom-in-a-o-t-3s-free-demo-available-now/",
+    "https://www.koeitecmoamerica.com/attackontitan3/us/topics/",
+    "https://www.koeitecmoamerica.com/news/discover-life-inside-the-walls-of-paradis-in-a-new-gameplay-video-for-attack-on-titan-3/",
+    "https://koei-tecmo-europe-pressroom.prezly.com/koei-tecmo-reveals-pc-steamr-system-requirements-for-aot-3"
   ],
   "media_source_urls": [
+    "https://www.koeitecmoamerica.com/attackontitan3/us/demo/",
+    "https://www.koeitecmoamerica.com/attackontitan3/us/",
     "https://www.youtube.com/watch?v=KE_qOdhz24Q",
     "https://www.youtube.com/watch?v=b1-fogapZYA",
-    "https://www.koeitecmoamerica.com/attackontitan3/us/",
     "https://store.steampowered.com/app/2916700/Attack_on_Titan_3__AOT_3/"
   ],
   "video_urls": [
@@ -21,36 +24,44 @@
   ],
   "approved_for_publish": true,
   "short_hooks": [
-    "ATTACK ON TITAN 3 MOSTRA A VIDA DENTRO DAS MURALHAS!",
-    "VOCÊ VAI PODER MODIFICAR ARMAS E MONTAR SUA EQUIPE!",
-    "OS REQUISITOS DE PC DE ATTACK ON TITAN 3 FORAM REVELADOS!"
+    "A DEMO GRATUITA DE ATTACK ON TITAN 3 JÁ ESTÁ DISPONÍVEL — E TEM TITÃ BESTIAL!",
+    "CRIE SEU PRÓPRIO SOLDADO E LEVE A APARÊNCIA PARA O JOGO COMPLETO!",
+    "ATTACK ON TITAN 3 CHEGA EM 10 DE DEZEMBRO — VEJA AS PLATAFORMAS E NOVIDADES!"
   ],
   "editorial_rules": [
-    "Pauta bloqueada: Attack on Titan 3. Não trocar por outro jogo nem misturar notícias de outras franquias.",
-    "Priorizar o novo Gameplay Video 2: Explorations Within the Walls, publicado em 24/11/2026 no canal oficial KOEI TECMO. Mostrar atividades dentro das muralhas, modificação de armas e minijogos; não inventar atividades específicas que não apareçam no material.",
-    "Usar Gameplay Video 1: Character Interactions & Expeditions Beyond the Walls, publicado em 13/11/2026, como segunda fonte oficial de gameplay, mantendo o contexto de interação entre personagens e expedições externas.",
+    "Pauta bloqueada: Attack on Titan 3 / A.O.T. 3. Não trocar por outro jogo nem misturar notícias de outras franquias.",
+    "Novidade principal confirmada oficialmente em 01/12/2026: demo gratuita já disponível para PS5, Nintendo Switch 2, Xbox Series X|S e PC Windows via Steam. O jogo completo chega em 10/12/2026.",
+    "A demo contém um segmento adaptado da história, batalhas contra Pure Titans e confronto com o Beast Titan. Inclui criação de personagem original, escolha de dificuldade e opção de controles casuais. Não afirmar que a campanha completa está disponível na demo.",
+    "A aparência criada no editor pode ser transferida para o jogo completo. Jogadores com save da demo recebem o item cosmético Wings of Freedom Glasses no jogo completo. Não afirmar que o progresso da campanha é transferido.",
+    "A demo foi anunciada por KOEI TECMO Europe e Omega Force em 01/12/2026; usar a página oficial da demo e o comunicado oficial como fonte principal.",
+    "O gameplay de 24/11 mostra atividades dentro das muralhas, incluindo modificação de armas e minijogos. O vídeo anterior de 13/11 mostra interações entre personagens e expedições externas. Usar essas informações como contexto complementar, não como a novidade principal.",
     "O jogo é desenvolvido pela Omega Force e publicado pela KOEI TECMO. Lançamento oficial: 10 de dezembro de 2026 para PS5, Nintendo Switch 2, Xbox Series X|S e Steam.",
-    "A campanha permite jogar como um novo integrante do Regimento de Exploração e acompanhar a saga desde os primeiros capítulos até o desfecho. O site oficial descreve combate com equipamento de mobilidade omnidirecional, Titãs com novos ataques e comportamentos, missões de exploração externa, montagem de esquadrão, bases de suprimentos e interações na sede do Regimento.",
-    "Requisitos oficiais de PC: Windows 11 64-bit; mínimo Intel Core i5-10600K ou AMD Ryzen 5 2600; recomendado Intel Core i7-10700K ou AMD Ryzen 7 5700X; 16 GB RAM; GPU mínima GTX 1660 SUPER 6 GB ou RX 5700 XT 8 GB; recomendada RTX 3060 Ti 8 GB ou RX 7700 XT 12 GB; DirectX 12; SSD com 125 GB livres. O mínimo visa 1080p/30 fps em Low com upscaling; recomendado 1080p/60 fps em High.",
-    "A lista oficial atual de idiomas de texto não inclui português; áudio anunciado em japonês. Tratar como informação da página oficial consultada, sujeita a atualização.",
+    "A campanha completa percorre a saga desde os primeiros capítulos até o desfecho. O jogador assume o papel de um novo integrante do Regimento de Exploração e pode interagir com personagens conhecidos.",
+    "Combate usa equipamento de mobilidade omnidirecional; os Titãs têm novos ataques e comportamentos. A demo oferece controles casuais e seleção de dificuldade.",
+    "Requisitos oficiais de PC: Windows 11 64-bit; mínimo Intel Core i5-10600K ou AMD Ryzen 5 2600; recomendado Intel Core i7-10700K ou AMD Ryzen 7 5700X; 16 GB RAM; GPU mínima GTX 1660 SUPER 6 GB ou RX 5700 XT 8 GB; recomendada RTX 3060 Ti 8 GB ou RX 7700 XT 12 GB; DirectX 12; SSD com 125 GB livres. Mínimo visa 1080p/30 fps em Low com upscaling; recomendado 1080p/60 fps em High.",
+    "A lista oficial de idiomas de texto não inclui português nesta consulta; áudio anunciado em japonês. Tratar como informação atual da página oficial, sujeita a atualização.",
     "Master cinematográfico 16:9 Full HD, voz Thalita Multilingual PT-BR V3. Exatamente 3 Shorts independentes, cada um com pelo menos 60 segundos, em 9:16, template Premium Conversão V4. Não transformar o Master em três cortes simples sem identidade visual.",
     "Shorts com capa nos primeiros 1,4 segundos, headline específica, moldura verde neon, assinatura Radar dos Games, CTA INSCREVA-SE AGORA e DEIXE O LIKE. Master com capa premium. Não usar 'ative o sininho' nem @radardosgamesbr.",
     "Inspecionar gameplay e selecionar cenas antes de finalizar a narração; fala, título e cena devem corresponder. Não repetir o mesmo intervalo de vídeo. Usar somente fontes oficiais do jogo.",
-    "Contingência de mídia validada em 25/11: os dois vídeos do canal oficial no YouTube estão bloqueados para download automatizado por exigência de autenticação etária. Não tentar contornar autenticação nem usar cookies; usar os trailers e capturas oficiais do app Steam exato 2916700 (CDN Steam) como mídia aprovada, mantendo os vídeos YouTube somente como referência editorial e links de fonte."
+    "Contingência de mídia validada em 25/11: vídeos oficiais do YouTube podem estar bloqueados para download automatizado por autenticação etária. Não tentar contornar autenticação nem usar cookies; usar trailers e capturas oficiais do app Steam exato 2916700 (CDN Steam) como mídia aprovada, mantendo os vídeos YouTube somente como referência editorial e links de fonte."
   ],
   "script_blocks": [
-    "Attack on Titan está de volta aos videogames com uma proposta que quer levar os jogadores do começo ao fim da história. E agora, a KOEI TECMO revelou um novo vídeo de gameplay que mostra um lado diferente dessa aventura: a vida dentro das muralhas de Paradis. Em vez de apresentar apenas os confrontos gigantescos contra os Titãs, a demonstração destaca o que acontece entre uma batalha e outra, com atividades, preparação e momentos de exploração. É uma novidade importante para entender como será a rotina de um integrante do Regimento de Exploração em Attack on Titan 3.",
-    "O vídeo foi divulgado em 24 de novembro no site oficial do jogo e apresenta atividades que acontecem dentro das muralhas. Entre os destaques confirmados estão a modificação de armas e minijogos. Isso ajuda a mostrar que a experiência não será formada somente por missões de combate. Existe também um ciclo de preparação, interação e atividades paralelas que podem dar mais contexto ao mundo da série. A proposta é fazer o jogador sentir que está participando da vida do Regimento, e não apenas avançando de uma luta contra Titãs para outra.",
-    "Essa apresentação complementa o primeiro gameplay, publicado em 13 de novembro, que mostrou interações entre personagens e expedições para além das muralhas. O site oficial explica que o jogador assume o papel de um novo protagonista, um integrante do Regimento de Exploração que participa dos acontecimentos ao lado de personagens conhecidos. A campanha pretende percorrer a história desde os primeiros capítulos até o desfecho. Isso significa revisitar momentos importantes da saga, mas também acompanhar a jornada por meio de uma perspectiva própria dentro do esquadrão.",
-    "O combate continua sendo um dos pilares. O equipamento de mobilidade omnidirecional permite lançar ganchos, ganhar velocidade e atacar os Titãs em pleno movimento. A KOEI TECMO afirma que os inimigos terão novos ataques e comportamentos, tornando os confrontos mais perigosos. O objetivo é evoluir a sensação de velocidade e risco que define Attack on Titan. A movimentação aérea, o posicionamento e a escolha do momento de atacar devem continuar sendo fundamentais para sobreviver e eliminar os gigantes.",
-    "Fora das muralhas, as missões de exploração também terão uma função importante. O jogador poderá reunir integrantes para formar seu próprio esquadrão, aproveitar habilidades diferentes e explorar áreas perigosas. O material oficial também cita a construção de bases de suprimentos e a expansão do território da humanidade. Essas atividades conectam a preparação à progressão da campanha: antes de avançar, será necessário organizar recursos e companheiros para enfrentar ameaças cada vez maiores. É uma camada de gerenciamento que pode dar mais variedade ao ritmo da aventura.",
-    "Outra informação importante chegou junto com o novo gameplay: os requisitos oficiais da versão de PC. O jogo exige Windows 11 de 64 bits e 16 GB de memória RAM. No mínimo, a KOEI TECMO indica um Intel Core i5-10600K ou Ryzen 5 2600, junto de uma GTX 1660 SUPER de 6 GB ou Radeon RX 5700 XT de 8 GB. Para a configuração recomendada, a referência sobe para Core i7-10700K ou Ryzen 7 5700X, com RTX 3060 Ti ou RX 7700 XT.",
-    "O espaço em disco também merece atenção: são necessários pelo menos 125 GB livres em um SSD, e um NVMe é recomendado. Segundo a página oficial, a configuração mínima busca 30 quadros por segundo em 1080p com qualidade baixa e upscaling ativado. Já a configuração recomendada mira 60 quadros por segundo em Full HD com qualidade alta. A lista oficial de idiomas de texto disponível neste momento não inclui português, enquanto o áudio anunciado é japonês. Isso pode mudar até o lançamento, mas é um detalhe importante para quem está esperando jogar em português.",
-    "Attack on Titan 3 chega em 10 de dezembro de 2026 para PlayStation 5, Nintendo Switch 2, Xbox Series X e S e PC pela Steam. Com o novo vídeo, a desenvolvedora mostrou que a aventura quer equilibrar batalhas contra Titãs, vida dentro das muralhas, preparação de equipamentos e expedições externas. Agora fica a pergunta: você está mais empolgado para voltar a usar o equipamento de mobilidade e enfrentar os Titãs ou para explorar as atividades e a rotina do Regimento de Exploração? Conta nos comentários. Este é o Radar dos Games. Inscreva-se para acompanhar as próximas novidades."
+    "A espera acabou para quem queria experimentar Attack on Titan 3 antes do lançamento. A KOEI TECMO e a Omega Force liberaram uma demo gratuita em 1º de dezembro, e ela já está disponível para PlayStation 5, Nintendo Switch 2, Xbox Series X e S e PC pela Steam. E não é apenas uma demonstração de movimentação: o conteúdo coloca o jogador em batalhas contra Titãs Puros e ainda prepara um confronto intenso contra o Titã Bestial. Com o lançamento completo marcado para 10 de dezembro, essa é a primeira oportunidade de colocar o equipamento de mobilidade à prova e sentir como será essa nova adaptação da saga.",
+    "A demo também permite criar seu próprio personagem. Em vez de controlar somente os rostos conhecidos do anime, você pode montar um protagonista original que fará parte da mesma geração de personagens como Levi e Hange. A personalização não fica presa à demonstração: a aparência criada pode ser levada para o jogo completo. Isso dá um motivo extra para experimentar o editor agora, porque o soldado que você montar poderá acompanhar sua jornada quando a versão final chegar. É uma forma de começar a construir sua própria identidade dentro do Regimento de Exploração.",
+    "E tem recompensa para quem baixar a demo. Ao jogar a versão de demonstração e manter o save, você poderá receber no jogo completo o item cosmético Wings of Freedom Glasses, os óculos das Asas da Liberdade. É importante separar as coisas: a informação oficial confirma a transferência da aparência do personagem e a recompensa vinculada ao save da demo. Não significa que todo o progresso da história será transferido. A demonstração apresenta um segmento adaptado da campanha, então a ideia é experimentar uma parte da aventura e chegar ao lançamento com seu personagem personalizado.",
+    "Para quem não tem tanta prática com jogos de ação, a demo também oferece uma opção de controles casuais. É possível escolher a dificuldade e ajustar a experiência para aprender os movimentos sem tanta pressão. Isso é importante em Attack on Titan, porque o combate depende do equipamento de mobilidade omnidirecional, que permite lançar ganchos, ganhar velocidade e atacar os gigantes em pleno movimento. A proposta é deixar mais gente experimentar essa mecânica, sem tirar o desafio de quem prefere dominar cada movimento e encarar os confrontos com mais exigência.",
+    "O destaque das batalhas é o encontro com o Titã Bestial. A demo coloca esse inimigo entre os grandes momentos de combate, além dos confrontos com Titãs Puros. Para quem acompanha a série, é uma oportunidade de ver como o jogo representa um dos adversários mais marcantes da história. A KOEI TECMO também publicou um novo Story Trailer em 1º de dezembro, ampliando a apresentação dos acontecimentos e dos personagens que estarão na campanha completa. A demonstração funciona como uma amostra da ação e da narrativa que serão desenvolvidas no lançamento.",
+    "E o conteúdo completo promete ir além das batalhas. A campanha de Attack on Titan 3 pretende percorrer a história desde os primeiros capítulos até o desfecho, com um protagonista original participando dos acontecimentos ao lado do elenco conhecido. Os vídeos de gameplay divulgados em novembro mostraram tanto as expedições para além das muralhas quanto atividades dentro de Paradis, incluindo modificação de armas e minijogos. Isso indica que haverá momentos de preparação e interação entre os confrontos, em vez de uma sequência ininterrupta de lutas contra Titãs.",
+    "No PC, a KOEI TECMO também divulgou os requisitos oficiais. O jogo pede Windows 11 de 64 bits e 16 GB de memória RAM. Para o mínimo, a referência é um Intel Core i5-10600K ou AMD Ryzen 5 2600, acompanhado de uma GTX 1660 SUPER de 6 GB ou Radeon RX 5700 XT de 8 GB. A configuração recomendada sobe para Core i7-10700K ou Ryzen 7 5700X, com RTX 3060 Ti ou RX 7700 XT. Também são necessários 125 GB livres em SSD. A meta indicada é 1080p a 30 quadros por segundo no mínimo e 1080p a 60 quadros por segundo na configuração recomendada.",
+    "Attack on Titan 3 chega em 10 de dezembro para PlayStation 5, Nintendo Switch 2, Xbox Series X e S e PC pela Steam. Mas você não precisa esperar até lá para experimentar: a demo gratuita já está disponível e permite enfrentar Titãs, encarar o Titã Bestial e criar um personagem que poderá aparecer no jogo completo. Agora queremos saber: você vai baixar a demo para testar o combate ou prefere esperar pelo lançamento e começar a história direto? Conta nos comentários, compartilha com aquele amigo que acompanha Attack on Titan e inscreva-se no Radar dos Games para acompanhar as próximas novidades."
   ],
   "steam_app_id": "2916700",
   "blocked_video_urls": [
     "https://www.youtube.com/watch?v=KE_qOdhz24Q",
     "https://www.youtube.com/watch?v=b1-fogapZYA"
-  ]
+  ],
+  "minimum_assets": 3,
+  "minimum_video_assets": 2,
+  "minimum_unique_video_seconds": 120,
+  "minimum_image_assets": 1
 }
