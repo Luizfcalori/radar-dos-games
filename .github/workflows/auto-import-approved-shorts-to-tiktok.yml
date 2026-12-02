@@ -382,6 +382,7 @@ jobs:
 
 # Recheck trigger: import newly approved production artifacts when workflow or production metadata logic changes.
 # Manual recovery trigger: refresh approved queue after a successful production run.
+# Immediate import check: If You Die, You Die! successful production run 46901136806 (2026-12-02).
 
 # Manual recovery requested 2026-10-17T23:48Z: import latest approved Enshrouded production package.
 
