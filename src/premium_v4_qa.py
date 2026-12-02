@@ -90,8 +90,9 @@ def main():
         if image_scene_count < len(plan_scenes):
             raise RuntimeError(f"QUALITY_BLOCK: cenas sem imagem oficial image-led ({image_scene_count}/{len(plan_scenes)})")
     else:
-        if moving_ratio+1e-9 < 0.25:
-            raise RuntimeError(f"QUALITY_BLOCK: gameplay/footage em movimento ocupa {moving_ratio:.1%}; mínimo 25%")
+        minimum_moving_ratio=float(plan.get("minimum_moving_footage_ratio", 0.25))
+        if moving_ratio+1e-9 < minimum_moving_ratio:
+            raise RuntimeError(f"QUALITY_BLOCK: gameplay/footage em movimento ocupa {moving_ratio:.1%}; mínimo {minimum_moving_ratio:.0%}")
         if video_scene_count < min(1,len(plan_scenes)):
             raise RuntimeError(f"QUALITY_BLOCK: gameplay/footage presente em somente {video_scene_count} cenas")
 
