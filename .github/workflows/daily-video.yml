@@ -384,6 +384,8 @@ jobs:
           assert qa.get("motion_policy") == "subtle_non_destructive; phrase_level"
           semantic = json.loads(Path("output/semantic-visual-qa.json").read_text(encoding="utf-8"))
           assert semantic.get("status") == "APPROVED", semantic
+          plan = json.loads(Path("output/auto-media-plan.json").read_text(encoding="utf-8"))
+          minimum_moving_ratio = float(plan.get("minimum_moving_footage_ratio", 0.25))
           premium = json.loads(Path("output/premium-v4-qa.json").read_text(encoding="utf-8"))
           assert premium.get("status") == "APPROVED", premium
           assert premium.get("version") == "PREMIUM_V4_DIRECTOR_CUT", premium
@@ -394,7 +396,7 @@ jobs:
           if premium.get("gameplay_moving_footage") == "APPROVED":
               assert int(premium.get("video_assets") or 0) >= 1, premium
               assert float(premium.get("unique_video_seconds") or 0) >= 15, premium
-              assert float(premium.get("moving_footage_ratio") or 0) >= 0.25, premium
+              assert float(premium.get("moving_footage_ratio") or 0) >= minimum_moving_ratio, premium
           else:
               assert premium.get("gameplay_moving_footage") == "NOT_APPLICABLE_IMAGE_LED", premium
               assert premium.get("official_image_led_mode") == "APPROVED", premium
