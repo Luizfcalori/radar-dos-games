@@ -23,10 +23,10 @@ jobs:
           set -euo pipefail
           mkdir -p /tmp/radar-aot3 /tmp/final
           gh run download "$RUN_ID" --repo "$REPO" --name "radar-daily-auto-$RUN_ID" --dir /tmp/radar-aot3
-          cp /tmp/radar-aot3/output/master.mp4 /tmp/final/Attack-on-Titan-3_Master_Radar-dos-Games.mp4
-          cp /tmp/radar-aot3/output/shorts/short_1.mp4 /tmp/final/Attack-on-Titan-3_Short-1.mp4
-          cp /tmp/radar-aot3/output/shorts/short_2.mp4 /tmp/final/Attack-on-Titan-3_Short-2.mp4
-          cp /tmp/radar-aot3/output/shorts/short_3.mp4 /tmp/final/Attack-on-Titan-3_Short-3.mp4
+          cp /tmp/radar-aot3/master.mp4 /tmp/final/Attack-on-Titan-3_Master_Radar-dos-Games.mp4
+          cp /tmp/radar-aot3/shorts/short_1.mp4 /tmp/final/Attack-on-Titan-3_Short-1.mp4
+          cp /tmp/radar-aot3/shorts/short_2.mp4 /tmp/final/Attack-on-Titan-3_Short-2.mp4
+          cp /tmp/radar-aot3/shorts/short_3.mp4 /tmp/final/Attack-on-Titan-3_Short-3.mp4
           for f in /tmp/final/*.mp4; do
             test -s "$f"
             printf '%s %s bytes\n' "$(basename "$f")" "$(stat -c %s "$f")"
