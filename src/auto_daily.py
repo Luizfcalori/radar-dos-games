@@ -1489,6 +1489,7 @@ def main():
         "short_hook_required_terms": (manual.get("short_hook_required_terms", []) if manual else []),
         "short_hook_policy": "exact_approved_hook; narration_terms_verified; semantic_scene_match; qa_block_on_mismatch",
         "allow_official_subject_fallback": bool(manual and (str(manual.get("content_id","")).startswith("manual-castlevania-") or manual.get("allow_official_subject_fallback", False))),
+        "steam_app_id": str(manual.get("steam_app_id") or "") if manual else "",
         "allow_same_source_role_fallback": bool(manual and manual.get("allow_same_source_role_fallback", False)),
         "minimum_moving_footage_ratio": float(manual.get("minimum_moving_footage_ratio", 0.25)) if manual else 0.25,
         "media": media_items,

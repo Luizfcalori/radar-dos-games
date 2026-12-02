@@ -49,6 +49,19 @@ def main(plan_path, clips_path, out_path="output/semantic-visual-qa.json"):
     approved_context_ids={
         idx for idx,asset in assets.items() if approved_context_frame(asset)
     }
+    def official_steam_still(asset):
+        steam_id=str(plan.get("steam_app_id") or "").strip()
+        if not steam_id or not asset or asset.get("type") != "image":
+            return False
+        role=str(asset.get("role") or "")
+        source=str(asset.get("source") or "")
+        url=str(asset.get("url") or "")
+        return (
+            asset.get("approved") is True
+            and role == "official_steam_game_screenshot"
+            and source == "steam_app:" + steam_id
+            and url.startswith("https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/" + steam_id + "/")
+        )
 
     image_only = bool(plan.get("allow_image_only_master", False)) and not any(
         a.get("approved") is True and a.get("type") == "video" for a in clips.get("assets", [])
@@ -130,7 +143,9 @@ def main(plan_path, clips_path, out_path="output/semantic-visual-qa.json"):
                     if not official_publisher_still:
                         scene_errors.append({"phrase":phrase,"type":"unverified_image_led_asset",
                                              "message":"Imagem não pertence ao conjunto de imagens oficiais do publisher autorizado."})
-                elif idx not in approved_context_ids:
+                elif idx not in approved_context_ids and not (
+                    scene.get("allow_official_subject_fallback") and official_steam_still(asset)
+                ):
                     scene_errors.append({"phrase":phrase,"type":"unverified_still",
                                          "message":"Imagem estática sem aprovação contextual e procedência verificável."})
                 continue
@@ -186,7 +201,9 @@ def main(plan_path, clips_path, out_path="output/semantic-visual-qa.json"):
         for asset in selected:
             role=str(asset.get("role") or "")
             ok=(not allowed_roles and not allowed_prefixes) or role in allowed_roles or any(role.startswith(p) for p in allowed_prefixes)
-            if not ok and int(asset.get("index",-1)) not in approved_context_ids:
+            if not ok and int(asset.get("index",-1)) not in approved_context_ids and not (
+                scene.get("allow_official_subject_fallback") and official_steam_still(asset)
+            ):
                 scene_errors.append({"type":"role_mismatch","role":role,
                                      "message":"Papel visual fora das fontes aprovadas para a cena."})
         errors.extend([{"scene":scene.get("paragraph",scene_no),**item} for item in scene_errors])
