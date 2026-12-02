@@ -784,8 +784,9 @@ def main(plan_path="output/auto-media-plan.json", clips_path="output/clips.json"
         if image_scene_count < len(scenes):
             raise RuntimeError(f"QUALITY_BLOCK: imagens oficiais não cobrem todas as cenas ({image_scene_count}/{len(scenes)})")
     else:
-        if moving_ratio+1e-9<MIN_MOVING_FOOTAGE_RATIO:
-            raise RuntimeError(f"QUALITY_BLOCK: gameplay/footage em movimento {moving_ratio:.1%}; mínimo {MIN_MOVING_FOOTAGE_RATIO:.0%}")
+        minimum_moving_ratio=float(plan.get("minimum_moving_footage_ratio", MIN_MOVING_FOOTAGE_RATIO))
+        if moving_ratio+1e-9<minimum_moving_ratio:
+            raise RuntimeError(f"QUALITY_BLOCK: gameplay/footage em movimento {moving_ratio:.1%}; mínimo {minimum_moving_ratio:.0%}")
         if video_scenes<min(MIN_VIDEO_SCENES,len(scenes)):
             raise RuntimeError(f"QUALITY_BLOCK: gameplay presente em somente {video_scenes} cenas")
 

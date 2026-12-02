@@ -52,5 +52,6 @@
   "minimum_image_assets": 1,
   "director_policy": "FLEXIBLE: use the official Steam reveal trailer plus distinct official screenshots from the same game; do not hard-fail solely for limited video footage; never imply still images are gameplay motion; maintain narration-to-visual alignment and final visual QA.",
   "allow_same_source_role_fallback": true,
-  "allow_official_subject_fallback": true
+  "allow_official_subject_fallback": true,
+  "minimum_moving_footage_ratio": 0.05
 }
