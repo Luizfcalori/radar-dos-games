@@ -43,7 +43,8 @@
     "Master cinematográfico 16:9 Full HD, voz Thalita Multilingual PT-BR V3. Exatamente 3 Shorts independentes, cada um com pelo menos 60 segundos, em 9:16, template Premium Conversão V4. Não transformar o Master em três cortes simples sem identidade visual.",
     "Shorts com capa nos primeiros 1,4 segundos, headline específica, moldura verde neon, assinatura Radar dos Games, CTA INSCREVA-SE AGORA e DEIXE O LIKE. Master com capa premium. Não usar 'ative o sininho' nem @radardosgamesbr.",
     "Inspecionar gameplay e selecionar cenas antes de finalizar a narração; fala, título e cena devem corresponder. Não repetir o mesmo intervalo de vídeo. Usar somente fontes oficiais do jogo.",
-    "Contingência de mídia validada em 25/11: vídeos oficiais do YouTube podem estar bloqueados para download automatizado por autenticação etária. Não tentar contornar autenticação nem usar cookies; usar trailers e capturas oficiais do app Steam exato 2916700 (CDN Steam) como mídia aprovada, mantendo os vídeos YouTube somente como referência editorial e links de fonte."
+    "Contingência de mídia validada em 25/11: vídeos oficiais do YouTube podem estar bloqueados para download automatizado por autenticação etária. Não tentar contornar autenticação nem usar cookies; usar trailers e capturas oficiais do app Steam exato 2916700 (CDN Steam) como mídia aprovada, mantendo os vídeos YouTube somente como referência editorial e links de fonte.",
+    "Para trechos de requisitos técnicos de PC e plataformas, permitir capturas oficiais do app Steam exato 2916700 como fundo contextual de apoio, sempre mantendo os vídeos oficiais em movimento como mídia principal. Não usar capturas de outro jogo ou imagens genéricas."
   ],
   "script_blocks": [
     "A espera acabou para quem queria experimentar Attack on Titan 3 antes do lançamento. A KOEI TECMO e a Omega Force liberaram uma demo gratuita em 1º de dezembro, e ela já está disponível para PlayStation 5, Nintendo Switch 2, Xbox Series X e S e PC pela Steam. E não é apenas uma demonstração de movimentação: o conteúdo coloca o jogador em batalhas contra Titãs Puros e ainda prepara um confronto intenso contra o Titã Bestial. Com o lançamento completo marcado para 10 de dezembro, essa é a primeira oportunidade de colocar o equipamento de mobilidade à prova e sentir como será essa nova adaptação da saga.",
@@ -63,5 +64,6 @@
   "minimum_assets": 3,
   "minimum_video_assets": 2,
   "minimum_unique_video_seconds": 120,
-  "minimum_image_assets": 1
+  "minimum_image_assets": 1,
+  "allow_official_subject_fallback": true
 }
