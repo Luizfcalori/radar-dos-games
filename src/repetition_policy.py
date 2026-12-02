@@ -146,7 +146,7 @@ def _roblox_announcement_still(asset):
     return asset.get("type") == "image" and (roblox or witcher) and str(asset.get("url") or "").startswith("https://")
 
 
-def _extract_approved_gameplay_frame(video, timestamp, index):
+def _extract_approved_gameplay_frame(video, timestamp, index, allow_extended_short_hold=False):
     """Create a distinct, source-traceable still from a reviewed window of this game's footage."""
     src=Path(str(video.get("path") or ""))
     if not src.is_file() or video.get("approved") is not True:
@@ -169,8 +169,10 @@ def _extract_approved_gameplay_frame(video, timestamp, index):
         "index": int(index), "type":"image", "path":str(dest),
         "url":str(video.get("url") or source),
         "source":source,
-        "source_label":"Approved gameplay frame extracted from the same official source",
+        "source_label":"Approved gameplay frame extracted from the same official game source; reviewed keyframe",
         "role":f"official_context_approved_gameplay_frame_{index}",
+        "approved_context_still":True,
+        "extended_short_context":bool(allow_extended_short_hold),
         "approved":True, "duration":0.0
     }
 
@@ -332,8 +334,10 @@ def validate_short(beats,assets):
         key=asset_identity(asset)
         d=float(beat["duration"])
         curated_witcher=_witcher4_curated_still(asset)
-        if d>MAX_STATIC_BEAT_SECONDS+0.001:
-            raise RuntimeError(f"QUALITY_BLOCK: imagem {idx} excede 3,5s no Short")
+        extended_context = asset.get("extended_short_context") is True and _approved_gameplay_frame(asset)
+        max_static_duration = 6.5 if extended_context else MAX_STATIC_BEAT_SECONDS
+        if d>max_static_duration+0.001:
+            raise RuntimeError(f"QUALITY_BLOCK: imagem {idx} excede {max_static_duration:.1f}s no Short")
         if key in seen and not curated_witcher:
             raise RuntimeError(f"QUALITY_BLOCK: Short repete imagem {idx}")
         if curated_witcher and key==previous:
@@ -342,7 +346,7 @@ def validate_short(beats,assets):
             raise RuntimeError(f"QUALITY_BLOCK: imagem {idx} desconectada da narração do Short")
         seconds[key]+=d
         counts[key]+=1
-        limit=24.0 if curated_witcher else MAX_STATIC_TOTAL_SECONDS_SHORT
+        limit=24.0 if curated_witcher else (6.5 if extended_context else MAX_STATIC_TOTAL_SECONDS_SHORT)
         max_count=12 if curated_witcher else 1
         if seconds[key]>limit+0.001 or counts[key]>max_count:
             raise RuntimeError(f"QUALITY_BLOCK: imagem {idx} excede limite de uso no Short")
@@ -462,7 +466,7 @@ def replace_short_repeats(scene,assets,timeline=None,used_stills=None):
                     a for a in assets.values()
                     if a.get("type") == "image"
                     and asset_identity(a) not in used_stills
-                    and duration <= MAX_STATIC_BEAT_SECONDS + 0.001
+                    and duration <= (6.5 if a.get("extended_short_context") is True else MAX_STATIC_BEAT_SECONDS) + 0.001
                     and subject_ok(beat.get("text", ""), a)
                 ]
                 if not still_choices:
@@ -479,9 +483,10 @@ def replace_short_repeats(scene,assets,timeline=None,used_stills=None):
                             if hi-lo < 0.5:
                                 continue
                             # Sample inside reviewed windows, never arbitrary source timestamps.
-                            for fraction in (0.25,0.50,0.75):
+                            fractions=(0.08,0.24,0.40,0.56,0.72,0.88) if scene.get("allow_same_source_role_fallback") else (0.25,0.50,0.75)
+                            for fraction in fractions:
                                 timestamp=lo+(hi-lo)*fraction
-                                frame=_extract_approved_gameplay_frame(video,timestamp,next_index+frame_number)
+                                frame=_extract_approved_gameplay_frame(video,timestamp,next_index+frame_number,allow_extended_short_hold=bool(scene.get("allow_same_source_role_fallback")))
                                 if frame:
                                     assets[int(frame["index"])]=frame
                                     frame_number+=1
@@ -493,7 +498,7 @@ def replace_short_repeats(scene,assets,timeline=None,used_stills=None):
                         and subject_ok(beat.get("text", ""), a)
                     ]
                 if not still_choices:
-                    raise RuntimeError("QUALITY_BLOCK: Short sem intervalo inédito nem quadro de arquivo Fight Night disponível")
+                    raise RuntimeError("QUALITY_BLOCK: Short sem intervalo inédito nem quadro de arquivo do mesmo jogo disponível")
                 still = still_choices[0]
                 beat["media_index"] = int(still["index"])
                 beat.pop("source_window", None)
