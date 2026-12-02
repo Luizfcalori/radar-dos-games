@@ -1,55 +1,49 @@
 {
   "valid_until": "2026-12-02T23:59:00Z",
-  "content_id": "if-you-die-you-die-permadeath-horror-2026-12-02",
-  "title": "IF YOU DIE, YOU DIE! — O terror em que morrer apaga sua chance de jogar",
-  "headline": "ESSE JOGO DE TERROR TE DÁ UMA VIDA. MORREU? NUNCA MAIS JOGA!",
-  "primary_source": "https://store.steampowered.com/app/5583240/",
+  "content_id": "phantom-blade-zero-update-1-0304629-2026-11-29",
+  "title": "Phantom Blade Zero — atualização 1.0304629 melhora desempenho, câmera e combate",
+  "headline": "PHANTOM BLADE ZERO RECEBE UPDATE DE 7 GB COM GRANDES MELHORIAS!",
+  "primary_source": "https://pbz.s-game.com/pt-BR/news/patch-notes-1-0304629/",
   "source_urls": [
-    "https://store.steampowered.com/app/5583240/",
-    "https://steamdb.info/app/5583240/history/",
-    "https://steamdb.info/app/5583240/screenshots/"
+    "https://pbz.s-game.com/pt-BR/news/patch-notes-1-0304629/",
+    "https://pbz.s-game.com/en-US/news/patch-notes-1-0304629/"
   ],
   "media_source_urls": [
-    "https://store.steampowered.com/app/5583240/",
-    "https://steamdb.info/app/5583240/screenshots/"
+    "https://pbz.s-game.com/pt-BR/news/patch-notes-1-0304629/"
   ],
   "video_urls": [
-    "https://video.fastly.steamstatic.com/store_trailers/5583240/2144683724/1f6491b373a7fd309c723444fa4937b23127c9ce/1794125447/microtrailer.mp4"
+    "https://video.fastly.steamstatic.com/store_trailers/4115450/664334575/770d51a385d199e86d14445dfe938539582b6603/1792600747/microtrailer.mp4",
+    "https://video.fastly.steamstatic.com/store_trailers/4115450/2097464690/de412fd1cc18b5b4288311e263912bf428f39301/1786505363/microtrailer.mp4"
   ],
   "approved_for_publish": true,
   "short_hooks": [
-    "MORREU UMA VEZ? VOCÊ NUNCA MAIS PODERÁ JOGAR!",
-    "VOCÊ VAI EXPLORAR O CADÁVER DE DEUS EM UMA ESFERA DE FERRO!",
-    "AS FOTOS REVELAM COISAS QUE A CÂMERA AO VIVO NÃO MOSTRA!"
+    "PHANTOM BLADE ZERO RECEBE UPDATE DE 7 GB: VEJA O QUE MUDOU!",
+    "A CÂMERA DE COMBATE AGORA TEM UMA NOVA OPÇÃO!",
+    "CHEFES, MISSÕES E BUGS: O UPDATE CORRIGE PROBLEMAS IMPORTANTES!"
   ],
   "editorial_rules": [
-    "Pauta bloqueada: If you die, you die! de Artur Latkovsky. Não trocar o jogo nem misturar notícias de outros títulos.",
-    "Usar fatos confirmados pela página oficial do Steam e materiais oficiais. Anúncio publicado em 12/11/2026. Lançamento planejado para 16/02/2027, PC/Steam, gratuito. Não afirmar que já está disponível.",
-    "Premissa: Deus morreu e caiu na Terra; sua cabeça, com cerca de 31 metros, ficou parcialmente enterrada em um planalto e rachada pela queda. A estação Calvaria perfurou um acesso pelo topo. O jogador é colocado dentro de uma esfera de ferro e desce para explorar a escuridão.",
-    "Mecânica central: uma vida, sem saves, checkpoints ou vidas extras. Se a sonda for perdida, a partida termina para aquele jogador; fechar o jogo durante uma descida também conta como morte. Se retornar vivo, poderá descer novamente.",
-    "Há oito locais para investigar dentro do corpo. Somente fotografias contam como evidência; as imagens podem revelar coisas que a transmissão ao vivo não mostra.",
-    "Cada descida pode durar até 30 minutos. A estrutura da sonda tem limite de resistência/tempo; o jogador precisa concluir o trabalho e retornar ao poço antes que seja tarde.",
-    "O painel de pesquisa no menu principal é compartilhado globalmente e acompanha sondas que não retornaram, sondas que voltaram e amostras ainda necessárias para concluir a pesquisa. A revelação final será desbloqueada para todos quando a comunidade atingir o objetivo.",
-    "Não inventar criaturas, monstros, finais, armas, combate, multiplayer cooperativo, datas de demo ou conteúdo não confirmado. O jogo é single-player.",
-    "Master 16:9 Full HD, narração PT-BR com Thalita Multilingual PT-BR V3, apresentação premium cinematográfica e duração natural. Exatamente 3 Shorts verticais 9:16 derivados do Master, cada um com pelo menos 60 segundos.",
-    "Capas no padrão Radar dos Games, usando arte oficial do jogo e logo pequeno. CTA final: inscreva-se. Não usar 'ative o sininho' nem @radardosgamesbr.",
-    "Apenas o trailer oficial de 41 segundos está confirmado como vídeo público no Steam neste momento. Complementar com capturas de tela oficiais da página do jogo; não repetir trechos em loop, não usar gameplay de outros jogos e não inventar imagens como se fossem cenas reais.",
-    "Diretor flexível: não reprovar a produção apenas por haver pouco vídeo oficial. Aproveitar o trailer oficial e imagens estáticas oficiais distintas, mantendo a correspondência da narração com o material visual e registrando a limitação de footage no QA.",
-    "Exatamente 1 Master e 3 Shorts. Validar os quatro arquivos, áudio, capas, duração mínima de 60 segundos por Short e QA audiovisual antes de qualquer upload."
+    "Pauta bloqueada: Phantom Blade Zero, atualização oficial 1.0304629. Não trocar o jogo nem misturar notícias de outros títulos.",
+    "A atualização foi anunciada pela S-GAME em 26/11/2026, com lançamento em 28/11 e download de 7 GB. Não afirmar números de FPS ou percentuais de ganho: a desenvolvedora não publicou benchmarks.",
+    "Diferenciar recursos gerais e opções exclusivas de PC. A sensibilidade da troca de alvo pelo mouse é exclusiva de PC; assistência de câmera está nas configurações.",
+    "Master 16:9 Full HD, narração PT-BR Thalita Multilingual PT-BR V3, duração natural e apresentação premium cinematográfica. Exatamente 3 Shorts verticais 9:16 derivados do Master, cada um com pelo menos 60 segundos, sem cortar frases.",
+    "Capas oficiais/contextuais do jogo no padrão Radar dos Games, logo pequeno sobre arte do jogo. CTA final: inscreva-se. Não usar 'ative o sininho' nem @radardosgamesbr.",
+    "Priorizar material oficial de Phantom Blade Zero. Se não houver gameplay contextual suficiente, usar imagens oficiais/contextuais aprovadas, sem repetir trechos e sem inserir gameplay genérico.",
+    "A narração deve corresponder às imagens. Não apresentar correções de bugs como novos recursos nem prometer que todo engasgo desapareceu.",
+    "Exatamente 1 Master e 3 Shorts. Validar os quatro arquivos, capas, áudio, duração mínima de 60 segundos por Short e QA audiovisual antes de qualquer upload."
   ],
   "script_blocks": [
-    "Imagine entrar em um jogo de terror sabendo que você só tem uma chance. Não existe save para voltar alguns minutos, não existe checkpoint para tentar de novo e não existe uma segunda vida esperando por você. Se morrer, acabou: você não poderá jogar novamente. Essa é a proposta de If you die, you die!, um jogo independente de terror e exploração criado por Artur Latkovsky. E a ideia fica ainda mais perturbadora quando descobrimos onde tudo acontece: dentro do cadáver de Deus.",
-    "A história parte de uma imagem completamente fora do comum. Deus morreu e caiu na Terra. Sua cabeça, com aproximadamente trinta e um metros de altura, ficou parcialmente enterrada em um planalto e rachada pelo impacto. Uma estação chamada Calvaria perfurou uma passagem pelo topo. É por esse acesso que o jogador será enviado para investigar o interior desse corpo. Mas você não desce pessoalmente: fica preso dentro de uma esfera de ferro, uma espécie de sonda com câmeras, botões, alavancas, mostradores e telas que ajudam a controlar a expedição.",
-    "A regra mais importante é simples e cruel: uma única descida pode acabar com tudo. Não há salvamento, checkpoint ou vida extra. Se a sonda for perdida, a experiência termina para aquele jogador. E existe um detalhe que torna a tensão ainda maior: fechar o jogo enquanto você está no meio de uma descida também conta como morte. Não dá para sair, pensar melhor e voltar depois. Antes de começar, é preciso aceitar que cada decisão pode ser definitiva.",
-    "O objetivo é explorar oito locais escondidos dentro do corpo e fotografar o que encontrar. Só que as fotografias não são apenas lembranças da viagem. Elas são as evidências que contam para a investigação. E existe uma diferença assustadora entre olhar a transmissão ao vivo e conferir as imagens capturadas: as fotografias podem revelar coisas que não aparecem no sinal de vídeo em tempo real. Isso transforma cada registro em uma decisão importante. Você vai fotografar mais uma vez ou vai economizar tempo e tentar voltar?",
-    "O tempo também trabalha contra você. Cada descida pode durar no máximo trinta minutos, e a estrutura da sonda não vai aguentar para sempre. É preciso explorar, reunir evidências e retornar ao poço antes que a situação fique irreversível. O jogo descreve uma descida em três dimensões por câmaras e túneis, com a necessidade de mergulhar, subir e acompanhar a pressão. A cabine tem aparência de equipamento industrial antigo, com imagens granuladas e de baixa resolução, reforçando a sensação de estar operando uma máquina isolada em um lugar desconhecido.",
-    "Mas a experiência não termina na sua própria sobrevivência. O menu principal apresenta um painel de pesquisa global, compartilhado por todos os jogadores. Ele acompanha quantas sondas não retornaram, quantas conseguiram voltar e quais amostras ainda faltam para completar a investigação. A comunidade inteira trabalha em direção a um objetivo comum, e a revelação final só será desbloqueada quando esse progresso coletivo chegar ao ponto necessário. Ou seja, mesmo sendo uma experiência para um jogador, existe uma espécie de mistério mundial sendo construído com os resultados das expedições.",
-    "O trailer de revelação já apresenta a atmosfera sombria e a proposta visual do projeto, mas ainda há muito que não foi mostrado. Não sabemos quais serão todas as descobertas, o que matou Deus ou o que exatamente espera no fim dessa investigação. E é importante separar o que está confirmado daquilo que ainda é mistério: o jogo não foi lançado, não há confirmação de uma demo pública e a página oficial o descreve como uma experiência single-player. A promessa é de terror psicológico, exploração e consequências permanentes, não de combate tradicional ou multiplayer cooperativo.",
-    "If you die, you die! está planejado para chegar ao Steam em 16 de fevereiro de 2027 e será gratuito para jogar. A proposta é diferente justamente porque transforma a morte em algo definitivo: não é só perder o progresso de uma fase, mas perder o acesso à própria experiência. Agora queremos saber: você teria coragem de entrar nessa esfera de ferro sabendo que um único erro pode encerrar tudo? Conta nos comentários, compartilha com aquele amigo que gosta de terror e inscreva-se no Radar dos Games para acompanhar as próximas novidades."
+    "Phantom Blade Zero acaba de receber uma atualização importante, e ela não é pequena: são aproximadamente sete gigabytes de mudanças que mexem com desempenho, câmera, combate e até problemas que podiam impedir o progresso de algumas missões. A versão 1.0304629 foi anunciada pela S-GAME para 28 de novembro de 2026 e já tem notas oficiais em português. Neste vídeo, o Radar dos Games vai separar o que realmente mudou, quais ajustes podem fazer diferença durante as batalhas e quais problemas foram corrigidos para quem estava tentando completar tudo no jogo.",
+    "Vamos começar pela câmera. A atualização adiciona uma seção chamada Assistência de Combate nas configurações, incluindo a opção Assistência Auto. Reforçada de Câmera. Quando essa opção fica desativada, a assistência mais intensa passa a atuar durante os ataques contra inimigos. Fora desses momentos, a câmera faz apenas pequenos ajustes. Na prática, isso oferece mais controle sobre o enquadramento e permite que o jogador escolha uma experiência menos invasiva enquanto explora o cenário. É uma mudança interessante para quem prefere controlar a câmera sem tantas correções automáticas, mas ainda quer ajuda visual durante a ação.",
+    "No PC existe também um ajuste específico para a troca de alvo com o mouse enquanto a mira está travada. A nova opção permite regular a sensibilidade desse movimento e até colocar o valor em zero para desativar a troca de alvo pelo mouse. É importante destacar que essa configuração é exclusiva de PC. Já a assistência de câmera faz parte das novidades gerais descritas pela desenvolvedora. São ajustes pequenos no menu, mas que podem mudar bastante a sensação de controle durante confrontos com vários inimigos.",
+    "A S-GAME também trabalhou no consumo de memória de vídeo e de memória do sistema. Segundo as notas oficiais, a redução é mais perceptível durante cenas cinematográficas e em áreas com neve. A equipe ainda melhorou o desempenho em determinados locais e lutas contra chefes, além de reduzir engasgos provocados por alguns efeitos visuais. A desenvolvedora não divulgou números de FPS ou percentuais de economia, então não dá para prometer uma taxa específica de desempenho. O que podemos afirmar é que o objetivo declarado é deixar essas situações mais estáveis e reduzir a pressão sobre o hardware.",
+    "O combate recebeu uma série de ajustes. A seleção automática de alvos foi melhorada e a movimentação sobre pedras pequenas, degraus baixos e encostas suaves foi refinada para reduzir solavancos e situações em que o personagem ficava preso. A Espada Flexível da Serpente também teve seus comandos e efeitos atualizados: agora é necessário manter pressionado o botão Executar para usar o Escudo Floral de Espada. Além disso, os passos laterais na Postura de Guarda ganharam mais tempo de invencibilidade. Isso pode fazer diferença para jogadores que dependem de esquivas precisas e janelas curtas para responder aos ataques.",
+    "E tem correção importante para quem enfrentou chefes ou inimigos com comportamento estranho. A atualização resolve situações em que alguns inimigos continuavam invisíveis, mas ainda conseguiam se mover e atacar depois de serem reiniciados por um sino. Também corrige casos em que chefes simplesmente paravam de agir durante o combate. Outros ajustes atingem resistência ao Resfriamento, esquivas consecutivas com certas armas e cálculos de dano de habilidades e acessórios. Um exemplo é o Golpe Estremecedor da Arma-fantasma Carroça de Guerra, que podia acertar repetidamente e acumular dano de forma indevida. Agora, a habilidade deve causar dano apenas uma vez por uso.",
+    "A atualização também mexe no equilíbrio de acessórios. O bônus do Leque da Dançarina podia continuar ativo depois do ataque e se aplicar a habilidades demais, distorcendo os cálculos de dano. A Máscara Nuo também reduzia indevidamente o custo de Armas-fantasma de Artifício, quando o efeito deveria valer apenas para as de Invocação. Esses casos foram corrigidos. Isso significa que algumas combinações de equipamento podem se comportar de maneira diferente depois do update, especialmente aquelas que dependiam desses efeitos que a desenvolvedora classificou como incorretos.",
+    "Talvez as correções mais importantes sejam as de progressão. A S-GAME resolveu problemas que podiam bloquear missões ou impedir a entrega de recompensas, incluindo situações depois de derrotar um chefe e interagir com um sino ou abrir um baú. Também corrigiu um erro em que entregar determinados documentos durante a história podia impedir a coleção de itens de chegar a cem por cento. Segundo a desenvolvedora, os itens ausentes serão restaurados automaticamente quando o jogador carregar o jogo atualizado. No PC, quem já cumpriu os requisitos de todas as outras conquistas e não recebeu Desafie o Destino deverá desbloqueá-la ao iniciar o jogo depois da atualização.",
+    "Há ainda ajustes em missões específicas, incluindo Despertar da Linhagem, Espírito Imortal, Honra entre Ladrões no Novo Jogo+ e objetivos relacionados à Espada e o Caminho. Para quem joga no PC, a S-GAME recomenda remover mods de terceiros antes de atualizar, porque alguns podem ser incompatíveis. Se surgirem travamentos ou encerramentos inesperados depois do patch, as notas oficiais também orientam limpar o cache de shaders na pasta indicada pela desenvolvedora. O resumo é claro: a versão 1.0304629 não adiciona uma nova campanha, mas trabalha em vários pontos que afetam a experiência, desde a câmera e a performance até o equilíbrio e a conclusão de missões. E agora queremos saber: qual dessas mudanças era mais necessária para você? Conta nos comentários, compartilha com aquele amigo que está jogando e inscreva-se no Radar dos Games para acompanhar as próximas novidades."
   ],
-  "minimum_assets": 1,
-  "minimum_video_assets": 1,
-  "minimum_unique_video_seconds": 30,
-  "minimum_image_assets": 1,
-  "director_policy": "FLEXIBLE: use the official Steam reveal trailer plus distinct official screenshots from the same game; do not hard-fail solely for limited video footage; never imply still images are gameplay motion; maintain narration-to-visual alignment and final visual QA."
+  "minimum_assets": 3,
+  "minimum_video_assets": 2,
+  "minimum_unique_video_seconds": 120,
+  "minimum_image_assets": 1
 }

@@ -1063,6 +1063,8 @@ def main():
             manual = load_manual_brief("production/manual-brief-sonic-pico-park-2026-11-12.json")
         elif forced_topic_slug == ascii_slug("DERELIKT"):
             manual = load_manual_brief("production/manual-brief-derelikt-2026-11-13.json")
+        elif forced_topic_slug == ascii_slug("If You Die, You Die!"):
+            manual = load_manual_brief("production/manual-brief-if-you-die-you-die-2026-12-02.json")
         else:
             manual = None
     if not candidates and not manual:
@@ -1138,6 +1140,7 @@ def main():
                 "where-winds-meet-hutuo-anniversary-2026-11-15": "production/manual-brief-where-winds-meet-hutuo-anniversary-2026-11-15.json",
                 "manual-attack-on-titan-3-paradis-walls-gameplay-pc-specs-2026-11-25": "production/manual-brief-attack-on-titan-3-2026-11-25.json",
                 "manual-the-witcher-4-ciri-development-2028-2026-11-25": "production/manual-brief-the-witcher-4-2026-11-25.json",
+                "if-you-die-you-die-permadeath-horror-2026-12-02": "production/manual-brief-if-you-die-you-die-2026-12-02.json",
                 "roblox-platform-updates-november-2026": "production/manual-brief-roblox-platform-updates-2026-11-23.json",
             }.get(manual.get("content_id"), "production/manual-brief.json"),
         }
