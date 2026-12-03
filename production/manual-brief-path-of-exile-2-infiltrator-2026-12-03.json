@@ -1,0 +1,60 @@
+{
+  "valid_until": "2026-12-12T23:59:00Z",
+  "content_id": "path-of-exile-2-full-release-infiltrator-death-recap-conquerors-2026-12-03",
+  "title": "Path of Exile 2 — Infiltrator, Death Recap e lançamento 1.0 com campanha completa",
+  "headline": "PATH OF EXILE 2 VAI MUDAR TUDO NA VERSÃO 1.0 — E O INFILTRATOR ACABOU DE APARECER!",
+  "primary_source": "https://steamcommunity.com/app/2694490/announcements/",
+  "source_urls": [
+    "https://steamcommunity.com/app/2694490/announcements/",
+    "https://store.steampowered.com/news/app/2694490/view/698779962638862661",
+    "https://store.steampowered.com/app/2694490/Path_of_Exile_2/"
+  ],
+  "media_source_urls": [
+    "https://store.steampowered.com/app/2694490/Path_of_Exile_2/",
+    "https://steamcommunity.com/app/2694490/announcements/"
+  ],
+  "video_urls": [],
+  "video_fallback_urls": [],
+  "steam_app_id": "2694490",
+  "approved_for_publish": true,
+  "short_hooks": [
+    "O INFILTRATOR CHEGOU: O SHADOW VAI USAR ARMADILHAS, VENENO E SOMBRAS!",
+    "PATH OF EXILE 2 VAI EXPLICAR COMO VOCÊ MORREU — E ISSO MUDA TUDO!",
+    "SEIS ATOS, 18 CHEFES E UMA GUERRA POR CASTELOS: VEM AÍ O PATH OF EXILE 2 1.0!"
+  ],
+  "editorial_rules": [
+    "Pauta exclusiva de Path of Exile 2. Não misturar conteúdo do Path of Exile original como se fosse atualização de Path of Exile 2.",
+    "Usar como novidade mais recente o anúncio oficial Path of Exile 2: Introducing the Infiltrator, publicado na página oficial de anúncios da Steam em 03/12/2026; se a data de publicação no runner divergir, dizer apenas 'anunciado recentemente'.",
+    "O Infiltrator é uma Ascendancy do Shadow. Especializa-se em planejamento, dissimulação e ataques das sombras, com combinações de dano de Chaos e poison, Shades, armadilhas com dardos venenosos, Totems mecânicos e magia Kalguuran. Não confundir com classe base separada.",
+    "A versão 1.0 está anunciada para 11/12/2026 no horário do Pacífico e será free-to-play. Não prometer hora exata nem converter para horário brasileiro sem confirmação oficial.",
+    "A versão 1.0 completa a campanha de seis atos com Acts 5 e 6, 24 áreas novas, 18 chefes únicos e mais de 20 encontros Champion Rare.",
+    "As duas classes base adicionadas na 1.0 são Shadow e Duelist. Shadow usa daggers, traps e stealth; Duelist usa espadas e stances. As Ascendancies anunciadas incluem Assassin e Infiltrator para Shadow, Knight e Master-at-Arms para Duelist.",
+    "A liga Conquerors of Wraeclast inclui recrutamento de tropas, construção de stronghold, comandantes, pontos de interesse, castelos e batalhas entre facções. Não inventar números de tropas, castelos ou mecânicas não confirmadas.",
+    "Death Recap foi anunciado em 30/11: mostra tipos de dano recebidos e percentual mitigado para ajudar o jogador a entender a morte e ajustar defesas.",
+    "Usar exclusivamente vídeos, trailers, imagens e screenshots oficiais do Path of Exile 2 obtidos pela Steam App 2694490 / CDN oficial Steam ou anúncios oficiais da Grinding Gear Games. Não usar gameplay de Path of Exile 1, vídeos de criadores ou mídia genérica.",
+    "O fetch_manual_media deve usar o fallback da Steam pelo app_id exato 2694490. Se a Steam não fornecer pelo menos dois vídeos oficiais distintos e assets visuais suficientes, parar no QA e registrar o bloqueio; não trocar de jogo, não recorrer a gameplay de terceiros e não repetir artificialmente o mesmo vídeo.",
+    "Master Full HD 16:9, narração natural em português brasileiro com Thalita Multilingual PT-BR V3, apresentação premium cinematográfica e roteiro completo.",
+    "Exatamente três Shorts verticais 9:16, cada um com pelo menos 60 segundos, ganchos distintos e conteúdo independente coerente com o Master.",
+    "Capa oficial/contextual de Path of Exile 2 com logo Radar dos Games pequeno. Mostrar a capa nos primeiros segundos dos Shorts.",
+    "CTA final: inscreva-se no Radar dos Games. Não usar 'ative o sininho' nem @radardosgamesbr.",
+    "TikTok Helper: no máximo cinco hashtags fortes e pertinentes por Short; não usar #RadarDosGames nem #Shorts.",
+    "Enviar Master e exatamente três Shorts ao YouTube como privados. Importar exatamente os três Shorts aprovados para o TikTok Helper.",
+    "Validar quatro arquivos finais, áudio completo, sincronização entre narração e imagem, cenas pertinentes, ausência de repetição artificial, capas e QA audiovisual antes de qualquer upload."
+  ],
+  "script_blocks": [
+    "Path of Exile 2 está chegando a um dos momentos mais importantes desde o início do Early Access. A versão 1.0 tem lançamento marcado para 11 de dezembro, será gratuita e promete completar a campanha, ampliar o endgame e mudar a forma como muita gente monta seus personagens. E a notícia mais recente deixou os fãs de builds furtivas ainda mais atentos: a desenvolvedora apresentou o Infiltrator, uma especialização do Shadow que combina planejamento, armadilhas, veneno e ataques vindos das sombras. Hoje, o Radar dos Games reúne as novidades confirmadas para entender o que realmente muda nessa grande atualização.",
+    "Vamos começar pelo Infiltrator. Ele não é uma classe base separada: é uma das especializações disponíveis para o Shadow. A proposta é transformar preparação e surpresa em vantagem. O personagem pode trabalhar com combinações de dano Chaos e poison, criar Shades e preparar armadilhas com dardos venenosos. Também aparecem Totems mecânicos e recursos de magia Kalguuran, ampliando as possibilidades de montar sequências e controlar o campo de batalha. A ideia é atacar com precisão, manipular o ritmo do confronto e aproveitar as ferramentas certas antes que o inimigo consiga reagir. Para quem gosta de experimentar builds diferentes, essa especialização pode ser uma das atrações mais interessantes da versão 1.0.",
+    "O Infiltrator chega dentro de uma atualização que também adiciona duas classes base: Shadow e Duelist. O Shadow trabalha com daggers, traps e uma mecânica de stealth que permite se aproximar dos inimigos sem ser percebido à distância. As armadilhas podem ser preparadas durante a furtividade e ativadas quando o personagem parte para o ataque. Já o Duelist segue uma direção diferente, focada em velocidade, precisão e stances que fortalecem suas habilidades com espada. Entre as especializações anunciadas, o Shadow terá Assassin e Infiltrator, enquanto o Duelist contará com Knight e Master-at-Arms. Isso significa mais caminhos para experimentar e ajustar o personagem ao próprio estilo de jogo.",
+    "Outra parte enorme da versão 1.0 é a conclusão da campanha. Os Acts 5 e 6 completam a jornada principal e acrescentam 24 áreas distintas, 18 chefes únicos e mais de vinte encontros especiais com inimigos Champion Rare. Não é apenas uma continuação pequena: é uma expansão importante da experiência de história, com novas regiões, confrontos e desafios para quem acompanhou o jogo desde o começo do acesso antecipado. A atualização também promete mudanças extensas em habilidades, Support Gems, itens únicos e na árvore de habilidades passivas. A intenção é ampliar a variedade de builds e fazer com que encontrar e combinar equipamentos tenha ainda mais impacto na progressão.",
+    "No endgame, a liga Conquerors of Wraeclast coloca o jogador no centro de uma guerra por território. A proposta envolve recrutar tropas, fortalecer um exército, construir uma stronghold e trabalhar com comandantes para avançar por pontos de interesse e castelos. Também será possível escolher entre facções com estilos próprios de fortaleza e tropas. A progressão passa a ter uma camada estratégica maior, conectando a exploração do Atlas a objetivos de guerra e recompensas. É uma mudança importante para quem já domina a campanha e procura novos motivos para continuar evoluindo o personagem depois da história principal.",
+    "E tem uma novidade que pode ajudar tanto veteranos quanto jogadores que estão chegando agora: o Death Recap, anunciado em 30 de novembro. Quando o personagem morre, o recurso mostra os tipos de dano recebidos e quanto foi mitigado em cada categoria. Assim, em vez de ficar apenas tentando adivinhar o que aconteceu, o jogador ganha informações para identificar pontos fracos nas defesas e ajustar equipamentos, resistências e escolhas da build. É uma melhoria prática, especialmente em um jogo no qual entender por que uma luta foi perdida pode fazer diferença entre avançar ou repetir o mesmo erro.",
+    "A versão 1.0 de Path of Exile 2 está marcada para 11 de dezembro, no horário do Pacífico, com lançamento free-to-play. A chegada reúne campanha completa, novas classes, especializações, mudanças de balanceamento e uma liga focada em exércitos e conquistas. Agora queremos saber: você pretende começar com o Shadow e testar o Infiltrator, prefere a velocidade do Duelist ou vai continuar com outra classe? E qual dessas novidades mais chamou sua atenção: os novos atos, a guerra de Conquerors of Wraeclast ou o Death Recap? Conta nos comentários, compartilha com aquele amigo que acompanha ARPGs e inscreva-se no Radar dos Games para não perder as próximas novidades."
+  ],
+  "minimum_assets": 3,
+  "minimum_video_assets": 2,
+  "minimum_unique_video_seconds": 120,
+  "minimum_image_assets": 1,
+  "allow_same_source_role_fallback": false,
+  "allow_official_subject_fallback": false,
+  "narration_revision": "2026-12-03: brief criado para corrigir ausência de pauta manual e travar mídia no app oficial Path of Exile 2 Steam 2694490; incluído anúncio Infiltrator e Death Recap."
+}
