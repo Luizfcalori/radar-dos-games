@@ -1,11 +1,29 @@
 {
   "channel": "https://www.youtube.com/@Radardosgamesbr",
   "shorts_url": "https://www.youtube.com/@Radardosgamesbr/shorts",
-  "updated_at": "2026-12-02T19:21:54.413120+00:00",
-  "total_discovered": 247,
-  "ready_for_tiktok": 39,
+  "updated_at": "2026-12-03T20:14:34.856162+00:00",
+  "total_discovered": 250,
+  "ready_for_tiktok": 42,
   "waiting_media": [],
   "items": [
+    {
+      "youtube_id": "yXQVxD3XrAo",
+      "youtube_url": "https://www.youtube.com/shorts/yXQVxD3XrAo",
+      "title": "MAIS DE 500 MONSTROS EM DRAGON QUEST MONSTERS!",
+      "status": "approved"
+    },
+    {
+      "youtube_id": "ZGp_f2BTRy4",
+      "youtube_url": "https://www.youtube.com/shorts/ZGp_f2BTRy4",
+      "title": "ATÉ OITO MONSTROS DA DEMO PODEM IR PARA O JOGO COMPLETO!",
+      "status": "approved"
+    },
+    {
+      "youtube_id": "99D00euZ9_s",
+      "youtube_url": "https://www.youtube.com/shorts/99D00euZ9_s",
+      "title": "O NOVO DRAGON QUEST MONSTERS CHEGA EM DEZEMBRO — MAS TEM UM DETALHE NO STEAM!",
+      "status": "approved"
+    },
     {
       "youtube_id": "LCsdgzZWyV0",
       "youtube_url": "https://www.youtube.com/shorts/LCsdgzZWyV0",
