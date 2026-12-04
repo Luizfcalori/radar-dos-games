@@ -47,7 +47,8 @@ SCENE_WORDS = {
     "cyberware": ("implante", "cibernetic", "cyberware"),
     "snow": ("neve", "congelad", "frio", "montanha", "pendola", "freeze", "geleira"),
     "robot": ("robo", "maquina", "bully", "skulker", "hydra", "emperor", "inimig"),
-    "combat": ("combate", "luta", "ataque", "confront", "tiro", "batalha", "disparo", "shoot"),
+    # Co-op/PvP in a shooter describes combat footage, not cooperative puzzle-platforming.
+    "combat": ("combate", "luta", "ataque", "confront", "tiro", "batalha", "disparo", "shoot", "cooper", "pvp", "multiplayer"),
     "demon": ("demon", "infernal", "hell", "demoni"),
     "monster_hunt": ("cacada", "cacador", "monstro", "criatura", "hunting", "hunter", "monster", "wilds", "fauna"),
     "boss": ("chefao", "boss", "guardiao", "titã", "tita", "colossal"),
@@ -62,7 +63,7 @@ SCENE_WORDS = {
     "equipment": ("gancho", "grappling", "corda", "tether", "granada"),
     "interface": ("habilidade", "inventario", "recompens", "skill", "passe", "pass"),
     "platformer": ("pular", "pulo", "salto", "plataforma 2d", "jogo de plataforma"),
-    "cooperative_puzzle": ("cooper", "obstac", "coorden", "saida", "puzzle", "enigmas"),
+    "cooperative_puzzle": ("obstac", "coorden", "saida", "puzzle", "enigmas"),
 }
 
 
