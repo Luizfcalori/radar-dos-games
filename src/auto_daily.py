@@ -967,6 +967,9 @@ def main():
     elif forced_topic_slug == ascii_slug("Attack on Titan 3"):
         # Lock the requested production to the official November 24 gameplay reveal and PC specifications.
         manual = load_manual_brief("production/manual-brief-attack-on-titan-3-2026-11-25.json")
+    elif forced_topic_slug == ascii_slug("Guns of Eschaton"):
+        # Lock the December 8 launch to the official Steam full-game App ID 3734220.
+        manual = load_manual_brief("production/manual-brief-guns-of-eschaton-2026-12-04.json")
     # Execuções explícitas run-only/run-private podem ignorar o brief genérico
     # vigente de outro jogo e carregar somente o brief correspondente ao tema.
     if os.getenv("RADAR_IGNORE_MANUAL_BRIEF", "").strip().lower() in {"1", "true", "yes"}:
@@ -1068,6 +1071,9 @@ def main():
         elif forced_topic_slug == ascii_slug("Path of Exile 2"):
             # Pin this production to the official PoE2 Infiltrator / 1.0 brief and exact Steam app media.
             manual = load_manual_brief("production/manual-brief-path-of-exile-2-infiltrator-2026-12-03.json")
+        elif forced_topic_slug == ascii_slug("Guns of Eschaton"):
+            # Lock this private run to the same official Steam full-game App ID 3734220.
+            manual = load_manual_brief("production/manual-brief-guns-of-eschaton-2026-12-04.json")
         else:
             manual = None
     if not candidates and not manual:
@@ -1145,6 +1151,7 @@ def main():
                 "manual-the-witcher-4-ciri-development-2028-2026-11-25": "production/manual-brief-the-witcher-4-2026-11-25.json",
                 "if-you-die-you-die-permadeath-horror-2026-12-02": "production/manual-brief-if-you-die-you-die-2026-12-02.json",
                 "path-of-exile-2-full-release-infiltrator-death-recap-conquerors-2026-12-03": "production/manual-brief-path-of-exile-2-infiltrator-2026-12-03.json",
+                "manual-guns-of-eschaton-launch-2026-12-08": "production/manual-brief-guns-of-eschaton-2026-12-04.json",
                 "roblox-platform-updates-november-2026": "production/manual-brief-roblox-platform-updates-2026-11-23.json",
             }.get(manual.get("content_id"), "production/manual-brief.json"),
         }
