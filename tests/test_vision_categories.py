@@ -33,6 +33,16 @@ class SceneCategoriesTest(unittest.TestCase):
         self.assertIn("combat", scene_categories("O combate e os inimigos."))
         self.assertIn("interface", scene_categories("Árvore de habilidades e inventário."))
 
+    def test_coop_and_pvp_shooter_modes_map_to_combat_not_puzzle(self):
+        text = "Guns of Eschaton pode ser jogado sozinho ou em cooperativo, com progressão para dois jogadores, e também oferece PvP."
+        categories = scene_categories(text)
+        self.assertIn("combat", categories)
+        self.assertNotIn("cooperative_puzzle", categories)
+
+    def test_cooperative_puzzle_keeps_its_specific_category(self):
+        categories = scene_categories("Dois jogadores precisam cooperar para resolver enigmas e puzzles.")
+        self.assertIn("cooperative_puzzle", categories)
+
 
 if __name__ == "__main__":
     unittest.main()
