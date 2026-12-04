@@ -1,11 +1,29 @@
 {
   "channel": "https://www.youtube.com/@Radardosgamesbr",
   "shorts_url": "https://www.youtube.com/@Radardosgamesbr/shorts",
-  "updated_at": "2026-12-03T20:14:34.856162+00:00",
-  "total_discovered": 250,
-  "ready_for_tiktok": 42,
+  "updated_at": "2026-12-04T10:15:57.743036+00:00",
+  "total_discovered": 253,
+  "ready_for_tiktok": 45,
   "waiting_media": [],
   "items": [
+    {
+      "youtube_id": "TluJpus-dNQ",
+      "youtube_url": "https://www.youtube.com/shorts/TluJpus-dNQ",
+      "title": "MONSTER HUNTER WILDS CHEGA AO SWITCH 2 EM 4 DE DEZEMBRO!",
+      "status": "approved"
+    },
+    {
+      "youtube_id": "W29ofGOZnKg",
+      "youtube_url": "https://www.youtube.com/shorts/W29ofGOZnKg",
+      "title": "O BUNDLE DE MONSTER HUNTER WILDS FOI ADIADO — MAS O JOGO CONTINUA COM DATA!",
+      "status": "approved"
+    },
+    {
+      "youtube_id": "WiatY4am2f4",
+      "youtube_url": "https://www.youtube.com/shorts/WiatY4am2f4",
+      "title": "CAÇADAS COOPERATIVAS, MUNDO VIVO E MONSTROS GIGANTES NO SWITCH 2!",
+      "status": "approved"
+    },
     {
       "youtube_id": "yXQVxD3XrAo",
       "youtube_url": "https://www.youtube.com/shorts/yXQVxD3XrAo",

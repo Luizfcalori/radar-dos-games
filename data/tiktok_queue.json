@@ -1,7 +1,7 @@
 {
   "version": 2,
   "source_channel": "https://www.youtube.com/@Radardosgamesbr/shorts",
-  "updated_at": "2026-12-04T09:49:01.850689+00:00",
+  "updated_at": "2026-12-04T10:15:57.743036+00:00",
   "items": [
     {
       "id": "guns-of-eschaton-chega-em-08-12-faroeste-apocaliptico-e-approved-47304196011-short-1",
@@ -191,9 +191,13 @@
       "source_run_id": 46344276124,
       "short_number": 1,
       "approved_at": "2026-11-30T10:39:13.435597+00:00",
-      "source": "approved_production_artifact_auto",
+      "source": "youtube_channel",
       "media_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/monster-hunter-wilds-chega-ao-switch-2-em-4-de-dezembro-46344276124-short-1.mp4",
-      "thumbnail_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/monster-hunter-wilds-chega-ao-switch-2-em-4-de-dezembro-46344276124-short-1.jpg"
+      "thumbnail_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/monster-hunter-wilds-chega-ao-switch-2-em-4-de-dezembro-46344276124-short-1.jpg",
+      "youtube_id": "TluJpus-dNQ",
+      "youtube_url": "https://www.youtube.com/shorts/TluJpus-dNQ",
+      "youtube_published_at": null,
+      "synced_at": "2026-12-04T10:15:57.743036+00:00"
     },
     {
       "id": "monster-hunter-wilds-chega-ao-switch-2-em-4-de-dezembro-approved-46344276124-short-2",
@@ -203,9 +207,13 @@
       "source_run_id": 46344276124,
       "short_number": 2,
       "approved_at": "2026-11-30T10:39:13.435597+00:00",
-      "source": "approved_production_artifact_auto",
+      "source": "youtube_channel",
       "media_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/monster-hunter-wilds-chega-ao-switch-2-em-4-de-dezembro-46344276124-short-2.mp4",
-      "thumbnail_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/monster-hunter-wilds-chega-ao-switch-2-em-4-de-dezembro-46344276124-short-2.jpg"
+      "thumbnail_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/monster-hunter-wilds-chega-ao-switch-2-em-4-de-dezembro-46344276124-short-2.jpg",
+      "youtube_id": "W29ofGOZnKg",
+      "youtube_url": "https://www.youtube.com/shorts/W29ofGOZnKg",
+      "youtube_published_at": null,
+      "synced_at": "2026-12-04T10:15:57.743036+00:00"
     },
     {
       "id": "monster-hunter-wilds-chega-ao-switch-2-em-4-de-dezembro-approved-46344276124-short-3",
@@ -215,9 +223,13 @@
       "source_run_id": 46344276124,
       "short_number": 3,
       "approved_at": "2026-11-30T10:39:13.435597+00:00",
-      "source": "approved_production_artifact_auto",
+      "source": "youtube_channel",
       "media_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/monster-hunter-wilds-chega-ao-switch-2-em-4-de-dezembro-46344276124-short-3.mp4",
-      "thumbnail_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/monster-hunter-wilds-chega-ao-switch-2-em-4-de-dezembro-46344276124-short-3.jpg"
+      "thumbnail_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/monster-hunter-wilds-chega-ao-switch-2-em-4-de-dezembro-46344276124-short-3.jpg",
+      "youtube_id": "WiatY4am2f4",
+      "youtube_url": "https://www.youtube.com/shorts/WiatY4am2f4",
+      "youtube_published_at": null,
+      "synced_at": "2026-12-04T10:15:57.743036+00:00"
     },
     {
       "id": "mais-de-500-monstros-em-dragon-quest-monsters-approved-46337688914-short-1",
