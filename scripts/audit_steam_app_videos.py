@@ -8,7 +8,7 @@ from urllib.parse import urlparse
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
-from media import steam_candidates, download, probe_info
+from media import steam_candidates, download, stream_download, probe_info
 
 APP_ID = 3384600
 OUT = Path("steam-audit")
@@ -38,7 +38,9 @@ for url, evidence, label in candidates:
 rows = []
 for number, (ident, (url, evidence, label)) in enumerate(sorted(unique.items()), 1):
     dest = OUT / f"clip_{number:02d}.mp4"
-    info = download(url, dest, "https://store.steampowered.com/app/3384600/")
+    info = (stream_download(url, dest, "https://store.steampowered.com/app/3384600/")
+            if urlparse(url).path.lower().endswith((".m3u8", ".mpd"))
+            else download(url, dest, "https://store.steampowered.com/app/3384600/"))
     row = {
         "identity": ident,
         "url": url,
@@ -53,7 +55,7 @@ for number, (ident, (url, evidence, label)) in enumerate(sorted(unique.items()),
     }
     if info:
         sheet = OUT / f"clip_{number:02d}_contact.png"
-        vf = "fps=1/5,scale=320:-1,tile=4x"
+        vf = "fps=1/5,scale=320:-1,tile=4x8"
         subprocess.run([
             "ffmpeg", "-y", "-loglevel", "error", "-i", str(dest),
             "-vf", vf, "-frames:v", "1", str(sheet)
