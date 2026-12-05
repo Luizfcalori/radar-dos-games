@@ -975,6 +975,8 @@ def main():
     # Execuções explícitas run-only/run-private podem ignorar o brief genérico
     # vigente de outro jogo e carregar somente o brief correspondente ao tema.
     if os.getenv("RADAR_IGNORE_MANUAL_BRIEF", "").strip().lower() in {"1", "true", "yes"}:
+        if forced_topic_slug == ascii_slug("Warframe: Tau"):
+            manual = load_manual_brief("production/manual-brief-warframe-tau-2026-12-05.json")
         if forced_topic_slug in (ascii_slug("The Witcher 4"), ascii_slug("The Witcher IV")):
             manual = load_manual_brief("production/manual-brief-the-witcher-4-2026-11-25.json")
         elif forced_topic_slug == ascii_slug("Stranger Than Heaven"):
@@ -1073,6 +1075,8 @@ def main():
         elif forced_topic_slug == ascii_slug("Path of Exile 2"):
             # Pin this production to the official PoE2 Infiltrator / 1.0 brief and exact Steam app media.
             manual = load_manual_brief("production/manual-brief-path-of-exile-2-infiltrator-2026-12-03.json")
+        elif forced_topic_slug == ascii_slug("Warframe: Tau"):
+            manual = load_manual_brief("production/manual-brief-warframe-tau-2026-12-05.json")
         elif forced_topic_slug == ascii_slug("Professor Layton and the New World of Steam"):
             manual = load_manual_brief("production/manual-brief-professor-layton-and-the-new-world-of-steam-2026-12-05.json")
         elif forced_topic_slug == ascii_slug("Guns of Eschaton"):
@@ -1156,6 +1160,7 @@ def main():
                 "if-you-die-you-die-permadeath-horror-2026-12-02": "production/manual-brief-if-you-die-you-die-2026-12-02.json",
                 "path-of-exile-2-full-release-infiltrator-death-recap-conquerors-2026-12-03": "production/manual-brief-path-of-exile-2-infiltrator-2026-12-03.json",
                 "manual-guns-of-eschaton-launch-2026-12-08": "production/manual-brief-guns-of-eschaton-2026-12-04.json",
+                "manual-warframe-tau-update-launch-2026-12-09": "production/manual-brief-warframe-tau-2026-12-05.json",
                 "manual-professor-layton-and-the-new-world-of-steam-launch-2026-12-09": "production/manual-brief-professor-layton-and-the-new-world-of-steam-2026-12-05.json",
                 "roblox-platform-updates-november-2026": "production/manual-brief-roblox-platform-updates-2026-11-23.json",
             }.get(manual.get("content_id"), "production/manual-brief.json"),
