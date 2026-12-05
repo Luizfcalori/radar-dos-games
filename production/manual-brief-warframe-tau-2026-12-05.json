@@ -22,14 +22,8 @@
     "https://www.youtube.com/@Xbox",
     "https://www.warframe.com/en/tau"
   ],
-  "video_urls": [
-    "https://www.youtube.com/watch?v=hcfQbzCHVvk",
-    "https://www.youtube.com/watch?v=bRxDf7gu97g",
-    "https://www.youtube.com/watch?v=5PpfkaIz51w"
-  ],
-  "video_fallback_urls": [
-    "https://www.youtube.com/watch?v=v5LMJxFeFl0"
-  ],
+  "video_urls": [],
+  "video_fallback_urls": [],
   "steam_app_id": "230410",
   "approved_for_publish": true,
   "short_hooks": [
@@ -75,7 +69,7 @@
   "allow_official_subject_fallback": false,
   "youtube_post_date": "2026-12-09",
   "game_release_date": "2026-12-09",
-  "narration_revision": "2026-12-05: pauta manual atualizada para auditoria multi-plataforma. Fontes oficiais Steam/Digital Extremes, PlayWarframe, PlayStation e Xbox. Total Tau aprovado: 35:57 (2.157 s) em cinco vídeos distintos; Xbox 1:44 deduplicado como espelho do PlayWarframe. Kullervo Prime Access 2:31 listado separadamente; Devstream 199 1:29:41 suplementar, não somado sem segmentação por timecode. Mínimo 120 s superado. URLs diretas de três trailers oficiais distintos e teaser incluídas em video_urls/video_fallback_urls para que a produção use exatamente a mídia auditada, sem depender da descoberta automática do canal. Após QA editorial bloquear a primeira tentativa por 345 palavras, roteiro ampliado com fatos oficiais do Devstream 199 Overview (30/11/2026): The Fornax Informer, Ringway Network, facções, Sump Dazannah, Cleaving Glaive, Hokra Brothers, Tau Steel Essence Alerts, Omnia Void Relics e quatro missões remixadas. Texto expandido para superar o mínimo de 450 palavras sem inventar horário. Correspondência visual corrigida com 8 imagens oficiais da página Warframe: Tau (Digital Extremes), incluindo Fornax, The Fornax Informer, Perita, Brysko e novos danos. primary_source agora é a página oficial Tau para validar a proveniência dessas imagens; Steam App ID 230410 permanece como fallback de vídeo.",
+  "narration_revision": "2026-12-05: pauta manual atualizada para auditoria multi-plataforma. Fontes oficiais Steam/Digital Extremes, PlayWarframe, PlayStation e Xbox. Total Tau aprovado: 35:57 (2.157 s) em cinco vídeos distintos; Xbox 1:44 deduplicado como espelho do PlayWarframe. Kullervo Prime Access 2:31 listado separadamente; Devstream 199 1:29:41 suplementar, não somado sem segmentação por timecode. Mínimo 120 s superado. URLs diretas de três trailers oficiais distintos e teaser incluídas em video_urls/video_fallback_urls para que a produção use exatamente a mídia auditada, sem depender da descoberta automática do canal. Após QA editorial bloquear a primeira tentativa por 345 palavras, roteiro ampliado com fatos oficiais do Devstream 199 Overview (30/11/2026): The Fornax Informer, Ringway Network, facções, Sump Dazannah, Cleaving Glaive, Hokra Brothers, Tau Steel Essence Alerts, Omnia Void Relics e quatro missões remixadas. Texto expandido para superar o mínimo de 450 palavras sem inventar horário. Correspondência visual corrigida com 8 imagens oficiais da página Warframe: Tau (Digital Extremes), incluindo Fornax, The Fornax Informer, Perita, Brysko e novos danos. primary_source agora é a página oficial Tau para validar a proveniência dessas imagens; Steam App ID 230410 permanece como fallback de vídeo. A coleta de vídeo foi redirecionada para extração de mídia incorporada diretamente das páginas oficiais Steam e Digital Extremes; os links YouTube permanecem apenas no media_audit como proveniência, pois os downloads do runner retornaram HTTP 403. O pipeline agora confia somente nos hosts oficiais dessas páginas/CDNs.",
   "media_audit": {
     "audited_at": "2026-12-05",
     "required_unique_seconds": 120,
