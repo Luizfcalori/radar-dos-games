@@ -1,0 +1,49 @@
+{
+  "status": "BLOCKED_MEDIA_MINIMUM",
+  "game": "Professor Layton and the New World of Steam",
+  "steam_app_id": "3384600",
+  "content_id": "manual-professor-layton-and-the-new-world-of-steam-launch-2026-12-09",
+  "checked_at": "2026-12-05T09:06:18Z",
+  "workflow": {
+    "name": "Radar dos Games - Daily Auto Master + 3 Shorts",
+    "run_number": 1004,
+    "run_id": 47502414924,
+    "run_url": "https://github.com/Luizfcalori/radar-dos-games/actions/runs/47502414924",
+    "commit": "73cad05c8a90e1da9ada875d3743968ed5e534db"
+  },
+  "official_media_source": "https://store.steampowered.com/app/3384600/Professor_Layton_and_the_New_World_of_Steam/",
+  "official_steam_candidates": {
+    "video_assets_found": 1,
+    "image_assets_found": 9,
+    "video_assets_approved_for_download": 1
+  },
+  "requirements": {
+    "minimum_total_assets": 3,
+    "minimum_video_assets": 2,
+    "minimum_unique_video_seconds": 120,
+    "allow_same_source_role_fallback": false,
+    "allow_official_subject_fallback": false
+  },
+  "failure": {
+    "step": "Baixar e validar mídia antes da narração",
+    "gate": "src/media.py",
+    "message": "QUALITY_BLOCK: somente 1 videos aprovados; minimo 2",
+    "action": "STOP"
+  },
+  "production": {
+    "script_generated": false,
+    "narration_generated": false,
+    "master_rendered": false,
+    "shorts_rendered": 0,
+    "youtube_uploads_attempted": false,
+    "tiktok_helper_imported": false
+  },
+  "policy": [
+    "Não trocar de jogo.",
+    "Não usar mídia de terceiros nem outro App ID.",
+    "Não duplicar o vídeo oficial para simular diversidade.",
+    "Não reduzir os mínimos de mídia sem autorização explícita.",
+    "Respeitar a diretriz LEVEL-5: somente conteúdo permitido até o fim do Capítulo 1; sem puzzles, dicas, soluções, Secret Content ou spoilers."
+  ],
+  "official_level5_guidelines": "https://www.layton.jp/jouki/en-us/guideline/"
+}
