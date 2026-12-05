@@ -1,11 +1,29 @@
 {
   "channel": "https://www.youtube.com/@Radardosgamesbr",
   "shorts_url": "https://www.youtube.com/@Radardosgamesbr/shorts",
-  "updated_at": "2026-12-04T10:15:57.743036+00:00",
-  "total_discovered": 253,
-  "ready_for_tiktok": 45,
+  "updated_at": "2026-12-05T10:09:55.457015+00:00",
+  "total_discovered": 256,
+  "ready_for_tiktok": 48,
   "waiting_media": [],
   "items": [
+    {
+      "youtube_id": "BIUVRs7GZbY",
+      "youtube_url": "https://www.youtube.com/shorts/BIUVRs7GZbY",
+      "title": "MORREU UMA VEZ? VOCÊ NUNCA MAIS PODERÁ JOGAR!",
+      "status": "approved"
+    },
+    {
+      "youtube_id": "EeAAWLuQVZo",
+      "youtube_url": "https://www.youtube.com/shorts/EeAAWLuQVZo",
+      "title": "VOCÊ VAI EXPLORAR O CADÁVER DE DEUS EM UMA ESFERA DE FERRO!",
+      "status": "approved"
+    },
+    {
+      "youtube_id": "ry7rsUBYzdo",
+      "youtube_url": "https://www.youtube.com/shorts/ry7rsUBYzdo",
+      "title": "AS FOTOS REVELAM COISAS QUE A CÂMERA AO VIVO NÃO MOSTRA!",
+      "status": "approved"
+    },
     {
       "youtube_id": "TluJpus-dNQ",
       "youtube_url": "https://www.youtube.com/shorts/TluJpus-dNQ",
