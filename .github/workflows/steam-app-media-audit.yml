@@ -1,0 +1,33 @@
+name: Steam App 3384600 - Official Media Audit
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/steam-app-media-audit.yml"
+      - "scripts/audit_steam_app_videos.py"
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install FFmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+      - name: Install dependencies
+        run: python -m pip install --upgrade pip requests
+      - name: Download and measure only official Steam App 3384600 videos
+        run: python scripts/audit_steam_app_videos.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: steam-app-3384600-official-media-audit
+          path: steam-audit/
+          if-no-files-found: warn
+          retention-days: 3
