@@ -103,7 +103,9 @@
     },
     "required_shortfall": {
       "based_on_only_two_non_puzzle_candidate_clips": 109.45,
-      "note": "Os 10,55s não foram liberados porque não foi possível provar que todo o conteúdo está dentro do limite do Capítulo 1. O trailer não pode ser usado para completar o mínimo sem violar ou correr risco de violar as regras."
+      "note": "Total bruto oficial: 200,555s. Dos seis vídeos, dois extras mostram puzzles de forma central e o trailer contém uma tela de lista/seleção de puzzles; o vídeo de elenco de vozes não foi aprovado por risco de foco em voice acting. Restam apenas dois extras não centrados em puzzles/voz (10,55s), mas não foi possível provar que todo o conteúdo deles está dentro do Capítulo 1. Portanto, nenhum segundo foi liberado como comprovadamente publicável; faltam 120s comprovados. Mesmo que os dois candidatos sejam posteriormente confirmados dentro do Capítulo 1, ainda faltariam 109,45s.",
+      "minimum_proven_compliant_shortfall_seconds": 120,
+      "potential_shortfall_if_both_non_puzzle_candidates_are_confirmed_chapter_one": 109.45
     },
     "production_dispatched": false,
     "youtube_uploads": 0,
