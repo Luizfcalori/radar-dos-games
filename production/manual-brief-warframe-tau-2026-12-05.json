@@ -3,7 +3,7 @@
   "content_id": "manual-warframe-tau-update-launch-2026-12-09",
   "title": "Warframe: Tau — atualização gratuita em 09/12/2026: novo Star Chart, Fornax, Perita e Brysko",
   "headline": "WARFRAME: TAU CHEGA EM 09/12 COM UM NOVO SISTEMA, FORNAX E O DETETIVE BRYSKO!",
-  "primary_source": "https://store.steampowered.com/app/230410/Warframe/",
+  "primary_source": "https://www.warframe.com/en/tau",
   "source_urls": [
     "https://store.steampowered.com/app/230410/Warframe/",
     "https://store.steampowered.com/news/app/230410/view/689775303935919548",
@@ -19,7 +19,8 @@
     "https://www.warframe.com/en/news/devstream199",
     "https://www.youtube.com/@Warframe",
     "https://www.youtube.com/@PlayStation",
-    "https://www.youtube.com/@Xbox"
+    "https://www.youtube.com/@Xbox",
+    "https://www.warframe.com/en/tau"
   ],
   "video_urls": [
     "https://www.youtube.com/watch?v=hcfQbzCHVvk",
@@ -74,7 +75,7 @@
   "allow_official_subject_fallback": false,
   "youtube_post_date": "2026-12-09",
   "game_release_date": "2026-12-09",
-  "narration_revision": "2026-12-05: pauta manual atualizada para auditoria multi-plataforma. Fontes oficiais Steam/Digital Extremes, PlayWarframe, PlayStation e Xbox. Total Tau aprovado: 35:57 (2.157 s) em cinco vídeos distintos; Xbox 1:44 deduplicado como espelho do PlayWarframe. Kullervo Prime Access 2:31 listado separadamente; Devstream 199 1:29:41 suplementar, não somado sem segmentação por timecode. Mínimo 120 s superado. URLs diretas de três trailers oficiais distintos e teaser incluídas em video_urls/video_fallback_urls para que a produção use exatamente a mídia auditada, sem depender da descoberta automática do canal. Após QA editorial bloquear a primeira tentativa por 345 palavras, roteiro ampliado com fatos oficiais do Devstream 199 Overview (30/11/2026): The Fornax Informer, Ringway Network, facções, Sump Dazannah, Cleaving Glaive, Hokra Brothers, Tau Steel Essence Alerts, Omnia Void Relics e quatro missões remixadas. Texto expandido para superar o mínimo de 450 palavras sem inventar horário.",
+  "narration_revision": "2026-12-05: pauta manual atualizada para auditoria multi-plataforma. Fontes oficiais Steam/Digital Extremes, PlayWarframe, PlayStation e Xbox. Total Tau aprovado: 35:57 (2.157 s) em cinco vídeos distintos; Xbox 1:44 deduplicado como espelho do PlayWarframe. Kullervo Prime Access 2:31 listado separadamente; Devstream 199 1:29:41 suplementar, não somado sem segmentação por timecode. Mínimo 120 s superado. URLs diretas de três trailers oficiais distintos e teaser incluídas em video_urls/video_fallback_urls para que a produção use exatamente a mídia auditada, sem depender da descoberta automática do canal. Após QA editorial bloquear a primeira tentativa por 345 palavras, roteiro ampliado com fatos oficiais do Devstream 199 Overview (30/11/2026): The Fornax Informer, Ringway Network, facções, Sump Dazannah, Cleaving Glaive, Hokra Brothers, Tau Steel Essence Alerts, Omnia Void Relics e quatro missões remixadas. Texto expandido para superar o mínimo de 450 palavras sem inventar horário. Correspondência visual corrigida com 8 imagens oficiais da página Warframe: Tau (Digital Extremes), incluindo Fornax, The Fornax Informer, Perita, Brysko e novos danos. primary_source agora é a página oficial Tau para validar a proveniência dessas imagens; Steam App ID 230410 permanece como fallback de vídeo.",
   "media_audit": {
     "audited_at": "2026-12-05",
     "required_unique_seconds": 120,
@@ -177,5 +178,47 @@
       }
     ],
     "note": "Total estrito de material audiovisual oficial distinto e relacionado diretamente a Tau: 2:20 + 1:44 + 1:42 + 29:41 + 0:30 = 35:57 (2.157 segundos). O espelho Xbox de 1:44 não foi duplicado no total. Kullervo Prime Access (2:31) é material oficial relacionado ao lançamento, mas fica separado do total Tau. Devstream 199 (1:29:41) é material suplementar oficial de conteúdo misto, não somado integralmente sem timecodes."
-  }
+  },
+  "visual_reference_images": [
+    {
+      "url": "https://warframe-web-assets.nyc3.cdn.digitaloceanspaces.com/mainframe/dynamic-config/tau-mafia-overview-page/31/conversions/01M90V763AXT4GEX82ME4ANS5W-webp.webp",
+      "label": "Warframe Tau novo sistema solar Star Chart planetas luas estrelas binarias visual oficial",
+      "source_proof": "https://www.warframe.com/en/tau"
+    },
+    {
+      "url": "https://warframe-web-assets.nyc3.cdn.digitaloceanspaces.com/mainframe/dynamic-config/tau-mafia-overview-page/31/conversions/c2e4a7e8-15ce-44e3-b578-e68669eff04c-webp.webp",
+      "label": "Fornax cidade-anel Sentient chuva negra submundo criminoso hubs visuais oficiais",
+      "source_proof": "https://www.warframe.com/en/tau"
+    },
+    {
+      "url": "https://warframe-web-assets.nyc3.cdn.digitaloceanspaces.com/mainframe/dynamic-config/tau-mafia-overview-page/31/conversions/0a73febb-2335-4cc6-9af1-5a196474a73f-webp.webp",
+      "label": "Fornax cidade Sentient The Fornax Informer investigação syndicate pistas e facções visuais oficiais",
+      "source_proof": "https://www.warframe.com/en/tau"
+    },
+    {
+      "url": "https://warframe-web-assets.nyc3.cdn.digitaloceanspaces.com/mainframe/dynamic-config/tau-mafia-overview-page/31/conversions/9760152a-da61-4482-a8bb-76d82701d826-webp.webp",
+      "label": "Fornax gameplay cidade Racket Mayhem Lastbloom Lounge Portau visual oficial",
+      "source_proof": "https://www.warframe.com/en/tau"
+    },
+    {
+      "url": "https://warframe-web-assets.nyc3.cdn.digitaloceanspaces.com/mainframe/dynamic-config/tau-mafia-overview-page/31/conversions/84541366-0bbf-495d-8f5b-da051fc6c04b-webp.webp",
+      "label": "Fornax gameplay cidade-anel Sentient hubs atividades e missões oficiais",
+      "source_proof": "https://www.warframe.com/en/tau"
+    },
+    {
+      "url": "https://warframe-web-assets.nyc3.cdn.digitaloceanspaces.com/mainframe/dynamic-config/tau-mafia-overview-page/31/conversions/e65cb867-0689-43eb-bf95-56779118014a-webp.webp",
+      "label": "Brysko 67º Warframe detetive noir investigação Fornax visual oficial",
+      "source_proof": "https://www.warframe.com/en/tau"
+    },
+    {
+      "url": "https://warframe-web-assets.nyc3.cdn.digitaloceanspaces.com/mainframe/dynamic-config/tau-mafia-overview-page/31/conversions/eb931450-7826-433a-aed9-e970d7ce7d45-webp.webp",
+      "label": "Perita lua desértica tempestades de areia Sump Dazannah Convoy Defense visual oficial",
+      "source_proof": "https://www.warframe.com/en/tau"
+    },
+    {
+      "url": "https://warframe-web-assets.nyc3.cdn.digitaloceanspaces.com/mainframe/dynamic-config/tau-mafia-overview-page/31/conversions/d1063a63-555e-47b8-b899-93a7ab1dc2d4-webp.webp",
+      "label": "Tau novos tipos de dano Rend Marrow Bind Warframe gameplay oficial",
+      "source_proof": "https://www.warframe.com/en/tau"
+    }
+  ]
 }
