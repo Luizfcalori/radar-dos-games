@@ -63,6 +63,25 @@ def main(plan_path, clips_path, out_path="output/semantic-visual-qa.json"):
             and url.startswith("https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/" + steam_id + "/")
         )
 
+    def official_warframe_tau_still(asset):
+        if not asset or asset.get("type") != "image":
+            return False
+        role=str(asset.get("role") or "")
+        source=str(asset.get("source") or "")
+        url=str(asset.get("url") or "")
+        try:
+            width=int(asset.get("width") or 0)
+            height=int(asset.get("height") or 0)
+        except (TypeError,ValueError):
+            return False
+        return (
+            asset.get("approved") is True
+            and role.startswith("official_subject_reference_")
+            and source == "https://www.warframe.com/en/tau"
+            and url.startswith("https://warframe-web-assets.nyc3.cdn.digitaloceanspaces.com/mainframe/dynamic-config/tau-mafia-overview-page/")
+            and width >= 640 and height >= 360
+        )
+
     image_only = bool(plan.get("allow_image_only_master", False)) and not any(
         a.get("approved") is True and a.get("type") == "video" for a in clips.get("assets", [])
     )
@@ -143,7 +162,7 @@ def main(plan_path, clips_path, out_path="output/semantic-visual-qa.json"):
                     if not official_publisher_still:
                         scene_errors.append({"phrase":phrase,"type":"unverified_image_led_asset",
                                              "message":"Imagem não pertence ao conjunto de imagens oficiais do publisher autorizado."})
-                elif idx not in approved_context_ids and not (
+                elif idx not in approved_context_ids and not official_warframe_tau_still(asset) and not (
                     scene.get("allow_official_subject_fallback") and official_steam_still(asset)
                 ):
                     scene_errors.append({"phrase":phrase,"type":"unverified_still",
