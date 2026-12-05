@@ -2,6 +2,7 @@
 """Aquisição de mídia com prova de relevância por jogo e QA semântico."""
 import hashlib,html,json,os,re,shutil,subprocess,sys,time,urllib.error,urllib.parse,urllib.request,zipfile
 from pathlib import Path
+from PIL import Image
 
 try:
     from instagram_media import is_instagram_video_url, download_public_instagram
@@ -903,7 +904,16 @@ def main(path):
             if isimg:
                 try:
                     with urllib.request.urlopen(req(u,source if str(source).startswith('http') else None),timeout=25) as r,open(dest,'wb') as f:f.write(r.read(50*1024*1024))
-                    ok=dest.exists() and dest.stat().st_size>20000;info={'duration':0,'width':0,'height':0,'codec':'image'} if ok else None
+                    ok=dest.exists() and dest.stat().st_size>20000;info=None
+                    if ok:
+                        try:
+                            with Image.open(dest) as im:
+                                im.load();width,height=im.size
+                                if width>=640 and height>=360:
+                                    im.convert('RGB').save(dest,format='JPEG',quality=92,optimize=True)
+                                    info={'duration':0,'width':int(width),'height':int(height),'codec':'jpeg'}
+                        except Exception as image_error:
+                            print('image validation failed',u,image_error)
                 except Exception as e:print('image download failed',u,e);info=None
             elif isstream:info=stream_download(u,dest)
             elif isdrive:info=gdrive_download(u,dest)
