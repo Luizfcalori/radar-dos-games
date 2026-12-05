@@ -14,7 +14,12 @@
   "media_source_urls": [
     "https://store.steampowered.com/app/230410/Warframe/",
     "https://store.steampowered.com/news/app/230410/view/689775303935919548",
-    "https://www.youtube.com/@Warframe"
+    "https://store.steampowered.com/news/app/230410/view/689775303935920862",
+    "https://www.warframe.com/en/tennocon-2026-recap",
+    "https://www.warframe.com/en/news/devstream199",
+    "https://www.youtube.com/@Warframe",
+    "https://www.youtube.com/@PlayStation",
+    "https://www.youtube.com/@Xbox"
   ],
   "video_urls": [],
   "video_fallback_urls": [],
@@ -35,14 +40,16 @@
     "Novo Warframe Brysko: o 67º Warframe, com conceito de detetive noir e voz de Matthew Mercer.",
     "Novos modos Racket e Mayhem. A atualização também introduz três novos tipos de dano: Rend, Marrow e Bind, além do Tau Steel Path.",
     "Kullervo Prime Access chega em 09/12/2026 junto com a atualização, mas deve ser apresentado como lançamento paralelo, não como parte paga obrigatória da atualização Tau.",
-    "Fontes prioritárias: comunicados oficiais da Digital Extremes, notícias oficiais da Steam para App ID 230410, página oficial Warframe: Tau e canal oficial verificado PlayWarframe. Não usar material de terceiros como se fosse oficial.",
     "Não inventar preço, horário, disponibilidade regional diferente ou detalhes não confirmados. Se uma informação não estiver comprovada nas fontes oficiais, omitir ou identificá-la claramente como não confirmada.",
     "Produzir um Master Full HD 16:9, narração natural em pt-BR com Thalita Multilingual PT-BR V3 e apresentação cinematográfica premium. Preservar nomes próprios e termos oficiais em inglês quando fizer sentido.",
     "Produzir exatamente 3 Shorts verticais 9:16, cada um com pelo menos 60 segundos, com hooks distintos e conteúdo independente, coerente com o Master.",
     "Usar capas oficiais/contextuais de Warframe: Tau com o logotipo pequeno do Radar dos Games; mostrar a capa nos primeiros segundos dos Shorts.",
     "Encerrar com CTA para se inscrever no Radar dos Games. Não usar 'ative o sininho' nem @radardosgamesbr.",
     "Para TikTok Helper, usar no máximo cinco hashtags fortes e pertinentes por Short; não usar #RadarDosGames nem #Shorts.",
-    "Validar os quatro arquivos finais, áudio completo, sincronia entre narração e imagem, cenas pertinentes, ausência de repetição artificial, capas e QA audiovisual antes de qualquer upload."
+    "Validar os quatro arquivos finais, áudio completo, sincronia entre narração e imagem, cenas pertinentes, ausência de repetição artificial, capas e QA audiovisual antes de qualquer upload.",
+    "REGRA GERAL DE FONTES — não limitar a pauta ou a auditoria à Steam. Reunir e verificar materiais oficiais da Digital Extremes/Warframe, Steam (App ID 230410), canais oficiais verificados PlayWarframe, PlayStation e Xbox, além de outras fontes oficiais das plataformas. Se uma fonte não fornecer material suficiente, complementar com outras fontes oficiais antes de decidir a auditoria. Nunca usar reuploads de terceiros como se fossem oficiais.",
+    "DEDUPLICAÇÃO — contar uma única vez versões espelhadas/reuploads do mesmo vídeo ou da mesma edição. Versões distintas e efetivamente diferentes podem ser contadas separadamente, desde que identificadas por URL/ID e duração verificadas. Não somar duração de post textual da Steam. Não somar a duração integral de uma transmissão/devstream quando o conteúdo é misto e não foi delimitado por timecodes; registrar como material suplementar pendente de segmentação.",
+    "A auditoria multi-plataforma atualizada em 05/12/2026 registra os materiais oficiais identificados no objeto media_audit. O trailer de 1:44 publicado tanto por PlayWarframe quanto por Xbox é o mesmo corte/repost e entra uma única vez no total. O vídeo PlayStation de 1:42 é listado separadamente como edição oficial distinta. Devstream 199 é suplementar e não tem sua duração integral somada, pois contém conteúdo misto sem timecodes segmentados."
   ],
   "script_blocks": [
     "Warframe: Tau chega em 9 de dezembro de 2026 para todas as plataformas. A data de postagem deste vídeo no YouTube também é 9 de dezembro, mesma data do lançamento da atualização no Brasil. A Digital Extremes prepara uma nova etapa para Warframe, jogo gratuito que há 13 anos expande seu universo. E desta vez a novidade é enorme: pela primeira vez em 13 anos, os jogadores vão explorar uma nova Star Chart, em um sistema completamente novo.",
@@ -60,44 +67,108 @@
   "allow_official_subject_fallback": false,
   "youtube_post_date": "2026-12-09",
   "game_release_date": "2026-12-09",
-  "narration_revision": "2026-12-05: pauta manual cadastrada para Warframe: Tau, Steam App ID 230410. Data 09/12/2026 confirmada sem horário oficial. Auditoria audiovisual oficial: trailer de gameplay Tau 2:20 (140 s), Kullervo Prime Access 2:31 (151 s), TennoCon 2026 Tau Gameplay Demo 29:41 e Devstream 199 1:29:41; o trailer de Tau sozinho supera os 120 s exigidos. Nenhum horário de desbloqueio foi inferido.",
+  "narration_revision": "2026-12-05: pauta manual atualizada para auditoria multi-plataforma. Fontes oficiais Steam/Digital Extremes, PlayWarframe, PlayStation e Xbox. Total Tau aprovado: 35:57 (2.157 s) em cinco vídeos distintos; Xbox 1:44 deduplicado como espelho do PlayWarframe. Kullervo Prime Access 2:31 listado separadamente; Devstream 199 1:29:41 suplementar, não somado sem segmentação por timecode. Mínimo 120 s superado.",
   "media_audit": {
     "audited_at": "2026-12-05",
     "required_unique_seconds": 120,
-    "approved_unique_seconds": 140,
+    "approved_unique_seconds": 2157,
+    "approved_unique_time": "35:57",
     "deficit_seconds": 0,
-    "approved_video_count": 1,
-    "official_videos": [
+    "approved_video_count": 5,
+    "decision": "APPROVED_MULTI_PLATFORM_OFFICIAL_MEDIA",
+    "counting_policy": "Soma de versões distintas identificadas. O vídeo Xbox de 1:44 é espelho/republicação do trailer PlayWarframe de 1:44 e não foi contado duas vezes. O Devstream 199 não foi somado integralmente por ser conteúdo misto sem timecodes segmentados. Kullervo Prime Access é material oficial de lançamento relacionado, listado separadamente e não incluído no total estrito de Tau.",
+    "approved_tau_assets": [
       {
         "title": "Warframe: Tau Official Gameplay Trailer - Coming to All Platforms December 9",
-        "channel": "PlayWarframe (canal oficial verificado)",
-        "url": "https://www.youtube.com/@Warframe",
+        "publisher": "PlayWarframe / Digital Extremes",
+        "url": "https://www.youtube.com/watch?v=hcfQbzCHVvk",
         "duration_seconds": 140,
-        "status": "APPROVED_OFFICIAL_TAU_GAMEPLAY_TRAILER"
+        "duration": "2:20",
+        "status": "APPROVED_OFFICIAL_TAU_GAMEPLAY_TRAILER",
+        "counted": true
       },
       {
-        "title": "Kullervo Prime Access - Coming December 9 to All Platforms!",
-        "channel": "PlayWarframe (canal oficial)",
-        "url": "https://www.youtube.com/watch?v=k6gkItcsny0",
-        "duration_seconds": 151,
-        "status": "APPROVED_OFFICIAL_RELATED_LAUNCH_MATERIAL"
+        "title": "TennoCon 2026 | Warframe: Tau | Official Trailer",
+        "publisher": "PlayWarframe / Digital Extremes",
+        "url": "https://www.youtube.com/watch?v=bRxDf7gu97g",
+        "duration_seconds": 104,
+        "duration": "1:44",
+        "status": "APPROVED_OFFICIAL_TAU_TRAILER",
+        "counted": true
       },
       {
-        "title": "TennoCon 2026 Tau Gameplay Demo (4K Version)",
-        "channel": "PlayWarframe (canal oficial)",
-        "url": "https://www.youtube.com/@Warframe",
+        "title": "Warframe - Tau TennoCon 2026 Trailer | PS5 & PS4 Games",
+        "publisher": "PlayStation (verified official channel)",
+        "url": "https://www.youtube.com/watch?v=5PpfkaIz51w",
+        "duration_seconds": 102,
+        "duration": "1:42",
+        "status": "APPROVED_OFFICIAL_PLAYSTATION_TRAILER",
+        "counted": true
+      },
+      {
+        "title": "TennoCon 2026 | Warframe: Tau | Official Trailer",
+        "publisher": "Xbox (verified official channel)",
+        "url": "https://www.youtube.com/watch?v=caa8b5hlNow",
+        "duration_seconds": 104,
+        "duration": "1:44",
+        "status": "OFFICIAL_DUPLICATE_OF_PLAYWARFRAME_VERSION_NOT_COUNTED",
+        "counted": false,
+        "duplicate_of": "https://www.youtube.com/watch?v=bRxDf7gu97g"
+      },
+      {
+        "title": "Warframe | TennoCon 2026 Tau Gameplay Demo (4K Version)",
+        "publisher": "PlayWarframe / Digital Extremes",
+        "url": "https://www.youtube.com/watch?v=pKsQuO4AbmA",
         "duration_seconds": 1781,
-        "status": "OFFICIAL_SUPPLEMENTAL_MATERIAL"
+        "duration": "29:41",
+        "status": "APPROVED_OFFICIAL_TAU_GAMEPLAY_DEMO",
+        "counted": true
       },
       {
-        "title": "Warframe | Devstream 199: Tau Gamemodes, Release Date, The Next Prime & More!",
-        "channel": "PlayWarframe (canal oficial)",
-        "url": "https://www.youtube.com/@Warframe",
-        "duration_seconds": 5381,
-        "status": "OFFICIAL_SUPPLEMENTAL_MATERIAL"
+        "title": "Warframe: Tau Official Teaser",
+        "publisher": "PlayWarframe / Digital Extremes",
+        "url": "https://www.youtube.com/watch?v=v5LMJxFeFl0",
+        "duration_seconds": 30,
+        "duration": "0:30",
+        "status": "APPROVED_OFFICIAL_TAU_TEASER",
+        "counted": true
       }
     ],
-    "decision": "APPROVED_MINIMUM_120_SECONDS",
-    "note": "O trailer oficial de gameplay de Tau tem 2:20 (140 segundos), excedendo sozinho o mínimo de 120 segundos. O tempo aprovado mínimo foi contabilizado apenas com esse trailer, sem somar material suplementar."
+    "related_official_assets": [
+      {
+        "title": "Kullervo Prime Access - Coming December 9 to All Platforms!",
+        "publisher": "PlayWarframe / Digital Extremes",
+        "url": "https://www.youtube.com/watch?v=k6gkItcsny0",
+        "duration_seconds": 151,
+        "duration": "2:31",
+        "status": "APPROVED_RELATED_LAUNCH_MATERIAL_NOT_TAU_GAMEPLAY",
+        "counted_in_tau_total": false
+      }
+    ],
+    "official_supplemental_not_duration_counted": [
+      {
+        "title": "Warframe | Devstream 199: Tau Gamemodes, Release Date, The Next Prime & More!",
+        "publisher": "PlayWarframe / Digital Extremes",
+        "url": "https://www.youtube.com/@Warframe",
+        "duration_seconds": 5381,
+        "duration": "1:29:41",
+        "status": "OFFICIAL_SUPPLEMENTAL_MIXED_CONTENT_REQUIRES_TIMECODE_SEGMENTATION"
+      }
+    ],
+    "official_announcements": [
+      {
+        "title": "Warframe: Tau Available December 9",
+        "publisher": "Digital Extremes via Steam News, November 27, 2026",
+        "url": "https://store.steampowered.com/news/app/230410/view/689775303935919548",
+        "status": "OFFICIAL_DATE_AND_UPDATE_CONFIRMATION_NO_RELEASE_HOUR"
+      },
+      {
+        "title": "Devstream 199 Overview",
+        "publisher": "Digital Extremes",
+        "url": "https://www.warframe.com/en/news/devstream199",
+        "status": "OFFICIAL_UPDATE_DETAILS"
+      }
+    ],
+    "note": "Total estrito de material audiovisual oficial distinto e relacionado diretamente a Tau: 2:20 + 1:44 + 1:42 + 29:41 + 0:30 = 35:57 (2.157 segundos). O espelho Xbox de 1:44 não foi duplicado no total. Kullervo Prime Access (2:31) é material oficial relacionado ao lançamento, mas fica separado do total Tau. Devstream 199 (1:29:41) é material suplementar oficial de conteúdo misto, não somado integralmente sem timecodes."
   }
 }
