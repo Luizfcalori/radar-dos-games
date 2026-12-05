@@ -37,7 +37,12 @@
     "Use capas oficiais ou contextuais do jogo, com o logotipo pequeno do Radar dos Games, e mostre a capa nos primeiros segundos dos Shorts.",
     "Feche com o CTA para se inscrever no Radar dos Games. Não use 'ative o sininho' nem @radardosgamesbr.",
     "Para o TikTok Helper, use no máximo cinco hashtags fortes e pertinentes por Short; não use #RadarDosGames nem #Shorts.",
-    "Valide os quatro arquivos finais, áudio completo, sincronia entre narração e imagem, cenas pertinentes, ausência de repetição artificial, capas e QA audiovisual antes de qualquer upload."
+    "Valide os quatro arquivos finais, áudio completo, sincronia entre narração e imagem, cenas pertinentes, ausência de repetição artificial, capas e QA audiovisual antes de qualquer upload.",
+    "REGRA OBRIGATÓRIA DA LEVEL-5 (diretriz oficial atualizada em 05/12/2026): vídeos e imagens do jogo só podem mostrar conteúdo até o fim do Capítulo 1, 'A Town Enthralled by Progress'. Encerrar a captura assim que terminar o vídeo de prévia do Capítulo 2 e aparecer a tela de salvamento. Não mostrar nenhum conteúdo do Capítulo 2 em diante.",
+    "É proibido publicar conteúdo focado apenas nos puzzles, dicas ou soluções, mesmo que pertençam ao Capítulo 1. Não mostrar, ensinar, transcrever nem resolver puzzles; não mostrar Daily Puzzle, Puzzle Index, Layton's Challenges, Top Secret ou a trilha bônus Layton Series Soundtrack Selection. Não editar o vídeo com foco principal em cenas animadas/eventos, puzzles, dublagem ou música.",
+    "Evitar spoilers inclusive nas capas e thumbnails. Usar apenas imagens oficiais Steam aprovadas para este brief e verificar que nenhuma imagem/vídeo revela conteúdo posterior ao Capítulo 1; se não for possível confirmar, excluir o asset e parar no QA caso os mínimos não sejam atingidos.",
+    "A descrição de cada vídeo deve incluir o aviso de direitos autorais: ©2026 LEVEL5 Inc. Não sugerir parceria, patrocínio ou endosso da LEVEL-5. Monetização somente dentro dos programas expressamente permitidos nas diretrizes oficiais.",
+    "Diretriz oficial de postagem e compartilhamento da LEVEL-5: https://www.layton.jp/jouki/en-us/guideline/ — consultar novamente antes de publicar, pois pode ser alterada sem aviso."
   ],
   "script_blocks": [
     "Professor Layton and the New World of Steam lança em 9 de dezembro de 2026 para Nintendo Switch, Switch 2, PlayStation 5 e PC pela Steam. É o primeiro Layton principal novo em mais de uma década e o primeiro da série no PC e no PS5. A data de postagem deste vídeo no YouTube é 9 de dezembro de 2026, que também é a data do lançamento no Brasil. O jogo é desenvolvido e publicado pela LEVEL-5, e a página oficial da Steam já reúne a apresentação do jogo e os seus trailers.",
@@ -56,5 +61,5 @@
   "allow_official_subject_fallback": false,
   "youtube_post_date": "2026-12-09",
   "game_release_date": "2026-12-09",
-  "narration_revision": "2026-12-05: pauta manual criada a partir do padrão Guns of Eschaton; Steam App ID 3384600; lançamento 09/12/2026; preço reconfirmado em 05/12 via API da Steam: US$ 64,99 e R$ 296,50, sem desconto; desconto de 20% de 03/12 não está mais ativo."
+  "narration_revision": "2026-12-05: pauta manual criada a partir do padrão Guns of Eschaton; Steam App ID 3384600; lançamento 09/12/2026; preço reconfirmado em 05/12 via API da Steam: US$ 64,99 e R$ 296,50, sem desconto; desconto de 20% de 03/12 não está mais ativo. Diretriz LEVEL-5 incorporada: apenas Capítulo 1, sem puzzles/dicas/soluções, sem Secret Content/bônus, sem spoilers; copyright ©2026 LEVEL5 Inc."
 }
