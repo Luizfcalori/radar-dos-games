@@ -967,6 +967,8 @@ def main():
     elif forced_topic_slug == ascii_slug("Attack on Titan 3"):
         # Lock the requested production to the official November 24 gameplay reveal and PC specifications.
         manual = load_manual_brief("production/manual-brief-attack-on-titan-3-2026-11-25.json")
+    elif forced_topic_slug == ascii_slug("Professor Layton and the New World of Steam"):
+        manual = load_manual_brief("production/manual-brief-professor-layton-and-the-new-world-of-steam-2026-12-05.json")
     elif forced_topic_slug == ascii_slug("Guns of Eschaton"):
         # Lock the December 8 launch to the official Steam full-game App ID 3734220.
         manual = load_manual_brief("production/manual-brief-guns-of-eschaton-2026-12-04.json")
