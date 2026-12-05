@@ -21,8 +21,14 @@
     "https://www.youtube.com/@PlayStation",
     "https://www.youtube.com/@Xbox"
   ],
-  "video_urls": [],
-  "video_fallback_urls": [],
+  "video_urls": [
+    "https://www.youtube.com/watch?v=hcfQbzCHVvk",
+    "https://www.youtube.com/watch?v=bRxDf7gu97g",
+    "https://www.youtube.com/watch?v=5PpfkaIz51w"
+  ],
+  "video_fallback_urls": [
+    "https://www.youtube.com/watch?v=v5LMJxFeFl0"
+  ],
   "steam_app_id": "230410",
   "approved_for_publish": true,
   "short_hooks": [
@@ -67,7 +73,7 @@
   "allow_official_subject_fallback": false,
   "youtube_post_date": "2026-12-09",
   "game_release_date": "2026-12-09",
-  "narration_revision": "2026-12-05: pauta manual atualizada para auditoria multi-plataforma. Fontes oficiais Steam/Digital Extremes, PlayWarframe, PlayStation e Xbox. Total Tau aprovado: 35:57 (2.157 s) em cinco vídeos distintos; Xbox 1:44 deduplicado como espelho do PlayWarframe. Kullervo Prime Access 2:31 listado separadamente; Devstream 199 1:29:41 suplementar, não somado sem segmentação por timecode. Mínimo 120 s superado.",
+  "narration_revision": "2026-12-05: pauta manual atualizada para auditoria multi-plataforma. Fontes oficiais Steam/Digital Extremes, PlayWarframe, PlayStation e Xbox. Total Tau aprovado: 35:57 (2.157 s) em cinco vídeos distintos; Xbox 1:44 deduplicado como espelho do PlayWarframe. Kullervo Prime Access 2:31 listado separadamente; Devstream 199 1:29:41 suplementar, não somado sem segmentação por timecode. Mínimo 120 s superado. URLs diretas de três trailers oficiais distintos e teaser incluídas em video_urls/video_fallback_urls para que a produção use exatamente a mídia auditada, sem depender da descoberta automática do canal.",
   "media_audit": {
     "audited_at": "2026-12-05",
     "required_unique_seconds": 120,
