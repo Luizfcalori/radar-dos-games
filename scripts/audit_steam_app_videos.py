@@ -5,8 +5,10 @@ import re
 import subprocess
 from pathlib import Path
 from urllib.parse import urlparse
+import sys
 
-from src.media import steam_candidates, download, probe_info
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
+from media import steam_candidates, download, probe_info
 
 APP_ID = 3384600
 OUT = Path("steam-audit")
