@@ -1,5 +1,5 @@
 {
-  "status": "BLOCKED_MEDIA_MINIMUM",
+  "status": "BLOCKED_LEVEL5_POLICY_AND_USABLE_DURATION",
   "game": "Professor Layton and the New World of Steam",
   "steam_app_id": "3384600",
   "content_id": "manual-professor-layton-and-the-new-world-of-steam-launch-2026-12-09",
@@ -45,5 +45,68 @@
     "Não reduzir os mínimos de mídia sem autorização explícita.",
     "Respeitar a diretriz LEVEL-5: somente conteúdo permitido até o fim do Capítulo 1; sem puzzles, dicas, soluções, Secret Content ou spoilers."
   ],
-  "official_level5_guidelines": "https://www.layton.jp/jouki/en-us/guideline/"
+  "official_level5_guidelines": "https://www.layton.jp/jouki/en-us/guideline/",
+  "media_audit": {
+    "workflow_run_id": 47502980042,
+    "workflow_run_url": "https://github.com/Luizfcalori/radar-dos-games/actions/runs/47502980042",
+    "artifact_id": 15925671686,
+    "artifact_url": "https://github.com/Luizfcalori/radar-dos-games/actions/runs/47502980042/artifacts/15925671686",
+    "collector_fix_commit": "e04d9ae876ee2db1ea768531d52c8d1697593773",
+    "audit_script_commit": "2957adcf51cf1945942b29a11441b4e6505d36de",
+    "exact_unique_official_steam_videos": 6,
+    "exact_unique_official_steam_seconds": 200.555,
+    "minimum_unique_video_seconds": 120,
+    "raw_seconds_over_minimum": 80.555,
+    "durations_seconds": {
+      "3595dc94f085a57d4864b48013b89efd": 3.917,
+      "4675f50ca696a3f40a8b4fca37154e88": 6,
+      "6561b8104f1a0081c20e5d3ec9707072": 5.817,
+      "83a05139b70c5199b1b20c4fbb8d37bb": 5.55,
+      "d03079b38b541445e5712de79d89eca7": 5,
+      "steam_trailer_785887952": 174.271
+    },
+    "unique_duration_verified_by_ffprobe": true,
+    "policy_review": {
+      "excluded": [
+        {
+          "id": "3595dc94f085a57d4864b48013b89efd",
+          "reason": "Mostra o Puzzle 016 com instruções e interface de resolução; foco em puzzle."
+        },
+        {
+          "id": "6561b8104f1a0081c20e5d3ec9707072",
+          "reason": "Mostra puzzles QuizKnock, enunciados e telas de resolução; foco em puzzles."
+        },
+        {
+          "id": "steam_trailer_785887952",
+          "reason": "Contact sheet mostra tela/lista de puzzles e interface de resolução; também mistura cenas, música e vozes. Não aprovar para evitar exibição de conteúdo expressamente restrito."
+        },
+        {
+          "id": "4675f50ca696a3f40a8b4fca37154e88",
+          "reason": "Asset apresentado pela Steam na seção de elenco de vozes; risco de ser material focado em voice acting, categoria que a LEVEL-5 restringe."
+        }
+      ],
+      "candidates_not_visibly_focused_on_puzzles_or_voice_acting": [
+        {
+          "id": "83a05139b70c5199b1b20c4fbb8d37bb",
+          "duration_seconds": 5.55,
+          "description": "Exploração da cidade e Coindar detectando hint coins; não mostra solução de puzzle."
+        },
+        {
+          "id": "d03079b38b541445e5712de79d89eca7",
+          "duration_seconds": 5,
+          "description": "Construção/desenvolvimento visual da cidade; não mostra solução de puzzle."
+        }
+      ],
+      "chapter_one_only_proven": false,
+      "confirmed_compliant_seconds": 0,
+      "potential_non_puzzle_seconds_pending_chapter_one_proof": 10.55
+    },
+    "required_shortfall": {
+      "based_on_only_two_non_puzzle_candidate_clips": 109.45,
+      "note": "Os 10,55s não foram liberados porque não foi possível provar que todo o conteúdo está dentro do limite do Capítulo 1. O trailer não pode ser usado para completar o mínimo sem violar ou correr risco de violar as regras."
+    },
+    "production_dispatched": false,
+    "youtube_uploads": 0,
+    "tiktok_helper_new_items": 0
+  }
 }
