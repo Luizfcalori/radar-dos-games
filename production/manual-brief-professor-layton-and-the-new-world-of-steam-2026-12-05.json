@@ -15,7 +15,7 @@
   "video_urls": [],
   "video_fallback_urls": [],
   "steam_app_id": "3384600",
-  "approved_for_publish": true,
+  "approved_for_publish": false,
   "short_hooks": [
     "PROFESSOR LAYTON VOLTA EM 09/12: O PRIMEIRO LAYTON NOVO EM MAIS DE UMA DÉCADA!",
     "STEAM BISON, QUIZKNOCK E PUZZLES DIÁRIOS POR MAIS DE UM ANO: CONHEÇA O NOVO LAYTON!",
@@ -42,7 +42,10 @@
     "É proibido publicar conteúdo focado apenas nos puzzles, dicas ou soluções, mesmo que pertençam ao Capítulo 1. Não mostrar, ensinar, transcrever nem resolver puzzles; não mostrar Daily Puzzle, Puzzle Index, Layton's Challenges, Top Secret ou a trilha bônus Layton Series Soundtrack Selection. Não editar o vídeo com foco principal em cenas animadas/eventos, puzzles, dublagem ou música.",
     "Evitar spoilers inclusive nas capas e thumbnails. Usar apenas imagens oficiais Steam aprovadas para este brief e verificar que nenhuma imagem/vídeo revela conteúdo posterior ao Capítulo 1; se não for possível confirmar, excluir o asset e parar no QA caso os mínimos não sejam atingidos.",
     "A descrição de cada vídeo deve incluir o aviso de direitos autorais: ©2026 LEVEL5 Inc. Não sugerir parceria, patrocínio ou endosso da LEVEL-5. Monetização somente dentro dos programas expressamente permitidos nas diretrizes oficiais.",
-    "Diretriz oficial de postagem e compartilhamento da LEVEL-5: https://www.layton.jp/jouki/en-us/guideline/ — consultar novamente antes de publicar, pois pode ser alterada sem aviso."
+    "Diretriz oficial de postagem e compartilhamento da LEVEL-5: https://www.layton.jp/jouki/en-us/guideline/ — consultar novamente antes de publicar, pois pode ser alterada sem aviso.",
+    "AUDITORIA OFICIAL LEVEL-5 — 2026-12-05: a página oficial https://www.layton.jp/jouki/en-us/movie/ lista 11 vídeos oficiais; cada item foi confrontado com as restrições de capítulo e de conteúdo da diretriz https://www.layton.jp/jouki/en-us/guideline/. Nenhum vídeo foi aprovado para uso na produção nesta auditoria: os vídeos Making of The New World Theme Song e Interview With the Japanese Voice Cast são explicitamente centrados em música/voz, categorias vedadas pela diretriz; para os demais nove trailers, não há prova verificável de que todos os trechos utilizados se limitem ao Capítulo 1 e não priorizem cenas animadas/eventos, puzzles ou música. Ausência de comprovação implica exclusão, não aprovação presumida.",
+    "AUDITORIA DOS CANDIDATOS STEAM — 2026-12-05: Exploration/Coindar (5,55 s) e City Development (5,00 s) foram reavaliados; ambos permanecem NÃO APROVADOS porque a correspondência integral com o limite do Capítulo 1 não pôde ser comprovada. Duração aprovada: 0,00 s.",
+    "BLOQUEIO DE PRODUÇÃO — aprovado 0,00 s de 120,00 s exigidos; déficit exato de 120,00 s. Não iniciar Master nem Shorts, não acionar uploads e não importar conteúdo ao TikTok Helper até existir mídia oficial aprovada suficiente."
   ],
   "script_blocks": [
     "Professor Layton and the New World of Steam lança em 9 de dezembro de 2026 para Nintendo Switch, Switch 2, PlayStation 5 e PC pela Steam. É o primeiro Layton principal novo em mais de uma década e o primeiro da série no PC e no PS5. A data de postagem deste vídeo no YouTube é 9 de dezembro de 2026, que também é a data do lançamento no Brasil. O jogo é desenvolvido e publicado pela LEVEL-5, e a página oficial da Steam já reúne a apresentação do jogo e os seus trailers.",
@@ -61,5 +64,85 @@
   "allow_official_subject_fallback": false,
   "youtube_post_date": "2026-12-09",
   "game_release_date": "2026-12-09",
-  "narration_revision": "2026-12-05: pauta manual criada a partir do padrão Guns of Eschaton; Steam App ID 3384600; lançamento 09/12/2026; preço reconfirmado em 05/12 via API da Steam: US$ 64,99 e R$ 296,50, sem desconto; desconto de 20% de 03/12 não está mais ativo. Diretriz LEVEL-5 incorporada: apenas Capítulo 1, sem puzzles/dicas/soluções, sem Secret Content/bônus, sem spoilers; copyright ©2026 LEVEL5 Inc."
+  "narration_revision": "2026-12-05: atualização de auditoria LEVEL-5; aprovação de publicação revogada; 11 vídeos oficiais listados individualmente; vídeos de música e voz rejeitados; demais trailers excluídos por falta de comprovação integral do limite do Capítulo 1 e das restrições de conteúdo; candidatos Steam Coindar 5,55 s e City Development 5,00 s também excluídos por capítulo não comprovado; 0,00 s aprovado, déficit de 120,00 s; produção bloqueada.",
+  "media_audit": {
+    "audited_at": "2026-12-05",
+    "official_movie_page": "https://www.layton.jp/jouki/en-us/movie/",
+    "official_guideline": "https://www.layton.jp/jouki/en-us/guideline/",
+    "approved_unique_seconds": 0,
+    "required_unique_seconds": 120,
+    "deficit_seconds": 120,
+    "approved_video_count": 0,
+    "steam_candidates": [
+      {
+        "name": "Exploration / Coindar",
+        "duration_seconds": 5.55,
+        "status": "REJECTED_NOT_VERIFIABLE_WITHIN_CHAPTER_1"
+      },
+      {
+        "name": "City Development",
+        "duration_seconds": 5,
+        "status": "REJECTED_NOT_VERIFIABLE_WITHIN_CHAPTER_1"
+      }
+    ],
+    "official_level5_videos": [
+      {
+        "title": "Launch Trailer",
+        "youtube_id": "rC88zya7Ozg",
+        "status": "NOT_APPROVED_CHAPTER_AND_CONTENT_SCOPE_UNVERIFIED"
+      },
+      {
+        "title": "Trailer LEVEL5 VISION 2026 II Ver.",
+        "youtube_id": "slNnCS6Rn3g",
+        "status": "NOT_APPROVED_CHAPTER_AND_CONTENT_SCOPE_UNVERIFIED"
+      },
+      {
+        "title": "The Making of 'The New World' Theme Song",
+        "youtube_id": "M3We4i21dbQ",
+        "status": "REJECTED_MUSIC_FOCUSED"
+      },
+      {
+        "title": "Release Date Confirmed!",
+        "youtube_id": "A9T4tpsxjkQ",
+        "status": "NOT_APPROVED_CHAPTER_AND_CONTENT_SCOPE_UNVERIFIED"
+      },
+      {
+        "title": "Trailer LEVEL5 VISION 2026 Ver.",
+        "youtube_id": "cP05Iaq_eP8",
+        "status": "NOT_APPROVED_CHAPTER_AND_CONTENT_SCOPE_UNVERIFIED"
+      },
+      {
+        "title": "Interview With the Japanese Voice Cast",
+        "youtube_id": "ts_YV4oh3hw",
+        "status": "REJECTED_VOICE_ACTING_FOCUSED"
+      },
+      {
+        "title": "Trailer TGS 2025 Ver.",
+        "youtube_id": "lGg-DYmG3fI",
+        "status": "NOT_APPROVED_CHAPTER_AND_CONTENT_SCOPE_UNVERIFIED"
+      },
+      {
+        "title": "Trailer LEVEL5 VISION 2024 Ver.",
+        "youtube_id": "RKwpKw2v6RE",
+        "status": "NOT_APPROVED_CHAPTER_AND_CONTENT_SCOPE_UNVERIFIED"
+      },
+      {
+        "title": "Trailer LEVEL5 VISION 2023 II Ver.",
+        "youtube_id": "lap19DzT_Co",
+        "status": "NOT_APPROVED_CHAPTER_AND_CONTENT_SCOPE_UNVERIFIED"
+      },
+      {
+        "title": "Teaser Trailer LEVEL5 VISION 2023 Ver.",
+        "youtube_id": "h1IxYs46wg0",
+        "status": "NOT_APPROVED_CHAPTER_AND_CONTENT_SCOPE_UNVERIFIED"
+      },
+      {
+        "title": "Teaser Trailer",
+        "youtube_id": "5bgjUXdoewQ",
+        "status": "NOT_APPROVED_CHAPTER_AND_CONTENT_SCOPE_UNVERIFIED"
+      }
+    ],
+    "decision": "BLOCKED_NO_APPROVED_MEDIA",
+    "note": "Official source ownership is verified by the game's official trailer page, but for nine trailers the complete footage could not be validated frame-by-frame against Chapter 1 and prohibited-content rules. They are excluded rather than presumed compliant."
+  }
 }
