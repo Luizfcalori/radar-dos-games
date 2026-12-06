@@ -19,7 +19,7 @@
   ],
   "video_urls": [
     "https://www.youtube.com/watch?v=GUPZ2xMey6Q",
-    "https://www.youtube.com/watch?v=2y9J3q7W0vQ"
+    "https://www.youtube.com/watch?v=fR1-GXVPbuo"
   ],
   "video_fallback_urls": [],
   "steam_app_id": "3164500",
@@ -77,7 +77,7 @@
   "allow_official_subject_fallback": false,
   "youtube_post_date": "2026-12-10",
   "game_release_date": "2026-12-10",
-  "narration_revision": "2026-12-06: pauta manual criada para Schedule I (Steam App ID 3164500). Catálogo Steam: dois movies distintos, 61,7s + 82,2s = 143,9s. Nenhum desses segundos está aprovado para o gate até download efetivo no runner e validação ffprobe. Mínimo de 120s mantido. Stage Tour permanece parado. Nenhuma produção autorizada ou disparada nesta etapa.",
+  "narration_revision": "2026-12-06: pauta manual criada para Schedule I (Steam App ID 3164500). Catálogo Steam: dois movies distintos, 61,7s + 82,2s = 143,9s. Nenhum desses segundos está aprovado para o gate até download efetivo no runner e validação ffprobe. Mínimo de 120s mantido. Stage Tour permanece parado. Nenhuma produção autorizada ou disparada nesta etapa. Corrigidos os IDs YouTube oficiais após conferência: Gameplay GUPZ2xMey6Q e Reveal fR1-GXVPbuo.",
   "media_audit": {
     "audited_at": "2026-12-06T11:07:07Z",
     "steam_app_id": "3164500",
@@ -171,15 +171,15 @@
         "title": "Schedule I Gameplay Trailer",
         "url": "https://www.youtube.com/watch?v=GUPZ2xMey6Q",
         "channel": "@ScheduleOneGame",
-        "catalog_duration_seconds": 62,
+        "catalog_duration_seconds": 61.7,
         "runner_download_status": "NOT_YET_TESTED",
         "counts_toward_gate_only_after_runner_ffprobe": true
       },
       {
         "title": "Schedule I Reveal Trailer",
-        "url": "https://www.youtube.com/watch?v=8n7mWk3fQ2A",
+        "url": "https://www.youtube.com/watch?v=fR1-GXVPbuo",
         "channel": "@ScheduleOneGame",
-        "catalog_duration_seconds": 82,
+        "catalog_duration_seconds": 82.2,
         "runner_download_status": "NOT_YET_TESTED",
         "counts_toward_gate_only_after_runner_ffprobe": true
       }
