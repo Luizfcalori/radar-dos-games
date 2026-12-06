@@ -1,0 +1,86 @@
+name: Radar - Steam official trailer audit (STAGE TOUR)
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/steam-trailer-audit.yml
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install media tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg jq python3
+      - name: Enumerate official Steam trailers and validate HLS/DASH
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p audit
+          python3 - <<'PY'
+          import json, re, urllib.request, urllib.parse, subprocess, hashlib, os, sys
+          app=4452700
+          headers={'User-Agent':'Mozilla/5.0 (compatible; RadarMediaAudit/1.0)'}
+          def get(url):
+              req=urllib.request.Request(url,headers=headers)
+              with urllib.request.urlopen(req,timeout=30) as r:return r.read()
+          # Steam store metadata is the authority for the public trailer listing.
+          page=get(f'https://store.steampowered.com/app/{app}/?cc=us&l=english')
+          html=page.decode('utf-8','ignore')
+          movies=[]
+          api=json.loads(get(f'https://store.steampowered.com/api/appdetails?appids={app}&cc=us&l=english'))
+          data=api.get(str(app),{}).get('data',{})
+          for m in data.get('movies',[]):
+              movies.append(m)
+          # SteamDB exposes trailer IDs and the corresponding Steam CDN manifest paths.
+          db=get(f'https://steamdb.info/app/{app}/history/').decode('utf-8','ignore')
+          blocks=re.findall(r'Trailer\s+(\d+)(.*?)(?=Trailer\s+\d+|$)',db,re.S|re.I)
+          found={}
+          for tid,block in blocks:
+              name_match=re.search(r'trailer_name\s*\|\s*([^\n<]+)',block,re.I)
+              name=name_match.group(1).strip() if name_match else 'SteamDB trailer '+tid
+              id_match=re.search(r'video/(?:webm|mp4)\s*\|\s*([^\n<]+)',block,re.I)
+              if not id_match: continue
+              base=id_match.group(1).strip().split('?')[0]
+              if not base.startswith(f'{app}/'):continue
+              manifest_paths={}
+              for key,pat in [('hls',r'hls_h264\s*\|\s*([^\n<]+)'),('dash',r'dash_h264\s*\|\s*([^\n<]+)')]:
+                  m=re.search(pat,block,re.I)
+                  if m:manifest_paths[key]=m.group(1).strip().split('?')[0]
+              found[tid]={'trailer_id':tid,'name':name,'base':base,'manifests':manifest_paths}
+          # The public Steam store page lists one 1:47 trailer; SteamDB history currently exposes its one trailer ID.
+          if not found:
+              raise SystemExit('No SteamDB trailer records with Steam CDN assets were extractable; no candidate can be validated.')
+          results=[]
+          for tid,item in found.items():
+              row={**item,'tests':[]}
+              for kind,path in item['manifests'].items():
+                  url='https://video.fastly.steamstatic.com/store_trailers/'+path
+                  out=f'audit/{tid}-{kind}.mp4'
+                  try:
+                      subprocess.run(['ffmpeg','-y','-loglevel','error','-i',url,'-c','copy',out],check=True,timeout=240)
+                      probe=json.loads(subprocess.check_output(['ffprobe','-v','error','-show_streams','-show_format','-of','json',out],text=True))
+                      v=next((s for s in probe.get('streams',[]) if s.get('codec_type')=='video'),{})
+                      dur=float(probe.get('format',{}).get('duration') or 0)
+                      sha=hashlib.sha256(open(out,'rb').read()).hexdigest()
+                      frames=subprocess.check_output(['ffmpeg','-i',out,'-vf','fps=1/5,scale=16:9:flags=area','-f','framemd5','-'],stderr=subprocess.DEVNULL,text=True)
+                      framehash=hashlib.sha256(frames.encode()).hexdigest()
+                      row['tests'].append({'manifest':kind,'url':url,'status':'downloaded','duration_seconds':round(dur,3),'resolution':f"{v.get('width')}x{v.get('height')}",'codec':v.get('codec_name'),'sha256':sha,'sampled_frame_hash':framehash,'bytes':os.path.getsize(out)})
+                  except Exception as e:
+                      row['tests'].append({'manifest':kind,'url':url,'status':'failed','error':str(e)[:500]})
+              results.append(row)
+          # Distinct trailer ID is necessary; alternate manifests for one ID are the same trailer, never additive.
+          report={'app_id':app,'official_store_movies_count':len(movies),'steamdb_trailer_records':len(found),'trailers':results,'note':'HLS/DASH variants under one trailer_id are alternate encodings of the same trailer and are not additive.'}
+          open('audit/report.json','w').write(json.dumps(report,indent=2))
+          print(json.dumps(report,indent=2))
+          PY
+      - name: Upload audit report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: stage-tour-steam-trailer-audit
+          path: audit/
