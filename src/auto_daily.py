@@ -974,6 +974,8 @@ def main():
         manual = load_manual_brief("production/manual-brief-guns-of-eschaton-2026-12-04.json")
     elif forced_topic_slug == ascii_slug("STAGE TOUR"):
         manual = load_manual_brief("production/manual-brief-stage-tour-2026-12-06.json")
+    elif forced_topic_slug == ascii_slug("Schedule I"):
+        manual = load_manual_brief("production/manual-brief-schedule-i-2026-12-06.json")
     # Execuções explícitas run-only/run-private podem ignorar o brief genérico
     # vigente de outro jogo e carregar somente o brief correspondente ao tema.
     if os.getenv("RADAR_IGNORE_MANUAL_BRIEF", "").strip().lower() in {"1", "true", "yes"}:
@@ -981,6 +983,8 @@ def main():
             manual = load_manual_brief("production/manual-brief-warframe-tau-2026-12-05.json")
         elif forced_topic_slug == ascii_slug("STAGE TOUR"):
             manual = load_manual_brief("production/manual-brief-stage-tour-2026-12-06.json")
+        elif forced_topic_slug == ascii_slug("Schedule I"):
+            manual = load_manual_brief("production/manual-brief-schedule-i-2026-12-06.json")
         if forced_topic_slug in (ascii_slug("The Witcher 4"), ascii_slug("The Witcher IV")):
             manual = load_manual_brief("production/manual-brief-the-witcher-4-2026-11-25.json")
         elif forced_topic_slug == ascii_slug("Stranger Than Heaven"):
@@ -1168,6 +1172,7 @@ def main():
                 "manual-guns-of-eschaton-launch-2026-12-08": "production/manual-brief-guns-of-eschaton-2026-12-04.json",
                 "manual-warframe-tau-update-launch-2026-12-09": "production/manual-brief-warframe-tau-2026-12-05.json",
                 "manual-professor-layton-and-the-new-world-of-steam-launch-2026-12-09": "production/manual-brief-professor-layton-and-the-new-world-of-steam-2026-12-05.json",
+                "manual-schedule-i-game-pass-xbox-2026-12-10": "production/manual-brief-schedule-i-2026-12-06.json",
                 "roblox-platform-updates-november-2026": "production/manual-brief-roblox-platform-updates-2026-11-23.json",
             }.get(manual.get("content_id"), "production/manual-brief.json"),
         }
