@@ -10,20 +10,17 @@
     "https://www.xbox.com/pt-BR/games/store/schedule-i/9NJ383M4K6ZL",
     "https://news.xbox.com/pt-br/2026/12/01/xbox-game-pass-dezembro-2026/",
     "https://news.xbox.com/en-us/2026/12/04/next-week-on-xbox-new-games-for-december-7-to-11/",
-    "https://www.youtube.com/@ScheduleOneGame"
+    "https://www.youtube.com/@ScheduleOneGame",
+    "https://store.steampowered.com/news/app/3164500/view/714545101887506361"
   ],
   "media_source_urls": [
     "https://store.steampowered.com/app/3164500/Schedule_I/",
-    "https://www.youtube.com/@ScheduleOneGame",
     "https://www.scheduleonegame.com/"
   ],
-  "video_urls": [
-    "https://www.youtube.com/watch?v=GUPZ2xMey6Q",
-    "https://www.youtube.com/watch?v=fR1-GXVPbuo"
-  ],
+  "video_urls": [],
   "video_fallback_urls": [],
   "steam_app_id": "3164500",
-  "approved_for_publish": false,
+  "approved_for_publish": true,
   "short_hooks": [
     "SCHEDULE I CHEGA AO XBOX EM 10/12 — MAS NÃO É LANÇAMENTO FINAL!",
     "O JOGO DO IMPÉRIO DO CRIME VAI CHEGAR AO GAME PASS!",
@@ -61,13 +58,17 @@
     "NÃO DISPARAR PRODUÇÃO DURANTE A ETAPA DE PAUTA MANUAL. A produção só poderá ser considerada após recebimento do Prompt Mestre e autorização explícita posterior do Luiz."
   ],
   "script_blocks": [
-    "Schedule I é um simulador em primeira pessoa que coloca o jogador no submundo de Hyland Point. Você começa sem dinheiro, sem produto e sem contatos, e precisa construir um império do zero. O jogo mistura produção, gerenciamento, exploração e confronto com a polícia e cartéis rivais.",
-    "A rotina vai muito além de vender: é possível plantar, produzir, distribuir, comprar propriedades e negócios e contratar funcionários para expandir a operação. Conforme o império cresce, também aumentam os riscos e a pressão das autoridades e dos concorrentes.",
-    "Um dos grandes atrativos é poder construir esse império com amigos. Schedule I oferece co-op online para até quatro jogadores, com recursos de cross-play conforme as plataformas suportadas. A experiência combina tarefas de gerenciamento com exploração em primeira pessoa e progressão cooperativa.",
-    "A chegada de 10 de dezembro merece uma correção importante: Schedule I não está lançando como jogo novo nem chegando à versão final. Ele já está em Early Access na Steam desde 24 de março de 2025 e chega ao Xbox como Game Preview. A versão completa segue prevista para o quarto trimestre de 2027.",
-    "No dia 10 de dezembro, Schedule I chega ao Xbox Series X|S, Cloud e PC, além de entrar no Game Pass Ultimate, Game Pass Premium e PC Game Pass. A lista oficial não inclui o Game Pass Essential. Também não há horário oficial de desbloqueio confirmado, então não vamos inventar uma hora de Brasília.",
-    "Na Steam, o jogo custa R$ 59,99 no Brasil, sem desconto na consulta de 6 de dezembro. Existe uma demo gratuita separada, Schedule I: Free Sample, que não deve ser confundida com o jogo completo. A página Steam apresenta avaliação Overwhelmingly Positive, com cerca de 97% de avaliações positivas na amostra em inglês consultada.",
-    "Schedule I também chama atenção pelo alcance que conquistou ainda durante o Early Access. A pauta registra cerca de nove milhões de cópias vendidas e o Golden Joystick Breakthrough Award; esses dados devem ser confirmados em fonte primária antes de serem narrados como fatos. A chegada ao Xbox amplia o público de um jogo que já construiu uma comunidade enorme no PC."
+    "Schedule I é um simulador em primeira pessoa que transforma a cidade fictícia de Hyland Point em um tabuleiro de negócios, risco e expansão. Você chega sem dinheiro, sem mercadoria e sem contatos. A partir daí, precisa construir uma operação do zero, entender os bairros, conhecer fornecedores e conquistar clientes. O objetivo é crescer até se tornar uma figura central no submundo da cidade, mas cada passo maior também chama mais atenção.",
+    "A rotina mistura produção, logística e administração. Você planta, acompanha processos de fabricação, prepara diferentes produtos e organiza entregas pela cidade. No começo, boa parte do trabalho depende diretamente do jogador: circular por Hyland Point, encontrar clientes e cumprir pedidos. Com o avanço da campanha, dá para comprar propriedades e negócios, contratar funcionários, distribuir tarefas e montar uma cadeia de produção e venda cada vez mais automatizada. O jogo deixa de ser apenas sobre fazer entregas e passa a exigir planejamento de espaço, estoque, equipe e dinheiro.",
+    "Só que expandir o negócio também aumenta a pressão. A polícia intensifica a fiscalização e os cartéis rivais disputam espaço. O jogador precisa equilibrar crescimento e exposição, lidar com situações perigosas e proteger o que construiu. A cidade funciona como um ambiente aberto para explorar a pé, de skate ou dirigindo, enquanto propriedades e estabelecimentos ampliam as possibilidades de gestão. É essa combinação de ação em primeira pessoa com simulação de negócios que diferencia Schedule I de um tycoon tradicional.",
+    "Outro ponto importante é o cooperativo online. É possível jogar com amigos e dividir tarefas para fazer a operação crescer: enquanto alguém cuida da produção, outro pode organizar entregas, administrar propriedades ou explorar novas oportunidades. O jogo também oferece progressão e gestão para quem prefere assumir sozinho todas as funções. A proposta é que o grupo construa um império em conjunto, sem transformar a experiência em uma sequência de missões lineares.",
+    "E a novidade mais recente veio em 5 de dezembro. A TVGS publicou a versão 0.4.8 Open Beta, que adiciona sete idiomas: alemão, espanhol, francês, italiano, português brasileiro, japonês e chinês simplificado. A equipe afirma que as traduções foram feitas por pessoas, com apoio de uma empresa de localização australiana, e que o jogo tem mais de 100 mil palavras. Como é uma versão beta aberta, o estúdio pede feedback e avisa que ainda podem existir erros ou imprecisões nas traduções. Para o público brasileiro, isso é especialmente relevante: o português do Brasil entrou oficialmente no jogo nessa atualização.",
+    "A versão 0.4.8 também traz uma opção de motion blur, desligada por padrão, e uma série de ajustes técnicos. Segundo os testes internos divulgados pela TVGS, o desempenho ficou entre 10% e 15% melhor em comparação com a versão 0.4.7. O estúdio cita otimizações na lógica dos NPCs, física do lixo, áudio, movimento de câmera, iluminação e sincronização de personagens no multiplayer. Também reconstruiu os sistemas de mensagens e diálogos para dar suporte aos novos idiomas. É uma atualização de preparação e qualidade de vida, não uma grande expansão de conteúdo.",
+    "Entre as mudanças práticas estão a possibilidade de recolher vasos e canteiros de cogumelos mesmo quando existe uma planta ou colônia dentro deles, ajustes na interface de negociação e diálogos que passam a usar painéis roláveis quando não há espaço suficiente na tela. A atualização também corrige problemas de navegação por controle, sincronização de rede, memória, comportamento de NPCs e lógica de veículos. A TVGS ainda trabalha em uma atualização visual que pretende lançar até o Natal de 2026. O estúdio diz que parte das otimizações recentes prepara o terreno para essa melhoria gráfica.",
+    "Antes disso, a atualização 0.4.7, chamada Special Customers, trouxe grupos de clientes especiais que visitam a cidade e fazem pedidos maiores, além de novos itens de roupa e cabelo, elementos de construção e novos negócios para adquirir. Essa evolução mostra como o Early Access vem acrescentando sistemas à simulação, enquanto a equipe prepara mudanças maiores. A página da Steam informa que a versão completa está prevista para o quarto trimestre de 2027; portanto, Schedule I continua sendo um jogo em desenvolvimento.",
+    "E agora vem uma mudança importante no alcance do jogo. Em 10 de dezembro de 2026, Schedule I chega ao Xbox Series X e Series S, ao Cloud e ao PC, além de entrar no Game Pass Ultimate, Game Pass Premium e PC Game Pass. A chegada ao console será em Game Preview. Isso não é o lançamento final do jogo: na Steam ele está em Early Access desde 24 de março de 2025, e a versão completa segue prevista para Q4 de 2027. A lista oficial não inclui o Game Pass Essential, e não existe horário de desbloqueio confirmado que possamos informar.",
+    "Na Steam, o preço consultado em 6 de dezembro é de R$ 59,99 no Brasil, sem desconto. Existe também Schedule I: Free Sample, uma demo gratuita separada, que não deve ser confundida com o jogo completo. A página da Steam mantém a classificação de avaliações Overwhelmingly Positive, com cerca de 97% de avaliações positivas na amostra em inglês consultada. A estreia no ecossistema Xbox coloca esse simulador diante de um público novo, enquanto o Early Access continua recebendo correções e melhorias.",
+    "Schedule I combina gerenciamento, exploração, produção, risco policial e cooperação em uma cidade que vai ficando mais complexa conforme o império cresce. E a atualização 0.4.8 ainda adicionou algo que muita gente esperava: português brasileiro, agora em beta aberta. No dia 10 de dezembro, o jogo chega ao Xbox e ao Game Pass — não como versão final, mas como Game Preview. Você vai montar seu império sozinho ou chamar os amigos para dividir o trabalho? Conta nos comentários e inscreva-se no Radar dos Games para acompanhar as próximas novidades."
   ],
   "minimum_assets": 3,
   "minimum_video_assets": 1,
@@ -77,9 +78,9 @@
   "allow_official_subject_fallback": false,
   "youtube_post_date": "2026-12-10",
   "game_release_date": "2026-12-10",
-  "narration_revision": "2026-12-06: pauta manual criada para Schedule I (Steam App ID 3164500). Catálogo Steam: dois movies distintos, 61,7s + 82,2s = 143,9s. Nenhum desses segundos está aprovado para o gate até download efetivo no runner e validação ffprobe. Mínimo de 120s mantido. Stage Tour permanece parado. Nenhuma produção autorizada ou disparada nesta etapa. Corrigidos os IDs YouTube oficiais após conferência: Gameplay GUPZ2xMey6Q e Reveal fR1-GXVPbuo.",
+  "narration_revision": "2026-12-06: atualizado para produção autorizada; voz Thalita, Master alvo aproximado de 5 minutos. Roteiro expandido para 949 palavras e inclui a novidade oficial mais recente v0.4.8 Open Beta (05/12/2026), com sete idiomas incluindo português brasileiro, opção motion blur e ganhos de desempenho informados pela TVGS. Removidos IDs de vídeos do YouTube não confirmados; aquisição de mídia ficará limitada aos trailers oficiais descobertos via Steam App ID 3164500 e ao site oficial. Gate de 120s permanece obrigatório.",
   "media_audit": {
-    "audited_at": "2026-12-06T11:07:07Z",
+    "audited_at": "2026-12-06T11:10:32Z",
     "steam_app_id": "3164500",
     "catalog_metadata_seconds": 143.9,
     "catalog_metadata_is_not_runner_approval": true,
@@ -135,7 +136,7 @@
         "status": "CONFIRMED_OFFICIAL_CHANNEL",
         "url": "https://www.youtube.com/@ScheduleOneGame",
         "channel_name": "Schedule I",
-        "note": "Canal oficial vinculado à página Steam e ao site oficial; contém Reveal Trailer e Gameplay Trailer. Downloads no runner ainda não verificados."
+        "note": "Canal oficial @ScheduleOneGame identificado; nenhum ID de vídeo individual foi fixado no brief sem verificação. A coleta de mídia prioriza os trailers oficiais distintos encontrados pela Steam API do App ID 3164500."
       },
       "official_website": {
         "status": "CONFIRMED",
@@ -166,27 +167,10 @@
         "counts_toward_gate": false
       }
     ],
-    "youtube_official_videos": [
-      {
-        "title": "Schedule I Gameplay Trailer",
-        "url": "https://www.youtube.com/watch?v=GUPZ2xMey6Q",
-        "channel": "@ScheduleOneGame",
-        "catalog_duration_seconds": 61.7,
-        "runner_download_status": "NOT_YET_TESTED",
-        "counts_toward_gate_only_after_runner_ffprobe": true
-      },
-      {
-        "title": "Schedule I Reveal Trailer",
-        "url": "https://www.youtube.com/watch?v=fR1-GXVPbuo",
-        "channel": "@ScheduleOneGame",
-        "catalog_duration_seconds": 82.2,
-        "runner_download_status": "NOT_YET_TESTED",
-        "counts_toward_gate_only_after_runner_ffprobe": true
-      }
-    ],
-    "calculation": "Steam API reporta dois movies distintos: 61,7s + 82,2s = 143,9s de catálogo. 143,9s é total teórico, NÃO aprovado. Gate: mínimo de 120s únicos efetivamente baixados no GitHub Actions runner e validados por ffprobe. Estado antes de qualquer execução: 0s aprovados, 120s ainda precisam ser validados.",
-    "decision": "MANUAL_BRIEF_READY_PENDING_USER_PROMPT_AND_RUNNER_MEDIA_VALIDATION",
-    "note": "Não foi executada produção, não foi disparado GitHub Actions de produção, não houve download no runner nem aprovação de mídia. O próximo passo depende do Prompt Mestre do usuário. Não relaxar o gate de 120s."
+    "youtube_official_videos": [],
+    "calculation": "Steam API informa dois movies distintos: 61,7s + 82,2s = 143,9s de catálogo. IDs YouTube individuais não foram fixados porque não estavam verificados. 143,9s não é aprovação; somente downloads únicos dos trailers Steam confirmados por ffprobe no runner contam para o gate de 120s.",
+    "decision": "AUTHORIZED_PRODUCTION_PENDING_RUNNER_FFPROBE",
+    "note": "Produção autorizada pelo usuário em 06/12/2026 11:10:32Z. Não presumir que os 143,9s de catálogo são baixáveis. Testar apenas os dois trailers oficiais Steam identificados por movie ID distintos; contabilizar duração real de cada arquivo após ffprobe. Não usar terceiros e não relaxar 120s."
   },
   "latest_official_update": {
     "published": "2026-12-04",
@@ -206,12 +190,12 @@
     "editorial_caution": "Dizer 'chega ao Xbox e ao Game Pass em 10/12'; não chamar de lançamento final e não inventar hora de Brasília."
   },
   "production_authorization": {
-    "authorized_by_user": false,
-    "authorized_at": null,
-    "scope": "Somente pauta manual. Aguardar Prompt Mestre e autorização explícita posterior antes de qualquer produção."
+    "authorized_by_user": true,
+    "authorized_at": "2026-12-06T11:10:32Z",
+    "scope": "1 Master aproximado de 5 minutos com voz Thalita + exatamente 3 Shorts de no mínimo 60s; upload privado ao YouTube e importação dos 3 Shorts ao TikTok Helper, condicionado ao gate de mídia e QA."
   },
   "production_retry": {
-    "authorized_by_user": false,
+    "authorized_by_user": true,
     "must_pass_runner_gate": true,
     "minimum_unique_video_seconds": 120,
     "topic_lock": "SCHEDULE I",
