@@ -483,42 +483,42 @@ def ytdlp(url,dest):
     is_social=social_post_url(url)
     if not is_youtube and not is_social and not supported_video_page_url(url):return None
     is_actions=os.environ.get('GITHUB_ACTIONS','').lower()=='true'
-    # Try multiple public player clients before the external queue. A video can
-    # reject web_embedded while remaining available through iOS/TV player APIs.
+    # Hosted-runner YouTube acquisition: impersonate Chrome and prioritize the
+    # clients independently confirmed by the user outside the datacenter runner.
+    # Do not spend the entire timeout budget on web clients before Android/TV.
     height=720 if is_actions else 1080
     host=(urllib.parse.urlparse(url).hostname or '').lower().removeprefix('www.')
-    # Rutube's HLS manifests often take longer to resolve/download on hosted runners.
-    # Give it a bounded 150s window instead of repeatedly killing viable downloads at 45s.
-    timeout=(150 if host=='rutube.ru' else 90 if host=='zolotube.com' else 45) if is_actions else 35
-    clients=['tv','web_safari','mweb','ios','android','web_music','web_embedded'] if is_actions and is_youtube else [None]
+    timeout=(120 if is_actions and is_youtube else 150 if host=='rutube.ru' else 90 if host=='zolotube.com' else 45) if is_actions else 35
+    socket_timeout=60 if is_actions and is_youtube else 20
+    clients=['android','tv','web_safari','mweb','ios','web_music','web_embedded'] if is_actions and is_youtube else [None]
     for client in clients:
-        args=['yt-dlp','--no-cache-dir','--force-ipv4','--no-playlist','--playlist-end','1','--retries','2','--fragment-retries','2','--extractor-retries','2','--socket-timeout','20']
-        # YouTube increasingly requires its JavaScript challenge runtime; use Deno when installed.
+        args=['yt-dlp','--no-cache-dir','--force-ipv4','--no-playlist','--playlist-end','1','--retries','2','--fragment-retries','2','--extractor-retries','2','--socket-timeout',str(socket_timeout)]
+        # YouTube JS challenge support: Deno is installed in daily-video.yml.
         if shutil.which('deno'):
             args += ['--js-runtimes','deno']
         if client:
             args += ['--extractor-args',f'youtube:player_client={client}']
-        # ZoloTube uses Cloudflare; impersonate a real Chrome TLS/client fingerprint.
-        if host == 'zolotube.com':
-            args += ['--impersonate', 'chrome']
+        # Chrome TLS/client impersonation is the missing runner-side attempt.
+        # curl-cffi is installed by daily-video.yml via yt-dlp[default,curl-cffi].
+        if is_youtube or host == 'zolotube.com':
+            args += ['--impersonate','chrome']
         args += ['-f',f'bv*[height<={height}]+ba/b[height<={height}]/best','--merge-output-format','mp4','-o',str(dest),url]
+        print('yt-dlp attempt',{'host':host,'client':client or 'default','impersonate':'chrome' if (is_youtube or host=='zolotube.com') else 'none','socket_timeout':socket_timeout,'subprocess_timeout':timeout},flush=True)
         try:
             subprocess.run(args,check=True,timeout=timeout)
             info=probe_info(dest)
             if info:
-                print('github actions youtube: client download success',client or 'default',flush=True)
+                print('github actions video: client download success',client or 'default',info,flush=True)
                 return info
         except Exception as e:
-            print('yt client failed',client or 'default',type(e).__name__,str(e)[:180],flush=True)
+            print('yt client failed',client or 'default',type(e).__name__,str(e)[:400],flush=True)
         dest.unlink(missing_ok=True)
     if is_youtube:
-        if is_actions:
-            print('github actions youtube: using external fallback after all player clients failed',flush=True)
-        info=newisty_download(url,dest,'720p' if is_actions else '1080p')
-        if info:return info
-        info=invidious_download(url,dest)
-        if info:return info
-        return piped_download(url,dest)
+        # External downloader endpoints are currently unavailable/Cloudflare-blocked.
+        # Do not waste production time on Newisty, Invidious or Piped; official
+        # media must be downloaded directly from its publisher-approved YouTube URL.
+        print('youtube external fallbacks skipped: Newisty API/Cloudflare and public Invidious/Piped instances unavailable; official yt-dlp clients exhausted',flush=True)
+        return None
     return None
 
 
