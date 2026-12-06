@@ -194,5 +194,14 @@
     "authorized_by_user": true,
     "authorized_at": "2026-12-06T10:33:17Z",
     "scope": "1 Master + exactly 3 Shorts; Master YouTube private; import exactly 3 Shorts to TikTok Helper; only after successful runner ffprobe gate"
+  },
+  "production_retry": {
+    "authorized_by_user": true,
+    "requested_at": "2026-12-06T10:33:17Z",
+    "pipeline_revision": "Chrome impersonation; Android then TV clients; 60s socket timeout; 120s per-client subprocess timeout; external Newisty/Invidious/Piped fallbacks disabled",
+    "must_pass_runner_gate": true,
+    "minimum_unique_video_seconds": 120,
+    "topic_lock": "STAGE TOUR",
+    "steam_app_id": "4452700"
   }
 }
