@@ -114,9 +114,11 @@
         "steam_source": "https://store.steampowered.com/app/4452700/STAGE_TOUR/",
         "source": "Official Stage Tour YouTube channel and Steam App 4452700",
         "duration_seconds": 107.038,
-        "runner_download_status": "RUNNER_VALIDATED_BASELINE",
+        "runner_download_status": "STEAM_CDN_VALIDATED_BASELINE",
         "counts_toward_gate": true,
-        "reason": "Steam HLS/DASH validated on runner; HLS/DASH are same trailer ID 1212598 and count once."
+        "reason": "Steam HLS/DASH validated on runner; HLS/DASH are same trailer ID 1212598 and count once.",
+        "youtube_runner_download_status": "FAILED_ON_RUNNER_RUN_47639295546",
+        "youtube_runner_error": "HTTP 429 on YouTube webpage followed by player response: This content isn't available."
       },
       {
         "title": "Stage Tour Backstage: Official Deep Dive Pt. 1",
