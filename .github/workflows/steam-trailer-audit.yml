@@ -42,7 +42,7 @@ jobs:
           found={}
           for raw in raw_urls:
               u=html_unescape=raw.replace('\\/','/').split('?')[0]
-              m=re.search(r'/store_trailers/(\\d+)/(\\d+)/([^/]+)/([^/]+)/(hls_264_master\\.m3u8|dash_h264\\.mpd)',u,re.I)
+              m=re.search(r'/store_trailers/(\d+)/(\d+)/([^/]+)/([^/]+)/(hls_264_master\.m3u8|dash_h264\.mpd)',u,re.I)
               if not m: continue
               appid,tid,asset_hash,stamp,manifest=m.groups()
               if int(appid)!=app: continue
