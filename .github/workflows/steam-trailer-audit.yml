@@ -61,6 +61,8 @@ jobs:
                           sr['candidates'].append({'type':field,'url':u,'trailer_id':movie.get('id'),'title':title})
               sr['status']='direct candidates found' if sr['candidates'] else 'API returned no direct video URLs'
               report['sources'].append(sr)
+          except Exception as e:
+              report['sources'].append({'source':'Steam Store / official appdetails API','status':'request failed','error':str(e)[:400]})
           # SteamDB's public record 1212598 identifies the one official Steam trailer.
           # Test its exact official CDN HLS/DASH paths even when appdetails omits URLs.
           steam_base='4452700/1484722729/06d2fdac30e118d697580f1953f1527d64ae90be/1787632038'
@@ -71,8 +73,6 @@ jobs:
               candidates[-1]['trailer_id']='1212598'
           report['sources'][-1]['known_steamdb_record']={'trailer_id':'1212598','name':'Official Launch Date Trailer','hls_and_dash':'same trailer; not additive'}
           report['sources'].append({'source':'SteamDB public trailer record 1212598 / official Steam CDN','status':'known official HLS/DASH paths queued for ffprobe','trailer_id':'1212598'})
-          except Exception as e:
-              report['sources'].append({'source':'Steam Store / official appdetails API','status':'request failed','error':str(e)[:400]})
           # Official storefront pages: inspect only their own public HTML for direct video files.
           for label,pageurl in sources:
               sr={'source':label,'page_url':pageurl,'status':'checked','direct_candidates':[]}
