@@ -1086,6 +1086,8 @@ def main():
         elif forced_topic_slug == ascii_slug("Guns of Eschaton"):
             # Lock this private run to the same official Steam full-game App ID 3734220.
             manual = load_manual_brief("production/manual-brief-guns-of-eschaton-2026-12-04.json")
+        elif forced_topic_slug == ascii_slug("STAGE TOUR"):
+            manual = load_manual_brief("production/manual-brief-stage-tour-2026-12-06.json")
         else:
             manual = None
     if not candidates and not manual:
