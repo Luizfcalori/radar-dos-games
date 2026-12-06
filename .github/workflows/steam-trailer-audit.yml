@@ -1,4 +1,4 @@
-name: Radar - Steam official trailer audit (STAGE TOUR)
+name: Radar - Official downloadable media audit (STAGE TOUR)
 on:
   workflow_dispatch:
   push:
@@ -9,68 +9,136 @@ permissions:
 jobs:
   audit:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - name: Install media tools
         run: |
           sudo apt-get update
-          sudo apt-get install -y ffmpeg jq python3
-      - name: Enumerate official Steam trailers and validate HLS/DASH
+          sudo apt-get install -y ffmpeg python3
+      - name: Enumerate official store media and validate downloadable trailers
         shell: bash
         run: |
           set -euo pipefail
-          mkdir -p audit
+          mkdir -p audit/media
           python3 - <<'PY'
-          import json, re, urllib.request, urllib.parse, subprocess, hashlib, os, sys
-          app=4452700
-          headers={'User-Agent':'Mozilla/5.0 (compatible; RadarMediaAudit/1.0)'}
+          import json, re, urllib.request, urllib.parse, subprocess, hashlib, os, html, time
+          APP=4452700
+          HEADERS={'User-Agent':'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/130 Safari/537.36'}
+          MEDIA_RE=re.compile(r'(?i)https?://[^\s\\"\'<>]+?\.(?:mp4|m4v|webm|mov|m3u8|mpd)(?:\?[^\s\\"\'<>]*)?')
           def get(url):
-              req=urllib.request.Request(url,headers=headers)
-              with urllib.request.urlopen(req,timeout=30) as r:return r.read()
-          # Steam store metadata is the authority for the public trailer listing.
-          page=get(f'https://store.steampowered.com/app/{app}/?cc=us&l=english')
-          html=page.decode('utf-8','ignore')
-          movies=[]
-          api=json.loads(get(f'https://store.steampowered.com/api/appdetails?appids={app}&cc=us&l=english'))
-          data=api.get(str(app),{}).get('data',{})
-          for m in data.get('movies',[]):
-              movies.append(m)
-          # Enumerate every trailer exposed by the official Steam store page and map each
-          # Steam CDN manifest back to its trailer ID. This avoids SteamDB's anti-bot 403.
-          raw_urls=re.findall(r"""https?://[^"'<> ]*steamstatic\.com/store_trailers/[^"'<> ]+""",html,re.I)
-          found={}
-          for raw in raw_urls:
-              u=html_unescape=raw.replace('\\/','/').split('?')[0]
-              m=re.search(r'/store_trailers/(\d+)/(\d+)/([^/]+)/([^/]+)/(hls_264_master\.m3u8|dash_h264\.mpd)',u,re.I)
-              if not m: continue
-              appid,tid,asset_hash,stamp,manifest=m.groups()
-              if int(appid)!=app: continue
-              kind='hls' if manifest.lower().endswith('.m3u8') else 'dash'
-              item=found.setdefault(tid,{'trailer_id':tid,'name':next((x.get('name','') for x in movies if str(x.get('id'))==tid),'Steam official trailer '+tid),'base':f'{appid}/{tid}/{asset_hash}/{stamp}','manifests':{}})
-              item['manifests'][kind]=f'{appid}/{tid}/{asset_hash}/{stamp}/{manifest}'
-          if not found:
-              raise SystemExit('Steam official store page exposed no HLS/DASH trailer manifests; no CDN candidate can be validated.')
-          results=[]
-          for tid,item in found.items():
-              row={**item,'tests':[]}
-              for kind,path in item['manifests'].items():
-                  url='https://video.fastly.steamstatic.com/store_trailers/'+path
-                  out=f'audit/{tid}-{kind}.mp4'
-                  try:
-                      subprocess.run(['ffmpeg','-y','-loglevel','error','-i',url,'-c','copy',out],check=True,timeout=240)
-                      probe=json.loads(subprocess.check_output(['ffprobe','-v','error','-show_streams','-show_format','-of','json',out],text=True))
-                      v=next((s for s in probe.get('streams',[]) if s.get('codec_type')=='video'),{})
-                      dur=float(probe.get('format',{}).get('duration') or 0)
-                      sha=hashlib.sha256(open(out,'rb').read()).hexdigest()
-                      frames=subprocess.check_output(['ffmpeg','-i',out,'-vf','fps=1/5,scale=16:9:flags=area','-f','framemd5','-'],stderr=subprocess.DEVNULL,text=True)
-                      framehash=hashlib.sha256(frames.encode()).hexdigest()
-                      row['tests'].append({'manifest':kind,'url':url,'status':'downloaded','duration_seconds':round(dur,3),'resolution':f"{v.get('width')}x{v.get('height')}",'codec':v.get('codec_name'),'sha256':sha,'sampled_frame_hash':framehash,'bytes':os.path.getsize(out)})
-                  except Exception as e:
-                      row['tests'].append({'manifest':kind,'url':url,'status':'failed','error':str(e)[:500]})
-              results.append(row)
-          # Distinct trailer ID is necessary; alternate manifests for one ID are the same trailer, never additive.
-          report={'app_id':app,'official_store_movies_count':len(movies),'steam_official_trailer_records':len(found),'trailers':results,'note':'HLS/DASH variants under one trailer_id are alternate encodings of the same trailer and are not additive.'}
+              req=urllib.request.Request(url,headers=HEADERS)
+              with urllib.request.urlopen(req,timeout=35) as r:
+                  return r.read(), r.geturl(), r.headers.get('Content-Type','')
+          def add_candidate(rows,source,label,url):
+              url=html.unescape(url).replace('\\u0026','&').replace('\\/','/')
+              url=urllib.parse.urljoin(source,url).strip('\\\\),;')
+              if url.startswith('http://'): url='https://'+url[7:]
+              if url not in [x['url'] for x in rows]:
+                  rows.append({'source':label,'url':url})
+          sources=[
+            ('Epic Games Store','https://store.epicgames.com/p/stagetour-ac5b2f?lang=en-US'),
+            ('PlayStation Store','https://store.playstation.com/en-us/concept/10019110'),
+            ('Xbox Store','https://www.xbox.com/en-US/games/store/stage-tour/9p0pw4lvx6v2'),
+          ]
+          report={'app_id':APP,'sources':[],'validated_media':[],'unique_approved_seconds':0.0,
+                  'required_additional_seconds':12.962,'required_total_seconds':120.0,
+                  'baseline_unique_seconds':107.038}
+          candidates=[]
+          # Steam's official appdetails API exposes the trailer metadata and direct HLS/DASH URLs.
+          try:
+              raw,final,ctype=get(f'https://store.steampowered.com/api/appdetails?appids={APP}&cc=us&l=english')
+              payload=json.loads(raw)
+              data=payload.get(str(APP),{}).get('data',{})
+              movies=data.get('movies',[])
+              sr={'source':'Steam Store / official appdetails API','page_url':f'https://store.steampowered.com/app/{APP}/STAGE_TOUR/','status':'checked','listed_trailers':len(movies),'candidates':[]}
+              for movie in movies:
+                  title=movie.get('name') or ('Steam trailer '+str(movie.get('id','')))
+                  for field in ('hls_url','dash_url','mp4','webm'):
+                      u=movie.get(field)
+                      if isinstance(u,str) and u.startswith('http'):
+                          add_candidate(candidates,u,'Steam: '+title+' ['+field+']',u)
+                          sr['candidates'].append({'type':field,'url':u,'trailer_id':movie.get('id'),'title':title})
+              sr['status']='direct candidates found' if sr['candidates'] else 'API returned no direct video URLs'
+              report['sources'].append(sr)
+          except Exception as e:
+              report['sources'].append({'source':'Steam Store / official appdetails API','status':'request failed','error':str(e)[:400]})
+          # Official storefront pages: inspect only their own public HTML for direct video files.
+          for label,pageurl in sources:
+              sr={'source':label,'page_url':pageurl,'status':'checked','direct_candidates':[]}
+              try:
+                  raw,final,ctype=get(pageurl)
+                  page=raw.decode('utf-8','ignore')
+                  found=set(MEDIA_RE.findall(page))
+                  # Also inspect HTML video/source tags and JSON-escaped direct video URLs.
+                  for m in re.findall(r'(?is)<(?:video|source)[^>]+(?:src|data-src)=[\\"\']([^\\"\']+)',page):
+                      if re.search(r'(?i)\.(mp4|m4v|webm|mov|m3u8|mpd)(?:\?|$)',m):
+                          found.add(urllib.parse.urljoin(final,m))
+                  for u in sorted(found):
+                      add_candidate(candidates,pageurl,label,u)
+                      sr['direct_candidates'].append(u)
+                  sr['status']='direct video URLs found' if found else 'page accessible; no direct downloadable video URL exposed'
+                  sr['final_page_url']=final
+                  sr['content_type']=ctype
+                  sr['youtube_embeds']=len(re.findall(r'(?:youtube\.com/embed|youtu\.be/)',page,re.I))
+              except Exception as e:
+                  sr['status']='page fetch failed'
+                  sr['error']=str(e)[:400]
+              report['sources'].append(sr)
+          # Nintendo: do not invent a product URL. Probe the official Nintendo site search endpoint.
+          nurl='https://www.nintendo.com/us/search/#q=STAGE%20TOUR'
+          nr={'source':'Nintendo official site / Switch 2 eShop discovery','page_url':nurl,'status':'checked'}
+          try:
+              raw,final,ctype=get('https://www.nintendo.com/us/')
+              page=raw.decode('utf-8','ignore')
+              matches=[u for u in MEDIA_RE.findall(page) if re.search(r'(?i)stage.?tour',u)]
+              nr['status']='official Nintendo homepage accessible; no STAGE TOUR product/video asset exposed in homepage HTML'
+              nr['direct_candidates']=[]
+              for u in matches:
+                  add_candidate(candidates,'https://www.nintendo.com/us/', 'Nintendo official site',u)
+                  nr['direct_candidates'].append(u)
+              nr['note']='No official STAGE TOUR eShop product URL was discoverable from the official Nintendo site query; no guessed product URL was tested.'
+          except Exception as e:
+              nr['status']='official Nintendo site fetch failed'
+              nr['error']=str(e)[:400]
+          report['sources'].append(nr)
+          # Download and probe each official candidate; never use third-party mirrors or bypass anti-bot.
+          seen_urls=set()
+          for i,c in enumerate(candidates):
+              u=c['url']
+              if u in seen_urls: continue
+              seen_urls.add(u)
+              out=f'audit/media/candidate-{i:02d}.mp4'
+              row={**c,'status':'pending'}
+              try:
+                  p=subprocess.run(['ffmpeg','-nostdin','-y','-loglevel','error','-rw_timeout','20000000','-i',u,'-t','900','-c','copy',out],capture_output=True,text=True,timeout=240)
+                  if p.returncode!=0: raise RuntimeError((p.stderr or 'ffmpeg download failed')[-600:])
+                  probe=json.loads(subprocess.check_output(['ffprobe','-v','error','-show_streams','-show_format','-of','json',out],text=True,timeout=30))
+                  v=next((s for s in probe.get('streams',[]) if s.get('codec_type')=='video'),{})
+                  dur=float(probe.get('format',{}).get('duration') or 0)
+                  if not v or dur<=0: raise RuntimeError('ffprobe found no valid video stream or duration')
+                  sha=hashlib.sha256(open(out,'rb').read()).hexdigest()
+                  frames=subprocess.check_output(['ffmpeg','-v','error','-i',out,'-vf','fps=1/5,scale=16:9:flags=area','-f','framemd5','-'],text=True,timeout=60)
+                  framehash=hashlib.sha256(frames.encode()).hexdigest()
+                  row.update({'status':'downloaded and ffprobed','duration_seconds':round(dur,3),'resolution':f"{v.get('width')}x{v.get('height')}",'codec':v.get('codec_name'),'sha256':sha,'sampled_frame_hash':framehash,'bytes':os.path.getsize(out)})
+                  report['validated_media'].append(row)
+              except Exception as e:
+                  row.update({'status':'not downloadable/validated','error':str(e)[:600]})
+                  if os.path.exists(out): os.remove(out)
+              report.setdefault('candidate_tests',[]).append(row)
+          # Count unique footage by sampled frame hash; HLS/DASH/MP4 encodings of the same edit are not additive.
+          unique={}
+          for row in report['validated_media']:
+              key=row['sampled_frame_hash']
+              if key not in unique: unique[key]=row
+              else: unique[key]['duplicate_encodings']=unique[key].get('duplicate_encodings',[])+[row['source']]
+          report['unique_media']=[]
+          for row in unique.values():
+              report['unique_media'].append({k:row.get(k) for k in ('source','url','duration_seconds','resolution','codec','sha256','sampled_frame_hash')})
+          report['unique_downloadable_seconds']=round(sum(x['duration_seconds'] for x in unique.values()),3)
+          report['unique_approved_seconds']=round(report['baseline_unique_seconds']+report['unique_downloadable_seconds'],3)
+          report['gate_passed']=report['unique_approved_seconds']>=report['required_total_seconds']
+          report['decision']='PASS: additional unique official media threshold met' if report['gate_passed'] else 'BLOCK: insufficient additional unique official downloadable footage'
           open('audit/report.json','w').write(json.dumps(report,indent=2))
           print(json.dumps(report,indent=2))
           PY
@@ -78,5 +146,6 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: stage-tour-steam-trailer-audit
+          name: stage-tour-official-media-audit
           path: audit/
+          if-no-files-found: warn
