@@ -21,8 +21,7 @@
     "https://www.youtube.com/watch?v=xU-qK6FyUoM",
     "https://www.youtube.com/watch?v=RNFJ2MBuptI",
     "https://www.youtube.com/watch?v=kckXRmcp_Uk",
-    "https://www.youtube.com/watch?v=9Rqx2MFFOG4",
-    "https://www.youtube.com/watch?v=ZPJGzyz6DjI"
+    "https://www.youtube.com/watch?v=9Rqx2MFFOG4"
   ],
   "video_fallback_urls": [],
   "steam_app_id": "4452700",
@@ -55,7 +54,8 @@
     "CTA final: inscreva-se no Radar dos Games. Não usar 'ative o sininho' nem @radardosgamesbr.",
     "TikTok Helper: no máximo cinco hashtags fortes e pertinentes por Short; não usar #RadarDosGames nem #Shorts.",
     "Validar os quatro arquivos finais, áudio completo, sincronização entre narração e imagem, cenas pertinentes, ausência de repetição artificial, capas e QA audiovisual antes de qualquer upload.",
-    "Após aprovação do material, o Master deve ser enviado ao YouTube como privado e exatamente três Shorts devem ser importados para o TikTok Helper. Importação não significa publicação."
+    "Após aprovação do material, o Master deve ser enviado ao YouTube como privado e exatamente três Shorts devem ser importados para o TikTok Helper. Importação não significa publicação.",
+    "BLOQUEIO DE ASSET: o vídeo Closed Alpha Setlist (https://www.youtube.com/watch?v=ZPJGzyz6DjI) foi identificado como oficial, mas sua duração não foi confirmada e ele NÃO está aprovado. Não baixar, usar, nem incluir no plano de mídia."
   ],
   "script_blocks": [
     "STAGE TOUR chega em 10 de dezembro de 2026 para PC, PlayStation 5, Xbox Series X|S e Nintendo Switch 2. É um novo jogo de ritmo da RedOctane Games, estúdio que reúne veteranos ligados à história de Guitar Hero e Rock Band. A proposta é trazer de volta a energia dos jogos musicais com instrumentos, bandas e uma experiência moderna. A data confirmada é 10/12; a desenvolvedora não anunciou horário oficial de desbloqueio.",
@@ -74,7 +74,7 @@
   "allow_official_subject_fallback": false,
   "youtube_post_date": "2026-12-10",
   "game_release_date": "2026-12-10",
-  "narration_revision": "2026-12-06: roteiro atualizado com o comunicado oficial de 25/11: 95 faixas no lançamento, 77 já reveladas, closed beta cancelada, QA expandido nas cinco plataformas, Arcade Mode com charts próprios para gamepad/teclado e atualizações gratuitas pós-lançamento. Produção privada solicitada pelo Luiz.",
+  "narration_revision": "2026-12-06: roteiro atualizado com o comunicado oficial de 25/11: 95 faixas no lançamento, 77 já reveladas, closed beta cancelada, QA expandido nas cinco plataformas, Arcade Mode com charts próprios para gamepad/teclado e atualizações gratuitas pós-lançamento. Produção privada solicitada pelo Luiz. Removido da lista de mídia o Closed Alpha Setlist não aprovado por duração não confirmada.",
   "media_audit": {
     "audited_at": "2026-12-06T09:00:51Z",
     "steam_app_id": "4452700",
