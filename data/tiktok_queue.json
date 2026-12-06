@@ -1,7 +1,7 @@
 {
   "version": 2,
   "source_channel": "https://www.youtube.com/@Radardosgamesbr/shorts",
-  "updated_at": "2026-12-06T12:20:51.225596+00:00",
+  "updated_at": "2026-12-06T17:05:44.086775+00:00",
   "items": [
     {
       "id": "schedule-i-chega-ao-xbox-em-10-12-mas-nao-e-lancamento--approved-47644070471-short-1",
@@ -191,9 +191,13 @@
       "source_run_id": 46914476298,
       "short_number": 1,
       "approved_at": "2026-12-02T16:18:14.810796+00:00",
-      "source": "approved_production_artifact_auto",
+      "source": "youtube_channel",
       "media_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/a-demo-gratuita-de-attack-on-titan-3-ja-esta-disponivel-46914476298-short-1.mp4",
-      "thumbnail_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/a-demo-gratuita-de-attack-on-titan-3-ja-esta-disponivel-46914476298-short-1.jpg"
+      "thumbnail_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/a-demo-gratuita-de-attack-on-titan-3-ja-esta-disponivel-46914476298-short-1.jpg",
+      "youtube_id": "USamW8nkmRk",
+      "youtube_url": "https://www.youtube.com/shorts/USamW8nkmRk",
+      "youtube_published_at": null,
+      "synced_at": "2026-12-06T17:05:44.086775+00:00"
     },
     {
       "id": "a-demo-gratuita-de-attack-on-titan-3-ja-esta-disponivel-approved-46914476298-short-2",
@@ -203,9 +207,13 @@
       "source_run_id": 46914476298,
       "short_number": 2,
       "approved_at": "2026-12-02T16:18:14.810796+00:00",
-      "source": "approved_production_artifact_auto",
+      "source": "youtube_channel",
       "media_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/a-demo-gratuita-de-attack-on-titan-3-ja-esta-disponivel-46914476298-short-2.mp4",
-      "thumbnail_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/a-demo-gratuita-de-attack-on-titan-3-ja-esta-disponivel-46914476298-short-2.jpg"
+      "thumbnail_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/a-demo-gratuita-de-attack-on-titan-3-ja-esta-disponivel-46914476298-short-2.jpg",
+      "youtube_id": "shH7cCzNi9w",
+      "youtube_url": "https://www.youtube.com/shorts/shH7cCzNi9w",
+      "youtube_published_at": null,
+      "synced_at": "2026-12-06T17:05:44.086775+00:00"
     },
     {
       "id": "a-demo-gratuita-de-attack-on-titan-3-ja-esta-disponivel-approved-46914476298-short-3",
@@ -215,9 +223,13 @@
       "source_run_id": 46914476298,
       "short_number": 3,
       "approved_at": "2026-12-02T16:18:14.810796+00:00",
-      "source": "approved_production_artifact_auto",
+      "source": "youtube_channel",
       "media_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/a-demo-gratuita-de-attack-on-titan-3-ja-esta-disponivel-46914476298-short-3.mp4",
-      "thumbnail_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/a-demo-gratuita-de-attack-on-titan-3-ja-esta-disponivel-46914476298-short-3.jpg"
+      "thumbnail_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/a-demo-gratuita-de-attack-on-titan-3-ja-esta-disponivel-46914476298-short-3.jpg",
+      "youtube_id": "L78e3thsgxE",
+      "youtube_url": "https://www.youtube.com/shorts/L78e3thsgxE",
+      "youtube_published_at": null,
+      "synced_at": "2026-12-06T17:05:44.086775+00:00"
     },
     {
       "id": "morreu-uma-vez-voce-nunca-mais-podera-jogar-approved-46901136806-short-1",
