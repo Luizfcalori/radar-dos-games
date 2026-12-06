@@ -14,14 +14,16 @@
   ],
   "media_source_urls": [
     "https://store.steampowered.com/app/4452700/STAGE_TOUR/",
-    "https://www.youtube.com/@stagetourgame"
+    "https://www.youtube.com/@stagetourgame",
+    "https://stagetour.com/"
   ],
   "video_urls": [
     "https://www.youtube.com/watch?v=cUrkAf3uTE4",
     "https://www.youtube.com/watch?v=xU-qK6FyUoM",
     "https://www.youtube.com/watch?v=RNFJ2MBuptI",
     "https://www.youtube.com/watch?v=kckXRmcp_Uk",
-    "https://www.youtube.com/watch?v=9Rqx2MFFOG4"
+    "https://www.youtube.com/watch?v=9Rqx2MFFOG4",
+    "https://www.youtube.com/watch?v=hRfqgd1_Dx4"
   ],
   "video_fallback_urls": [],
   "steam_app_id": "4452700",
@@ -55,8 +57,8 @@
     "TikTok Helper: no máximo cinco hashtags fortes e pertinentes por Short; não usar #RadarDosGames nem #Shorts.",
     "Validar os quatro arquivos finais, áudio completo, sincronização entre narração e imagem, cenas pertinentes, ausência de repetição artificial, capas e QA audiovisual antes de qualquer upload.",
     "Após aprovação do material, o Master deve ser enviado ao YouTube como privado e exatamente três Shorts devem ser importados para o TikTok Helper. Importação não significa publicação.",
-    "BLOQUEIO DE ASSET: o vídeo Closed Alpha Setlist (https://www.youtube.com/watch?v=ZPJGzyz6DjI) foi identificado como oficial, mas sua duração não foi confirmada e ele NÃO está aprovado. Não baixar, usar, nem incluir no plano de mídia.",
-    "FALLBACK DE MÍDIA VALIDADO 2026-12-06: o runner do GitHub Actions bloqueou downloads de quatro vídeos oficiais do YouTube por HTTP 403/anti-bot; o Backstage oficial longo foi baixado e validado com cerca de 1.791 segundos, acima do mínimo de 120 segundos. É permitido produzir com um único vídeo oficial quando houver pelo menos 120 segundos únicos, uma imagem oficial aprovada e QA anti-repetição aprovado. Não relaxar duração mínima nem usar mídia de terceiros."
+    "VÍDEO NÃO APROVADO: https://www.youtube.com/watch?v=ZPJGzyz6DjI é reupload do canal de terceiros worthplayingvideos, não é fonte oficial RedOctane/Stage Tour. Rejeitado; nunca baixar, usar ou contar.",
+    "REGRA OBRIGATÓRIA DE AQUISIÇÃO: duração conhecida por metadados/catálogo não equivale a mídia aprovada. Cada vídeo YouTube só conta para o gate depois de download real no GitHub Actions runner, ffprobe confirmar stream de vídeo, duração, resolução e áudio quando aplicável, e o arquivo passar a verificação de integridade. O mínimo permanece 120 segundos únicos efetivamente baixados no runner. Não relaxar o gate nem somar variantes/duplicatas."
   ],
   "script_blocks": [
     "STAGE TOUR chega em 10 de dezembro de 2026 para PC, PlayStation 5, Xbox Series X|S e Nintendo Switch 2. É um novo jogo de ritmo da RedOctane Games, estúdio que reúne veteranos ligados à história de Guitar Hero e Rock Band. A proposta é trazer de volta a energia dos jogos musicais com instrumentos, bandas e uma experiência moderna. A data confirmada é 10/12; a desenvolvedora não anunciou horário oficial de desbloqueio.",
@@ -75,96 +77,105 @@
   "allow_official_subject_fallback": false,
   "youtube_post_date": "2026-12-10",
   "game_release_date": "2026-12-10",
-  "narration_revision": "2026-12-06: roteiro atualizado com o comunicado oficial de 25/11: 95 faixas no lançamento, 77 já reveladas, closed beta cancelada, QA expandido nas cinco plataformas, Arcade Mode com charts próprios para gamepad/teclado e atualizações gratuitas pós-lançamento. Produção privada solicitada pelo Luiz. Removido da lista de mídia o Closed Alpha Setlist não aprovado por duração não confirmada. Ajuste operacional: mínimo de 1 vídeo oficial, condicionado a 120s únicos e imagem oficial, pois 4 vídeos oficiais falharam por bloqueio de download YouTube e o deep dive oficial de 29:51 foi validado.",
+  "narration_revision": "2026-12-06: corrigida a auditoria de mídia. Incluído Stage Tour Backstage: Official Deepest Dive Pt. 3 (hRfqgd1_Dx4), 2.203s, canal oficial Stage Tour, publicado em 25/11/2026 e incorporado na homepage oficial. Os seis vídeos oficiais somam 4.383s em duração de catálogo, mas NÃO são considerados aprovados para produção até download efetivo no runner e validação por ffprobe. Corrigida a falsa afirmação anterior de que Pt. 1 havia sido baixado/validado no runner. Baseline Steam efetivamente baixado: 107,038s; gate segue 120s únicos. ZPJGzyz6DjI rejeitado por ser reupload de canal terceiro worthplayingvideos.",
   "media_audit": {
-    "audited_at": "2026-12-06T09:00:51Z",
+    "audited_at": "2026-12-06T10:33:17Z",
     "steam_app_id": "4452700",
+    "baseline_runner_validated_unique_seconds": 107.038,
+    "minimum_runner_validated_unique_seconds": 120,
+    "additional_seconds_required": 12.962,
+    "catalog_metadata_seconds": 4383,
+    "catalog_metadata_is_not_runner_approval": true,
     "sources_reviewed": {
       "steam": "https://store.steampowered.com/app/4452700/STAGE_TOUR/",
-      "xbox": "https://www.xbox.com/en-US/games/store/stage-tour/9p0pw4lvx6v2",
-      "playstation_store": "https://store.playstation.com/pt-br/product/UB2417-PPSA37315_00-ROCTANESTAGETOUR",
+      "official_youtube_channel": "https://www.youtube.com/@stagetourgame",
       "official_site": "https://stagetour.com/",
-      "official_youtube_channel": "https://www.youtube.com/@stagetourgame"
+      "official_homepage_embed": "https://stagetour.com/"
     },
-    "approved_unique_seconds": 2183,
+    "approved_unique_seconds": 107.038,
     "required_unique_seconds": 120,
-    "deficit_seconds": 0,
-    "surplus_seconds": 2063,
-    "approved_video_count": 5,
+    "deficit_seconds": 12.962,
+    "surplus_seconds": 0,
+    "approved_video_count": 1,
     "official_videos": [
       {
         "title": "STAGE TOUR • Official Game Reveal / Announcement Trailer",
         "url": "https://www.youtube.com/watch?v=cUrkAf3uTE4",
         "source": "Official Stage Tour YouTube channel",
         "duration_seconds": 65,
-        "decision": "APPROVED",
-        "reason": "Vídeo publicado pelo canal oficial Stage Tour; duração de 1:05 confirmada no índice do canal; contar uma única vez."
+        "catalog_status": "OFFICIAL_METADATA_DURATION_REPORTED",
+        "runner_download_status": "PENDING_REVALIDATION",
+        "counts_toward_gate_only_after_runner_ffprobe": true
       },
       {
         "title": "Official Launch Date Trailer",
         "url": "https://www.youtube.com/watch?v=xU-qK6FyUoM",
         "steam_source": "https://store.steampowered.com/app/4452700/STAGE_TOUR/",
         "source": "Official Stage Tour YouTube channel and Steam App 4452700",
-        "duration_seconds": 107,
-        "decision": "APPROVED",
-        "reason": "Trailer oficial listado na Steam vinculada ao App ID 4452700; duração Steam 1:47. O espelho/entrada no YouTube não é somado novamente."
+        "duration_seconds": 107.038,
+        "runner_download_status": "RUNNER_VALIDATED_BASELINE",
+        "counts_toward_gate": true,
+        "reason": "Steam HLS/DASH validated on runner; HLS/DASH are same trailer ID 1212598 and count once."
       },
       {
         "title": "Stage Tour Backstage: Official Deep Dive Pt. 1",
         "url": "https://www.youtube.com/watch?v=RNFJ2MBuptI",
         "source": "Official Stage Tour YouTube channel",
-        "duration_seconds": 1792,
-        "decision": "APPROVED",
-        "reason": "Vídeo oficial do canal Stage Tour; duração confirmada no índice do canal: 29:52."
+        "duration_seconds": 1791,
+        "catalog_status": "OFFICIAL_METADATA_DURATION_REPORTED",
+        "runner_download_status": "PENDING_REVALIDATION",
+        "counts_toward_gate_only_after_runner_ffprobe": true
       },
       {
         "title": "Stage Tour - Developer Spotlight Trailer",
         "url": "https://www.youtube.com/watch?v=kckXRmcp_Uk",
         "source": "Official Stage Tour YouTube channel",
-        "duration_seconds": 158,
-        "decision": "APPROVED",
-        "reason": "Trailer oficial do canal Stage Tour; duração confirmada no índice do canal: 2:38."
+        "duration_seconds": 157,
+        "catalog_status": "OFFICIAL_METADATA_DURATION_REPORTED",
+        "runner_download_status": "PENDING_REVALIDATION",
+        "counts_toward_gate_only_after_runner_ffprobe": true
       },
       {
         "title": "Stage Tour - Official Play Your Way Trailer",
         "url": "https://www.youtube.com/watch?v=9Rqx2MFFOG4",
         "source": "Official Stage Tour YouTube channel",
-        "duration_seconds": 61,
-        "decision": "APPROVED",
-        "reason": "Trailer oficial do canal Stage Tour; duração confirmada no índice do canal: 1:01."
+        "duration_seconds": 60,
+        "catalog_status": "OFFICIAL_METADATA_DURATION_REPORTED",
+        "runner_download_status": "PENDING_REVALIDATION",
+        "counts_toward_gate_only_after_runner_ffprobe": true
       },
       {
-        "title": "Stage Tour Closed Alpha Setlist",
+        "title": "Stage Tour Backstage: Official Deepest Dive Pt. 3",
+        "url": "https://www.youtube.com/watch?v=hRfqgd1_Dx4",
+        "source": "Official Stage Tour YouTube channel; embedded on official homepage https://stagetour.com/",
+        "published": "2026-11-25",
+        "duration_seconds": 2203,
+        "catalog_status": "OFFICIAL_SOURCE_AND_DURATION_REPORTED_BY_USER; RUNNER_DOWNLOAD_NOT_YET_VERIFIED",
+        "runner_download_status": "PENDING_REVALIDATION",
+        "counts_toward_gate_only_after_runner_ffprobe": true
+      }
+    ],
+    "rejected_videos": [
+      {
+        "title": "Stage Tour Closed Alpha Setlist (reupload)",
         "url": "https://www.youtube.com/watch?v=ZPJGzyz6DjI",
-        "source": "Official Stage Tour YouTube channel / official newsroom",
-        "duration_seconds": null,
-        "decision": "NOT_APPROVED_NOT_COUNTED",
-        "reason": "Fonte oficial identificada, mas a duração exata não foi confirmada no material de auditoria; não somado ao total."
+        "channel": "worthplayingvideos",
+        "decision": "REJECTED_THIRD_PARTY",
+        "counts_toward_gate": false,
+        "reason": "Reupload de canal de terceiros; não é fonte oficial Stage Tour/RedOctane."
       }
     ],
     "platform_video_checks": [
       {
         "platform": "Steam",
         "url": "https://store.steampowered.com/app/4452700/STAGE_TOUR/",
-        "decision": "APPROVED_DUPLICATE_REFERENCE",
-        "reason": "A página do App ID 4452700 lista o Official Launch Date Trailer com 1:47; contado uma única vez no vídeo correspondente do canal oficial."
-      },
-      {
-        "platform": "Xbox",
-        "url": "https://www.xbox.com/en-US/games/store/stage-tour/9p0pw4lvx6v2",
-        "decision": "NO_VIDEO_ASSET_APPROVED",
-        "reason": "A galeria oficial apresenta imagens/assets estáticos, sem vídeo oficial identificável no conteúdo consultado."
-      },
-      {
-        "platform": "PlayStation",
-        "url": "https://store.playstation.com/pt-br/product/UB2417-PPSA37315_00-ROCTANESTAGETOUR",
-        "decision": "NO_VIDEO_ASSET_APPROVED",
-        "reason": "A página oficial consultada confirma produto e data, mas não expõe vídeo/trailer para contabilização."
+        "decision": "RUNNER_VALIDATED_BASELINE",
+        "reason": "Trailer 1212598, 107,038s. HLS e DASH são encodings do mesmo vídeo; contar uma vez."
       }
     ],
-    "calculation": "65 + 107 + 1792 + 158 + 61 = 2183 segundos (36min23s). O Official Launch Date Trailer é contado uma única vez; a referência Steam não duplica o vídeo YouTube.",
-    "decision": "APPROVED_MEDIA_THRESHOLD_MET",
-    "note": "A aprovação é de elegibilidade da fonte oficial e da duração identificada. Os vídeos com música licenciada devem ter o áudio original totalmente removido/mutado na edição. O Closed Alpha Setlist foi identificado como oficial, mas ficou fora do total por duração não confirmada."
+    "calculation": "Durações de catálogo reportadas: 65 + 107 + 1791 + 157 + 60 + 2203 = 4383s. Não somar ao gate até download real e ffprobe no runner. Baseline baixável validado: 107,038s. Déficit atual: 12,962s.",
+    "decision": "BLOCKED_PENDING_RUNNER_DOWNLOAD_OF_ADDITIONAL_OFFICIAL_MEDIA",
+    "note": "O usuário reportou download local de 30s do Pt. 1 via yt-dlp Android; isso não comprova download no GitHub runner. Cada fonte YouTube permanece pendente até validação real no runner. Nunca usar ZPJGzyz6DjI."
   },
   "latest_official_update": {
     "published": "2026-11-25",
@@ -181,7 +192,7 @@
   },
   "production_authorization": {
     "authorized_by_user": true,
-    "authorized_at": "2026-12-06T09:02:30Z",
-    "scope": "1 Master + exactly 3 Shorts; Master YouTube private; import exactly 3 Shorts to TikTok Helper"
+    "authorized_at": "2026-12-06T10:33:17Z",
+    "scope": "1 Master + exactly 3 Shorts; Master YouTube private; import exactly 3 Shorts to TikTok Helper; only after successful runner ffprobe gate"
   }
 }
