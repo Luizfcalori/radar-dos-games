@@ -61,6 +61,16 @@ jobs:
                           sr['candidates'].append({'type':field,'url':u,'trailer_id':movie.get('id'),'title':title})
               sr['status']='direct candidates found' if sr['candidates'] else 'API returned no direct video URLs'
               report['sources'].append(sr)
+          # SteamDB's public record 1212598 identifies the one official Steam trailer.
+          # Test its exact official CDN HLS/DASH paths even when appdetails omits URLs.
+          steam_base='4452700/1484722729/06d2fdac30e118d697580f1953f1527d64ae90be/1787632038'
+          for fmt in ('hls_264_master.m3u8','dash_h264.mpd'):
+              u='https://video.fastly.steamstatic.com/store_trailers/'+steam_base+'/'+fmt
+              add_candidate(candidates,u,'Steam official Launch Date Trailer (existing baseline) ['+fmt+']',u)
+              candidates[-1]['baseline_existing']=True
+              candidates[-1]['trailer_id']='1212598'
+          report['sources'][-1]['known_steamdb_record']={'trailer_id':'1212598','name':'Official Launch Date Trailer','hls_and_dash':'same trailer; not additive'}
+          report['sources'].append({'source':'SteamDB public trailer record 1212598 / official Steam CDN','status':'known official HLS/DASH paths queued for ffprobe','trailer_id':'1212598'})
           except Exception as e:
               report['sources'].append({'source':'Steam Store / official appdetails API','status':'request failed','error':str(e)[:400]})
           # Official storefront pages: inspect only their own public HTML for direct video files.
@@ -126,16 +136,19 @@ jobs:
                   row.update({'status':'not downloadable/validated','error':str(e)[:600]})
                   if os.path.exists(out): os.remove(out)
               report.setdefault('candidate_tests',[]).append(row)
-          # Count unique footage by sampled frame hash; HLS/DASH/MP4 encodings of the same edit are not additive.
+          # Deduplicate all encodings by sampled frames and exclude the already-counted Steam Launch Date Trailer.
           unique={}
           for row in report['validated_media']:
               key=row['sampled_frame_hash']
               if key not in unique: unique[key]=row
-              else: unique[key]['duplicate_encodings']=unique[key].get('duplicate_encodings',[])+[row['source']]
+              else: unique[key].setdefault('duplicate_encodings',[]).append(row['source'])
           report['unique_media']=[]
+          additional=[]
           for row in unique.values():
-              report['unique_media'].append({k:row.get(k) for k in ('source','url','duration_seconds','resolution','codec','sha256','sampled_frame_hash')})
-          report['unique_downloadable_seconds']=round(sum(x['duration_seconds'] for x in unique.values()),3)
+              report['unique_media'].append({k:row.get(k) for k in ('source','url','duration_seconds','resolution','codec','sha256','sampled_frame_hash','baseline_existing','trailer_id')})
+              if not row.get('baseline_existing'):
+                  additional.append(row)
+          report['unique_downloadable_seconds']=round(sum(x['duration_seconds'] for x in additional),3)
           report['unique_approved_seconds']=round(report['baseline_unique_seconds']+report['unique_downloadable_seconds'],3)
           report['gate_passed']=report['unique_approved_seconds']>=report['required_total_seconds']
           report['decision']='PASS: additional unique official media threshold met' if report['gate_passed'] else 'BLOCK: insufficient additional unique official downloadable footage'
