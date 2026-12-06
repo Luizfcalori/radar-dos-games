@@ -104,8 +104,9 @@
         "source": "Official Stage Tour YouTube channel",
         "duration_seconds": 65,
         "catalog_status": "OFFICIAL_METADATA_DURATION_REPORTED",
-        "runner_download_status": "PENDING_REVALIDATION",
-        "counts_toward_gate_only_after_runner_ffprobe": true
+        "runner_download_status": "FAILED_ON_RUNNER_RUN_47639295546",
+        "counts_toward_gate_only_after_runner_ffprobe": true,
+        "runner_error": "HTTP 429 on YouTube webpage followed by player response: This content isn't available."
       },
       {
         "title": "Official Launch Date Trailer",
@@ -123,8 +124,9 @@
         "source": "Official Stage Tour YouTube channel",
         "duration_seconds": 1791,
         "catalog_status": "OFFICIAL_METADATA_DURATION_REPORTED",
-        "runner_download_status": "PENDING_REVALIDATION",
-        "counts_toward_gate_only_after_runner_ffprobe": true
+        "runner_download_status": "FAILED_ON_RUNNER_RUN_47639295546",
+        "counts_toward_gate_only_after_runner_ffprobe": true,
+        "runner_error": "HTTP 429 on YouTube webpage followed by player response: This content isn't available."
       },
       {
         "title": "Stage Tour - Developer Spotlight Trailer",
@@ -132,8 +134,9 @@
         "source": "Official Stage Tour YouTube channel",
         "duration_seconds": 157,
         "catalog_status": "OFFICIAL_METADATA_DURATION_REPORTED",
-        "runner_download_status": "PENDING_REVALIDATION",
-        "counts_toward_gate_only_after_runner_ffprobe": true
+        "runner_download_status": "FAILED_ON_RUNNER_RUN_47639295546",
+        "counts_toward_gate_only_after_runner_ffprobe": true,
+        "runner_error": "HTTP 429 on YouTube webpage followed by player response: This content isn't available."
       },
       {
         "title": "Stage Tour - Official Play Your Way Trailer",
@@ -141,8 +144,9 @@
         "source": "Official Stage Tour YouTube channel",
         "duration_seconds": 60,
         "catalog_status": "OFFICIAL_METADATA_DURATION_REPORTED",
-        "runner_download_status": "PENDING_REVALIDATION",
-        "counts_toward_gate_only_after_runner_ffprobe": true
+        "runner_download_status": "FAILED_ON_RUNNER_RUN_47639295546",
+        "counts_toward_gate_only_after_runner_ffprobe": true,
+        "runner_error": "HTTP 429 on YouTube webpage followed by player response: This content isn't available."
       },
       {
         "title": "Stage Tour Backstage: Official Deepest Dive Pt. 3",
@@ -151,8 +155,9 @@
         "published": "2026-11-25",
         "duration_seconds": 2203,
         "catalog_status": "OFFICIAL_SOURCE_AND_DURATION_REPORTED_BY_USER; RUNNER_DOWNLOAD_NOT_YET_VERIFIED",
-        "runner_download_status": "PENDING_REVALIDATION",
-        "counts_toward_gate_only_after_runner_ffprobe": true
+        "runner_download_status": "FAILED_ON_RUNNER_RUN_47639295546",
+        "counts_toward_gate_only_after_runner_ffprobe": true,
+        "runner_error": "HTTP 429 on YouTube webpage followed by player response: This content isn't available."
       }
     ],
     "rejected_videos": [
@@ -174,8 +179,42 @@
       }
     ],
     "calculation": "Durações de catálogo reportadas: 65 + 107 + 1791 + 157 + 60 + 2203 = 4383s. Não somar ao gate até download real e ffprobe no runner. Baseline baixável validado: 107,038s. Déficit atual: 12,962s.",
-    "decision": "BLOCKED_PENDING_RUNNER_DOWNLOAD_OF_ADDITIONAL_OFFICIAL_MEDIA",
-    "note": "O usuário reportou download local de 30s do Pt. 1 via yt-dlp Android; isso não comprova download no GitHub runner. Cada fonte YouTube permanece pendente até validação real no runner. Nunca usar ZPJGzyz6DjI."
+    "decision": "BLOCKED_YOUTUBE_RUNNER_HTTP_429_PLAYER_CONTENT_UNAVAILABLE",
+    "note": "A tentativa de produção #1026 testou os seis vídeos oficiais com os sete clients (42 tentativas), todos com Chrome impersonation, Android/TV primeiro, socket timeout 60s e subprocesso 120s. Todos falharam com HTTP 429 no webpage e resposta do player 'This content isn't available'. Newisty/Invidious/Piped não foram tentados conforme diagnóstico prévio e foram desativados. Somente 107,038s do trailer Steam seguem validados; produção interrompida antes de narração/renderização/upload. Não relaxar o mínimo de 120s.",
+    "last_runner_attempt": {
+      "run_id": 47639295546,
+      "run_number": 1026,
+      "commit": "a32c7bd86b7616390da2c3c7c958528983ce3362",
+      "tested_at": "2026-12-06T10:36:48Z/2026-12-06T10:38:16Z",
+      "clients_tested_per_video": [
+        "android",
+        "tv",
+        "web_safari",
+        "mweb",
+        "ios",
+        "web_music",
+        "web_embedded"
+      ],
+      "chrome_impersonation": true,
+      "socket_timeout_seconds": 60,
+      "subprocess_timeout_seconds": 120,
+      "result": "FAILED_ALL_42_YOUTUBE_CLIENT_ATTEMPTS",
+      "errors": [
+        "HTTP 429 Too Many Requests downloading YouTube webpage",
+        "YouTube player response: This content isn't available."
+      ],
+      "external_fallbacks": {
+        "newisty": "NOT_ATTEMPTED_DISABLED_API_405_CLOUDFLARE_CHALLENGE",
+        "invidious": "NOT_ATTEMPTED_DISABLED_PUBLIC_INSTANCES_UNAVAILABLE",
+        "piped": "NOT_ATTEMPTED_DISABLED_PUBLIC_INSTANCES_UNAVAILABLE"
+      },
+      "steam_unique_seconds": 107.038,
+      "additional_unique_seconds": 0,
+      "total_runner_validated_unique_seconds": 107.038,
+      "required_seconds": 120,
+      "deficit_seconds": 12.962,
+      "production_stopped_before_narration": true
+    }
   },
   "latest_official_update": {
     "published": "2026-11-25",
