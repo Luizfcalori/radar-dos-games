@@ -38,7 +38,7 @@ jobs:
               movies.append(m)
           # Enumerate every trailer exposed by the official Steam store page and map each
           # Steam CDN manifest back to its trailer ID. This avoids SteamDB's anti-bot 403.
-          raw_urls=re.findall(r'https?://[^"' + '"' + r"'<> ]*steamstatic\.com/store_trailers/[^"' + '"' + r"'<> ]+",html,re.I)
+          raw_urls=re.findall(r"""https?://[^"'<> ]*steamstatic\\.com/store_trailers/[^"'<> ]+""",html,re.I)
           found={}
           for raw in raw_urls:
               u=html_unescape=raw.replace('\\/','/').split('?')[0]
