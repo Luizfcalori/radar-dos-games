@@ -972,11 +972,15 @@ def main():
     elif forced_topic_slug == ascii_slug("Guns of Eschaton"):
         # Lock the December 8 launch to the official Steam full-game App ID 3734220.
         manual = load_manual_brief("production/manual-brief-guns-of-eschaton-2026-12-04.json")
+    elif forced_topic_slug == ascii_slug("STAGE TOUR"):
+        manual = load_manual_brief("production/manual-brief-stage-tour-2026-12-06.json")
     # Execuções explícitas run-only/run-private podem ignorar o brief genérico
     # vigente de outro jogo e carregar somente o brief correspondente ao tema.
     if os.getenv("RADAR_IGNORE_MANUAL_BRIEF", "").strip().lower() in {"1", "true", "yes"}:
         if forced_topic_slug == ascii_slug("Warframe: Tau"):
             manual = load_manual_brief("production/manual-brief-warframe-tau-2026-12-05.json")
+        elif forced_topic_slug == ascii_slug("STAGE TOUR"):
+            manual = load_manual_brief("production/manual-brief-stage-tour-2026-12-06.json")
         if forced_topic_slug in (ascii_slug("The Witcher 4"), ascii_slug("The Witcher IV")):
             manual = load_manual_brief("production/manual-brief-the-witcher-4-2026-11-25.json")
         elif forced_topic_slug == ascii_slug("Stranger Than Heaven"):
