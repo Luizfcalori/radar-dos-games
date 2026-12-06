@@ -197,6 +197,12 @@
     "minimum_unique_video_seconds": 120,
     "topic_lock": "SCHEDULE I",
     "steam_app_id": "3164500",
-    "stage_tour_status": "PAUSED_AFTER_QUALITY_BLOCK_RUN_1026_RUN_ID_47639295546"
+    "stage_tour_status": "PAUSED_AFTER_QUALITY_BLOCK_RUN_1026_RUN_ID_47639295546",
+    "master_target_minutes": 5,
+    "narration_voice": "pt-BR-ThalitaMultilingualNeural",
+    "short_count": 3,
+    "short_minimum_seconds": 60,
+    "trigger_commit_requested_at": "2026-12-06T11:10:32Z",
+    "trigger_mode": "push_event_private_run"
   }
 }
