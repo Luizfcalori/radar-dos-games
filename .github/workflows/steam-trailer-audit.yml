@@ -36,25 +36,21 @@ jobs:
           data=api.get(str(app),{}).get('data',{})
           for m in data.get('movies',[]):
               movies.append(m)
-          # SteamDB exposes trailer IDs and the corresponding Steam CDN manifest paths.
-          db=get(f'https://steamdb.info/app/{app}/history/').decode('utf-8','ignore')
-          blocks=re.findall(r'Trailer\s+(\d+)(.*?)(?=Trailer\s+\d+|$)',db,re.S|re.I)
+          # Enumerate every trailer exposed by the official Steam store page and map each
+          # Steam CDN manifest back to its trailer ID. This avoids SteamDB's anti-bot 403.
+          raw_urls=re.findall(r'https?://[^"' + '"' + r"'<> ]*steamstatic\.com/store_trailers/[^"' + '"' + r"'<> ]+",html,re.I)
           found={}
-          for tid,block in blocks:
-              name_match=re.search(r'trailer_name\s*\|\s*([^\n<]+)',block,re.I)
-              name=name_match.group(1).strip() if name_match else 'SteamDB trailer '+tid
-              id_match=re.search(r'video/(?:webm|mp4)\s*\|\s*([^\n<]+)',block,re.I)
-              if not id_match: continue
-              base=id_match.group(1).strip().split('?')[0]
-              if not base.startswith(f'{app}/'):continue
-              manifest_paths={}
-              for key,pat in [('hls',r'hls_h264\s*\|\s*([^\n<]+)'),('dash',r'dash_h264\s*\|\s*([^\n<]+)')]:
-                  m=re.search(pat,block,re.I)
-                  if m:manifest_paths[key]=m.group(1).strip().split('?')[0]
-              found[tid]={'trailer_id':tid,'name':name,'base':base,'manifests':manifest_paths}
-          # The public Steam store page lists one 1:47 trailer; SteamDB history currently exposes its one trailer ID.
+          for raw in raw_urls:
+              u=html_unescape=raw.replace('\\\\/','/').split('?')[0]
+              m=re.search(r'/store_trailers/(\\d+)/(\\d+)/([^/]+)/([^/]+)/(hls_264_master\\.m3u8|dash_h264\\.mpd)',u,re.I)
+              if not m: continue
+              appid,tid,asset_hash,stamp,manifest=m.groups()
+              if int(appid)!=app: continue
+              kind='hls' if manifest.lower().endswith('.m3u8') else 'dash'
+              item=found.setdefault(tid,{'trailer_id':tid,'name':next((x.get('name','') for x in movies if str(x.get('id'))==tid),'Steam official trailer '+tid),'base':f'{appid}/{tid}/{asset_hash}/{stamp}','manifests':{}})
+              item['manifests'][kind]=f'{appid}/{tid}/{asset_hash}/{stamp}/{manifest}'
           if not found:
-              raise SystemExit('No SteamDB trailer records with Steam CDN assets were extractable; no candidate can be validated.')
+              raise SystemExit('Steam official store page exposed no HLS/DASH trailer manifests; no CDN candidate can be validated.')
           results=[]
           for tid,item in found.items():
               row={**item,'tests':[]}
@@ -74,7 +70,7 @@ jobs:
                       row['tests'].append({'manifest':kind,'url':url,'status':'failed','error':str(e)[:500]})
               results.append(row)
           # Distinct trailer ID is necessary; alternate manifests for one ID are the same trailer, never additive.
-          report={'app_id':app,'official_store_movies_count':len(movies),'steamdb_trailer_records':len(found),'trailers':results,'note':'HLS/DASH variants under one trailer_id are alternate encodings of the same trailer and are not additive.'}
+          report={'app_id':app,'official_store_movies_count':len(movies),'steam_official_trailer_records':len(found),'trailers':results,'note':'HLS/DASH variants under one trailer_id are alternate encodings of the same trailer and are not additive.'}
           open('audit/report.json','w').write(json.dumps(report,indent=2))
           print(json.dumps(report,indent=2))
           PY
