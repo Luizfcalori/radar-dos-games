@@ -73,7 +73,7 @@
   "minimum_video_assets": 1,
   "minimum_unique_video_seconds": 120,
   "minimum_image_assets": 1,
-  "allow_same_source_role_fallback": false,
+  "allow_same_source_role_fallback": true,
   "allow_official_subject_fallback": false,
   "youtube_post_date": "2026-12-10",
   "game_release_date": "2026-12-10",
@@ -203,6 +203,9 @@
     "short_count": 3,
     "short_minimum_seconds": 60,
     "trigger_commit_requested_at": "2026-12-06T11:10:32Z",
-    "trigger_mode": "push_event_private_run"
+    "trigger_mode": "push_event_private_run",
+    "correction_after_run_1033": "A run #1033 atingiu 23.6% de footage em movimento porque o fallback de gameplay revisada da mesma fonte e função estava desativado; habilitar somente esse fallback de mesma fonte/mesmo role, sem terceiros, sem reutilizar intervalos e sem alterar os gates.",
+    "retry_requested_at": "2026-12-06T11:21:04Z",
+    "same_source_role_fallback_enabled": true
   }
 }
