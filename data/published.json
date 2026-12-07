@@ -464,6 +464,13 @@
       "url": "https://store.steampowered.com/app/3164500/Schedule_I/",
       "published_at": "2026-12-06T12:09:44.673938+00:00",
       "scheduled": false
+    },
+    {
+      "content_id": "manual-hollow-knight-silksong-sea-of-sorrow-2026-12-11",
+      "title": "Hollow Knight: Silksong — Sea of Sorrow GRÁTIS em 11/12: a primeira grande expansão é de graça para quem já tem o jogo!",
+      "url": "steam_api",
+      "published_at": "2026-12-07T13:00:00Z",
+      "scheduled": true
     }
   ]
 }
