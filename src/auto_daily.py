@@ -715,6 +715,18 @@ def load_manual_brief(path=None):
     if valid_until and datetime.now(timezone.utc) > valid_until:
         return None
     blocks = [sentence(x) for x in data.get("script_blocks", []) if sentence(x)]
+    # Este brief foi entregue pelo editor no formato factual (sem roteiro pronto).
+    # Mantemos o JSON editorial intacto e montamos o texto narrável aqui, usando
+    # somente os fatos aprovados no próprio brief; não completamos lacunas com rumor.
+    if not blocks and data.get("content_id") == "manual-hollow-knight-silksong-sea-of-sorrow-2026-12-11":
+        blocks = [
+            """Tem expansão nova chegando para Hollow Knight: Silksong — e tem um detalhe que muda tudo: Sea of Sorrow chega em 11 de dezembro sem custo adicional para quem já possui o jogo base. Mas atenção para não confundir: não é o lançamento de Silksong, e o jogo principal não é gratuito. Hollow Knight: Silksong saiu em 4 de setembro de 2025 e continua sendo um jogo pago. O que chega agora é a primeira grande expansão de conteúdo, oferecida gratuitamente aos donos do jogo.""",
+            """A novidade foi confirmada pela própria Team Cherry durante a apresentação Cherry Time, em 27 de novembro. O estúdio marcou o dia 11 de dezembro para a chegada de Sea of Sorrow e descreveu uma nova jornada pelo oceano esquecido de Pharloom. Hornet vai explorar regiões acima e abaixo da água, atravessando ilhas, passando por fortes e descendo até cavernas profundas sob as ondas. A proposta mantém a identidade de exploração e combate de Silksong, mas leva a aventura para uma ambientação náutica, com novos lugares para descobrir e perigos inéditos pelo caminho.""",
+            """E não é só uma mudança de cenário. A Team Cherry confirmou que a expansão traz novas áreas, novos chefes, personagens e mais música de Christopher Larkin, compositor responsável pela identidade sonora da série. A descrição oficial promete personagens excêntricos, aventura e confrontos épicos. Isso é importante porque a música e os encontros com os chefes fazem parte da personalidade de Hollow Knight: Silksong. A expansão não foi apresentada como um pacote cosmético ou uma pequena correção: o estúdio a chama de sua primeira grande atualização de conteúdo para o jogo.""",
+            """O trailer oficial mostra Hornet em cenários marítimos, enfrentando criaturas e atravessando estruturas que parecem ligadas a essa nova região. Há imagens que podem levantar teorias sobre ferramentas e atividades inéditas, mas é aqui que precisamos separar o que está confirmado daquilo que é apenas uma interpretação do vídeo. A Team Cherry não confirmou a pesca como mecânica jogável. Portanto, não vamos vender essa possibilidade como recurso certo. O que está confirmado é a temática oceânica, as novas áreas, os chefes, os personagens e a música inédita. Qualquer detalhe além disso precisa esperar uma confirmação oficial.""",
+            """Outro ponto importante: Sea of Sorrow não tem uma página separada de produto na Steam. A expansão está vinculada ao próprio Hollow Knight: Silksong, identificado pelo App 1030300, e será uma atualização gratuita para quem já tem o jogo base. O preço de referência do jogo principal no Brasil é R$ 59,99, sem que isso transforme a expansão em um jogo independente gratuito para novos compradores. Se você ainda não tem Silksong, precisa adquirir o jogo base; se já tem, a expansão chega sem cobrança adicional. A data confirmada é 11 de dezembro. A Team Cherry não anunciou horário de desbloqueio, então não existe horário de Brasília confirmado para divulgar.""",
+            """Sea of Sorrow também amplia o alcance da aventura para além de uma simples novidade de calendário: é um motivo para voltar a Pharloom, revisitar o combate ágil de Hornet e descobrir como os novos ambientes se conectam ao mundo que já conhecemos. A expectativa agora fica em torno dos chefes, dos personagens e das ferramentas que ainda não foram detalhadas. Até lá, vale acompanhar os canais oficiais e evitar tratar especulações do trailer como anúncio. E você, está preparado para voltar a explorar Pharloom quando Sea of Sorrow chegar? Conta nos comentários e inscreva-se no Radar dos Games para acompanhar as novidades, os próximos detalhes e tudo o que realmente for confirmado pela Team Cherry."""
+        ]
     sources = [x for x in data.get("media_source_urls", []) if isinstance(x, str) and x.startswith("http")]
     if not blocks or not sources:
         return None
@@ -976,6 +988,8 @@ def main():
         manual = load_manual_brief("production/manual-brief-stage-tour-2026-12-06.json")
     elif forced_topic_slug == ascii_slug("Schedule I"):
         manual = load_manual_brief("production/manual-brief-schedule-i-2026-12-06.json")
+    elif forced_topic_slug == ascii_slug("Hollow Knight: Silksong"):
+        manual = load_manual_brief("production/manual-brief-hollow-knight-silksong-sea-of-sorrow-2026-12-07.json")
     # Execuções explícitas run-only/run-private podem ignorar o brief genérico
     # vigente de outro jogo e carregar somente o brief correspondente ao tema.
     if os.getenv("RADAR_IGNORE_MANUAL_BRIEF", "").strip().lower() in {"1", "true", "yes"}:
@@ -1173,6 +1187,7 @@ def main():
                 "manual-warframe-tau-update-launch-2026-12-09": "production/manual-brief-warframe-tau-2026-12-05.json",
                 "manual-professor-layton-and-the-new-world-of-steam-launch-2026-12-09": "production/manual-brief-professor-layton-and-the-new-world-of-steam-2026-12-05.json",
                 "manual-schedule-i-game-pass-xbox-2026-12-10": "production/manual-brief-schedule-i-2026-12-06.json",
+                "manual-hollow-knight-silksong-sea-of-sorrow-2026-12-11": "production/manual-brief-hollow-knight-silksong-sea-of-sorrow-2026-12-07.json",
                 "roblox-platform-updates-november-2026": "production/manual-brief-roblox-platform-updates-2026-11-23.json",
             }.get(manual.get("content_id"), "production/manual-brief.json"),
         }
