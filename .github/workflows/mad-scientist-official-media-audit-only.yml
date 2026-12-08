@@ -48,6 +48,9 @@ jobs:
             "official_youtube":{"channel":"HappyTech Games","video_id":"wGGW-mA_rqo","url":"https://www.youtube.com/watch?v=wGGW-mA_rqo"},
             "required_unique_seconds":120
           }
+          for m in report["steam_movies"]:
+            if m.get("id")==257508829:
+              m["hls_url"]="https://video.fastly.steamstatic.com/store_trailers/4304890/598412992/f1555147b43a9ef058a0f6ce373824a621615f2f/1794842634/hls_264_master.m3u8"
           Path("mad-scientist-audit/steam-appdetails.json").write_text(json.dumps(report,indent=2,ensure_ascii=False))
           PY
           python - <<'PY'
