@@ -1,0 +1,167 @@
+{
+  "game": "Dune Mechanic: Survive The Steampunk Era",
+  "appid": 1426870,
+  "steam_app_id": 1426870,
+  "steam_url": "https://store.steampowered.com/app/1426870/Dune_Mechanic_Survive_The_Steampunk_Era/",
+  "developer": "Heaven Brotherhood",
+  "publisher": [
+    "Heaven Brotherhood",
+    "TheGamesFortress"
+  ],
+  "release_date": "2026-12-12",
+  "release_type": "Early Access",
+  "full_release_date": null,
+  "price_brl": null,
+  "price_usd": null,
+  "price_announced": false,
+  "is_free": false,
+  "platforms": [
+    "Windows PC (Steam)"
+  ],
+  "steam_deck_compatibility": "Unknown on the official Steam store page at audit time; do not claim Playable.",
+  "genres": [
+    "Simulation",
+    "Early Access"
+  ],
+  "categories": [
+    "Single-player",
+    "Steam Cloud",
+    "Family Sharing"
+  ],
+  "supported_languages": [
+    "English",
+    "Russian",
+    "French",
+    "Italian",
+    "German",
+    "Spanish - Spain",
+    "Czech",
+    "Korean",
+    "Polish",
+    "Portuguese - Portugal",
+    "Simplified Chinese",
+    "Traditional Chinese",
+    "Turkish",
+    "Ukrainian"
+  ],
+  "premise": "O jogador atravessa um deserto em um dirigível; após uma pane e uma queda, precisa sobreviver com pouca comida e água, explorar ruínas e cavernas, coletar recursos, reparar o dirigível e construir uma base industrial.",
+  "gameplay_features": [
+    "Sobrevivência em um deserto de estética steampunk, em primeira pessoa",
+    "Construção modular de fábricas e máquinas a partir de centenas de peças",
+    "Mineração, coleta de recursos e exploração de ruínas e cavernas",
+    "Pesquisa de tecnologias, motores e combustíveis",
+    "Fundição de minério, fabricação de vidro, química e produção de munição",
+    "Defesa do acampamento e das fábricas contra robôs mecânicos",
+    "Criação e personalização de armas e construção de drones e sistemas de transporte"
+  ],
+  "manual_brief_source": "Steam official appdetails API + official Steam store page + GitHub Actions runner ffprobe audit",
+  "manual_brief_date": "2026-12-08",
+  "content_id": "manual-dune-mechanic-survive-the-steampunk-era-2026-12-12",
+  "title": "Dune Mechanic: Survive The Steampunk Era — Acesso Antecipado chega em 12/12: sobreviva ao deserto steampunk",
+  "headline": "Dune Mechanic: Survive The Steampunk Era entra em Acesso Antecipado em 12 de dezembro. No deserto steampunk, a missão é sobreviver, recuperar seu dirigível, construir fábricas modulares e defender sua base de robôs mecânicos.",
+  "primary_source": "steam_appdetails_1426870",
+  "source_urls": [
+    "https://store.steampowered.com/app/1426870/Dune_Mechanic_Survive_The_Steampunk_Era/",
+    "https://store.steampowered.com/api/appdetails?appids=1426870&cc=br&l=brazilian",
+    "https://store.steampowered.com/app/1778900/"
+  ],
+  "media_source_urls": [
+    "https://video.akamai.steamstatic.com/store_trailers/1426870/326277524/d99e9b5438360d54d3b0d381f2f2a262131ce035/1793033565/hls_264_master.m3u8?t=1793034891"
+  ],
+  "video_urls": [
+    "https://video.akamai.steamstatic.com/store_trailers/1426870/326277524/d99e9b5438360d54d3b0d381f2f2a262131ce035/1793033565/hls_264_master.m3u8?t=1793034891"
+  ],
+  "video_fallback_urls": [],
+  "approved_for_publish": false,
+  "production_blocked": true,
+  "blocking_reason": "AUDITORIA DE MÍDIA REPROVADA: somente 109.154 segundos de vídeo oficial único foram baixados e validados por ffprobe no runner, abaixo do mínimo obrigatório de 120 segundos. Não executar Prompt Mestre nem produção até nova mídia oficial única ser localizada e validada, ou o usuário alterar expressamente o requisito.",
+  "notes": "PAUTA MANUAL TRAVADA PELO LUIZ — Dune Mechanic: Survive The Steampunk Era (Heaven Brotherhood), Steam App ID 1426870. PASSO 1 APENAS. NÃO executar Prompt Mestre, NÃO disparar produção no GitHub Actions, NÃO trocar de jogo. A data 12/12/2026 é a entrada em ACESSO ANTECIPADO, não o lançamento completo/1.0. Steam indica janela estimada de 6–12 meses em Early Access. Não inventar horário de desbloqueio. A Steam API não retornou price_overview: preço em USD e BRL não anunciado/confirmado, não inventar preço. Jogo listado para Windows PC na Steam; Steam Deck aparece como Unknown na página oficial durante esta auditoria. O prólogo/demo é um app separado (1778900) e não forneceu vídeo na API consultada. O único trailer oficial listado pela Steam é o ID 256854196. Não foi encontrado trailer oficial no YouTube do jogo/editora; reuploads de Gamers Anonymous e On Game Trailers são terceiros e não podem ser usados nem contados. Busca PlayStation sem resultado do jogo e busca Xbox sem listagem correspondente; não afirmar versões de console. Path of Exile 2 1.0 está excluído e não deve ser usado.",
+  "media_audit": {
+    "audited_at": "2026-12-08T06:04:00-03:00",
+    "audited_by": "GitHub Actions runner (ubuntu-latest) + ffprobe",
+    "source": "Steam official appdetails API and Steam CDN",
+    "minimum_required_seconds": 120,
+    "workflow_name": "Dune Mechanic 1426870 - Official Media Audit Only",
+    "workflow_run_number": 3,
+    "workflow_run_id": 48025517689,
+    "workflow_run_url": "https://github.com/Luizfcalori/radar-dos-games/actions/runs/48025517689",
+    "artifact_id": 16152320424,
+    "artifact_url": "https://github.com/Luizfcalori/radar-dos-games/actions/runs/48025517689/artifacts/16152320424",
+    "official_steam_movies": [
+      {
+        "id": 256854196,
+        "name": "Trailer",
+        "stream_url": "https://video.akamai.steamstatic.com/store_trailers/1426870/326277524/d99e9b5438360d54d3b0d381f2f2a262131ce035/1793033565/hls_264_master.m3u8?t=1793034891",
+        "page_url": "https://store.steampowered.com/app/1426870/",
+        "validated_in_github_actions": true,
+        "validated_by_ffprobe": true,
+        "duration_seconds": 109.154362,
+        "resolution": "1920x1080",
+        "codecs": [
+          "h264",
+          "aac"
+        ],
+        "file_size_bytes": 80397198,
+        "runner_output": "dune-audit/steam-trailer-ffprobe.json",
+        "counted_unique_seconds": 109.154362,
+        "notes": "Download do HLS oficial Steam no runner e ffprobe identificaram streams H.264/AAC e duração de 109.154362s. O log do FFmpeg registrou alguns avisos de pacotes/NAL corrompidos em segmentos, mas o arquivo foi gerado e o ffprobe conseguiu identificar os streams e a duração. Para a soma conservadora, contar apenas 109.154s."
+      }
+    ],
+    "other_official_videos": [
+      {
+        "source": "Steam page extra",
+        "filename": "912212eeb4a76c9aa52f03376050ae5f.mp4",
+        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426870/extras/912212eeb4a76c9aa52f03376050ae5f.mp4",
+        "classification": "Loop de máquinas de aproximadamente 3 segundos; não é trailer nem sequência audiovisual única",
+        "validated_in_github_actions": true,
+        "validated_by_ffprobe": true,
+        "duration_seconds": 3.6,
+        "resolution": "616x346",
+        "codec": "h264",
+        "file_size_bytes": 97439,
+        "counted_unique_seconds": 0,
+        "exclusion_reason": "Loop curto de máquinas, não conta como vídeo oficial único utilizável para o mínimo de 120s."
+      }
+    ],
+    "third_party_videos": [
+      {
+        "source": "Gamers Anonymous",
+        "title": "Dune Mechanic : Survive The Steampunk Era Steam Trailer",
+        "video_id": "7FduoxqyxPw",
+        "duration_seconds": 110,
+        "official": false,
+        "validated_in_github_actions": false,
+        "counted_unique_seconds": 0,
+        "exclusion_reason": "Reupload de terceiros; não é canal oficial do jogo/editora."
+      },
+      {
+        "source": "On Game Trailers",
+        "duration_seconds": 91,
+        "official": false,
+        "validated_in_github_actions": false,
+        "counted_unique_seconds": 0,
+        "exclusion_reason": "Reupload de terceiros; não é canal oficial do jogo/editora."
+      }
+    ],
+    "deduplication_note": "O extra Steam de 3.6s é um loop curto, não um trailer e não acrescenta segundos únicos. Reuploads do trailer em canais de terceiros são excluídos por proveniência. Vídeos oficiais de YouTube não encontrados nos canais oficiais consultados.",
+    "total_unique_official_video_seconds": 109.154362,
+    "total_counted_unique_seconds": 109.154362,
+    "validated_in_github_actions": true,
+    "validated_by_ffprobe": true,
+    "validation_source": "GitHub Actions ubuntu-latest runner; ffmpeg download + ffprobe",
+    "runner_validation_pending": false,
+    "deficit_seconds": 10.845638,
+    "audit_conclusion": "AUDITORIA REPROVADA — 109.154s oficiais únicos validados < 120s exigidos. Déficit de 10.846s. Produção bloqueada.",
+    "decision": "REPROVADA",
+    "production_authorized": false
+  },
+  "editorial_rules": {
+    "DATE_RULES": "Dizer que o jogo entra em ACESSO ANTECIPADO em 12/12/2026. Não chamar de lançamento completo/1.0. Não inventar horário de desbloqueio.",
+    "PRICE_RULES": "Steam appdetails não retornou price_overview. Não inventar preço em reais ou dólares nem dizer que é grátis.",
+    "PLATFORM_RULES": "Confirmado na Steam para Windows PC. Steam Deck aparece como Unknown na página oficial consultada. Não anunciar PlayStation ou Xbox sem listagem oficial.",
+    "MEDIA_RULES": "Somente material audiovisual oficial. Trailer oficial Steam ID 256854196, HLS 109.154s. Extra Steam 3.6s é loop e não conta. Não usar reuploads de terceiros. Não contar vídeos de YouTube sem download e validação por ffprobe no runner.",
+    "MEDIA_GATE": "Mínimo obrigatório de 120 segundos únicos oficiais validados no runner. Estado atual: 109.154s, reprovado por déficit de 10.846s. Não disparar Prompt Mestre nem produção até nova mídia oficial distinta e válida ser encontrada.",
+    "NO_REPEAT_RULE": "Path of Exile 2 1.0 está excluído e não pode ser usado como alternativa.",
+    "GAME_LOCK": "JOGO TRAVADO PELO LUIZ: Dune Mechanic: Survive The Steampunk Era. Não trocar de jogo."
+  }
+}
