@@ -43,7 +43,7 @@ jobs:
           req=urllib.request.Request(page,headers={"User-Agent":"Mozilla/5.0"})
           with urllib.request.urlopen(req,timeout=30) as r: body=r.read().decode("utf-8","ignore")
           needle="912212eeb4a76c9aa52f03376050ae5f.mp4"
-          matches=re.findall(r'https?://[^"\\s<>]*'+re.escape(needle),html.unescape(body))
+          matches=re.findall(r'https?://[^"\s<>]*'+re.escape(needle),html.unescape(body))
           if matches:
               extra=matches[0].replace("\\u0026","&")
           else:
@@ -51,8 +51,8 @@ jobs:
           report["steam_extra_loop"]={"filename":needle,"url":extra,"classification":"official Steam page extra loop, not a trailer; excluded from unique trailer total"}
           open("dune-audit/steam-appdetails.json","w").write(json.dumps(report,indent=2,ensure_ascii=False))
           with open("dune-audit/media.env","w") as f:
-              f.write("TRAILER_URL='"+trailer+"'\\n")
-              f.write("EXTRA_URL='"+(extra or "")+"'\\n")
+              f.write("TRAILER_URL='"+trailer+"'\n")
+              f.write("EXTRA_URL='"+(extra or "")+"'\n")
           PY
           set -a
           source dune-audit/media.env
