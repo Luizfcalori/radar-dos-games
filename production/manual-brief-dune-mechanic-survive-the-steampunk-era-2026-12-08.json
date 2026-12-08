@@ -75,7 +75,7 @@
   "approved_for_publish": true,
   "production_blocked": false,
   "blocking_reason": null,
-  "notes": "PAUTA MANUAL TRAVADA PELO LUIZ — Dune Mechanic: Survive The Steampunk Era (Heaven Brotherhood), Steam App ID 1426870. PASSO 1 APENAS. NÃO executar Prompt Mestre, NÃO disparar produção no GitHub Actions, NÃO trocar de jogo. A data 12/12/2026 é a entrada em ACESSO ANTECIPADO, não o lançamento completo/1.0. Steam indica janela estimada de 6–12 meses em Early Access. Não inventar horário de desbloqueio. A Steam API não retornou price_overview: preço em USD e BRL não anunciado/confirmado, não inventar preço. Jogo listado para Windows PC na Steam; Steam Deck aparece como Unknown na página oficial durante esta auditoria. O prólogo/demo é um app separado (1778900) e não forneceu vídeo na API consultada. O único trailer oficial listado pela Steam é o ID 256854196. Não foi encontrado trailer oficial no YouTube do jogo/editora; reuploads de Gamers Anonymous e On Game Trailers são terceiros e não podem ser usados nem contados. Busca PlayStation sem resultado do jogo e busca Xbox sem listagem correspondente; não afirmar versões de console. Path of Exile 2 1.0 está excluído e não deve ser usado. EXCEÇÃO EXPRESSA DO LUIZ EM 08/12/2026 ÀS 09:48 (-03): mínimo de 120s relaxado exclusivamente para esta produção; autorizado produzir com 109.154362s oficiais únicos validados por ffprobe. Não aplicar a exceção a outros jogos. Regras: Early Access em 12/12/2026, sem preço confirmado, sem horário de desbloqueio.",
+  "notes": "PAUTA MANUAL TRAVADA PELO LUIZ — produção autorizada em 08/12/2026. Dune Mechanic: Survive The Steampunk Era (Heaven Brotherhood), Steam App ID 1426870. A data 12/12/2026 é a entrada em ACESSO ANTECIPADO, não lançamento completo/1.0. Steam indica janela estimada de 6–12 meses em Early Access. Não inventar horário de desbloqueio. Preço em USD e BRL não anunciado/confirmado; não inventar preço. Jogo listado para Windows PC; Steam Deck Unknown. O trailer oficial Steam ID 256854196 é a única mídia em movimento aprovada, 109.154362s únicos validados por ffprobe; exceção expressa do Luiz em 08/12/2026 às 09:48 (-03) relaxa o mínimo de 120s exclusivamente para esta produção. Não usar vídeos de terceiros nem Mad Scientist Simulator. Imagens estáticas oficiais da página Steam do AppID 1426870 podem complementar as cenas como contexto visual, sem serem apresentadas como gameplay em movimento; sua procedência é verificada pelo AppID, papel e URL CDN oficial. Não relaxar outros gates: revisão de intervalos, ausência de repetição, alinhamento fala-imagem, QA visual, 1 Master + exatamente 3 Shorts, Shorts >=60s, YouTube privado e importação de exatamente 3 Shorts no TikTok Helper. Não trocar de jogo.",
   "media_audit": {
     "audited_at": "2026-12-08T06:04:00-03:00",
     "audited_by": "GitHub Actions runner (ubuntu-latest) + ffprobe",
@@ -184,5 +184,6 @@
     "Um dirigível cai no deserto steampunk — e sua sobrevivência depende de transformar sucata em uma fábrica que funcione.",
     "Em Dune Mechanic, você monta cada máquina peça por peça e ainda precisa defender sua base de robôs mecânicos.",
     "Armas, drones, veículos e fábricas modulares: Dune Mechanic entra em Acesso Antecipado em 12 de dezembro — sem preço ou horário de desbloqueio confirmado."
-  ]
+  ],
+  "allow_official_subject_fallback": true
 }
