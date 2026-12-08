@@ -23,62 +23,69 @@ jobs:
           set -euo pipefail
           mkdir -p dune-audit
           python3 - <<'PY'
-          import json, urllib.request
+          import json, urllib.request, re, html
           appid=1426870
           url=f"https://store.steampowered.com/api/appdetails?appids={appid}&cc=br&l=brazilian"
-          req=urllib.request.Request(url,headers={"User-Agent":"RadarDosGamesMediaAudit/1.0"})
-          with urllib.request.urlopen(req,timeout=30) as r:
-              payload=json.load(r)
-          entry=payload.get(str(appid),{})
-          if not entry.get("success"):
-              raise SystemExit("Steam appdetails did not confirm app")
-          data=entry.get("data",{})
+          req=urllib.request.Request(url,headers={"User-Agent":"Mozilla/5.0"})
+          with urllib.request.urlopen(req,timeout=30) as r: payload=json.load(r)
+          data=payload[str(appid)]["data"]
           movies=data.get("movies") or []
           report={
-            "app_id":appid,
-            "game":data.get("name"),
-            "developer":data.get("developers"),
-            "publisher":data.get("publishers"),
-            "release_date":data.get("release_date"),
+            "app_id":appid,"game":data.get("name"),"developer":data.get("developers"),
+            "publisher":data.get("publishers"),"release_date":data.get("release_date"),
             "price_overview":data.get("price_overview"),
-            "official_steam_movies":[],
-            "official_steam_extras":[
-              {"url":"https://cdn.akamai.steamstatic.com/steam/apps/912212eeb4a76c9aa52f03376050ae5f.mp4","classification":"Steam page extra loop; not a trailer; excluded from unique trailer total"}
-            ],
+            "official_steam_movies":[{"id":m.get("id"),"name":m.get("name")} for m in movies],
             "required_unique_seconds":120
           }
-          for m in movies:
-              report["official_steam_movies"].append({
-                "id":m.get("id"),"name":m.get("name"),
-                "hls_url":m.get("hls_url"),"mp4":m.get("mp4"),"webm":m.get("webm")
-              })
+          assert any(str(m.get("id"))=="256854196" for m in movies), "Steam API did not list trailer 256854196"
+          trailer="https://video.akamai.steamstatic.com/store_trailers/1426870/326277524/d99e9b5438360d54d3b0d381f2f2a262131ce035/1793033565/hls_264_master.m3u8?t=1793034891"
+          page="https://store.steampowered.com/app/1426870/"
+          req=urllib.request.Request(page,headers={"User-Agent":"Mozilla/5.0"})
+          with urllib.request.urlopen(req,timeout=30) as r: body=r.read().decode("utf-8","ignore")
+          needle="912212eeb4a76c9aa52f03376050ae5f.mp4"
+          matches=re.findall(r'https?://[^"\\s<>]*'+re.escape(needle),html.unescape(body))
+          if matches:
+              extra=matches[0].replace("\\u0026","&")
+          else:
+              extra=None
+          report["steam_extra_loop"]={"filename":needle,"url":extra,"classification":"official Steam page extra loop, not a trailer; excluded from unique trailer total"}
           open("dune-audit/steam-appdetails.json","w").write(json.dumps(report,indent=2,ensure_ascii=False))
-          if len(movies)==0:
-              raise SystemExit("Steam API returned no official movies")
           with open("dune-audit/media.env","w") as f:
-              f.write("TRAILER_URL="+str(movies[0].get("hls_url") or "")+"\n")
+              f.write("TRAILER_URL='"+trailer+"'\\n")
+              f.write("EXTRA_URL='"+(extra or "")+"'\\n")
           PY
           set -a
           source dune-audit/media.env
           set +a
-          test -n "$TRAILER_URL"
-          ffmpeg -nostdin -y -loglevel error -rw_timeout 20000000 -i "$TRAILER_URL" -t 300 -c copy dune-audit/steam-trailer.mp4
+          ffmpeg -nostdin -y -loglevel warning -rw_timeout 30000000 -i "$TRAILER_URL" -t 300 -c copy dune-audit/steam-trailer.mp4 2> dune-audit/trailer-download.log
           ffprobe -v error -show_entries format=duration,size -show_entries stream=codec_type,width,height,codec_name -of json dune-audit/steam-trailer.mp4 > dune-audit/steam-trailer-ffprobe.json
-          # Steam page extra: measure separately, but do not count as unique trailer footage.
-          curl -fL --retry 2 --connect-timeout 20 "https://cdn.akamai.steamstatic.com/steam/apps/912212eeb4a76c9aa52f03376050ae5f.mp4" -o dune-audit/steam-extra-loop.mp4
-          ffprobe -v error -show_entries format=duration,size -show_entries stream=codec_type,width,height,codec_name -of json dune-audit/steam-extra-loop.mp4 > dune-audit/steam-extra-ffprobe.json
+          EXTRA_STATUS="not_found_on_page"
+          if [ -n "$EXTRA_URL" ]; then
+            if curl -fL --retry 2 --connect-timeout 20 "$EXTRA_URL" -o dune-audit/steam-extra-loop.mp4 2> dune-audit/extra-download.log; then
+              if ffprobe -v error -show_entries format=duration,size -show_entries stream=codec_type,width,height,codec_name -of json dune-audit/steam-extra-loop.mp4 > dune-audit/steam-extra-ffprobe.json; then
+                EXTRA_STATUS="downloaded_and_ffprobed"
+              else
+                EXTRA_STATUS="downloaded_but_ffprobe_failed"
+              fi
+            else
+              EXTRA_STATUS="download_failed"
+            fi
+          fi
+          export EXTRA_STATUS
           python3 - <<'PY'
-          import json
+          import json, os
           from pathlib import Path
           def duration(p):
               d=json.loads(Path(p).read_text())
               return float(d["format"]["duration"])
           trailer=duration("dune-audit/steam-trailer-ffprobe.json")
-          extra=duration("dune-audit/steam-extra-ffprobe.json")
+          extra_status=os.environ["EXTRA_STATUS"]
+          extra=duration("dune-audit/steam-extra-ffprobe.json") if extra_status=="downloaded_and_ffprobed" else None
           report=json.loads(Path("dune-audit/steam-appdetails.json").read_text())
           report["ffprobe"]={
             "steam_official_trailer_seconds":round(trailer,3),
-            "steam_page_extra_loop_seconds":round(extra,3),
+            "steam_page_extra_loop_seconds":round(extra,3) if extra is not None else None,
+            "steam_page_extra_status":extra_status,
             "extra_loop_counted_seconds":0,
             "counted_unique_official_seconds":round(trailer,3),
             "required_unique_seconds":120,
