@@ -82,11 +82,11 @@
     "source": "Steam official appdetails API and Steam CDN",
     "minimum_required_seconds": 120,
     "workflow_name": "Dune Mechanic 1426870 - Official Media Audit Only",
-    "workflow_run_number": 3,
-    "workflow_run_id": 48025517689,
-    "workflow_run_url": "https://github.com/Luizfcalori/radar-dos-games/actions/runs/48025517689",
-    "artifact_id": 16152320424,
-    "artifact_url": "https://github.com/Luizfcalori/radar-dos-games/actions/runs/48025517689/artifacts/16152320424",
+    "workflow_run_number": 4,
+    "workflow_run_id": 48025668784,
+    "workflow_run_url": "https://github.com/Luizfcalori/radar-dos-games/actions/runs/48025668784",
+    "artifact_id": 16152465077,
+    "artifact_url": "https://github.com/Luizfcalori/radar-dos-games/actions/runs/48025668784/artifacts/16152465077",
     "official_steam_movies": [
       {
         "id": 256854196,
@@ -111,7 +111,7 @@
       {
         "source": "Steam page extra",
         "filename": "912212eeb4a76c9aa52f03376050ae5f.mp4",
-        "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426870/extras/912212eeb4a76c9aa52f03376050ae5f.mp4",
+        "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1426870/extras/912212eeb4a76c9aa52f03376050ae5f.mp4",
         "classification": "Loop de máquinas de aproximadamente 3 segundos; não é trailer nem sequência audiovisual única",
         "validated_in_github_actions": true,
         "validated_by_ffprobe": true,
