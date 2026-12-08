@@ -1,7 +1,7 @@
 {
   "version": 2,
   "source_channel": "https://www.youtube.com/@Radardosgamesbr/shorts",
-  "updated_at": "2026-12-08T14:00:52.837785+00:00",
+  "updated_at": "2026-12-08T15:58:15.425668+00:00",
   "items": [
     {
       "id": "um-dirigivel-cai-no-deserto-steampunk-e-sua-sobrevivenc-approved-48068625852-short-1",
@@ -155,9 +155,13 @@
       "source_run_id": 47304196011,
       "short_number": 1,
       "approved_at": "2026-12-04T09:48:57.778239+00:00",
-      "source": "approved_production_artifact_auto",
+      "source": "youtube_channel",
       "media_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/guns-of-eschaton-chega-em-08-12-faroeste-apocaliptico-e-47304196011-short-1.mp4",
-      "thumbnail_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/guns-of-eschaton-chega-em-08-12-faroeste-apocaliptico-e-47304196011-short-1.jpg"
+      "thumbnail_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/guns-of-eschaton-chega-em-08-12-faroeste-apocaliptico-e-47304196011-short-1.jpg",
+      "youtube_id": "0rakOtKKzn4",
+      "youtube_url": "https://www.youtube.com/shorts/0rakOtKKzn4",
+      "youtube_published_at": null,
+      "synced_at": "2026-12-08T15:58:15.425668+00:00"
     },
     {
       "id": "guns-of-eschaton-chega-em-08-12-faroeste-apocaliptico-e-approved-47304196011-short-2",
@@ -167,9 +171,13 @@
       "source_run_id": 47304196011,
       "short_number": 2,
       "approved_at": "2026-12-04T09:48:57.778239+00:00",
-      "source": "approved_production_artifact_auto",
+      "source": "youtube_channel",
       "media_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/guns-of-eschaton-chega-em-08-12-faroeste-apocaliptico-e-47304196011-short-2.mp4",
-      "thumbnail_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/guns-of-eschaton-chega-em-08-12-faroeste-apocaliptico-e-47304196011-short-2.jpg"
+      "thumbnail_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/guns-of-eschaton-chega-em-08-12-faroeste-apocaliptico-e-47304196011-short-2.jpg",
+      "youtube_id": "hKLKbxPZqic",
+      "youtube_url": "https://www.youtube.com/shorts/hKLKbxPZqic",
+      "youtube_published_at": null,
+      "synced_at": "2026-12-08T15:58:15.425668+00:00"
     },
     {
       "id": "guns-of-eschaton-chega-em-08-12-faroeste-apocaliptico-e-approved-47304196011-short-3",
@@ -179,9 +187,13 @@
       "source_run_id": 47304196011,
       "short_number": 3,
       "approved_at": "2026-12-04T09:48:57.778239+00:00",
-      "source": "approved_production_artifact_auto",
+      "source": "youtube_channel",
       "media_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/guns-of-eschaton-chega-em-08-12-faroeste-apocaliptico-e-47304196011-short-3.mp4",
-      "thumbnail_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/guns-of-eschaton-chega-em-08-12-faroeste-apocaliptico-e-47304196011-short-3.jpg"
+      "thumbnail_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/guns-of-eschaton-chega-em-08-12-faroeste-apocaliptico-e-47304196011-short-3.jpg",
+      "youtube_id": "9K0K_aUsLFk",
+      "youtube_url": "https://www.youtube.com/shorts/9K0K_aUsLFk",
+      "youtube_published_at": null,
+      "synced_at": "2026-12-08T15:58:15.425668+00:00"
     },
     {
       "id": "o-infiltrator-chegou-o-shadow-vai-usar-armadilhas-venen-approved-47135769970-short-1",
