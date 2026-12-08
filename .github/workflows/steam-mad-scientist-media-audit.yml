@@ -18,8 +18,7 @@ jobs:
           python-version: "3.11"
       - name: Install FFmpeg and audit dependencies
         run: |
-          sudo apt-get update
-          sudo apt-get install -y ffmpeg
+          ffmpeg -version
           python -m pip install --upgrade pip requests yt-dlp
       - name: Download and validate official Steam and YouTube media
         shell: bash
