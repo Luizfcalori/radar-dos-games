@@ -3,7 +3,7 @@ on:
   push:
     branches: [main]
     paths:
-      - ".github/workflows/steam-mad-scientist-media-audit.yml"
+      - ".github/workflows/mad-scientist-official-media-audit-only.yml"
   workflow_dispatch:
 permissions:
   contents: read
@@ -18,7 +18,8 @@ jobs:
           python-version: "3.11"
       - name: Install FFmpeg and audit dependencies
         run: |
-          ffmpeg -version
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg
           python -m pip install --upgrade pip requests yt-dlp
       - name: Download and validate official Steam and YouTube media
         shell: bash
