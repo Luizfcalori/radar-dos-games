@@ -1191,6 +1191,7 @@ def main():
                 "manual-professor-layton-and-the-new-world-of-steam-launch-2026-12-09": "production/manual-brief-professor-layton-and-the-new-world-of-steam-2026-12-05.json",
                 "manual-schedule-i-game-pass-xbox-2026-12-10": "production/manual-brief-schedule-i-2026-12-06.json",
                 "manual-hollow-knight-silksong-sea-of-sorrow-2026-12-11": "production/manual-brief-hollow-knight-silksong-sea-of-sorrow-2026-12-07.json",
+                "manual-dune-mechanic-survive-the-steampunk-era-2026-12-12": "production/manual-brief-dune-mechanic-survive-the-steampunk-era-2026-12-08.json",
                 "roblox-platform-updates-november-2026": "production/manual-brief-roblox-platform-updates-2026-11-23.json",
             }.get(manual.get("content_id"), "production/manual-brief.json"),
         }
