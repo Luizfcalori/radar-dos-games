@@ -41,6 +41,7 @@ on:
       - "src/repetition_policy.py"
       - "src/premium_v4_qa.py"
       - "src/continuity.py"
+      - "src/semantic_gate.py"
       - "src/visual_inspector.py"
       - "src/vision_semantics.py"
       - "src/voice.py"
