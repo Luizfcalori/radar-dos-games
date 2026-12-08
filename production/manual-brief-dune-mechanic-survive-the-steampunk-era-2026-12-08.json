@@ -72,10 +72,10 @@
     "https://video.akamai.steamstatic.com/store_trailers/1426870/326277524/d99e9b5438360d54d3b0d381f2f2a262131ce035/1793033565/hls_264_master.m3u8?t=1793034891"
   ],
   "video_fallback_urls": [],
-  "approved_for_publish": false,
-  "production_blocked": true,
-  "blocking_reason": "AUDITORIA DE MÍDIA REPROVADA: somente 109.154 segundos de vídeo oficial único foram baixados e validados por ffprobe no runner, abaixo do mínimo obrigatório de 120 segundos. Não executar Prompt Mestre nem produção até nova mídia oficial única ser localizada e validada, ou o usuário alterar expressamente o requisito.",
-  "notes": "PAUTA MANUAL TRAVADA PELO LUIZ — Dune Mechanic: Survive The Steampunk Era (Heaven Brotherhood), Steam App ID 1426870. PASSO 1 APENAS. NÃO executar Prompt Mestre, NÃO disparar produção no GitHub Actions, NÃO trocar de jogo. A data 12/12/2026 é a entrada em ACESSO ANTECIPADO, não o lançamento completo/1.0. Steam indica janela estimada de 6–12 meses em Early Access. Não inventar horário de desbloqueio. A Steam API não retornou price_overview: preço em USD e BRL não anunciado/confirmado, não inventar preço. Jogo listado para Windows PC na Steam; Steam Deck aparece como Unknown na página oficial durante esta auditoria. O prólogo/demo é um app separado (1778900) e não forneceu vídeo na API consultada. O único trailer oficial listado pela Steam é o ID 256854196. Não foi encontrado trailer oficial no YouTube do jogo/editora; reuploads de Gamers Anonymous e On Game Trailers são terceiros e não podem ser usados nem contados. Busca PlayStation sem resultado do jogo e busca Xbox sem listagem correspondente; não afirmar versões de console. Path of Exile 2 1.0 está excluído e não deve ser usado.",
+  "approved_for_publish": true,
+  "production_blocked": false,
+  "blocking_reason": null,
+  "notes": "PAUTA MANUAL TRAVADA PELO LUIZ — Dune Mechanic: Survive The Steampunk Era (Heaven Brotherhood), Steam App ID 1426870. PASSO 1 APENAS. NÃO executar Prompt Mestre, NÃO disparar produção no GitHub Actions, NÃO trocar de jogo. A data 12/12/2026 é a entrada em ACESSO ANTECIPADO, não o lançamento completo/1.0. Steam indica janela estimada de 6–12 meses em Early Access. Não inventar horário de desbloqueio. A Steam API não retornou price_overview: preço em USD e BRL não anunciado/confirmado, não inventar preço. Jogo listado para Windows PC na Steam; Steam Deck aparece como Unknown na página oficial durante esta auditoria. O prólogo/demo é um app separado (1778900) e não forneceu vídeo na API consultada. O único trailer oficial listado pela Steam é o ID 256854196. Não foi encontrado trailer oficial no YouTube do jogo/editora; reuploads de Gamers Anonymous e On Game Trailers são terceiros e não podem ser usados nem contados. Busca PlayStation sem resultado do jogo e busca Xbox sem listagem correspondente; não afirmar versões de console. Path of Exile 2 1.0 está excluído e não deve ser usado. EXCEÇÃO EXPRESSA DO LUIZ EM 08/12/2026 ÀS 09:48 (-03): mínimo de 120s relaxado exclusivamente para esta produção; autorizado produzir com 109.154362s oficiais únicos validados por ffprobe. Não aplicar a exceção a outros jogos. Regras: Early Access em 12/12/2026, sem preço confirmado, sem horário de desbloqueio.",
   "media_audit": {
     "audited_at": "2026-12-08T06:04:00-03:00",
     "audited_by": "GitHub Actions runner (ubuntu-latest) + ffprobe",
@@ -151,17 +151,33 @@
     "validation_source": "GitHub Actions ubuntu-latest runner; ffmpeg download + ffprobe",
     "runner_validation_pending": false,
     "deficit_seconds": 10.845638,
-    "audit_conclusion": "AUDITORIA REPROVADA — 109.154s oficiais únicos validados < 120s exigidos. Déficit de 10.846s. Produção bloqueada.",
-    "decision": "REPROVADA",
-    "production_authorized": false
+    "audit_conclusion": "APROVADA POR EXCEÇÃO EXPRESSA DO USUÁRIO — 109.154362s oficiais únicos validados.",
+    "decision": "APROVADA_POR_EXCECAO",
+    "production_authorized": true
   },
   "editorial_rules": {
     "DATE_RULES": "Dizer que o jogo entra em ACESSO ANTECIPADO em 12/12/2026. Não chamar de lançamento completo/1.0. Não inventar horário de desbloqueio.",
     "PRICE_RULES": "Steam appdetails não retornou price_overview. Não inventar preço em reais ou dólares nem dizer que é grátis.",
     "PLATFORM_RULES": "Confirmado na Steam para Windows PC. Steam Deck aparece como Unknown na página oficial consultada. Não anunciar PlayStation ou Xbox sem listagem oficial.",
     "MEDIA_RULES": "Somente material audiovisual oficial. Trailer oficial Steam ID 256854196, HLS 109.154s. Extra Steam 3.6s é loop e não conta. Não usar reuploads de terceiros. Não contar vídeos de YouTube sem download e validação por ffprobe no runner.",
-    "MEDIA_GATE": "Mínimo obrigatório de 120 segundos únicos oficiais validados no runner. Estado atual: 109.154s, reprovado por déficit de 10.846s. Não disparar Prompt Mestre nem produção até nova mídia oficial distinta e válida ser encontrada.",
+    "MEDIA_GATE": "Exceção expressa do usuário: 109.154362s oficiais únicos validados por ffprobe são suficientes exclusivamente para esta produção.",
     "NO_REPEAT_RULE": "Path of Exile 2 1.0 está excluído e não pode ser usado como alternativa.",
     "GAME_LOCK": "JOGO TRAVADO PELO LUIZ: Dune Mechanic: Survive The Steampunk Era. Não trocar de jogo."
-  }
+  },
+  "editorial_override": {
+    "authorized_by": "Luiz",
+    "authorized_at": "2026-12-08T09:48:00-03:00",
+    "scope": "Somente esta produção Dune Mechanic",
+    "minimum_official_media_seconds_relaxed": true,
+    "validated_official_unique_media_seconds": 109.154362,
+    "previous_minimum_seconds": 120,
+    "production_authorized": true
+  },
+  "script_blocks": [
+    "Tem um jogo de sobrevivência com uma proposta bem diferente chegando à Steam em 12 de dezembro: Dune Mechanic: Survive The Steampunk Era. E atenção à data: é a entrada em Acesso Antecipado, não o lançamento completo nem a versão 1.0. A ideia começa com uma viagem pelo deserto em um dirigível. O motor falha, a aeronave cai e o jogador fica em uma região hostil, com pouca comida e água. A primeira missão é sobreviver, explorar o que restou ao redor e reunir materiais para reparar o dirigível. Mas esse é só o começo: o objetivo maior é transformar um acampamento improvisado em uma base industrial funcional, capaz de produzir recursos e se defender sozinha.",
+    "O diferencial de Dune Mechanic está na construção modular. Em vez de simplesmente colocar uma fábrica pronta no chão, o jogador monta máquinas e estruturas peça por peça, conectando componentes e mantendo motores em funcionamento. A exploração leva a ruínas e cavernas onde é possível procurar minérios, madeira, alimentos e água. Esses recursos alimentam uma cadeia de produção que inclui fundição, fabricação de vidro, química, pesquisa de tecnologias e desenvolvimento de combustíveis. O gerenciamento promete ser exigente: a descrição oficial alerta que a progressão é deliberadamente lenta, que os recursos podem acabar e que será necessário cuidar constantemente das fábricas. Planejamento e manutenção fazem parte do desafio, não são tarefas opcionais.",
+    "E a sobrevivência não termina quando a base começa a funcionar. Robôs mecânicos podem atacar o acampamento e desmontar suas instalações em busca de peças, então será preciso preparar defesas e fabricar armamentos. O jogo promete personalização de armas que vai de pistolas e revólveres a rifles, metralhadoras e lançadores de granadas, além da fabricação manual de munição. Também será possível desenvolver drones para transportar recursos, criar sistemas de transporte, montar veículos e melhorar o personagem com habilidades e um exoesqueleto para carregar peças pesadas. A proposta mistura exploração em primeira pessoa, crafting, gestão de recursos, construção de fábricas e defesa de base em um cenário steampunk.",
+    "Na página oficial, os desenvolvedores explicam que o Acesso Antecipado servirá para ajustar progressão, tempos de fabricação, disponibilidade de recursos e dificuldade dos combates com ajuda do feedback da comunidade. A versão inicial é descrita como uma experiência single-player jogável, mas ainda em desenvolvimento, sujeita a bugs, problemas de balanceamento e áreas que precisam de acabamento. O estúdio estima permanecer em Acesso Antecipado por aproximadamente seis a doze meses, uma previsão que pode mudar conforme o desenvolvimento. A equipe também planeja ampliar receitas de crafting, componentes, tecnologias e equipamentos, além de melhorar exploração, tutoriais, interface e desempenho.",
+    "Outro detalhe importante para quem está acompanhando a chegada: a Steam confirma 12 de dezembro de 2026 como a data de entrada em Acesso Antecipado, mas não informa um horário de desbloqueio. Também não há preço publicado na consulta atual à API da Steam, então não existe valor confirmado em dólares ou reais para anunciar. O jogo está listado para Windows PC e a compatibilidade com Steam Deck aparece como desconhecida. Portanto, não vamos prometer versões de console, preço ou horário que ainda não foram confirmados. Dune Mechanic chega com uma proposta de sobrevivência industrial: sair de um acidente no deserto, construir uma cadeia de produção do zero e defender cada máquina que mantém a base viva. Se curte jogos em que cada recurso conta e cada engrenagem tem uma função, vale colocar na lista de desejos e acompanhar a estreia em Acesso Antecipado no dia 12."
+  ]
 }
