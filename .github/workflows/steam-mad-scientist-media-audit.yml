@@ -44,6 +44,7 @@ jobs:
             "price_overview":data.get("price_overview"),
             "steam_movies":[{"id":m.get("id"),"name":m.get("name"),"hls_url":m.get("hls_url"),"mp4":m.get("mp4")} for m in (data.get("movies") or [])],
             "steam_extras_urls":extras,
+            "hls_candidates":hls_candidates,
             "official_youtube":{"channel":"HappyTech Games","video_id":"wGGW-mA_rqo","url":"https://www.youtube.com/watch?v=wGGW-mA_rqo"},
             "required_unique_seconds":120
           }
