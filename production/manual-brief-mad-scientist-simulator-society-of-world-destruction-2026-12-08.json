@@ -73,40 +73,183 @@
       "status": "No official Xbox Store listing found in search for exact game title; do not claim Xbox platform"
     },
     "youtube": {
-      "channel": "HappyTech Games",
+      "channel": "HappyTech Games / HAPPYTECH",
+      "official_channel_handle": "@HappyTechTr",
+      "official_channel_url": "https://www.youtube.com/@HappyTechTr",
+      "channel_reference": "SteamDB app metadata lists the channel as an official social link for App 4304890; game developer's official website is happytechgames.com.",
       "video_id": "wGGW-mA_rqo",
       "url": "https://www.youtube.com/watch?v=wGGW-mA_rqo",
-      "title": "Mad Scientist Simulator – Society of World Destruction | Official Trailer",
-      "published_date": "2026-11-24",
-      "reported_duration_seconds": 50,
-      "official_channel_association": "Video is identified by user as official HappyTech Games channel; download/provenance attempt in runner could not retrieve metadata because YouTube demanded sign-in."
+      "user_reported_title": "Mad Scientist Simulator – Society of World Destruction | Official Trailer",
+      "user_reported_published_date": "2026-11-24",
+      "user_reported_duration_seconds": 50,
+      "runner_download_attempted": true,
+      "runner_download_succeeded": false,
+      "runner_error": "yt-dlp could not retrieve the video: YouTube returned 'Sign in to confirm you’re not a bot'. No file was available for ffprobe.",
+      "ffprobe_validated": false,
+      "counted_unique_seconds": 0,
+      "notes": "Não somado. Mesmo se o vídeo for o mesmo corte do trailer Steam, não seria conteúdo único adicional; a tentativa de download no runner falhou, então não houve validação de duração."
     }
   },
   "media_source_urls": [
     "https://store.steampowered.com/app/4304890/Mad_Scientist_Simulator_Society_of_World_Destruction/",
+    "https://video.fastly.steamstatic.com/store_trailers/4304890/598412992/f1555147b43a9ef058a0f6ce373824a621615f2f/1794842634/hls_264_master.m3u8",
     "https://www.youtube.com/watch?v=wGGW-mA_rqo"
   ],
-  "video_urls": [],
+  "video_urls": [
+    "https://video.fastly.steamstatic.com/store_trailers/4304890/598412992/f1555147b43a9ef058a0f6ce373824a621615f2f/1794842634/hls_264_master.m3u8"
+  ],
   "video_fallback_urls": [],
   "approved_for_publish": false,
   "production_blocked": true,
-  "blocking_reason": "Aguardando conclusão da auditoria de mídia oficial no GitHub Actions runner. Não executar Prompt Mestre nem produção até validar pelo menos 120 segundos únicos oficiais por ffprobe.",
-  "notes": "PASSO 1 APENAS — JOGO TRAVADO PELO LUIZ em 08/12/2026 às 08:59: Mad Scientist Simulator – Society of World Destruction, Steam App ID 4304890, para vídeo de postagem em 12/12/2026. Não usar Dune Mechanic: Survive The Steampunk Era (bloqueado por auditoria anterior) nem Path of Exile 2 1.0 (já usado no vídeo do Radar de 07/12). Não executar Prompt Mestre nem disparar produção. A data 12/12/2026 é entrada em ACESSO ANTECIPADO, não lançamento completo/1.0. Não inventar horário de desbloqueio. Steam price_overview ausente: preço em USD/BRL não anunciado/confirmado, não inventar preço. O site oficial informa Windows PC e 1–4 jogadores online. A página Steam oficial atual, na seção Why Early Access, descreve a HAPPYTECH como um pequeno estúdio de duas pessoas. O press kit oficial mais antigo informa uma pessoa; para esta pauta, prevalece a declaração mais recente da própria página Steam. A página Steam oficial confirma loja de suprimentos de ciência maluca durante o dia, venda de peças de raio da morte, poções, fórmulas, agentes infiltrados, julgamento da Society, robô gigante cooperativo à noite, cinco cidades e cinco super-heróis. Não usar como fato a descrição conflitante de loja de componentes de raio da morte/agentes infiltrados sem confirmação oficial.",
+  "blocking_reason": "AUDITORIA OFICIAL DE MÍDIA REPROVADA: somente 50.021 segundos de vídeo oficial único foram baixados e validados por ffprobe no runner. Mínimo 120 segundos; déficit 69.979 segundos. YouTube oficial não baixou devido à exigência de login anti-bot; nove extras da Steam foram validados com 5.000s cada, mas são loops e contam zero. Não executar Prompt Mestre nem produção.",
+  "notes": "PASSO 1 APENAS — JOGO TRAVADO PELO LUIZ em 08/12/2026 às 08:59: Mad Scientist Simulator – Society of World Destruction, Steam App ID 4304890, para vídeo de postagem em 12/12/2026. Não usar Dune Mechanic: Survive The Steampunk Era (bloqueado por auditoria anterior) nem Path of Exile 2 1.0 (já usado no vídeo do Radar de 07/12). Não executar Prompt Mestre nem disparar produção. A data 12/12/2026 é entrada em ACESSO ANTECIPADO, não lançamento completo/1.0. Não inventar horário de desbloqueio. Steam price_overview ausente: preço em USD/BRL não anunciado/confirmado, não inventar preço. O site oficial informa Windows PC e 1–4 jogadores online. A página Steam oficial atual, na seção Why Early Access, descreve a HAPPYTECH como um pequeno estúdio de duas pessoas. O press kit oficial mais antigo informa uma pessoa; para esta pauta, prevalece a declaração mais recente da própria página Steam. A página Steam oficial confirma loja de suprimentos de ciência maluca durante o dia, venda de peças de raio da morte, poções, fórmulas, agentes infiltrados, julgamento da Society, robô gigante cooperativo à noite, cinco cidades e cinco super-heróis. Não usar como fato a descrição conflitante de loja de componentes de raio da morte/agentes infiltrados sem confirmação oficial. Auditoria final no runner: trailer oficial Steam validado em 50.021029s; nove loops da página Steam, 5.000s cada, validados mas excluídos; tentativa do YouTube oficial wGGW-mA_rqo falhou com bloqueio de login anti-bot, sem arquivo para ffprobe e sem segundos contáveis. Total único 50.021029s, déficit 69.978971s. Reprovado.",
   "media_audit": {
-    "audited_at": "2026-12-08",
-    "workflow_name": "Mad Scientist Simulator 4304890 - Official Media Audit Only",
-    "workflow_run_id": 48061847377,
-    "workflow_run_number": null,
-    "workflow_run_url": "https://github.com/Luizfcalori/radar-dos-games/actions/runs/48061847377",
-    "artifact_id": null,
-    "artifact_url": null,
+    "audited_at": "2026-12-08T12:42:40Z",
+    "audited_by": "GitHub Actions ubuntu-latest runner + ffmpeg/ffprobe",
+    "workflow_name": "Mad Scientist Simulator 4304890 - Official Media Audit Only (runner retry)",
+    "workflow_run_number": 3,
+    "workflow_run_id": 48062439529,
+    "workflow_run_url": "https://github.com/Luizfcalori/radar-dos-games/actions/runs/48062439529",
+    "artifact_id": 16169220493,
+    "artifact_url": "https://github.com/Luizfcalori/radar-dos-games/actions/runs/48062439529/artifacts/16169220493",
+    "supplementary_loop_audit": {
+      "workflow_run_number": 1,
+      "workflow_run_id": 48061847377,
+      "workflow_run_url": "https://github.com/Luizfcalori/radar-dos-games/actions/runs/48061847377",
+      "artifact_id": 16167153911,
+      "artifact_url": "https://github.com/Luizfcalori/radar-dos-games/actions/runs/48061847377/artifacts/16167153911",
+      "note": "Primeira auditoria de runner baixou e validou individualmente os nove extras oficiais da página Steam; cada um tem 5.000s, mas todos são loops e recebem zero segundos contabilizáveis."
+    },
     "minimum_required_seconds": 120,
-    "steam_official_movies": [],
-    "youtube_official_videos": [],
-    "steam_page_extras": [],
-    "total_unique_official_video_seconds": null,
-    "deficit_seconds": null,
-    "decision": "PENDING",
+    "steam_api": {
+      "app_id": 4304890,
+      "name": "Mad Scientist Simulator – Society of World Destruction",
+      "developer": "HAPPYTECH",
+      "publisher": "HAPPYTECH",
+      "release_date": "12 Dec, 2026",
+      "coming_soon": true,
+      "platforms": {
+        "windows": true,
+        "mac": false,
+        "linux": false
+      },
+      "genres": [
+        "Action",
+        "Casual",
+        "Indie",
+        "Simulation",
+        "Early Access"
+      ],
+      "price_overview": null,
+      "price_confirmed": false,
+      "steam_movie_api_id": 257508829,
+      "steam_movie_name": "Gameplay Trailer",
+      "steam_video_stream_id": 598412992,
+      "steamdb_trailer_record_id": 1449056,
+      "hls_url": "https://video.fastly.steamstatic.com/store_trailers/4304890/598412992/f1555147b43a9ef058a0f6ce373824a621615f2f/1794842634/hls_264_master.m3u8",
+      "clarification": "257508829 is used by the Steam page as the trailer thumbnail/screenshot asset identifier. SteamDB's media record labels the actual trailer as Trailer 1449056 and the video stream id 598412992."
+    },
+    "official_steam_movies": [
+      {
+        "name": "Gameplay Trailer",
+        "steam_api_movie_id": 257508829,
+        "steamdb_trailer_record_id": 1449056,
+        "steam_video_stream_id": 598412992,
+        "stream_url": "https://video.fastly.steamstatic.com/store_trailers/4304890/598412992/f1555147b43a9ef058a0f6ce373824a621615f2f/1794842634/hls_264_master.m3u8",
+        "validated_in_github_actions": true,
+        "validated_by_ffprobe": true,
+        "duration_seconds": 50.021029,
+        "counted_unique_seconds": 50.021029,
+        "resolution": "1920x1080",
+        "codecs": [
+          "h264",
+          "aac"
+        ],
+        "file_size_bytes": 36172830,
+        "frame_signature_count": 2394,
+        "frame_signature_sha256": "13d5f997e47cde181dd22a669aeb4dc4"
+      }
+    ],
+    "steam_page_extras": [
+      {
+        "index": 1,
+        "duration_seconds": 5,
+        "counted_unique_seconds": 0,
+        "ffprobe_validated": true
+      },
+      {
+        "index": 2,
+        "duration_seconds": 5,
+        "counted_unique_seconds": 0,
+        "ffprobe_validated": true
+      },
+      {
+        "index": 3,
+        "duration_seconds": 5,
+        "counted_unique_seconds": 0,
+        "ffprobe_validated": true
+      },
+      {
+        "index": 4,
+        "duration_seconds": 5,
+        "counted_unique_seconds": 0,
+        "ffprobe_validated": true
+      },
+      {
+        "index": 5,
+        "duration_seconds": 5,
+        "counted_unique_seconds": 0,
+        "ffprobe_validated": true
+      },
+      {
+        "index": 6,
+        "duration_seconds": 5,
+        "counted_unique_seconds": 0,
+        "ffprobe_validated": true
+      },
+      {
+        "index": 7,
+        "duration_seconds": 5,
+        "counted_unique_seconds": 0,
+        "ffprobe_validated": true
+      },
+      {
+        "index": 8,
+        "duration_seconds": 5,
+        "counted_unique_seconds": 0,
+        "ffprobe_validated": true
+      },
+      {
+        "index": 9,
+        "duration_seconds": 5,
+        "counted_unique_seconds": 0,
+        "ffprobe_validated": true
+      }
+    ],
+    "youtube_official_videos": [
+      {
+        "channel": "HappyTech Games / HAPPYTECH",
+        "channel_handle": "@HappyTechTr",
+        "video_id": "wGGW-mA_rqo",
+        "reported_duration_seconds": 50,
+        "download_attempted": true,
+        "download_succeeded": false,
+        "ffprobe_validated": false,
+        "counted_unique_seconds": 0,
+        "error": "YouTube returned 'Sign in to confirm you’re not a bot'."
+      }
+    ],
+    "platform_checks": {
+      "steam": "Official store listing confirmed for Windows PC; Steam Early Access on 2026-12-12.",
+      "playstation": "No official PlayStation Store listing found for the exact game title; no console platform claim.",
+      "xbox": "No official Xbox Store listing found for the exact game title; no console platform claim."
+    },
+    "total_unique_official_video_seconds": 50.021029,
+    "total_counted_unique_seconds": 50.021029,
+    "required_unique_seconds": 120,
+    "deficit_seconds": 69.978971,
+    "audit_conclusion": "AUDITORIA REPROVADA — 50.021s únicos oficiais baixados e validados por ffprobe, contra 120s exigidos. Déficit de 69.979s. Produção bloqueada.",
+    "decision": "REPROVADA",
     "production_authorized": false
   },
   "editorial_rules": {
@@ -115,7 +258,7 @@
     "PLATFORM_RULES": "Windows PC (Steam) confirmado no site oficial. Não anunciar PlayStation ou Xbox sem listagem oficial.",
     "GAMEPLAY_RULES": "Loja de suprimentos para cientistas malucos durante o dia, laboratório com misturas, e robô gigante cooperativo à noite. Até quatro jogadores, cinco cidades e cinco super-heróis.",
     "MEDIA_RULES": "Somente material audiovisual oficial Steam/HAPPYTECH/HappyTech Games. Validar downloads reais e duração por ffprobe no GitHub Actions runner. YouTube pode não baixar devido a HTTP 429; se não baixar, contar zero. Trailer Steam e YouTube devem ser deduplicados se forem o mesmo vídeo ou apresentarem os mesmos quadros; não somar duração duplicada. Extras em loop da página Steam contam zero segundos únicos.",
-    "MEDIA_GATE": "Mínimo obrigatório de 120 segundos únicos oficiais validados por ffprobe no runner. Estado: auditoria em andamento. Produção bloqueada até resultado.",
+    "MEDIA_GATE": "Mínimo obrigatório de 120 segundos únicos oficiais validados por ffprobe no runner. Estado final: 50.021029s; reprovado por déficit de 69.978971s. Não disparar Prompt Mestre nem produção até existir mídia oficial adicional baixável e validável.",
     "NO_REPEAT_RULE": "Não usar Dune Mechanic: Survive The Steampunk Era nem Path of Exile 2 1.0.",
     "GAME_LOCK": "JOGO TRAVADO PELO LUIZ: Mad Scientist Simulator – Society of World Destruction, Steam App ID 4304890. Não trocar de jogo."
   }
