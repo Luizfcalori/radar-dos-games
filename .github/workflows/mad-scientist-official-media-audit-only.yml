@@ -35,8 +35,11 @@ jobs:
           payload=r.json()
           if not payload.get(str(app),{}).get("success"): raise SystemExit("Steam appdetails did not confirm App ID 4304890")
           data=payload[str(app)]["data"]
-          html=requests.get(f"https://store.steampowered.com/app/{app}/",headers={"User-Agent":"Mozilla/5.0"},timeout=45).text
-          extras=sorted(set(re.findall(r'[^"\s<>]+?extras/[^"\s<>]+?\.mp4',html)))
+          page_html=requests.get(f"https://store.steampowered.com/app/{app}/",headers={"User-Agent":"Mozilla/5.0"},timeout=45).text
+          Path("mad-scientist-audit/steam-store-page.html").write_text(page_html,encoding="utf-8")
+          extras=sorted(set(re.findall(r'[^"\\s<>]+?extras/[^"\\s<>]+?\\.mp4',page_html)))
+          hls_candidates=re.findall(r'https?:\\?/\\?/[^"\\s<>]+?hls_264_master\\.m3u8[^"\\s<>]*',page_html)
+          hls_candidates=[u.replace('\\\\/','/').replace('\\\\u0026','&') for u in hls_candidates]
           report={
             "app_id":app,"name":data.get("name"),"developers":data.get("developers"),
             "publishers":data.get("publishers"),"release_date":data.get("release_date"),
