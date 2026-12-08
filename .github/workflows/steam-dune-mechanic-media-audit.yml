@@ -1,0 +1,99 @@
+name: Dune Mechanic 1426870 - Official Media Audit Only
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/steam-dune-mechanic-media-audit.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install FFmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+      - name: Download official Steam media and validate with ffprobe
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p dune-audit
+          python3 - <<'PY'
+          import json, urllib.request
+          appid=1426870
+          url=f"https://store.steampowered.com/api/appdetails?appids={appid}&cc=br&l=brazilian"
+          req=urllib.request.Request(url,headers={"User-Agent":"RadarDosGamesMediaAudit/1.0"})
+          with urllib.request.urlopen(req,timeout=30) as r:
+              payload=json.load(r)
+          entry=payload.get(str(appid),{})
+          if not entry.get("success"):
+              raise SystemExit("Steam appdetails did not confirm app")
+          data=entry.get("data",{})
+          movies=data.get("movies") or []
+          report={
+            "app_id":appid,
+            "game":data.get("name"),
+            "developer":data.get("developers"),
+            "publisher":data.get("publishers"),
+            "release_date":data.get("release_date"),
+            "price_overview":data.get("price_overview"),
+            "official_steam_movies":[],
+            "official_steam_extras":[
+              {"url":"https://cdn.akamai.steamstatic.com/steam/apps/912212eeb4a76c9aa52f03376050ae5f.mp4","classification":"Steam page extra loop; not a trailer; excluded from unique trailer total"}
+            ],
+            "required_unique_seconds":120
+          }
+          for m in movies:
+              report["official_steam_movies"].append({
+                "id":m.get("id"),"name":m.get("name"),
+                "hls_url":m.get("hls_url"),"mp4":m.get("mp4"),"webm":m.get("webm")
+              })
+          open("dune-audit/steam-appdetails.json","w").write(json.dumps(report,indent=2,ensure_ascii=False))
+          if len(movies)==0:
+              raise SystemExit("Steam API returned no official movies")
+          with open("dune-audit/media.env","w") as f:
+              f.write("TRAILER_URL="+str(movies[0].get("hls_url") or "")+"\n")
+          PY
+          set -a
+          source dune-audit/media.env
+          set +a
+          test -n "$TRAILER_URL"
+          ffmpeg -nostdin -y -loglevel error -rw_timeout 20000000 -i "$TRAILER_URL" -t 300 -c copy dune-audit/steam-trailer.mp4
+          ffprobe -v error -show_entries format=duration,size -show_entries stream=codec_type,width,height,codec_name -of json dune-audit/steam-trailer.mp4 > dune-audit/steam-trailer-ffprobe.json
+          # Steam page extra: measure separately, but do not count as unique trailer footage.
+          curl -fL --retry 2 --connect-timeout 20 "https://cdn.akamai.steamstatic.com/steam/apps/912212eeb4a76c9aa52f03376050ae5f.mp4" -o dune-audit/steam-extra-loop.mp4
+          ffprobe -v error -show_entries format=duration,size -show_entries stream=codec_type,width,height,codec_name -of json dune-audit/steam-extra-loop.mp4 > dune-audit/steam-extra-ffprobe.json
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          def duration(p):
+              d=json.loads(Path(p).read_text())
+              return float(d["format"]["duration"])
+          trailer=duration("dune-audit/steam-trailer-ffprobe.json")
+          extra=duration("dune-audit/steam-extra-ffprobe.json")
+          report=json.loads(Path("dune-audit/steam-appdetails.json").read_text())
+          report["ffprobe"]={
+            "steam_official_trailer_seconds":round(trailer,3),
+            "steam_page_extra_loop_seconds":round(extra,3),
+            "extra_loop_counted_seconds":0,
+            "counted_unique_official_seconds":round(trailer,3),
+            "required_unique_seconds":120,
+            "deficit_seconds":round(max(0,120-trailer),3),
+            "passed":trailer>=120
+          }
+          report["audit_decision"]="APPROVED" if trailer>=120 else "REPROVED — official downloadable unique video is below 120 seconds; production must remain blocked"
+          Path("dune-audit/report.json").write_text(json.dumps(report,indent=2,ensure_ascii=False))
+          print(Path("dune-audit/report.json").read_text())
+          PY
+      - name: Upload audit evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: dune-mechanic-official-media-audit
+          path: dune-audit/
+          if-no-files-found: warn
+          retention-days: 7
