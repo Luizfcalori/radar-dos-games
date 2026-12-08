@@ -1,0 +1,119 @@
+{
+  "game": "Mad Scientist Simulator – Society of World Destruction",
+  "appid": 4304890,
+  "steam_app_id": 4304890,
+  "steam_url": "https://store.steampowered.com/app/4304890/Mad_Scientist_Simulator_Society_of_World_Destruction/",
+  "developer": "HAPPYTECH",
+  "publisher": "HAPPYTECH",
+  "developer_location": "Türkiye",
+  "studio_team_size": "HAPPYTECH press kit currently describes a one-person studio; an independent developer interview published 2026-12-08 also describes Cem Mutlu as a solo developer. Do not repeat the user-supplied two-person figure.",
+  "official_website": "https://happytechgames.com/",
+  "official_game_page": "https://happytechgames.com/mad-scientist",
+  "official_press_kit": "https://happytechgames.com/press/",
+  "release_date": "2026-12-12",
+  "release_type": "Early Access",
+  "full_release_date": null,
+  "early_access_estimated_duration": "2–4 months (developer estimate in interview published 2026-12-08; not a confirmed full-release date)",
+  "price_brl": null,
+  "price_usd": null,
+  "price_announced": false,
+  "platforms": [
+    "Windows PC (Steam)"
+  ],
+  "genres": [
+    "Action",
+    "Casual",
+    "Indie",
+    "Simulation"
+  ],
+  "players": "1–4 players, online co-op; also supports solo play",
+  "languages": [
+    "English",
+    "Turkish (interface and subtitles)"
+  ],
+  "demo": {
+    "steam_app_id": 4394400,
+    "url": "https://store.steampowered.com/app/4394400/",
+    "release_date": "2026-02-22",
+    "price": "Free demo"
+  },
+  "premise": "Comédia cooperativa de simulação: durante o dia, administrar uma loja de suprimentos para cientistas malucos e preparar misturas no laboratório; à noite, pilotar com os amigos um robô gigante para destruir cidades e enfrentar super-heróis.",
+  "gameplay_features": [
+    "Administrar a loja: receber entregas, abastecer prateleiras, operar o caixa, identificar furtos e limpar a loja",
+    "Preparar misturas instáveis no laboratório, controlando ingredientes, temperatura e processos",
+    "Descer ao hangar secreto e pilotar um robô gigante",
+    "Cooperativo online de 1 a 4 jogadores; cada jogador controla partes diferentes do robô (pernas, braços, cabeça/armas)",
+    "Destruir cinco cidades e enfrentar cinco super-heróis",
+    "Cada herói derrotado adiciona uma peça ao Doomsday Rocket; objetivo final é construí-lo e lançá-lo",
+    "Com menos jogadores, os controles do robô são redistribuídos; também é possível jogar sozinho"
+  ],
+  "content_id": "manual-mad-scientist-simulator-society-of-world-destruction-2026-12-12",
+  "manual_brief_date": "2026-12-08",
+  "title": "Mad Scientist Simulator entra em Acesso Antecipado em 12/12: loja maluca de dia e robô gigante à noite",
+  "headline": "Mad Scientist Simulator – Society of World Destruction entra em Acesso Antecipado em 12 de dezembro. Administre uma loja de ciência maluca durante o dia e, à noite, divida com até três amigos os controles de um robô gigante para destruir cinco cidades e enfrentar cinco super-heróis.",
+  "source_urls": [
+    "https://store.steampowered.com/app/4304890/Mad_Scientist_Simulator_Society_of_World_Destruction/",
+    "https://store.steampowered.com/api/appdetails?appids=4304890&cc=br&l=english",
+    "https://happytechgames.com/mad-scientist",
+    "https://happytechgames.com/press/",
+    "https://store.steampowered.com/app/4394400/"
+  ],
+  "official_channel_audit": {
+    "steam": {
+      "status": "Official store page found",
+      "url": "https://store.steampowered.com/app/4304890/Mad_Scientist_Simulator_Society_of_World_Destruction/"
+    },
+    "playstation": {
+      "status": "No official PlayStation Store listing found in search for exact game title; do not claim PlayStation platform"
+    },
+    "xbox": {
+      "status": "No official Xbox Store listing found in search for exact game title; do not claim Xbox platform"
+    },
+    "youtube": {
+      "channel": "HappyTech Games",
+      "video_id": "wGGW-mA_rqo",
+      "url": "https://www.youtube.com/watch?v=wGGW-mA_rqo",
+      "title": "Mad Scientist Simulator – Society of World Destruction | Official Trailer",
+      "published_date": "2026-11-24",
+      "reported_duration_seconds": 50,
+      "official_channel_association": "Pending runner metadata/provenance verification; user-supplied channel/video details to be confirmed against actual downloaded metadata"
+    }
+  },
+  "media_source_urls": [
+    "https://store.steampowered.com/app/4304890/Mad_Scientist_Simulator_Society_of_World_Destruction/",
+    "https://www.youtube.com/watch?v=wGGW-mA_rqo"
+  ],
+  "video_urls": [],
+  "video_fallback_urls": [],
+  "approved_for_publish": false,
+  "production_blocked": true,
+  "blocking_reason": "Aguardando conclusão da auditoria de mídia oficial no GitHub Actions runner. Não executar Prompt Mestre nem produção até validar pelo menos 120 segundos únicos oficiais por ffprobe.",
+  "notes": "PASSO 1 APENAS — JOGO TRAVADO PELO LUIZ em 08/12/2026 às 08:59: Mad Scientist Simulator – Society of World Destruction, Steam App ID 4304890, para vídeo de postagem em 12/12/2026. Não usar Dune Mechanic: Survive The Steampunk Era (bloqueado por auditoria anterior) nem Path of Exile 2 1.0 (já usado no vídeo do Radar de 07/12). Não executar Prompt Mestre nem disparar produção. A data 12/12/2026 é entrada em ACESSO ANTECIPADO, não lançamento completo/1.0. Não inventar horário de desbloqueio. Steam price_overview ausente: preço em USD/BRL não anunciado/confirmado, não inventar preço. O site oficial informa Windows PC e 1–4 jogadores online. O press kit oficial chama HAPPYTECH de estúdio de uma pessoa, não duas. A página oficial descreve loja de ciência maluca de dia, laboratório de misturas e robô gigante à noite; cinco cidades e cinco super-heróis. Não usar como fato a descrição conflitante de loja de componentes de raio da morte/agentes infiltrados sem confirmação oficial.",
+  "media_audit": {
+    "audited_at": "2026-12-08",
+    "workflow_name": "Mad Scientist Simulator 4304890 - Official Media Audit Only",
+    "workflow_run_id": 48061847377,
+    "workflow_run_number": null,
+    "workflow_run_url": "https://github.com/Luizfcalori/radar-dos-games/actions/runs/48061847377",
+    "artifact_id": null,
+    "artifact_url": null,
+    "minimum_required_seconds": 120,
+    "steam_official_movies": [],
+    "youtube_official_videos": [],
+    "steam_page_extras": [],
+    "total_unique_official_video_seconds": null,
+    "deficit_seconds": null,
+    "decision": "PENDING",
+    "production_authorized": false
+  },
+  "editorial_rules": {
+    "DATE_RULES": "Dizer exclusivamente que o jogo entra em ACESSO ANTECIPADO em 12/12/2026. Nunca chamar de lançamento completo ou versão 1.0. Não inventar horário de Brasília.",
+    "PRICE_RULES": "Steam appdetails sem price_overview. Não inventar preço em US$ ou R$ e não dizer que o jogo completo é gratuito. A demo gratuita é separada do jogo principal.",
+    "PLATFORM_RULES": "Windows PC (Steam) confirmado no site oficial. Não anunciar PlayStation ou Xbox sem listagem oficial.",
+    "GAMEPLAY_RULES": "Loja de suprimentos para cientistas malucos durante o dia, laboratório com misturas, e robô gigante cooperativo à noite. Até quatro jogadores, cinco cidades e cinco super-heróis.",
+    "MEDIA_RULES": "Somente material audiovisual oficial Steam/HAPPYTECH/HappyTech Games. Validar downloads reais e duração por ffprobe no GitHub Actions runner. YouTube pode não baixar devido a HTTP 429; se não baixar, contar zero. Trailer Steam e YouTube devem ser deduplicados se forem o mesmo vídeo ou apresentarem os mesmos quadros; não somar duração duplicada. Extras em loop da página Steam contam zero segundos únicos.",
+    "MEDIA_GATE": "Mínimo obrigatório de 120 segundos únicos oficiais validados por ffprobe no runner. Estado: auditoria em andamento. Produção bloqueada até resultado.",
+    "NO_REPEAT_RULE": "Não usar Dune Mechanic: Survive The Steampunk Era nem Path of Exile 2 1.0.",
+    "GAME_LOCK": "JOGO TRAVADO PELO LUIZ: Mad Scientist Simulator – Society of World Destruction, Steam App ID 4304890. Não trocar de jogo."
+  }
+}
