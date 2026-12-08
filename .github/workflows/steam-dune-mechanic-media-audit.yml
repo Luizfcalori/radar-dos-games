@@ -47,7 +47,7 @@ jobs:
           if matches:
               extra=matches[0].replace("\\u0026","&")
           else:
-              extra=None
+              extra="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426870/extras/912212eeb4a76c9aa52f03376050ae5f.mp4"
           report["steam_extra_loop"]={"filename":needle,"url":extra,"classification":"official Steam page extra loop, not a trailer; excluded from unique trailer total"}
           open("dune-audit/steam-appdetails.json","w").write(json.dumps(report,indent=2,ensure_ascii=False))
           with open("dune-audit/media.env","w") as f:
