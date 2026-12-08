@@ -1,6 +1,6 @@
 # [run-production] TOPIC=Hollow Knight: Silksong — Sea of Sorrow; render 1 Master + exactly 3 Shorts; upload all four privately
 # Radar editorial QA: flexible duration, with a 450-word safety floor.
-# Dune Mechanic recovery: rerun after exact-source Steam screenshot authorization fix.
+# Dune Mechanic retry: manual brief explicitly enables AppID-verified official Steam stills; retain every other visual and publication gate.
 name: Radar dos Games - Daily Auto Master + 3 Shorts
 # [run-private] TOPIC=Grand Theft Auto VI — nightlife clubs — render timeline fix
 # [run-production] TOPIC=Grand Theft Auto VI — Easter Eggs — CTA direct-window regression.
