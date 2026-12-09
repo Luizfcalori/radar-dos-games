@@ -1,7 +1,7 @@
 {
   "version": 2,
   "source_channel": "https://www.youtube.com/@Radardosgamesbr/shorts",
-  "updated_at": "2026-12-08T15:58:15.425668+00:00",
+  "updated_at": "2026-12-09T13:38:28.617922+00:00",
   "items": [
     {
       "id": "um-dirigivel-cai-no-deserto-steampunk-e-sua-sobrevivenc-approved-48068625852-short-1",
@@ -119,9 +119,13 @@
       "source_run_id": 47509115396,
       "short_number": 1,
       "approved_at": "2026-12-05T11:17:26.196149+00:00",
-      "source": "approved_production_artifact_auto",
+      "source": "youtube_channel",
       "media_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/warframe-vai-para-tau-em-09-12-uma-nova-star-chart-depo-47509115396-short-1.mp4",
-      "thumbnail_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/warframe-vai-para-tau-em-09-12-uma-nova-star-chart-depo-47509115396-short-1.jpg"
+      "thumbnail_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/warframe-vai-para-tau-em-09-12-uma-nova-star-chart-depo-47509115396-short-1.jpg",
+      "youtube_id": "204gxIXWEuk",
+      "youtube_url": "https://www.youtube.com/shorts/204gxIXWEuk",
+      "youtube_published_at": null,
+      "synced_at": "2026-12-09T13:38:28.617922+00:00"
     },
     {
       "id": "warframe-vai-para-tau-em-09-12-uma-nova-star-chart-depo-approved-47509115396-short-2",
@@ -131,9 +135,13 @@
       "source_run_id": 47509115396,
       "short_number": 2,
       "approved_at": "2026-12-05T11:17:26.196149+00:00",
-      "source": "approved_production_artifact_auto",
+      "source": "youtube_channel",
       "media_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/warframe-vai-para-tau-em-09-12-uma-nova-star-chart-depo-47509115396-short-2.mp4",
-      "thumbnail_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/warframe-vai-para-tau-em-09-12-uma-nova-star-chart-depo-47509115396-short-2.jpg"
+      "thumbnail_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/warframe-vai-para-tau-em-09-12-uma-nova-star-chart-depo-47509115396-short-2.jpg",
+      "youtube_id": "oHrFAZXXafg",
+      "youtube_url": "https://www.youtube.com/shorts/oHrFAZXXafg",
+      "youtube_published_at": null,
+      "synced_at": "2026-12-09T13:38:28.617922+00:00"
     },
     {
       "id": "warframe-vai-para-tau-em-09-12-uma-nova-star-chart-depo-approved-47509115396-short-3",
@@ -143,9 +151,13 @@
       "source_run_id": 47509115396,
       "short_number": 3,
       "approved_at": "2026-12-05T11:17:26.196149+00:00",
-      "source": "approved_production_artifact_auto",
+      "source": "youtube_channel",
       "media_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/warframe-vai-para-tau-em-09-12-uma-nova-star-chart-depo-47509115396-short-3.mp4",
-      "thumbnail_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/warframe-vai-para-tau-em-09-12-uma-nova-star-chart-depo-47509115396-short-3.jpg"
+      "thumbnail_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/warframe-vai-para-tau-em-09-12-uma-nova-star-chart-depo-47509115396-short-3.jpg",
+      "youtube_id": "tst6E3V4M-c",
+      "youtube_url": "https://www.youtube.com/shorts/tst6E3V4M-c",
+      "youtube_published_at": null,
+      "synced_at": "2026-12-09T13:38:28.617922+00:00"
     },
     {
       "id": "guns-of-eschaton-chega-em-08-12-faroeste-apocaliptico-e-approved-47304196011-short-1",
