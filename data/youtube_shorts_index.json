@@ -1,11 +1,29 @@
 {
   "channel": "https://www.youtube.com/@Radardosgamesbr",
   "shorts_url": "https://www.youtube.com/@Radardosgamesbr/shorts",
-  "updated_at": "2026-12-09T13:38:28.617922+00:00",
-  "total_discovered": 268,
-  "ready_for_tiktok": 60,
+  "updated_at": "2026-12-10T20:12:28.424452+00:00",
+  "total_discovered": 271,
+  "ready_for_tiktok": 63,
   "waiting_media": [],
   "items": [
+    {
+      "youtube_id": "dgNvnJeVf3U",
+      "youtube_url": "https://www.youtube.com/shorts/dgNvnJeVf3U",
+      "title": "SCHEDULE I CHEGA AO XBOX EM 10/12 — MAS NÃO É LANÇAMENTO FINAL!",
+      "status": "approved"
+    },
+    {
+      "youtube_id": "TqG0zWCeDqE",
+      "youtube_url": "https://www.youtube.com/shorts/TqG0zWCeDqE",
+      "title": "O JOGO DO IMPÉRIO DO CRIME VAI CHEGAR AO GAME PASS!",
+      "status": "approved"
+    },
+    {
+      "youtube_id": "NCicuMS1qgM",
+      "youtube_url": "https://www.youtube.com/shorts/NCicuMS1qgM",
+      "title": "SCHEDULE I JÁ VENDEU MILHÕES E AINDA ESTÁ EM EARLY ACCESS!",
+      "status": "approved"
+    },
     {
       "youtube_id": "204gxIXWEuk",
       "youtube_url": "https://www.youtube.com/shorts/204gxIXWEuk",
