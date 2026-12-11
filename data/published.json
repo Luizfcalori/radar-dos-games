@@ -478,6 +478,13 @@
       "url": "steam_appdetails_1426870",
       "published_at": "2026-12-09T13:00:00Z",
       "scheduled": true
+    },
+    {
+      "content_id": "manual-the-game-awards-2026-recap-2026-12-13",
+      "title": "The Game Awards 2026 — recap oficial da cerimônia",
+      "url": "https://thegameawards.com/",
+      "published_at": "2026-12-11T12:04:00.799312+00:00",
+      "scheduled": false
     }
   ]
 }
