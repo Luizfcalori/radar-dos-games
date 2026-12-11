@@ -897,6 +897,8 @@ def main():
     candidates = json.loads(research_path.read_text(encoding="utf-8")).get("candidates", [])
     forced_topic_slug = ascii_slug(os.getenv("RADAR_TOPIC", "AUTO").strip())
     manual = load_manual_brief()
+    if forced_topic_slug == ascii_slug("The Game Awards 2026"):
+        manual = load_manual_brief("production/manual-brief-the-game-awards-2026-recap-2026-12-13.json")
     # Pautas especiais independentes mantêm briefs próprios para não sobrescrever
     # o brief genérico nem herdar o tema de uma produção anterior.
     if forced_topic_slug == ascii_slug("Stranger Than Heaven"):
@@ -996,7 +998,9 @@ def main():
     # Execuções explícitas run-only/run-private podem ignorar o brief genérico
     # vigente de outro jogo e carregar somente o brief correspondente ao tema.
     if os.getenv("RADAR_IGNORE_MANUAL_BRIEF", "").strip().lower() in {"1", "true", "yes"}:
-        if forced_topic_slug == ascii_slug("Warframe: Tau"):
+        if forced_topic_slug == ascii_slug("The Game Awards 2026"):
+            manual = load_manual_brief("production/manual-brief-the-game-awards-2026-recap-2026-12-13.json")
+        elif forced_topic_slug == ascii_slug("Warframe: Tau"):
             manual = load_manual_brief("production/manual-brief-warframe-tau-2026-12-05.json")
         elif forced_topic_slug == ascii_slug("STAGE TOUR"):
             manual = load_manual_brief("production/manual-brief-stage-tour-2026-12-06.json")
