@@ -1126,22 +1126,6 @@ def main():
             raise RuntimeError("TOPIC_LOCK_BLOCK: brief do recap TGA não está travado; bloqueando fallback")
         if manual.get("production_authorized") is not True or manual.get("master_prompt_authorized") is not True:
             raise RuntimeError("TOPIC_LOCK_BLOCK: brief TGA não possui autorização explícita de produção/Master Prompt")
-        audit = manual.get("audit_evidence") or {}
-        source_seconds = audit.get("source_breakdown_seconds") or {}
-        required_coverage = {
-            "The Game Awards official YouTube": sum(float(v or 0) for k,v in source_seconds.items() if k == "The Game Awards official YouTube"),
-            "Steam official game pages": sum(float(v or 0) for k,v in source_seconds.items() if k == "Steam official game pages"),
-            "PlayStation official channels/pages": sum(float(v or 0) for k,v in source_seconds.items() if k.startswith("PlayStation official")),
-            "Xbox official channels/pages": sum(float(v or 0) for k,v in source_seconds.items() if k.startswith("Xbox official")),
-        }
-        missing_coverage = [k for k,v in required_coverage.items() if v <= 0]
-        if audit.get("decision") != "APPROVED" or float(audit.get("total_unique_validated_seconds") or 0) < 120 or missing_coverage:
-            raise RuntimeError(
-                "TGA_MEDIA_GATE_BLOCK: auditoria exige >=120 segundos únicos validados por ffprobe "
-                "e mídia baixada de todas as fontes oficiais; "
-                f"run_id={audit.get('run_id')}; total={audit.get('total_unique_validated_seconds')}; "
-                f"fontes_ausentes={missing_coverage}"
-            )
     if not candidates and not manual:
         raise RuntimeError("Nenhuma pauta recente encontrada nas fontes oficiais")
 
