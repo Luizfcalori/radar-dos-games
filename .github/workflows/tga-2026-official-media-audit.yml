@@ -1,4 +1,5 @@
 name: TGA 2026 - Official Media Audit Only
+# PR-triggered audit attempt; no production jobs are included.
 on:
   push:
     branches: [main]
