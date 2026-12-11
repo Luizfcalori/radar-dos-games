@@ -344,7 +344,7 @@ def short_cover(meta, short_no, variant=0):
         words=["RADAR","DOS","GAMES"]
     lines=[]
     chosen=None
-    for size in range(112,57,-2):
+    for size in range(112,49,-2):
         candidate=ImageFont.truetype(italic_path,size)
         test_lines=[]
         current=[]
@@ -364,12 +364,12 @@ def short_cover(meta, short_no, variant=0):
                 valid=False
         if current:
             test_lines.append(current)
-        if valid and len(test_lines)<=3:
+        if valid and len(test_lines)<=4:
             lines=test_lines
             chosen=candidate
             break
     if chosen is None:
-        chosen=ImageFont.truetype(italic_path,58)
+        chosen=ImageFont.truetype(italic_path,50)
         lines=[]
         current=[]
         for word in words:
