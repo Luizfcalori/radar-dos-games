@@ -6,13 +6,32 @@
   "event_location": "Peacock Theater, Los Angeles",
   "host": "Geoff Keighley",
   "timezone": "America/Sao_Paulo",
-  "schedule_brasilia": {"pre_show": "21:30", "main_ceremony": "22:00"},
+  "schedule_brasilia": {
+    "pre_show": "21:30",
+    "main_ceremony": "22:00"
+  },
   "editorial_framing": "Recap da premiação realizada na quinta-feira, 10/12/2026. 13/12/2026 é exclusivamente a data de postagem no YouTube, nunca data de lançamento.",
   "locked_topic": true,
   "do_not_switch_topic": true,
-  "do_not_use_as_topic": ["Silver Palace", "micro-indies de 13/12/2026"],
+  "do_not_use_as_topic": [
+    "Silver Palace",
+    "micro-indies de 13/12/2026"
+  ],
   "winners_context_user_verified": {
-    "game_of_the_year": {"game": "Grand Theft Auto VI", "awards": ["Game of the Year", "Direção", "Narrativa", "Trilha/Música", "Design de Áudio", "Ação/Aventura", "Players' Voice", "Performance — Manni L. Perez como Lucia"], "total": 8},
+    "game_of_the_year": {
+      "game": "Grand Theft Auto VI",
+      "awards": [
+        "Game of the Year",
+        "Direção",
+        "Narrativa",
+        "Trilha/Música",
+        "Design de Áudio",
+        "Ação/Aventura",
+        "Players' Voice",
+        "Performance — Manni L. Perez como Lucia"
+      ],
+      "total": 8
+    },
     "art_direction": "The Legend of Zelda: Ocarina of Time",
     "action": "Phantom Blade Zero",
     "rpg": "The Blood of Dawnwalker",
@@ -30,19 +49,85 @@
     "adaptation": "Resident Evil",
     "most_anticipated": "The Witcher 4",
     "creator": "iShowSpeed",
-    "esports": {"game": "League of Legends", "athlete": "Yatoro", "team": "Team Vitality"}
+    "esports": {
+      "game": "League of Legends",
+      "athlete": "Yatoro",
+      "team": "Team Vitality"
+    }
   },
-  "announcements_context_unverified_until_official_source": ["Metro 2039", "Windblown 1.0", "Clutch", "Exodus", "Injustice 3", "Back 4 Blood 2", "Resident Evil Veronica", "Kingdom Hearts 4", "The Witcher 4 trailer", "Star Wars: Knights of the Old Republic remake"],
+  "announcements_context_unverified_until_official_source": [
+    "Metro 2039",
+    "Windblown 1.0",
+    "Clutch",
+    "Exodus",
+    "Injustice 3",
+    "Back 4 Blood 2",
+    "Resident Evil Veronica",
+    "Kingdom Hearts 4",
+    "The Witcher 4 trailer",
+    "Star Wars: Knights of the Old Republic remake"
+  ],
   "official_media_policy": {
     "required_unique_downloaded_seconds": 120,
     "count_only_runner_downloads_validated_by_ffprobe": true,
-    "sources_required": ["The Game Awards official YouTube channel", "official Steam game pages", "PlayStation official channels/pages", "Xbox official channels/pages"],
+    "sources_required": [
+      "The Game Awards official YouTube channel",
+      "official Steam game pages",
+      "PlayStation official channels/pages",
+      "Xbox official channels/pages"
+    ],
     "youtube_http_429_must_not_be_counted": true,
     "deduplicate_media": true,
     "no_relaxation_without_user_approval": true
   },
-  "non_repeat_as_primary_launch_video_topics": ["Grand Theft Auto VI", "Phantom Blade Zero", "Guns of Eschaton", "Professor Layton", "Path of Exile 2", "Monster Hunter Wilds", "Marvel Rivals", "Attack on Titan 3", "ROB RUN", "Attack on Titan", "Warframe: Tau", "Schedule I", "Hollow Knight: Silksong — Sea of Sorrow", "Dune Mechanic", "Mad Scientist Simulator", "STAGE TOUR"],
+  "non_repeat_as_primary_launch_video_topics": [
+    "Grand Theft Auto VI",
+    "Phantom Blade Zero",
+    "Guns of Eschaton",
+    "Professor Layton",
+    "Path of Exile 2",
+    "Monster Hunter Wilds",
+    "Marvel Rivals",
+    "Attack on Titan 3",
+    "ROB RUN",
+    "Attack on Titan",
+    "Warframe: Tau",
+    "Schedule I",
+    "Hollow Knight: Silksong — Sea of Sorrow",
+    "Dune Mechanic",
+    "Mad Scientist Simulator",
+    "STAGE TOUR"
+  ],
   "status": "REGISTERED_PENDING_OFFICIAL_MEDIA_AUDIT",
   "production_authorized": false,
-  "master_prompt_authorized": false
+  "master_prompt_authorized": false,
+  "content_id": "manual-the-game-awards-2026-recap-2026-12-13",
+  "title": "The Game Awards 2026 — recap oficial da cerimônia",
+  "headline": "The Game Awards 2026: vencedores, destaques e anúncios confirmados",
+  "primary_source": "https://thegameawards.com/",
+  "media_source_urls": [
+    "https://thegameawards.com/"
+  ],
+  "source_urls": [
+    "https://thegameawards.com/",
+    "https://www.youtube.com/@thegameawards",
+    "https://store.steampowered.com/",
+    "https://blog.playstation.com/tag/the-game-awards/",
+    "https://news.xbox.com/en-us/tag/the-game-awards/"
+  ],
+  "video_urls": [],
+  "short_hooks": [
+    "O The Game Awards 2026 teve um grande protagonista: GTA VI levou oito prêmios, incluindo Jogo do Ano. Veja os principais vencedores da noite.",
+    "De Zelda e Pokémon Pokopia a Mina the Hollower e Big Walk: confira quem venceu as categorias mais importantes do The Game Awards 2026.",
+    "Geoff Keighley comandou uma noite cheia de momentos marcantes. Relembre os vencedores e só os anúncios confirmados nos canais oficiais."
+  ],
+  "script_blocks": [
+    "Na quinta-feira, 10 de dezembro de 2026, o Peacock Theater, em Los Angeles, recebeu o The Game Awards 2026, apresentado por Geoff Keighley. Agora é hora de rever os principais resultados da noite: os vencedores, os destaques e os anúncios que tiverem confirmação em canais oficiais. Este é um recap da cerimônia de 10 de dezembro. A data de 13 de dezembro é apenas a publicação deste vídeo, não o lançamento de nenhum jogo.",
+    "O grande destaque da premiação foi Grand Theft Auto VI, que conquistou oito prêmios, incluindo Game of the Year. O jogo também foi reconhecido em direção, narrativa, trilha e música, design de áudio, ação e aventura, Players' Voice e performance, com Manni L. Perez no papel de Lucia. Foi a principal marca da noite e o resultado que colocou GTA VI no centro desta edição.",
+    "A lista de vencedores também mostrou a variedade de estilos reconhecidos. The Legend of Zelda: Ocarina of Time venceu direção de arte; Phantom Blade Zero levou ação; The Blood of Dawnwalker venceu RPG; Pokémon Pokopia foi premiado em família e simulação/estratégia; e Big Walk recebeu os prêmios de Games for Impact e multiplayer. Entre os independentes, Mina the Hollower venceu jogo independente e Orbitals levou jogo independente de estreia.",
+    "Outras categorias também tiveram vencedores de destaque: The Witcher 3: Wild Hunt foi reconhecido como jogo em andamento; Crimson Desert venceu suporte à comunidade; Where Winds Meet levou jogo mobile; Little Nightmares VR: Altered Echoes venceu VR/AR; Marvel Tokon: Fighting Souls venceu luta; Star Wars: Galactic Racer levou esporte e corrida; Marvel's Wolverine venceu acessibilidade; Resident Evil foi reconhecido em adaptação; e The Witcher 4 recebeu o prêmio de jogo mais aguardado.",
+    "A cerimônia também reconheceu nomes e comunidades além dos jogos: iShowSpeed foi escolhido como criador de conteúdo do ano; League of Legends venceu na categoria de esports; Yatoro foi reconhecido como atleta de esports; e Team Vitality levou o prêmio de equipe. Esses resultados completam o panorama dos principais vencedores do The Game Awards 2026.",
+    "Além dos troféus, a apresentação trouxe anúncios e trailers. Este recap só vai incluir novidades que possam ser confirmadas em páginas, trailers ou canais oficiais da própria desenvolvedora, publicadora, Steam, PlayStation ou Xbox. Qualquer rumor, interpretação de trailer ou anúncio sem confirmação verificável ficará de fora. O importante é separar o que foi realmente anunciado daquilo que ainda não tem confirmação.",
+    "Esse foi o resumo do The Game Awards 2026: uma noite marcada pelos oito prêmios de Grand Theft Auto VI e por uma lista diversa de vencedores, de grandes franquias a jogos independentes. A cerimônia aconteceu em 10 de dezembro; este vídeo chega em 13 de dezembro para reunir os resultados e os anúncios confirmados. Qual vitória mais chamou sua atenção? Conta nos comentários e inscreva-se no Radar dos Games para acompanhar as novidades confirmadas do mundo dos games."
+  ]
 }
