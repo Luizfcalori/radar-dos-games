@@ -6,6 +6,7 @@ on:
       - "production/manual-brief-the-game-awards-2026-recap-2026-12-13.json"
       - ".github/workflows/tga-2026-official-media-audit.yml"
   workflow_dispatch:
+  workflow_call:
 permissions:
   contents: read
   actions: read
