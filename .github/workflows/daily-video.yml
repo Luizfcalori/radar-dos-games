@@ -56,6 +56,7 @@ on:
       - "production/manual-brief-schedule-i-2026-12-06.json"
       - "production/manual-brief-hollow-knight-silksong-sea-of-sorrow-2026-12-07.json"
       - "production/manual-brief-dune-mechanic-survive-the-steampunk-era-2026-12-08.json"
+      - "production/manual-brief-the-game-awards-2026-recap-2026-12-13.json"
       - "production/manual-brief-professor-layton-and-the-new-world-of-steam-2026-12-05.json"
       - "production/manual-brief-warframe-tau-2026-12-05.json"
       - "production/manual-brief-the-blood-of-dawnwalker-2026-10-23.json"
@@ -672,3 +673,12 @@ jobs:
 # [run-private] TOPIC=Guns of Eschaton — requested 2026-12-04 Master + 3 Shorts; upload privately.
 # [run-private] TOPIC=Guns of Eschaton — retry after co-op/PvP semantic scene classification fix.
 # [run-private] TOPIC=Guns of Eschaton — retry after 584-word editorial script expansion.
+
+
+  tga-official-media-audit:
+    name: TGA 2026 official media audit only
+    if: startsWith(github.event.head_commit.message, '[audit-only]')
+    uses: ./.github/workflows/tga-2026-official-media-audit.yml
+    permissions:
+      contents: read
+      actions: read
