@@ -1117,6 +1117,8 @@ def main():
             manual = load_manual_brief("production/manual-brief-stage-tour-2026-12-06.json")
         else:
             manual = None
+    if forced_topic_slug == ascii_slug("The Game Awards 2026") and not manual:
+        raise RuntimeError("TOPIC_LOCK_BLOCK: brief manual do The Game Awards 2026 não foi carregado; bloqueando qualquer fallback para AUTO ou outra pauta")
     if not candidates and not manual:
         raise RuntimeError("Nenhuma pauta recente encontrada nas fontes oficiais")
 
