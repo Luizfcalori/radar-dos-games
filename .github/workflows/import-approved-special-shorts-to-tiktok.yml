@@ -10,15 +10,15 @@ on:
       source_run_id:
         description: 'Production workflow run id'
         required: false
-        default: '37326285663'
+        default: '48774655014'
       artifact_name:
         description: 'Approved production artifact name'
         required: false
-        default: 'star-wars-galactic-racer-vehicles-37326285663'
+        default: 'radar-daily-auto-48774655014'
       slug:
         description: 'Stable topic slug'
         required: false
-        default: 'star-wars-galactic-racer-vehicles'
+        default: 'the-game-awards-2026-recap'
 
 permissions:
   actions: read
@@ -150,10 +150,20 @@ jobs:
               }
               new.append(entry)
 
-          ids={x['id'] for x in new}
-          old=[x for x in (queue.get('items') or []) if x.get('id') not in ids]
+          existing=queue.get('items') or []
+          existing_ids={str(x.get('id') or '') for x in existing}
+          existing_sources={(str(x.get('source_run_id') or ''),str(x.get('short_number') or '')) for x in existing}
+          merged=[]
+          for item in new:
+              source_key=(str(item.get('source_run_id') or ''),str(item.get('short_number') or ''))
+              if str(item.get('id') or '') in existing_ids or source_key in existing_sources:
+                  continue
+              merged.append(item)
+              existing_ids.add(str(item.get('id') or ''))
+              existing_sources.add(source_key)
           queue['updated_at']=now
-          queue['items']=(new+old)[:120]
+          # Preserve every existing Helper row; never truncate the queue during a recovery import.
+          queue['items']=merged+existing
           qpath.parent.mkdir(parents=True,exist_ok=True)
           qpath.write_text(json.dumps(queue,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
           print(json.dumps({'added':len(new),'total':len(queue['items']),'ids':[x['id'] for x in new]},ensure_ascii=False))
