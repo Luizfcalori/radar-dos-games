@@ -286,44 +286,141 @@ def master_cover(meta, variant=0):
     return Image.alpha_composite(canvas,ov).convert("RGB"), picked
 
 def short_cover(meta, short_no, variant=0):
+    """Capa vertical cinematográfica: arte do jogo em tela cheia + encarte brush."""
     W,H=1080,1920
     title=clean_title(meta.get("title"))
     idxs=short_scene_indices(short_no)
-    picked=pick_assets(title,2,idxs)
+    # Uma única imagem aprovada e semanticamente relacionada é a protagonista.
+    picked=pick_assets(title,1,idxs)
     if not picked:
         raise RuntimeError(f"sem mídia aprovada para Short {short_no}")
-    srcs=[materialize_asset(a,f"short{short_no}_{variant}_{i}",0.35+0.2*i) for i,a in enumerate(picked)]
-    bg=crop_enhance(srcs[0],(W,H),centering=(0.5,0.38),blur=18)
-    bg=ImageEnhance.Brightness(bg).enhance(0.56)
-    canvas=bg.convert("RGBA")
-    hero=crop_enhance(srcs[0],(W,1260),centering=(0.5,0.42))
-    canvas.paste(hero.convert("RGBA"),(0,150))
-    if len(srcs)>1:
-        alt=crop_enhance(srcs[1],(W,620),centering=(0.5,0.45))
-        mask=Image.new("L",(W,620),0); md=ImageDraw.Draw(mask)
-        md.polygon([(0,180),(W,0),(W,620),(0,620)],fill=225)
-        canvas.paste(alt.convert("RGBA"),(0,1050),mask)
+    src=materialize_asset(picked[0],f"short{short_no}_{variant}_hero",0.42 if variant==0 else 0.58)
 
-    shade=Image.new("RGBA",(W,H),(0,0,0,0)); sd=ImageDraw.Draw(shade,"RGBA")
-    sd.rectangle((0,0,W,160),fill=(3,7,12,225))
-    for y in range(1050,H,20):
-        alpha=min(220,60+int((y-1050)/(H-1050)*170))
-        sd.rectangle((0,y,W,y+22),fill=(0,0,0,alpha))
+    bg=crop_enhance(src,(W,H),centering=(0.5,0.42))
+    bg=ImageEnhance.Brightness(bg).enhance(0.92)
+    canvas=bg.convert("RGBA")
+
+    # Vinheta suave: mantém o cenário do jogo visível em toda a capa.
+    shade=Image.new("RGBA",(W,H),(0,0,0,0))
+    sd=ImageDraw.Draw(shade,"RGBA")
+    for y in range(0,250,10):
+        alpha=max(0,125-int(y*0.42))
+        sd.rectangle((0,y,W,y+12),fill=(0,0,0,alpha))
+    for y in range(1510,H,10):
+        alpha=min(145, int((y-1510)/410*145))
+        sd.rectangle((0,y,W,y+12),fill=(0,0,0,alpha))
     canvas=Image.alpha_composite(canvas,shade)
 
-    ov=Image.new("RGBA",(W,H),(0,0,0,0)); d=ImageDraw.Draw(ov,"RGBA")
+    ov=Image.new("RGBA",(W,H),(0,0,0,0))
+    d=ImageDraw.Draw(ov,"RGBA")
     draw_brand_badge(d,W,42,1.12)
-    d.polygon([(55,1220),(80,1220),(50,1755),(25,1755)],fill=GREEN+(255,))
-    lines,tf=wrap_words(d,title,900,104,42,5)
-    y=1215
-    for i,line in enumerate(lines):
-        fill=GREEN if i==len(lines)-1 else WHITE
-        d.text((98,y+8),line,font=tf,fill=(0,0,0,220),stroke_width=10,stroke_fill=(0,0,0,220))
-        d.text((90,y),line,font=tf,fill=fill+(255,),stroke_width=6,stroke_fill=BLACK+(255,))
-        y+=int(tf.size*1.02)
-    d.line((90,1780,990,1780),fill=GREEN+(255,),width=9)
-    bf=fnt(32)
-    d.text((90,1810),"RADAR DOS GAMES • SHORTS",font=bf,fill=WHITE+(245,),stroke_width=2,stroke_fill=BLACK+(255,))
+
+    # Encarte central preto com bordas de pincel irregulares.
+    panel_top,panel_bottom=690,1250
+    d.polygon([
+        (18,panel_top+34),(95,panel_top+10),(240,panel_top+20),
+        (390,panel_top-5),(560,panel_top+14),(735,panel_top-8),
+        (930,panel_top+12),(1060,panel_top+2),(1040,panel_bottom-25),
+        (920,panel_bottom-8),(760,panel_bottom+7),(580,panel_bottom-10),
+        (390,panel_bottom+9),(210,panel_bottom-7),(35,panel_bottom+16)
+    ],fill=(0,0,0,222))
+    # Pinceladas laterais e pequenas falhas para acabamento editorial.
+    d.polygon([(0,panel_top+75),(250,panel_top+40),(170,panel_top+63),(0,panel_top+105)],fill=(0,0,0,180))
+    d.polygon([(850,panel_bottom-12),(1080,panel_bottom-58),(1080,panel_bottom-25),(930,panel_bottom+10)],fill=(0,0,0,185))
+    d.line([(35,panel_top+20),(260,panel_top+4),(520,panel_top+13),(810,panel_top+2),(1040,panel_top+17)],fill=(0,0,0,235),width=22)
+    d.line([(45,panel_bottom-4),(270,panel_bottom+8),(510,panel_bottom-2),(790,panel_bottom+10),(1035,panel_bottom-12)],fill=(0,0,0,230),width=26)
+    d.line([(68,panel_bottom+20),(340,panel_bottom+26),(630,panel_bottom+18),(900,panel_bottom+25)],fill=GREEN+(245,),width=7)
+
+    # Título responsivo: primeira expressão em verde, restante em branco.
+    try:
+        italic_path="/usr/share/fonts/truetype/dejavu/DejaVuSans-BoldOblique.ttf"
+        if not Path(italic_path).exists():
+            italic_path=FONT
+    except Exception:
+        italic_path=FONT
+
+    words=title.split()
+    if not words:
+        words=["RADAR","DOS","GAMES"]
+    lines=[]
+    chosen=None
+    for size in range(112,57,-2):
+        candidate=ImageFont.truetype(italic_path,size)
+        test_lines=[]
+        current=[]
+        valid=True
+        for word in words:
+            test=" ".join(current+[word])
+            box=d.textbbox((0,0),test,font=candidate,stroke_width=5)
+            if box[2]-box[0] <= 900:
+                current.append(word)
+            elif current:
+                test_lines.append(current)
+                current=[word]
+                box=d.textbbox((0,0),word,font=candidate,stroke_width=5)
+                if box[2]-box[0] > 900:
+                    valid=False
+            else:
+                valid=False
+        if current:
+            test_lines.append(current)
+        if valid and len(test_lines)<=3:
+            lines=test_lines
+            chosen=candidate
+            break
+    if chosen is None:
+        chosen=ImageFont.truetype(italic_path,58)
+        lines=[]
+        current=[]
+        for word in words:
+            test=" ".join(current+[word])
+            box=d.textbbox((0,0),test,font=chosen,stroke_width=4)
+            if current and box[2]-box[0]>900:
+                lines.append(current)
+                current=[word]
+            else:
+                current.append(word)
+        if current:
+            lines.append(current)
+        if len(lines)>3:
+            raise RuntimeError("título do Short longo demais para a capa: revisar título editorial")
+
+    line_gap=int(chosen.size*1.12)
+    total_h=len(lines)*line_gap
+    y=panel_top+(panel_bottom-panel_top-total_h)//2+8
+    word_index=0
+    for line in lines:
+        line_text=" ".join(line)
+        bbox=d.textbbox((0,0),line_text,font=chosen,stroke_width=5)
+        line_w=bbox[2]-bbox[0]
+        x=(W-line_w)//2
+        for word in line:
+            color=GREEN if word_index<2 else WHITE
+            d.text((x+4,y+7),word,font=chosen,fill=(0,0,0,245),stroke_width=10,stroke_fill=(0,0,0,245))
+            d.text((x,y),word,font=chosen,fill=color+(255,),stroke_width=5,stroke_fill=(0,0,0,255))
+            word_w=d.textbbox((0,0),word,font=chosen,stroke_width=5)[2]
+            space_w=d.textbbox((0,0)," ",font=chosen)[2]
+            x+=word_w+space_w
+            word_index+=1
+        y+=line_gap
+
+    # Assinatura inferior em cápsula, sempre dentro da área segura.
+    footer="RADAR DOS GAMES"
+    footer2=" • SHORTS"
+    bf=fnt(34)
+    f2=fnt(32)
+    w1=d.textbbox((0,0),footer,font=bf)[2]
+    w2=d.textbbox((0,0),footer2,font=f2)[2]
+    pad=34
+    badge_w=w1+w2+pad*2
+    bx=(W-badge_w)//2
+    by=1810
+    d.rounded_rectangle((bx,by,bx+badge_w,by+76),radius=38,fill=(3,7,12,245),outline=GREEN+(255,),width=5)
+    d.text((bx+pad,by+18),footer,font=bf,fill=WHITE+(255,))
+    d.text((bx+pad+w1,by+19),footer2,font=f2,fill=GREEN+(255,))
+    d.line((0,1848,bx-12,1848),fill=GREEN+(235,),width=5)
+    d.line((bx+badge_w+12,1848,W,1848),fill=GREEN+(235,),width=5)
+
     return Image.alpha_composite(canvas,ov).convert("RGB"),picked
 
 def save_checked(img,path,size):
