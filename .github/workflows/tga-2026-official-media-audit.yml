@@ -42,9 +42,17 @@ jobs:
           def run(cmd,timeout=600):
               try: return subprocess.run(cmd,capture_output=True,text=True,timeout=timeout)
               except Exception as e: return type("R",(),{"returncode":-1,"stdout":"","stderr":str(e)})()
+          def channel_slug(channel):
+              return re.sub(r"[^a-z0-9_-]+","-",channel.lower()).strip("-")
           def yt_download(url,label,channel):
-              out=MEDIA/(re.sub(r"[^a-zA-Z0-9_-]+","-",label)[:70]+"-%(id)s.%(ext)s")
+              out=MEDIA/("yt-"+channel_slug(channel)+"-"+re.sub(r"[^a-zA-Z0-9_-]+","-",label)[:55]+"-%(id)s.%(ext)s")
               p=run(["yt-dlp","--no-warnings","--no-playlist","--force-overwrites","-f","best[ext=mp4]/best","--merge-output-format","mp4","-o",str(out),url],900)
+              report["channels"].setdefault(channel,{"official_urls":[],"attempts":[]})
+              report["channels"][channel]["attempts"].append({"url":url,"returncode":p.returncode,"stderr":p.stderr[-1800:]})
+              if p.returncode: report["errors"].append({"source":channel,"url":url,"error":p.stderr[-1200:]})
+          def direct_download(url,label,channel):
+              out=MEDIA/("web-"+channel_slug(channel)+"-"+re.sub(r"[^a-zA-Z0-9_-]+","-",label)[:45]+".mp4")
+              p=run(["ffmpeg","-nostdin","-y","-loglevel","error","-rw_timeout","30000000","-i",url,"-map","0:v:0","-map","0:a:0?","-c","copy",str(out)],300)
               report["channels"].setdefault(channel,{"official_urls":[],"attempts":[]})
               report["channels"][channel]["attempts"].append({"url":url,"returncode":p.returncode,"stderr":p.stderr[-1800:]})
               if p.returncode: report["errors"].append({"source":channel,"url":url,"error":p.stderr[-1200:]})
@@ -105,16 +113,29 @@ jobs:
               try:
                   rr=requests.get(url,headers=H,timeout=30); rr.raise_for_status()
                   links=sorted(set(re.findall(r'https?://(?:www\.)?(?:youtube\.com/watch\?v=[A-Za-z0-9_-]+|youtu\.be/[A-Za-z0-9_-]+)',rr.text)))
+                  direct_links=sorted(set(re.findall(r'https?://[^"\\'\\s<>]+?\\.(?:mp4|m3u8|webm)(?:\\?[^"\\'\\s<>]*)?',rr.text,re.I)))
                   report["channels"].setdefault(channel,{"official_urls":[url],"attempts":[]})
                   report["channels"][channel]["discovered_video_urls"]=links[:30]
+                  report["channels"][channel]["discovered_direct_media_urls"]=direct_links[:30]
                   for u in links[:12]: yt_download(u,"official-platform-trailer",channel)
+                  for i,u in enumerate(direct_links[:12]): direct_download(u,"official-platform-media-"+str(i+1),channel)
               except Exception as e: report["errors"].append({"source":channel,"url":url,"error":str(e)})
+          # Attribute each downloaded file to its official source before validating and globally deduplicating.
+          def source_group_for_file(path):
+              n=path.name.lower()
+              if n.startswith("steam-"): return "Steam official game pages"
+              if n.startswith("yt-the-game-awards-official-youtube-"): return "The Game Awards official YouTube"
+              if "playstation" in n: return "PlayStation official channels/pages"
+              if "xbox" in n: return "Xbox official channels/pages"
+              return "Unclassified"
+          required_sources=["The Game Awards official YouTube","Steam official game pages","PlayStation official channels/pages","Xbox official channels/pages"]
+          source_breakdown={name:0.0 for name in required_sources}
           # Probe every downloaded candidate, deduplicate by SHA-256; exclude zero-byte, audio-only and invalid files.
           unique={}; total=0.0
           for f in sorted(MEDIA.iterdir()):
               if not f.is_file() or f.suffix.lower() not in (".mp4",".mkv",".webm",".mov"): continue
               q=run(["ffprobe","-v","error","-show_entries","format=duration,size","-show_entries","stream=codec_type,width,height,codec_name","-of","json",str(f)],60)
-              row={"file":str(f),"bytes":f.stat().st_size,"ffprobe_ok":q.returncode==0}
+              row={"file":str(f),"source":source_group_for_file(f),"bytes":f.stat().st_size,"ffprobe_ok":q.returncode==0}
               if q.returncode==0:
                   try:
                       obj=json.loads(q.stdout); dur=float(obj.get("format",{}).get("duration",0)); streams=obj.get("streams",[])
@@ -124,17 +145,21 @@ jobs:
                       if dur>0 and has_video and f.stat().st_size>20000:
                           if digest not in unique:
                               unique[digest]=dur; row["counted_unique_seconds"]=round(dur,3); total+=dur
+                              if row["source"] in source_breakdown: source_breakdown[row["source"]]+=dur
                           else: row["counted_unique_seconds"]=0; row["duplicate_of"]=digest
                       else: row["counted_unique_seconds"]=0
                   except Exception as e: row["probe_parse_error"]=str(e); row["counted_unique_seconds"]=0
               else: row["ffprobe_error"]=q.stderr[-1200:]; row["counted_unique_seconds"]=0
               report["media"].append(row)
           report["total_unique_validated_seconds"]=round(total,3)
+          report["source_breakdown_seconds"]={k:round(v,3) for k,v in source_breakdown.items()}
+          report["missing_required_sources"]=[k for k,v in source_breakdown.items() if v<=0]
           report["deficit_seconds"]=round(max(0,required-total),3)
-          report["decision"]="APPROVED" if total>=required else "REPROVED — below 120 seconds of unique official media actually downloaded and validated by ffprobe"
+          coverage_ok=not report["missing_required_sources"]
+          report["decision"]="APPROVED" if total>=required and coverage_ok else "REPROVED — requires >=120 unique ffprobe seconds AND downloaded validated media from every required official source"
           report["youtube_http_429_count"]=sum(1 for c in report["channels"].values() for a in c.get("attempts",[]) if "429" in (a.get("stderr") or ""))
           (ROOT/"report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2))
-          print(json.dumps({"channels":report["channels"],"media":report["media"],"total_unique_validated_seconds":report["total_unique_validated_seconds"],"required_unique_seconds":required,"deficit_seconds":report["deficit_seconds"],"youtube_http_429_count":report["youtube_http_429_count"],"decision":report["decision"],"errors":report["errors"]},ensure_ascii=False,indent=2))
+          print(json.dumps({"channels":report["channels"],"media":report["media"],"source_breakdown_seconds":report["source_breakdown_seconds"],"missing_required_sources":report["missing_required_sources"],"total_unique_validated_seconds":report["total_unique_validated_seconds"],"required_unique_seconds":required,"deficit_seconds":report["deficit_seconds"],"youtube_http_429_count":report["youtube_http_429_count"],"decision":report["decision"],"errors":report["errors"]},ensure_ascii=False,indent=2))
           PY
           python tga-audit/audit.py
       - name: Upload audit evidence
@@ -151,7 +176,8 @@ jobs:
           import json,sys
           r=json.load(open("tga-audit/report.json"))
           print("TGA official media audit:",r.get("decision"),r.get("total_unique_validated_seconds"),"/",r.get("required_unique_seconds"))
-          sys.exit(0 if r.get("decision")=="APPROVED" else 1)
+          print("Source coverage:",r.get("source_breakdown_seconds"),"missing:",r.get("missing_required_sources"))
+          sys.exit(0 if r.get("decision")=="APPROVED" and not r.get("missing_required_sources") else 1)
           PY
 
 # Trigger audit runner after registering the locked manual TGA recap brief.
