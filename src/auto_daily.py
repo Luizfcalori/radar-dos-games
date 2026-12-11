@@ -1006,7 +1006,9 @@ def main():
             manual = load_manual_brief("production/manual-brief-stage-tour-2026-12-06.json")
         elif forced_topic_slug == ascii_slug("Schedule I"):
             manual = load_manual_brief("production/manual-brief-schedule-i-2026-12-06.json")
-        if forced_topic_slug in (ascii_slug("The Witcher 4"), ascii_slug("The Witcher IV")):
+        if forced_topic_slug == ascii_slug("The Game Awards 2026"):
+            manual = load_manual_brief("production/manual-brief-the-game-awards-2026-recap-2026-12-13.json")
+        elif forced_topic_slug in (ascii_slug("The Witcher 4"), ascii_slug("The Witcher IV")):
             manual = load_manual_brief("production/manual-brief-the-witcher-4-2026-11-25.json")
         elif forced_topic_slug == ascii_slug("Stranger Than Heaven"):
             manual = load_manual_brief("production/manual-brief-stranger-than-heaven-2026-11-23.json")
