@@ -78,6 +78,10 @@ jobs:
           cutoff=datetime.now(timezone.utc)-timedelta(hours=72)
           # Search production runs directly; unrelated schedules must not crowd them out.
           runs=api(f"/repos/{repo}/actions/workflows/373069184/runs?per_page=100&created=%3E%3D{cutoff.date().isoformat()}").get("workflow_runs",[])
+          # Prioritize the explicitly requested TGA recap run so unrelated recent artifacts cannot delay its import.
+          tga_run=next((x for x in runs if str(x.get("id"))=="48774655014"),None)
+          if tga_run:
+              runs=[tga_run]+[x for x in runs if str(x.get("id"))!="48774655014"]
           selected=[]
           Path("candidates").mkdir(exist_ok=True)
 
@@ -460,3 +464,4 @@ jobs:
       actions: read
 
 # Immediate import recovery requested for The Game Awards 2026 recap production run 48774655014 (2026-12-11); queue-only, no public posting.
+# Prioritize TGA run 48774655014 ahead of other recent artifacts to prevent scan delays.
