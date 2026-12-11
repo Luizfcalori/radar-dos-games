@@ -574,7 +574,11 @@ def discover(page,allow_images=False):
 
     vals=[]
     for raw in raws:
-        u=urllib.parse.urljoin(page,raw.strip()).replace('&amp;','&')
+        try:
+            u=urllib.parse.urljoin(page,raw.strip()).replace('&amp;','&')
+        except ValueError as exc:
+            print('Skipping malformed media URL',page,repr(raw[:180]),type(exc).__name__,str(exc)[:160],flush=True)
+            continue
         low=u.lower()
         clean=urllib.parse.urlparse(u).path.lower()
         is_video=clean.endswith(VIDEO_EXTS+STREAM_EXTS) or 'drive.google.com/file/d/' in low or 'youtube.com/watch' in low or 'youtu.be/' in low
