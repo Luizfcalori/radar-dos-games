@@ -276,5 +276,6 @@
     "https://store.steampowered.com/app/5660540/": "Official Steam screenshots — The Witcher 4"
   },
   "images_per_page": 1,
-  "minimum_image_assets": 0
+  "minimum_image_assets": 0,
+  "approved_for_publish": true
 }
