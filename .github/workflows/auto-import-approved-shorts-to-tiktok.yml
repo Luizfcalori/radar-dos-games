@@ -16,7 +16,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: radar-tiktok-auto-import-approved
+  group: radar-tiktok-auto-import-approved-v2
   cancel-in-progress: true
 
 jobs:
