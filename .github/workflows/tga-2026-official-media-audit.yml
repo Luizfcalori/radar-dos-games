@@ -150,3 +150,5 @@ jobs:
           print("TGA official media audit:",r.get("decision"),r.get("total_unique_validated_seconds"),"/",r.get("required_unique_seconds"))
           sys.exit(0 if r.get("decision")=="APPROVED" else 1)
           PY
+
+# Trigger audit runner after registering the locked manual TGA recap brief.
