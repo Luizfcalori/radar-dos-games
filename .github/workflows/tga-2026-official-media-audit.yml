@@ -7,6 +7,8 @@ on:
       - ".github/workflows/tga-2026-official-media-audit.yml"
   schedule:
     - cron: '*/5 * * * *'
+  pull_request:
+    types: [opened, synchronize, reopened]
   workflow_dispatch:
   workflow_call:
 permissions:
