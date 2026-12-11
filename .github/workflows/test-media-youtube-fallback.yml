@@ -24,7 +24,25 @@ jobs:
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg
-          python -m pip install -U 'yt-dlp[default]'
+          python -m pip install -U 'yt-dlp[default]' Pillow
+      - name: Verify malformed IPv6 media URLs are skipped safely
+        run: |
+          python - <<'PY'
+          import sys
+          from unittest.mock import patch
+          sys.path.insert(0, "src")
+          import media
+          class FakeResponse:
+              def __enter__(self): return self
+              def __exit__(self, *args): return False
+              def read(self, *_args):
+                  return b'<video src="http://[not-ipv6]/broken.mp4"></video><video src="https://cdn.example.com/valid.mp4"></video>'
+          with patch("media.urllib.request.urlopen", return_value=FakeResponse()):
+              urls = media.discover("https://example.com/page")
+          assert "https://cdn.example.com/valid.mp4" in urls, urls
+          assert not any("broken.mp4" in url for url in urls), urls
+          print("MALFORMED_URL_SKIP_SUCCESS", urls)
+          PY
       - name: Build isolated media plan
         run: |
           cat > /tmp/media-plan.json <<'JSON'
