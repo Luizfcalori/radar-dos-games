@@ -1674,3 +1674,5 @@ if __name__ == "__main__":
 # Poppy Playtime dedicated brief recovery trigger 2026-11-08.
 
 # [run-private] TOPIC=Roblox — retry with the corrected manual brief path and official image fallback.
+
+# TGA 2026 recap import recovery: prioritize run 48774655014 in the TikTok approved-short importer.
