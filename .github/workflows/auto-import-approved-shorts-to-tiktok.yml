@@ -450,3 +450,11 @@ jobs:
 # Immediate manual recovery trigger: import approved Hollow Knight Silksong Shorts from production run 47786589064 (2026-12-07).
 
 # Immediate recovery trigger: import Dune Mechanic approved Shorts from production run 48068625852 (2026-12-08); queue-only, no public posting.
+
+
+  tga-official-media-audit:
+    name: TGA 2026 official media audit (120s gate)
+    uses: ./.github/workflows/tga-2026-official-media-audit.yml
+    permissions:
+      contents: read
+      actions: read
