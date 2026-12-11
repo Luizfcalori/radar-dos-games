@@ -164,23 +164,46 @@ def fit_font(draw, text, maxw, start, end):
             return f
     return fnt(end)
 
-def wrap_words(draw, text, maxw, start, end, max_lines=3):
+def wrap_words(draw, text, maxw, start, end, max_lines=5):
+    """Quebra o título sem ultrapassar a largura útil nem cortar palavras."""
     words = clean_title(text).split()
     if not words:
         return ["RADAR DOS GAMES"], fnt(end)
     for size in range(start, end-1, -2):
         f = fnt(size)
         lines, cur = [], []
+        too_wide = False
         for word in words:
-            test = " ".join(cur+[word])
-            if draw.textbbox((0,0),test,font=f,stroke_width=4)[2] <= maxw or not cur:
+            test = " ".join(cur + [word])
+            box = draw.textbbox((0, 0), test, font=f, stroke_width=max(2, size // 25))
+            if box[2] - box[0] <= maxw:
                 cur.append(word)
+            elif cur:
+                lines.append(" ".join(cur))
+                cur = [word]
+                box = draw.textbbox((0, 0), word, font=f, stroke_width=max(2, size // 25))
+                if box[2] - box[0] > maxw:
+                    too_wide = True
             else:
-                lines.append(" ".join(cur)); cur=[word]
-        if cur: lines.append(" ".join(cur))
-        if len(lines) <= max_lines:
+                too_wide = True
+        if cur:
+            lines.append(" ".join(cur))
+        if not too_wide and len(lines) <= max_lines:
             return lines, f
-    return [" ".join(words[:max(1,len(words)//2)]), " ".join(words[max(1,len(words)//2):])], fnt(end)
+    # Última proteção: fonte menor e quebra estrita; nenhuma linha pode exceder a área.
+    f = fnt(end)
+    lines, cur = [], []
+    for word in words:
+        test = " ".join(cur + [word])
+        box = draw.textbbox((0, 0), test, font=f, stroke_width=2)
+        if cur and box[2] - box[0] > maxw:
+            lines.append(" ".join(cur))
+            cur = [word]
+        else:
+            cur.append(word)
+    if cur:
+        lines.append(" ".join(cur))
+    return lines[:max_lines], f
 
 def draw_brand_badge(draw, width, y, scale=1.0):
     text1, text2 = "RADAR DOS ", "GAMES"
@@ -291,13 +314,13 @@ def short_cover(meta, short_no, variant=0):
     ov=Image.new("RGBA",(W,H),(0,0,0,0)); d=ImageDraw.Draw(ov,"RGBA")
     draw_brand_badge(d,W,42,1.12)
     d.polygon([(55,1220),(80,1220),(50,1755),(25,1755)],fill=GREEN+(255,))
-    lines,tf=wrap_words(d,title,900,112,60,4)
-    y=1260
+    lines,tf=wrap_words(d,title,900,104,42,5)
+    y=1215
     for i,line in enumerate(lines):
         fill=GREEN if i==len(lines)-1 else WHITE
         d.text((98,y+8),line,font=tf,fill=(0,0,0,220),stroke_width=10,stroke_fill=(0,0,0,220))
         d.text((90,y),line,font=tf,fill=fill+(255,),stroke_width=6,stroke_fill=BLACK+(255,))
-        y+=int(tf.size*1.04)
+        y+=int(tf.size*1.02)
     d.line((90,1780,990,1780),fill=GREEN+(255,),width=9)
     bf=fnt(32)
     d.text((90,1810),"RADAR DOS GAMES • SHORTS",font=bf,fill=WHITE+(245,),stroke_width=2,stroke_fill=BLACK+(255,))
