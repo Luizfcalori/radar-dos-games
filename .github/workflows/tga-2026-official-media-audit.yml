@@ -1,0 +1,152 @@
+name: TGA 2026 - Official Media Audit Only
+on:
+  push:
+    branches: [main]
+    paths:
+      - "production/manual-brief-the-game-awards-2026-recap-2026-12-13.json"
+      - ".github/workflows/tga-2026-official-media-audit.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install FFmpeg and download tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          python -m pip install --upgrade pip requests yt-dlp
+      - name: Collect official sources and download candidate media
+        shell: bash
+        run: |
+          set -uo pipefail
+          mkdir -p tga-audit/media
+          cat > tga-audit/audit.py <<'PY'
+          import json, re, subprocess, hashlib, time, requests
+          from pathlib import Path
+          from urllib.parse import urlparse
+          ROOT=Path("tga-audit"); MEDIA=ROOT/"media"; MEDIA.mkdir(parents=True,exist_ok=True)
+          H={"User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131 Safari/537.36"}
+          required=120
+          report={"event":"The Game Awards 2026","event_date":"2026-12-10","posting_date":"2026-12-13","required_unique_seconds":required,"channels":{},"media":[],"errors":[]}
+          def run(cmd,timeout=600):
+              try: return subprocess.run(cmd,capture_output=True,text=True,timeout=timeout)
+              except Exception as e: return type("R",(),{"returncode":-1,"stdout":"","stderr":str(e)})()
+          def yt_download(url,label,channel):
+              out=MEDIA/(re.sub(r"[^a-zA-Z0-9_-]+","-",label)[:70]+"-%(id)s.%(ext)s")
+              p=run(["yt-dlp","--no-warnings","--no-playlist","--force-overwrites","-f","best[ext=mp4]/best","--merge-output-format","mp4","-o",str(out),url],900)
+              report["channels"].setdefault(channel,{"official_urls":[],"attempts":[]})
+              report["channels"][channel]["attempts"].append({"url":url,"returncode":p.returncode,"stderr":p.stderr[-1800:]})
+              if p.returncode: report["errors"].append({"source":channel,"url":url,"error":p.stderr[-1200:]})
+          def fetch_channel(channel_url,channel,terms):
+              report["channels"].setdefault(channel,{"official_urls":[channel_url],"attempts":[]})
+              p=run(["yt-dlp","--flat-playlist","--playlist-end","80","--dump-single-json",channel_url.rstrip("/")+"/videos"],180)
+              if p.returncode:
+                  report["errors"].append({"source":channel,"stage":"list_videos","error":p.stderr[-1500:]}); return
+              try: entries=json.loads(p.stdout).get("entries",[])
+              except Exception as e: report["errors"].append({"source":channel,"stage":"parse_playlist","error":str(e)}); return
+              chosen=[]
+              for e in entries:
+                  title=(e.get("title") or "").lower()
+                  if any(t.lower() in title for t in terms): chosen.append(e)
+              # TGA channel additionally attempt its full ceremony/video regardless of listing title.
+              for e in chosen[:18]:
+                  vid=e.get("id")
+                  if vid: yt_download("https://www.youtube.com/watch?v="+vid,(e.get("title") or "official-video"),channel)
+          # The Game Awards official channel: ceremony/full show and individual trailer uploads.
+          fetch_channel("https://www.youtube.com/@thegameawards","The Game Awards official YouTube",["2026","world premiere","trailer","full show","ceremony","winner"])
+          # Publisher/platform official channels; only relevant TGA/trailer uploads are candidates.
+          fetch_channel("https://www.youtube.com/@PlayStation","PlayStation official",["game awards","world premiere","trailer"])
+          fetch_channel("https://www.youtube.com/@Xbox","Xbox official",["game awards","world premiere","trailer"])
+          # Discover game AppIDs through Steam's official store search; fetch and download official Steam trailers.
+          games=["Grand Theft Auto VI","The Legend of Zelda Ocarina of Time","Phantom Blade Zero","The Blood of Dawnwalker","Pokemon Pokopia","Big Walk","Mina the Hollower","Orbitals","The Witcher 3 Wild Hunt","Crimson Desert","Where Winds Meet","Little Nightmares VR Altered Echoes","Marvel Tokon Fighting Souls","Star Wars Galactic Racer","Marvel's Wolverine","Resident Evil","The Witcher 4","Metro 2039","Windblown","Clutch","Exodus","Injustice 3","Back 4 Blood 2","Resident Evil Code Veronica","Kingdom Hearts 4","Star Wars Knights of the Old Republic"]
+          seen=set(); steam_attempts=[]
+          for name in games:
+              try:
+                  sr=requests.get("https://store.steampowered.com/api/storesearch/",params={"term":name,"cc":"us","l":"english"},headers=H,timeout=25); sr.raise_for_status()
+                  items=sr.json().get("items",[])
+                  exact=next((x for x in items if (x.get("name","").lower()==name.lower())),None)
+                  candidate=exact or (items[0] if items else None)
+                  if not candidate: steam_attempts.append({"game":name,"status":"not_found_in_steam"}); continue
+                  appid=int(candidate["id"])
+                  if appid in seen: continue
+                  seen.add(appid)
+                  ar=requests.get("https://store.steampowered.com/api/appdetails",params={"appids":appid,"cc":"us","l":"english"},headers=H,timeout=25); ar.raise_for_status()
+                  data=ar.json().get(str(appid),{}).get("data",{})
+                  movies=data.get("movies") or []
+                  item={"game_query":name,"steam_name":data.get("name"),"appid":appid,"store_url":f"https://store.steampowered.com/app/{appid}/","movies":[]}
+                  for m in movies:
+                      mid=m.get("id"); urls=[m.get("mp4",{}).get("max"),m.get("mp4",{}).get("480"),m.get("hls_h264"),m.get("hls_url")]
+                      urls=[u for u in urls if isinstance(u,str) and u.startswith("http")]
+                      if not urls: continue
+                      url=urls[0]; dest=MEDIA/f"steam-{appid}-{mid}.mp4"
+                      dl=run(["ffmpeg","-nostdin","-y","-loglevel","error","-rw_timeout","30000000","-i",url,"-map","0:v:0","-map","0:a:0?","-c","copy",str(dest)],300)
+                      row={"movie_id":mid,"url":url,"download_returncode":dl.returncode,"download_error":dl.stderr[-1200:]}
+                      if dl.returncode==0 and dest.exists() and dest.stat().st_size>20000: item["movies"].append(row)
+                  steam_attempts.append(item)
+              except Exception as e: steam_attempts.append({"game":name,"status":"error","error":str(e)})
+          report["channels"]["Steam official game pages"]={"official_urls":[x["store_url"] for x in steam_attempts if x.get("store_url")],"games":steam_attempts}
+          # Also inspect official PlayStation Blog and Xbox Wire event/tag pages for embedded official video URLs.
+          pages=[
+            ("PlayStation official pages","https://blog.playstation.com/tag/the-game-awards/"),
+            ("Xbox official pages","https://news.xbox.com/en-us/tag/the-game-awards/")
+          ]
+          for channel,url in pages:
+              try:
+                  rr=requests.get(url,headers=H,timeout=30); rr.raise_for_status()
+                  links=sorted(set(re.findall(r'https?://(?:www\\.)?(?:youtube\\.com/watch\\?v=[A-Za-z0-9_-]+|youtu\\.be/[A-Za-z0-9_-]+)',rr.text)))
+                  report["channels"].setdefault(channel,{"official_urls":[url],"attempts":[]})
+                  report["channels"][channel]["discovered_video_urls"]=links[:30]
+                  for u in links[:12]: yt_download(u,"official-platform-trailer",channel)
+              except Exception as e: report["errors"].append({"source":channel,"url":url,"error":str(e)})
+          # Probe every downloaded candidate, deduplicate by SHA-256; exclude zero-byte, audio-only and invalid files.
+          unique={}; total=0.0
+          for f in sorted(MEDIA.iterdir()):
+              if not f.is_file() or f.suffix.lower() not in (".mp4",".mkv",".webm",".mov"): continue
+              q=run(["ffprobe","-v","error","-show_entries","format=duration,size","-show_entries","stream=codec_type,width,height,codec_name","-of","json",str(f)],60)
+              row={"file":str(f),"bytes":f.stat().st_size,"ffprobe_ok":q.returncode==0}
+              if q.returncode==0:
+                  try:
+                      obj=json.loads(q.stdout); dur=float(obj.get("format",{}).get("duration",0)); streams=obj.get("streams",[])
+                      has_video=any(s.get("codec_type")=="video" for s in streams)
+                      digest=hashlib.sha256(f.read_bytes()).hexdigest()
+                      row.update({"duration_seconds":round(dur,3),"has_video":has_video,"sha256":digest})
+                      if dur>0 and has_video and f.stat().st_size>20000:
+                          if digest not in unique:
+                              unique[digest]=dur; row["counted_unique_seconds"]=round(dur,3); total+=dur
+                          else: row["counted_unique_seconds"]=0; row["duplicate_of"]=digest
+                      else: row["counted_unique_seconds"]=0
+                  except Exception as e: row["probe_parse_error"]=str(e); row["counted_unique_seconds"]=0
+              else: row["ffprobe_error"]=q.stderr[-1200:]; row["counted_unique_seconds"]=0
+              report["media"].append(row)
+          report["total_unique_validated_seconds"]=round(total,3)
+          report["deficit_seconds"]=round(max(0,required-total),3)
+          report["decision"]="APPROVED" if total>=required else "REPROVED — below 120 seconds of unique official media actually downloaded and validated by ffprobe"
+          report["youtube_http_429_count"]=sum(1 for c in report["channels"].values() for a in c.get("attempts",[]) if "429" in (a.get("stderr") or ""))
+          (ROOT/"report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2))
+          print(json.dumps({"channels":report["channels"],"media":report["media"],"total_unique_validated_seconds":report["total_unique_validated_seconds"],"required_unique_seconds":required,"deficit_seconds":report["deficit_seconds"],"youtube_http_429_count":report["youtube_http_429_count"],"decision":report["decision"],"errors":report["errors"]},ensure_ascii=False,indent=2))
+          PY
+          python tga-audit/audit.py
+      - name: Upload audit evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: tga-2026-official-media-audit
+          path: tga-audit/
+          if-no-files-found: warn
+          retention-days: 14
+      - name: Enforce 120-second audit gate
+        run: |
+          python - <<'PY'
+          import json,sys
+          r=json.load(open("tga-audit/report.json"))
+          print("TGA official media audit:",r.get("decision"),r.get("total_unique_validated_seconds"),"/",r.get("required_unique_seconds"))
+          sys.exit(0 if r.get("decision")=="APPROVED" else 1)
+          PY
