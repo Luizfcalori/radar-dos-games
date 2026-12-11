@@ -76,7 +76,7 @@ jobs:
                   sr=requests.get("https://store.steampowered.com/api/storesearch/",params={"term":name,"cc":"us","l":"english"},headers=H,timeout=25); sr.raise_for_status()
                   items=sr.json().get("items",[])
                   exact=next((x for x in items if (x.get("name","").lower()==name.lower())),None)
-                  candidate=exact or (items[0] if items else None)
+                  candidate=exact
                   if not candidate: steam_attempts.append({"game":name,"status":"not_found_in_steam"}); continue
                   appid=int(candidate["id"])
                   if appid in seen: continue
@@ -104,7 +104,7 @@ jobs:
           for channel,url in pages:
               try:
                   rr=requests.get(url,headers=H,timeout=30); rr.raise_for_status()
-                  links=sorted(set(re.findall(r'https?://(?:www\\.)?(?:youtube\\.com/watch\\?v=[A-Za-z0-9_-]+|youtu\\.be/[A-Za-z0-9_-]+)',rr.text)))
+                  links=sorted(set(re.findall(r'https?://(?:www\.)?(?:youtube\.com/watch\?v=[A-Za-z0-9_-]+|youtu\.be/[A-Za-z0-9_-]+)',rr.text)))
                   report["channels"].setdefault(channel,{"official_urls":[url],"attempts":[]})
                   report["channels"][channel]["discovered_video_urls"]=links[:30]
                   for u in links[:12]: yt_download(u,"official-platform-trailer",channel)
