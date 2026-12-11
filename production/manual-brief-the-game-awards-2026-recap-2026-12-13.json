@@ -118,7 +118,18 @@
     "https://store.steampowered.com/app/1478500/",
     "https://store.steampowered.com/app/1875580/",
     "https://store.steampowered.com/app/3564740/",
-    "https://store.steampowered.com/app/5660540/"
+    "https://store.steampowered.com/app/5660540/",
+    "https://store.steampowered.com/app/292030/",
+    "https://store.steampowered.com/app/3321460/",
+    "https://store.steampowered.com/app/2482940/",
+    "https://store.steampowered.com/app/3787240/",
+    "https://store.steampowered.com/app/4078430/",
+    "https://www.playstation.com/pt-br/games/marvels-wolverine/",
+    "https://www.rockstargames.com/VI/media",
+    "https://www.nintendo.com/pt-br/store/products/the-legend-of-zelda-ocarina-of-time-switch-2/",
+    "https://www.nintendo.com/pt-br/store/products/pokemon-pokopia-switch-2/",
+    "https://www.orbitalsgame.com/",
+    "https://store.steampowered.com/app/304240/"
   ],
   "video_urls": [
     "https://video.akamai.steamstatic.com/store_trailers/4115450/664334575/770d51a385d199e86d14445dfe938539582b6603/1792600747/hls_264_master.m3u8?t=1792637474",
@@ -126,6 +137,7 @@
     "https://video.akamai.steamstatic.com/store_trailers/1478500/1636394729/58721fc07fbe0afd2b4058300551d6349e90860e/1780323106/hls_264_master.m3u8?t=1781014289",
     "https://video.akamai.steamstatic.com/store_trailers/1875580/204589115/4b6078ab01eaf3226f55430bfe91dc5f6821c8c7/1780106473/hls_264_master.m3u8?t=1780106976",
     "https://video.akamai.steamstatic.com/store_trailers/3564740/43645753/b5c360bb4bd8e051fc0abcd096abc8205ae88a15/1794537588/hls_264_master.m3u8?t=1794539114",
+    "https://video.akamai.steamstatic.com/store_trailers/304240/28339/70e33d1a58daa4ad61fb745618a8702b2097d954/1750504102/hls_264_master.m3u8?t=1447365690",
     "https://video.akamai.steamstatic.com/store_trailers/5660540/1002851678/afd91afc81ec40fd5ae7b27d0dec4672542fbe9f/1796953962/hls_264_master.m3u8?t=1796956392"
   ],
   "short_hooks": [
@@ -148,6 +160,7 @@
     "https://video.akamai.steamstatic.com/store_trailers/1478500/1636394729/58721fc07fbe0afd2b4058300551d6349e90860e/1780323106/hls_264_master.m3u8?t=1781014289": "Official Steam trailer — Big Walk",
     "https://video.akamai.steamstatic.com/store_trailers/1875580/204589115/4b6078ab01eaf3226f55430bfe91dc5f6821c8c7/1780106473/hls_264_master.m3u8?t=1780106976": "Official Steam trailer — Mina the Hollower",
     "https://video.akamai.steamstatic.com/store_trailers/3564740/43645753/b5c360bb4bd8e051fc0abcd096abc8205ae88a15/1794537588/hls_264_master.m3u8?t=1794539114": "Official Steam trailer — Where Winds Meet",
+    "https://video.akamai.steamstatic.com/store_trailers/304240/28339/70e33d1a58daa4ad61fb745618a8702b2097d954/1750504102/hls_264_master.m3u8?t=1447365690": "Official Steam trailer — Resident Evil",
     "https://video.akamai.steamstatic.com/store_trailers/5660540/1002851678/afd91afc81ec40fd5ae7b27d0dec4672542fbe9f/1796953962/hls_264_master.m3u8?t=1796956392": "Official Steam trailer — The Witcher 4"
   },
   "video_roles": {
@@ -156,9 +169,10 @@
     "https://video.akamai.steamstatic.com/store_trailers/1478500/1636394729/58721fc07fbe0afd2b4058300551d6349e90860e/1780323106/hls_264_master.m3u8?t=1781014289": "trailer",
     "https://video.akamai.steamstatic.com/store_trailers/1875580/204589115/4b6078ab01eaf3226f55430bfe91dc5f6821c8c7/1780106473/hls_264_master.m3u8?t=1780106976": "trailer",
     "https://video.akamai.steamstatic.com/store_trailers/3564740/43645753/b5c360bb4bd8e051fc0abcd096abc8205ae88a15/1794537588/hls_264_master.m3u8?t=1794539114": "trailer",
+    "https://video.akamai.steamstatic.com/store_trailers/304240/28339/70e33d1a58daa4ad61fb745618a8702b2097d954/1750504102/hls_264_master.m3u8?t=1447365690": "trailer",
     "https://video.akamai.steamstatic.com/store_trailers/5660540/1002851678/afd91afc81ec40fd5ae7b27d0dec4672542fbe9f/1796953962/hls_264_master.m3u8?t=1796956392": "trailer"
   },
-  "minimum_video_assets": 4,
+  "minimum_video_assets": 7,
   "minimum_unique_video_seconds": 120,
   "audit_evidence": {
     "run_number": 8,
@@ -230,5 +244,37 @@
         "ffprobe_seconds": 224.178
       }
     ]
-  }
+  },
+  "image_pages": [
+    "https://store.steampowered.com/app/292030/",
+    "https://store.steampowered.com/app/3321460/",
+    "https://store.steampowered.com/app/2482940/",
+    "https://store.steampowered.com/app/3787240/",
+    "https://store.steampowered.com/app/4078430/",
+    "https://www.playstation.com/pt-br/games/marvels-wolverine/",
+    "https://www.rockstargames.com/VI/media",
+    "https://www.nintendo.com/pt-br/store/products/the-legend-of-zelda-ocarina-of-time-switch-2/",
+    "https://www.nintendo.com/pt-br/store/products/pokemon-pokopia-switch-2/",
+    "https://www.orbitalsgame.com/",
+    "https://store.steampowered.com/app/3564740/",
+    "https://store.steampowered.com/app/304240/",
+    "https://store.steampowered.com/app/5660540/"
+  ],
+  "image_page_labels": {
+    "https://store.steampowered.com/app/292030/": "Official Steam screenshots — The Witcher 3: Wild Hunt",
+    "https://store.steampowered.com/app/3321460/": "Official Steam screenshots — Crimson Desert",
+    "https://store.steampowered.com/app/2482940/": "Official Steam screenshots — Little Nightmares VR: Altered Echoes",
+    "https://store.steampowered.com/app/3787240/": "Official Steam screenshots — MARVEL Tōkon: Fighting Souls",
+    "https://store.steampowered.com/app/4078430/": "Official Steam screenshots — Star Wars: Galactic Racer",
+    "https://www.playstation.com/pt-br/games/marvels-wolverine/": "Official PlayStation artwork — Marvel's Wolverine",
+    "https://www.rockstargames.com/VI/media": "Official Rockstar artwork — Grand Theft Auto VI",
+    "https://www.nintendo.com/pt-br/store/products/the-legend-of-zelda-ocarina-of-time-switch-2/": "Official Nintendo artwork — The Legend of Zelda: Ocarina of Time",
+    "https://www.nintendo.com/pt-br/store/products/pokemon-pokopia-switch-2/": "Official Nintendo artwork — Pokémon Pokopia",
+    "https://www.orbitalsgame.com/": "Official Orbitals artwork — Orbitals",
+    "https://store.steampowered.com/app/3564740/": "Official Steam screenshots — Where Winds Meet",
+    "https://store.steampowered.com/app/304240/": "Official Steam screenshots — Resident Evil",
+    "https://store.steampowered.com/app/5660540/": "Official Steam screenshots — The Witcher 4"
+  },
+  "images_per_page": 1,
+  "minimum_image_assets": 0
 }
