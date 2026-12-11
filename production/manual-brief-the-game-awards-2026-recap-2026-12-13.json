@@ -98,24 +98,42 @@
     "Mad Scientist Simulator",
     "STAGE TOUR"
   ],
-  "status": "REGISTERED_PENDING_OFFICIAL_MEDIA_AUDIT",
-  "production_authorized": false,
-  "master_prompt_authorized": false,
+  "status": "OFFICIAL_MEDIA_AUDIT_APPROVED",
+  "production_authorized": true,
+  "master_prompt_authorized": true,
   "content_id": "manual-the-game-awards-2026-recap-2026-12-13",
   "title": "The Game Awards 2026 — recap oficial da cerimônia",
   "headline": "The Game Awards 2026: vencedores, destaques e anúncios confirmados",
   "primary_source": "https://thegameawards.com/",
   "media_source_urls": [
-    "https://thegameawards.com/"
+    "https://thegameawards.com/",
+    "https://store.steampowered.com/app/4115450/",
+    "https://store.steampowered.com/app/3751260/",
+    "https://store.steampowered.com/app/1478500/",
+    "https://store.steampowered.com/app/1875580/",
+    "https://store.steampowered.com/app/3564740/",
+    "https://store.steampowered.com/app/5660540/"
   ],
   "source_urls": [
     "https://thegameawards.com/",
     "https://www.youtube.com/@thegameawards",
-    "https://store.steampowered.com/",
     "https://blog.playstation.com/tag/the-game-awards/",
-    "https://news.xbox.com/en-us/tag/the-game-awards/"
+    "https://news.xbox.com/en-us/tag/the-game-awards/",
+    "https://store.steampowered.com/app/4115450/",
+    "https://store.steampowered.com/app/3751260/",
+    "https://store.steampowered.com/app/1478500/",
+    "https://store.steampowered.com/app/1875580/",
+    "https://store.steampowered.com/app/3564740/",
+    "https://store.steampowered.com/app/5660540/"
   ],
-  "video_urls": [],
+  "video_urls": [
+    "https://video.akamai.steamstatic.com/store_trailers/4115450/664334575/770d51a385d199e86d14445dfe938539582b6603/1792600747/hls_264_master.m3u8?t=1792637474",
+    "https://video.akamai.steamstatic.com/store_trailers/3751260/282355957/d0c676932e549cfadeef7ab9c2b55627c5ac2233/1793990654/hls_264_master.m3u8?t=1794236863",
+    "https://video.akamai.steamstatic.com/store_trailers/1478500/1636394729/58721fc07fbe0afd2b4058300551d6349e90860e/1780323106/hls_264_master.m3u8?t=1781014289",
+    "https://video.akamai.steamstatic.com/store_trailers/1875580/204589115/4b6078ab01eaf3226f55430bfe91dc5f6821c8c7/1780106473/hls_264_master.m3u8?t=1780106976",
+    "https://video.akamai.steamstatic.com/store_trailers/3564740/43645753/b5c360bb4bd8e051fc0abcd096abc8205ae88a15/1794537588/hls_264_master.m3u8?t=1794539114",
+    "https://video.akamai.steamstatic.com/store_trailers/5660540/1002851678/afd91afc81ec40fd5ae7b27d0dec4672542fbe9f/1796953962/hls_264_master.m3u8?t=1796956392"
+  ],
   "short_hooks": [
     "O The Game Awards 2026 teve um grande protagonista: GTA VI levou oito prêmios, incluindo Jogo do Ano. Veja os principais vencedores da noite.",
     "De Zelda e Pokémon Pokopia a Mina the Hollower e Big Walk: confira quem venceu as categorias mais importantes do The Game Awards 2026.",
@@ -129,5 +147,94 @@
     "A cerimônia também reconheceu nomes e comunidades além dos jogos: iShowSpeed foi escolhido como criador de conteúdo do ano; League of Legends venceu na categoria de esports; Yatoro foi reconhecido como atleta de esports; e Team Vitality levou o prêmio de equipe. Esses resultados completam o panorama dos principais vencedores do The Game Awards 2026.",
     "Além dos troféus, a apresentação trouxe anúncios e trailers. Este recap só vai incluir novidades que possam ser confirmadas em páginas, trailers ou canais oficiais da própria desenvolvedora, publicadora, Steam, PlayStation ou Xbox. Qualquer rumor, interpretação de trailer ou anúncio sem confirmação verificável ficará de fora. O importante é separar o que foi realmente anunciado daquilo que ainda não tem confirmação.",
     "Esse foi o resumo do The Game Awards 2026: uma noite marcada pelos oito prêmios de Grand Theft Auto VI e por uma lista diversa de vencedores, de grandes franquias a jogos independentes. A cerimônia aconteceu em 10 de dezembro; este vídeo chega em 13 de dezembro para reunir os resultados e os anúncios confirmados. Qual vitória mais chamou sua atenção? Conta nos comentários e inscreva-se no Radar dos Games para acompanhar as novidades confirmadas do mundo dos games."
-  ]
+  ],
+  "video_labels": {
+    "https://video.akamai.steamstatic.com/store_trailers/4115450/664334575/770d51a385d199e86d14445dfe938539582b6603/1792600747/hls_264_master.m3u8?t=1792637474": "Official Steam trailer — Phantom Blade Zero",
+    "https://video.akamai.steamstatic.com/store_trailers/3751260/282355957/d0c676932e549cfadeef7ab9c2b55627c5ac2233/1793990654/hls_264_master.m3u8?t=1794236863": "Official Steam trailer — The Blood of Dawnwalker",
+    "https://video.akamai.steamstatic.com/store_trailers/1478500/1636394729/58721fc07fbe0afd2b4058300551d6349e90860e/1780323106/hls_264_master.m3u8?t=1781014289": "Official Steam trailer — Big Walk",
+    "https://video.akamai.steamstatic.com/store_trailers/1875580/204589115/4b6078ab01eaf3226f55430bfe91dc5f6821c8c7/1780106473/hls_264_master.m3u8?t=1780106976": "Official Steam trailer — Mina the Hollower",
+    "https://video.akamai.steamstatic.com/store_trailers/3564740/43645753/b5c360bb4bd8e051fc0abcd096abc8205ae88a15/1794537588/hls_264_master.m3u8?t=1794539114": "Official Steam trailer — Where Winds Meet",
+    "https://video.akamai.steamstatic.com/store_trailers/5660540/1002851678/afd91afc81ec40fd5ae7b27d0dec4672542fbe9f/1796953962/hls_264_master.m3u8?t=1796956392": "Official Steam trailer — The Witcher 4"
+  },
+  "video_roles": {
+    "https://video.akamai.steamstatic.com/store_trailers/4115450/664334575/770d51a385d199e86d14445dfe938539582b6603/1792600747/hls_264_master.m3u8?t=1792637474": "trailer",
+    "https://video.akamai.steamstatic.com/store_trailers/3751260/282355957/d0c676932e549cfadeef7ab9c2b55627c5ac2233/1793990654/hls_264_master.m3u8?t=1794236863": "trailer",
+    "https://video.akamai.steamstatic.com/store_trailers/1478500/1636394729/58721fc07fbe0afd2b4058300551d6349e90860e/1780323106/hls_264_master.m3u8?t=1781014289": "trailer",
+    "https://video.akamai.steamstatic.com/store_trailers/1875580/204589115/4b6078ab01eaf3226f55430bfe91dc5f6821c8c7/1780106473/hls_264_master.m3u8?t=1780106976": "trailer",
+    "https://video.akamai.steamstatic.com/store_trailers/3564740/43645753/b5c360bb4bd8e051fc0abcd096abc8205ae88a15/1794537588/hls_264_master.m3u8?t=1794539114": "trailer",
+    "https://video.akamai.steamstatic.com/store_trailers/5660540/1002851678/afd91afc81ec40fd5ae7b27d0dec4672542fbe9f/1796953962/hls_264_master.m3u8?t=1796956392": "trailer"
+  },
+  "minimum_video_assets": 4,
+  "minimum_unique_video_seconds": 120,
+  "audit_evidence": {
+    "run_number": 8,
+    "run_id": "48753391982",
+    "artifact_id": "16504143592",
+    "artifact_size_bytes": 4716948390,
+    "decision": "APPROVED",
+    "total_unique_validated_seconds": 6543.05,
+    "required_unique_seconds": 120,
+    "valid_ffprobe_media_files": 36,
+    "source_breakdown_seconds": {
+      "The Game Awards official YouTube": 0,
+      "Steam official game pages": 6543.05,
+      "PlayStation official YouTube": 0,
+      "Xbox official YouTube": 0,
+      "PlayStation official pages": 0,
+      "Xbox official pages": 0
+    },
+    "source_errors": {
+      "The Game Awards official YouTube": "18 download attempts failed: YouTube requested sign-in to confirm the runner is not a bot.",
+      "PlayStation official YouTube": "18 download attempts failed: sign-in/bot verification; some age-restricted videos.",
+      "Xbox official YouTube": "yt-dlp channel listing error: channel does not have a videos tab.",
+      "PlayStation official pages": "No downloadable video links extracted from the official TGA tag page.",
+      "Xbox official pages": "No downloadable video links extracted from the official TGA tag page."
+    },
+    "steam_games_with_valid_media": [
+      "Phantom Blade Zero",
+      "The Blood of Dawnwalker",
+      "Big Walk",
+      "Mina the Hollower",
+      "Where Winds Meet",
+      "Resident Evil",
+      "The Witcher 4",
+      "Metro 2039",
+      "Windblown",
+      "Clutch",
+      "Exodus",
+      "Back 4 Blood 2"
+    ],
+    "selected_production_media": [
+      {
+        "game": "Phantom Blade Zero",
+        "appid": 4115450,
+        "ffprobe_seconds": 188.638
+      },
+      {
+        "game": "The Blood of Dawnwalker",
+        "appid": 3751260,
+        "ffprobe_seconds": 160.221
+      },
+      {
+        "game": "Big Walk",
+        "appid": 1478500,
+        "ffprobe_seconds": 242.021
+      },
+      {
+        "game": "Mina the Hollower",
+        "appid": 1875580,
+        "ffprobe_seconds": 93.238
+      },
+      {
+        "game": "Where Winds Meet",
+        "appid": 3564740,
+        "ffprobe_seconds": 145.688
+      },
+      {
+        "game": "The Witcher 4",
+        "appid": 5660540,
+        "ffprobe_seconds": 224.178
+      }
+    ]
+  }
 }
