@@ -1117,8 +1117,15 @@ def main():
             manual = load_manual_brief("production/manual-brief-stage-tour-2026-12-06.json")
         else:
             manual = None
-    if forced_topic_slug == ascii_slug("The Game Awards 2026") and not manual:
-        raise RuntimeError("TOPIC_LOCK_BLOCK: brief manual do The Game Awards 2026 não foi carregado; bloqueando qualquer fallback para AUTO ou outra pauta")
+    if forced_topic_slug == ascii_slug("The Game Awards 2026"):
+        if not manual:
+            raise RuntimeError("TOPIC_LOCK_BLOCK: brief manual do The Game Awards 2026 não foi carregado; bloqueando qualquer fallback para AUTO ou outra pauta")
+        if manual.get("event_date") != "2026-12-10" or manual.get("posting_date_youtube") != "2026-12-13":
+            raise RuntimeError("TOPIC_LOCK_BLOCK: datas do recap TGA divergentes; esperado evento 2026-12-10 e postagem 2026-12-13")
+        if manual.get("locked_topic") is not True or manual.get("do_not_switch_topic") is not True:
+            raise RuntimeError("TOPIC_LOCK_BLOCK: brief do recap TGA não está travado; bloqueando fallback")
+        if manual.get("production_authorized") is not True or manual.get("master_prompt_authorized") is not True:
+            raise RuntimeError("TOPIC_LOCK_BLOCK: brief TGA não possui autorização explícita de produção/Master Prompt")
     if not candidates and not manual:
         raise RuntimeError("Nenhuma pauta recente encontrada nas fontes oficiais")
 
