@@ -113,7 +113,7 @@ jobs:
               try:
                   rr=requests.get(url,headers=H,timeout=30); rr.raise_for_status()
                   links=sorted(set(re.findall(r'https?://(?:www\.)?(?:youtube\.com/watch\?v=[A-Za-z0-9_-]+|youtu\.be/[A-Za-z0-9_-]+)',rr.text)))
-                  direct_links=sorted(set(re.findall(r'https?://[^"\\'\\s<>]+?\\.(?:mp4|m3u8|webm)(?:\\?[^"\\'\\s<>]*)?',rr.text,re.I)))
+                  direct_links=sorted(set(re.findall(r"https?://[^\\s<>\\\"']+?\\.(?:mp4|m3u8|webm)(?:\\?[^\\s<>\\\"']*)?",rr.text,re.I)))
                   report["channels"].setdefault(channel,{"official_urls":[url],"attempts":[]})
                   report["channels"][channel]["discovered_video_urls"]=links[:30]
                   report["channels"][channel]["discovered_direct_media_urls"]=direct_links[:30]
