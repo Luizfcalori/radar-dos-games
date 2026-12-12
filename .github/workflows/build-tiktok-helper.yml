@@ -73,11 +73,13 @@ jobs:
           cp tiktok-mobile-app/app/build/outputs/apk/debug/app-debug.apk \
             releases/radar-games-tiktok-helper-v1.apk
           SHA256=$(sha256sum releases/radar-games-tiktok-helper-v1.apk | awk '{print $1}')
+          VERSION_NAME=$(grep -E "versionName '[^']+'" tiktok-mobile-app/app/build.gradle | sed -E "s/.*versionName '([^']+)'.*/\\1/")
+          VERSION_CODE=$(grep -E 'versionCode [0-9]+' tiktok-mobile-app/app/build.gradle | sed -E 's/.*versionCode ([0-9]+).*/\\1/')
           cat > releases/latest-tiktok.json <<EOF
           {
             "app": "Radar TikTok Helper",
-            "version": "1.5.0",
-            "version_code": 6,
+            "version": "$VERSION_NAME",
+            "version_code": $VERSION_CODE,
             "apk": "radar-games-tiktok-helper-v1.apk",
             "sha256": "$SHA256",
             "built_at": "$(date -u +%Y-%m-%dT%H:%M:%SZ)"
@@ -105,16 +107,3 @@ jobs:
           fi
           gh release upload "$TAG" releases/radar-games-tiktok-helper-v1.apk --clobber
 
-      - name: Publish APK in repository
-        shell: bash
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -f releases/radar-games-tiktok-helper-v1.apk releases/latest-tiktok.json
-          if git diff --cached --quiet; then
-            echo "No release changes to commit."
-            exit 0
-          fi
-          git commit -m "Build Radar TikTok Helper v1"
-          git pull --rebase origin main
-          git push
