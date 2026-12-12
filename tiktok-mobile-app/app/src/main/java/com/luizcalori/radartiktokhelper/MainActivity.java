@@ -75,6 +75,7 @@ public class MainActivity extends Activity {
     private Button batchButton;
     private Button postedButton;
     private Button unmarkPostedButton;
+    private Button markAllPostedButton;
     private Button skipButton;
     private Button pendingFilter;
     private Button postedFilter;
@@ -152,6 +153,10 @@ public class MainActivity extends Activity {
         unmarkPostedButton = button("↶ Corrigir marcação de publicado");
         unmarkPostedButton.setOnClickListener(v -> unmarkPostedWithConfirmation());
         box.addView(unmarkPostedButton);
+
+        markAllPostedButton = button("✓ Marcar todos como publicados");
+        markAllPostedButton.setOnClickListener(v -> markAllPostedWithConfirmation());
+        box.addView(markAllPostedButton);
 
         TextView cardTitle = section("SHORT SELECIONADO");
         box.addView(cardTitle);
@@ -331,6 +336,7 @@ public class MainActivity extends Activity {
             visibleItems.add(item);
         }
         updateFilterLabels(posted);
+        if (markAllPostedButton != null) markAllPostedButton.setEnabled(!allItems.isEmpty());
         if (visibleItems.isEmpty()) {
             current = null;
             clearCurrent();
@@ -670,6 +676,33 @@ public class MainActivity extends Activity {
         status.setText("Marcado como publicado. O próximo pendente foi carregado.");
         cursor = 0;
         rebuildVisibleItems();
+    }
+
+    private void markAllPostedWithConfirmation() {
+        if (allItems.isEmpty()) return;
+        Set<String> alreadyPosted = getPostedIds();
+        int toMark = 0;
+        for (QueueItem item : allItems) if (!alreadyPosted.contains(item.id)) toMark++;
+        if (toMark == 0) {
+            Toast.makeText(this, "Todos já estão marcados como publicados.", Toast.LENGTH_SHORT).show();
+            return;
+        }
+        new AlertDialog.Builder(this)
+                .setTitle("Marcar todos como publicados?")
+                .setMessage("Isso marcará localmente os " + allItems.size() + " Shorts da fila como publicados neste celular. Depois você poderá abrir Publicados e desmarcar individualmente os que quiser. Nenhum vídeo será enviado ao TikTok e a fila oficial do GitHub não será alterada.")
+                .setNegativeButton("Cancelar", null)
+                .setPositiveButton("Marcar todos", (dialog, which) -> {
+                    Set<String> posted = getPostedIds();
+                    for (QueueItem item : allItems) posted.add(item.id);
+                    getSharedPreferences(PREFS, MODE_PRIVATE).edit()
+                            .putStringSet("posted_ids", new HashSet<>(posted)).apply();
+                    filterMode = "posted";
+                    cursor = 0;
+                    rebuildVisibleItems();
+                    status.setText(allItems.size() + " Shorts marcados como publicados neste celular.");
+                    Toast.makeText(this, allItems.size() + " Shorts marcados. Você pode desmarcar os desejados.", Toast.LENGTH_LONG).show();
+                })
+                .show();
     }
 
     private void unmarkPostedWithConfirmation() {
