@@ -1,11 +1,29 @@
 {
   "channel": "https://www.youtube.com/@Radardosgamesbr",
   "shorts_url": "https://www.youtube.com/@Radardosgamesbr/shorts",
-  "updated_at": "2026-12-11T10:14:25.603076+00:00",
-  "total_discovered": 274,
-  "ready_for_tiktok": 66,
+  "updated_at": "2026-12-12T18:40:33.173240+00:00",
+  "total_discovered": 277,
+  "ready_for_tiktok": 69,
   "waiting_media": [],
   "items": [
+    {
+      "youtube_id": "8rdj_uz136I",
+      "youtube_url": "https://www.youtube.com/shorts/8rdj_uz136I",
+      "title": "Um dirigível cai no deserto steampunk — e sua sobrevivência depende de transformar sucat",
+      "status": "approved"
+    },
+    {
+      "youtube_id": "GFlTf5yF8vg",
+      "youtube_url": "https://www.youtube.com/shorts/GFlTf5yF8vg",
+      "title": "Em Dune Mechanic, você monta cada máquina peça por peça e ainda precisa defender sua bas",
+      "status": "approved"
+    },
+    {
+      "youtube_id": "rHarOqF7V7o",
+      "youtube_url": "https://www.youtube.com/shorts/rHarOqF7V7o",
+      "title": "Armas, drones, veículos e fábricas modulares: Dune Mechanic entra em Acesso Antecipado e",
+      "status": "approved"
+    },
     {
       "youtube_id": "wYABiez_JvU",
       "youtube_url": "https://www.youtube.com/shorts/wYABiez_JvU",
