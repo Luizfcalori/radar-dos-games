@@ -1,6 +1,7 @@
 package com.luizcalori.radartiktokhelper;
 
 import android.app.Activity;
+import android.app.AlertDialog;
 import android.content.ClipData;
 import android.content.ClipboardManager;
 import android.content.ContentValues;
@@ -73,6 +74,7 @@ public class MainActivity extends Activity {
     private Button downloadButton;
     private Button batchButton;
     private Button postedButton;
+    private Button unmarkPostedButton;
     private Button skipButton;
     private Button pendingFilter;
     private Button postedFilter;
@@ -146,6 +148,10 @@ public class MainActivity extends Activity {
         postedButton.setOnClickListener(v -> markPosted());
         skipButton.setOnClickListener(v -> nextItem());
         box.addView(actionRow(postedButton, skipButton));
+
+        unmarkPostedButton = button("↶ Corrigir marcação de publicado");
+        unmarkPostedButton.setOnClickListener(v -> unmarkPostedWithConfirmation());
+        box.addView(unmarkPostedButton);
 
         TextView cardTitle = section("SHORT SELECIONADO");
         box.addView(cardTitle);
@@ -372,6 +378,7 @@ public class MainActivity extends Activity {
         statusChip.setText(isPosted ? "PUBLICADO" : (hasMedia ? "APROVADO • PENDENTE" : "MÍDIA PENDENTE • RECUPERAÇÃO"));
         statusChip.setBackgroundColor(isPosted ? Color.rgb(222, 245, 228) : (hasMedia ? Color.rgb(235, 235, 235) : Color.rgb(255, 239, 204)));
         postedButton.setEnabled(!isPosted && hasMedia);
+        unmarkPostedButton.setEnabled(isPosted);
         setControlsEnabled(true);
         loadThumbnail(current);
     }
@@ -394,6 +401,7 @@ public class MainActivity extends Activity {
         batchButton.setEnabled(enabled && hasDownloadableItems());
         sourceButton.setEnabled(enabled && current != null && !current.youtubeUrl.isEmpty());
         postedButton.setEnabled(hasMedia && !getPostedIds().contains(current.id));
+        unmarkPostedButton.setEnabled(enabled && current != null && getPostedIds().contains(current.id));
         skipButton.setEnabled(enabled && visibleItems.size() > 1);
     }
 
@@ -662,6 +670,26 @@ public class MainActivity extends Activity {
         status.setText("Marcado como publicado. O próximo pendente foi carregado.");
         cursor = 0;
         rebuildVisibleItems();
+    }
+
+    private void unmarkPostedWithConfirmation() {
+        if (current == null || !getPostedIds().contains(current.id)) return;
+        new AlertDialog.Builder(this)
+                .setTitle("Corrigir marcação?")
+                .setMessage("Este Short deixará de aparecer como publicado e voltará para Pendentes. Nenhum vídeo será enviado ou removido do TikTok.")
+                .setNegativeButton("Cancelar", null)
+                .setPositiveButton("Corrigir", (dialog, which) -> {
+                    Set<String> posted = getPostedIds();
+                    posted.remove(current.id);
+                    getSharedPreferences(PREFS, MODE_PRIVATE).edit()
+                            .putStringSet("posted_ids", new HashSet<>(posted)).apply();
+                    filterMode = "pending";
+                    cursor = 0;
+                    rebuildVisibleItems();
+                    status.setText("Marcação corrigida. O Short voltou para Pendentes.");
+                    Toast.makeText(this, "Marcação corrigida; vídeo voltou para Pendentes.", Toast.LENGTH_LONG).show();
+                })
+                .show();
     }
 
     private void nextItem() {
