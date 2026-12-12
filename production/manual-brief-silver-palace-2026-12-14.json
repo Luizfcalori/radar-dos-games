@@ -170,7 +170,8 @@
     "Os trailers do YouTube permanecem apenas como referências editoriais; não são necessários para baixar o material, pois o runner retornou bot-check.",
     "Não citar plataformas não confirmadas, não inventar preço ou horário e não trocar Silver Palace por outro jogo.",
     "O lançamento é em 14/12/2026 às 00:00 de Brasília.",
-    "Não executar seleção automática de pauta."
+    "Não executar seleção automática de pauta.",
+    "Direção flexível autorizada: quando uma frase não tiver categoria visual exata no trailer único aprovado, aceitar outro intervalo revisado do mesmo trailer oficial como cobertura contextual. Não repetir loops, não inventar ação visual e manter inspeção, rastreabilidade de janelas e anti-repetição."
   ],
   "video_max_assets": {
     "https://vulcan.dl.playstation.net/img/rnd/202612/0306/502edfd46a41264a3f5d212de62a02916b6cfa1ca5185782.mp4": 1
@@ -183,5 +184,7 @@
     "https://www.youtube.com/@SilverPalace-Official/videos"
   ],
   "minimum_assets": 1,
-  "minimum_moving_footage_ratio": 0.25
+  "minimum_moving_footage_ratio": 0.25,
+  "allow_same_source_role_fallback": true,
+  "allow_official_subject_fallback": true
 }
