@@ -693,3 +693,5 @@ jobs:
     permissions:
       contents: read
       actions: read
+
+# [run-production] TOPIC=Silver Palace — explicit dispatch marker after locked brief and schedule-date wiring.
