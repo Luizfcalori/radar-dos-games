@@ -395,7 +395,7 @@ def short_cover(meta, short_no, variant=0):
                 current.append(word)
         if current:
             lines.append(current)
-        if len(lines)>3:
+        if len(lines)>4:
             raise RuntimeError("título do Short longo demais para a capa: revisar título editorial")
 
     line_gap=int(chosen.size*1.12)
