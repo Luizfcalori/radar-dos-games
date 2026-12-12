@@ -315,21 +315,34 @@ def short_cover(meta, short_no, variant=0):
     d=ImageDraw.Draw(ov,"RGBA")
     draw_brand_badge(d,W,42,1.12)
 
-    # Encarte central preto com bordas de pincel irregulares.
+    # Encarte editorial tipo tinta/pincel: mancha central irregular, nunca uma caixa.
     panel_top,panel_bottom=690,1250
+    brush=(0,0,0,218)
     d.polygon([
-        (18,panel_top+34),(95,panel_top+10),(240,panel_top+20),
-        (390,panel_top-5),(560,panel_top+14),(735,panel_top-8),
-        (930,panel_top+12),(1060,panel_top+2),(1040,panel_bottom-25),
-        (920,panel_bottom-8),(760,panel_bottom+7),(580,panel_bottom-10),
-        (390,panel_bottom+9),(210,panel_bottom-7),(35,panel_bottom+16)
-    ],fill=(0,0,0,222))
-    # Pinceladas laterais e pequenas falhas para acabamento editorial.
-    d.polygon([(0,panel_top+75),(250,panel_top+40),(170,panel_top+63),(0,panel_top+105)],fill=(0,0,0,180))
-    d.polygon([(850,panel_bottom-12),(1080,panel_bottom-58),(1080,panel_bottom-25),(930,panel_bottom+10)],fill=(0,0,0,185))
-    d.line([(35,panel_top+20),(260,panel_top+4),(520,panel_top+13),(810,panel_top+2),(1040,panel_top+17)],fill=(0,0,0,235),width=22)
-    d.line([(45,panel_bottom-4),(270,panel_bottom+8),(510,panel_bottom-2),(790,panel_bottom+10),(1035,panel_bottom-12)],fill=(0,0,0,230),width=26)
-    d.line([(68,panel_bottom+20),(340,panel_bottom+26),(630,panel_bottom+18),(900,panel_bottom+25)],fill=GREEN+(245,),width=7)
+        (8,panel_top+82),(54,panel_top+53),(118,panel_top+59),(174,panel_top+28),
+        (270,panel_top+39),(350,panel_top+12),(452,panel_top+27),(540,panel_top+8),
+        (650,panel_top+24),(760,panel_top+4),(850,panel_top+30),(948,panel_top+15),
+        (1072,panel_top+42),(1040,panel_top+100),(1078,panel_top+138),
+        (1035,panel_bottom-104),(1062,panel_bottom-54),(982,panel_bottom-31),
+        (905,panel_bottom-48),(820,panel_bottom-12),(718,panel_bottom-31),
+        (610,panel_bottom-8),(505,panel_bottom-27),(398,panel_bottom-5),
+        (285,panel_bottom-29),(190,panel_bottom-9),(105,panel_bottom-38),
+        (24,panel_bottom-18),(45,panel_bottom-104),(5,panel_bottom-145)
+    ],fill=brush)
+    # Arrastos de cerdas quebram o contorno reto e deixam o fundo respirar.
+    d.polygon([(0,panel_top+118),(245,panel_top+72),(170,panel_top+91),(0,panel_top+151)],fill=(0,0,0,165))
+    d.polygon([(760,panel_top+18),(1080,panel_top+2),(1010,panel_top+35),(835,panel_top+53)],fill=(0,0,0,155))
+    d.polygon([(0,panel_bottom-96),(220,panel_bottom-55),(110,panel_bottom-48),(0,panel_bottom-45)],fill=(0,0,0,175))
+    d.polygon([(820,panel_bottom-42),(1080,panel_bottom-112),(1080,panel_bottom-72),(925,panel_bottom-20)],fill=(0,0,0,170))
+    for yy,offset,alpha,width in [
+        (panel_top+45,18,175,15),(panel_top+66,42,125,8),
+        (panel_bottom-58,12,185,18),(panel_bottom-34,55,115,8)
+    ]:
+        d.line([(offset,yy),(210,yy-7),(430,yy+3),(650,yy-5),(850,yy+4),(1060-offset,yy-3)],
+               fill=(0,0,0,alpha),width=width)
+    # Filete verde pintado à mão, apenas como acento inferior.
+    d.line([(92,panel_bottom-5),(310,panel_bottom+8),(545,panel_bottom-1),(770,panel_bottom+7),(990,panel_bottom-8)],
+           fill=GREEN+(245,),width=7)
 
     # Título responsivo: primeira expressão em verde, restante em branco.
     try:
