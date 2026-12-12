@@ -33,7 +33,7 @@ jobs:
           required=int(brief.get("minimum_unique_video_seconds",120))
           headers={"User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131 Safari/537.36"}
           channels={
-            "Silver Palace official YouTube": {"urls":[],"attempts":[]},
+            "Silver Palace official YouTube": {"urls":["https://www.youtube.com/@SilverPalace-Official/videos"],"attempts":[]},
             "PlayStation Store official page": {"urls":["https://store.playstation.com/pt-br/concept/10015692/"],"attempts":[]},
             "Epic Games Store official page": {"urls":["https://store.epicgames.com/p/silver-palace-9c18fb"],"attempts":[]},
             "Silver Palace / Elementa official website": {"urls":["https://silverpalace.elementagames.com/en-us","https://www.elementagames.com/en-us/newsDetail/?id=14"],"attempts":[]}
