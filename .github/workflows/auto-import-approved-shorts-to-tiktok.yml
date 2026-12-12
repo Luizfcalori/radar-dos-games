@@ -465,3 +465,5 @@ jobs:
 
 # Immediate import recovery requested for The Game Awards 2026 recap production run 48774655014 (2026-12-11); queue-only, no public posting.
 # Prioritize TGA run 48774655014 ahead of other recent artifacts to prevent scan delays.
+
+# Triggered after Silver Palace production run 48956029990 to import its three approved Shorts.
