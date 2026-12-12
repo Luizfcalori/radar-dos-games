@@ -1,0 +1,25 @@
+name: Silver Palace - Correct Shorts Metadata Only
+on:
+  push:
+    branches: [main]
+    paths:
+      - "production/youtube-short-description-fix-2026-12-14.json"
+permissions:
+  contents: read
+jobs:
+  update-short-descriptions:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install YouTube API client
+        run: python -m pip install --disable-pip-version-check google-api-python-client google-auth
+      - name: Update descriptions only and verify private schedule remains intact
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python src/youtube_metadata_update.py production/youtube-short-description-fix-2026-12-14.json
