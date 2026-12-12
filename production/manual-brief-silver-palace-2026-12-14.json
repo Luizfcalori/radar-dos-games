@@ -1,0 +1,156 @@
+{
+  "game": "Silver Palace",
+  "developer": "Silver Studio",
+  "publisher": "Elementa",
+  "engine": "Unreal Engine 5",
+  "release_date": "2026-12-14",
+  "posting_date_youtube": "2026-12-14",
+  "release_time_brasilia": "00:00",
+  "release_time_source": "2026-12-14 11:00 UTC+8 (publisher/official channel)",
+  "release_type": "Global launch / Version 1.0",
+  "is_free": true,
+  "business_model": "Free-to-play with gacha; optional in-game purchases include random items.",
+  "platforms": [
+    "PlayStation 5",
+    "PC via Epic Games Store",
+    "PC via official standalone launcher",
+    "iOS",
+    "Android"
+  ],
+  "excluded_platforms": [
+    "Steam",
+    "Xbox"
+  ],
+  "genre": "Detective action RPG / open-world action RPG",
+  "premise": "RPG de ação de detetive ambientado na metrópole vitoriana-fantástica de Silvernia, com investigação de casos, exploração e combate em tempo real.",
+  "pre_registration_milestone": {
+    "value": "35 milhões+",
+    "attribution": "Publisher Elementa",
+    "date": "2026-12-11"
+  },
+  "pre_download_available_since": "2026-12-11",
+  "the_game_awards_2026_trailer_date": "2026-12-10",
+  "content_id": "manual-silver-palace-2026-12-14",
+  "title": "Silver Palace chega GRÁTIS em 14 de dezembro — conheça o RPG de detetive",
+  "headline": "Silver Palace: lançamento global em 14/12, plataformas, gacha e o que esperar",
+  "primary_source": "https://silverpalace.elementagames.com/en-us",
+  "source_urls": [
+    "https://silverpalace.elementagames.com/en-us",
+    "https://www.elementagames.com/en-us/newsDetail/?id=14",
+    "https://store.playstation.com/pt-br/concept/10015692/",
+    "https://store.epicgames.com/p/silver-palace-9c18fb",
+    "https://www.youtube.com/@SilverPalace-Official",
+    "https://apps.apple.com/app/id6758292278",
+    "https://play.google.com/store/apps/details?id=com.elementagames.silverpalace.google"
+  ],
+  "media_source_urls": [
+    "https://www.youtube.com/@SilverPalace-Official/videos",
+    "https://store.playstation.com/pt-br/concept/10015692/",
+    "https://store.epicgames.com/p/silver-palace-9c18fb",
+    "https://silverpalace.elementagames.com/en-us"
+  ],
+  "video_urls": [
+    "https://www.youtube.com/watch?v=Io-wGafft84",
+    "https://www.youtube.com/watch?v=ccTIbxJbzlE",
+    "https://www.youtube.com/watch?v=R9ujlQyw9hg",
+    "https://www.youtube.com/watch?v=0f81JRlfDEg"
+  ],
+  "video_labels": {
+    "https://www.youtube.com/watch?v=Io-wGafft84": "Official YouTube Version 1.0 trailer — Burned to Cinders (2:56 expected)",
+    "https://www.youtube.com/watch?v=R9ujlQyw9hg": "Official YouTube House of Greed — A Pact Signed in Greed (2:30 expected)",
+    "https://www.youtube.com/watch?v=0f81JRlfDEg": "Official YouTube Lore trailer — The Opening of a Fairy Tale (2:57 expected)",
+    "https://www.youtube.com/watch?v=ccTIbxJbzlE": "Official YouTube TGA 2026 trailer — Through the Flames (1:30 expected)",
+    "official channel discovery": "Official YouTube Beyond the Curtain — 1:43 expected; discovered by channel title if not available via direct URL"
+  },
+  "video_roles": {
+    "https://www.youtube.com/watch?v=Io-wGafft84": "trailer",
+    "https://www.youtube.com/watch?v=ccTIbxJbzlE": "trailer",
+    "https://www.youtube.com/watch?v=R9ujlQyw9hg": "trailer",
+    "https://www.youtube.com/watch?v=0f81JRlfDEg": "trailer"
+  },
+  "expected_official_trailers": [
+    {
+      "title": "Version 1.0 — Burned to Cinders",
+      "duration_seconds": 176
+    },
+    {
+      "title": "Lore — The Opening of a Fairy Tale",
+      "duration_seconds": 177
+    },
+    {
+      "title": "House of Greed — A Pact Signed in Greed",
+      "duration_seconds": 150
+    },
+    {
+      "title": "Beyond the Curtain",
+      "duration_seconds": 103
+    },
+    {
+      "title": "Through the Flames",
+      "duration_seconds": 90
+    }
+  ],
+  "minimum_video_assets": 1,
+  "minimum_unique_video_seconds": 120,
+  "official_media_policy": {
+    "required_unique_downloaded_seconds": 120,
+    "count_only_runner_downloads_validated_by_ffprobe": true,
+    "sources_required": [
+      "Silver Palace official YouTube @SilverPalace-Official",
+      "PlayStation Store official page",
+      "Epic Games Store official page",
+      "Silver Palace / Elementa official website"
+    ],
+    "youtube_http_429_must_not_be_counted": true,
+    "deduplicate_media": true,
+    "no_loops_or_repeated_media_counted": true,
+    "same_trailer_from_multiple_sources_counts_once": true,
+    "no_relaxation_without_user_approval": true,
+    "steam_must_not_be_consulted": true
+  },
+  "editorial_rules": [
+    "State clearly that Silver Palace launches on 14/12/2026.",
+    "State clearly that the game is FREE-TO-PLAY and uses gacha.",
+    "List only PS5, PC via Epic Games Store and official standalone launcher, iOS and Android.",
+    "Never describe Silver Palace as a paid game.",
+    "Never mention Steam or Xbox.",
+    "Never invent a price.",
+    "Do not state any launch time other than 00:00 Brasília (11:00 UTC+8).",
+    "Attribute the 35 million+ pre-registrations figure to publisher Elementa.",
+    "Mention pre-download availability from 11/12 only if useful.",
+    "Mention the new trailer shown at The Game Awards on 10/12 only as confirmed context.",
+    "Keep the topic locked to Silver Palace; do not switch games."
+  ],
+  "editorial_framing": "Produção de lançamento para 14/12/2026, mesmo dia da estreia global. Silver Palace é free-to-play com gacha. O vídeo deve explicar a proposta de RPG de ação de detetive e as plataformas confirmadas, sem misturar disponibilidade de PC com lojas inexistentes.",
+  "locked_topic": true,
+  "do_not_switch_topic": true,
+  "do_not_use_as_topic": [
+    "Frostpunk 2: The Surge"
+  ],
+  "status": "PENDING_OFFICIAL_MEDIA_AUDIT",
+  "production_authorized": false,
+  "master_prompt_authorized": false,
+  "approved_for_publish": false,
+  "production_blocked": true,
+  "blocking_reason": "A produção só poderá ser autorizada após auditoria no runner confirmar pelo menos 120 segundos únicos de vídeo oficial baixável e validado por ffprobe.",
+  "audit_evidence": null,
+  "image_pages": [
+    "https://silverpalace.elementagames.com/en-us",
+    "https://store.playstation.com/pt-br/concept/10015692/",
+    "https://store.epicgames.com/p/silver-palace-9c18fb"
+  ],
+  "image_page_labels": {
+    "https://silverpalace.elementagames.com/en-us": "Official Silver Palace website artwork",
+    "https://store.playstation.com/pt-br/concept/10015692/": "Official PlayStation Store artwork",
+    "https://store.epicgames.com/p/silver-palace-9c18fb": "Official Epic Games Store artwork"
+  },
+  "images_per_page": 1,
+  "minimum_image_assets": 0,
+  "script_blocks": [],
+  "short_hooks": [],
+  "notes": [
+    "Fatos de jogo, data, plataformas e contagem de pré-registros foram fornecidos pelo usuário com base em pesquisa verificada em 11/12/2026.",
+    "A auditoria deve testar todas as fontes oficiais listadas; não presumir que falha do YouTube significa falha das fontes web.",
+    "Não executar Prompt Mestre, renderização, upload YouTube ou importação TikTok nesta etapa."
+  ]
+}
