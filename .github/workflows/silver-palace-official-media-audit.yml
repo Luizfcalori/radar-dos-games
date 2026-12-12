@@ -1,0 +1,165 @@
+name: Silver Palace 2026-12-14 - Official Media Audit Only
+on:
+  push:
+    branches: [main]
+    paths:
+      - "production/manual-brief-silver-palace-2026-12-14.json"
+      - ".github/workflows/silver-palace-official-media-audit.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install FFmpeg and download tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          python -m pip install --upgrade pip requests yt-dlp
+      - name: Download official Silver Palace media and validate unique seconds
+        shell: bash
+        run: |
+          set -uo pipefail
+          mkdir -p silver-palace-audit/media
+          cat > silver-palace-audit/audit.py <<'PY'
+          import json, re, subprocess, hashlib, requests, html
+          from pathlib import Path
+          from urllib.parse import urljoin
+          ROOT=Path("silver-palace-audit"); MEDIA=ROOT/"media"; MEDIA.mkdir(parents=True,exist_ok=True)
+          brief=json.loads(Path("production/manual-brief-silver-palace-2026-12-14.json").read_text())
+          required=int(brief.get("minimum_unique_video_seconds",120))
+          headers={"User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131 Safari/537.36"}
+          channels={
+            "Silver Palace official YouTube": {"urls":[],"attempts":[]},
+            "PlayStation Store official page": {"urls":["https://store.playstation.com/pt-br/concept/10015692/"],"attempts":[]},
+            "Epic Games Store official page": {"urls":["https://store.epicgames.com/p/silver-palace-9c18fb"],"attempts":[]},
+            "Silver Palace / Elementa official website": {"urls":["https://silverpalace.elementagames.com/en-us","https://www.elementagames.com/en-us/newsDetail/?id=14"],"attempts":[]}
+          }
+          errors=[]; candidates=[]
+          def run(cmd,timeout=300):
+            try: return subprocess.run(cmd,capture_output=True,text=True,timeout=timeout)
+            except Exception as e: return type("R",(),{"returncode":-1,"stdout":"","stderr":str(e)})()
+          def safe(s): return re.sub(r"[^a-zA-Z0-9_-]+","-",s)[:55].strip("-")
+          def add_youtube(url,label,source):
+            candidates.append({"url":url,"label":label,"source":source,"kind":"youtube"})
+          def add_direct(url,label,source):
+            candidates.append({"url":url,"label":label,"source":source,"kind":"direct"})
+          # Explicit official uploads whose IDs were confirmed from the official channel.
+          for u,label in [
+            ("https://www.youtube.com/watch?v=Io-wGafft84","Version 1.0 Burned to Cinders"),
+            ("https://www.youtube.com/watch?v=ccTIbxJbzlE","TGA 2026 Through the Flames"),
+            ("https://www.youtube.com/watch?v=R9ujlQyw9hg","House of Greed"),
+            ("https://www.youtube.com/watch?v=0f81JRlfDEg","Lore The Opening of a Fairy Tale")
+          ]: add_youtube(u,label,"Silver Palace official YouTube")
+          # Enumerate official channel uploads to discover Beyond the Curtain and any missing listed trailer.
+          p=run(["yt-dlp","--flat-playlist","--playlist-end","100","--dump-single-json","https://www.youtube.com/@SilverPalace-Official/videos"],180)
+          if p.returncode==0:
+            try:
+              entries=json.loads(p.stdout).get("entries",[])
+              wanted=["burned to cinders","lore trailer","house of greed","beyond the curtain","through the flames"]
+              found={k:False for k in wanted}
+              for e in entries:
+                title=e.get("title") or ""; low=title.lower()
+                for term in wanted:
+                  if term in low:
+                    vid=e.get("id")
+                    if vid: add_youtube("https://www.youtube.com/watch?v="+vid,title,"Silver Palace official YouTube"); found[term]=True
+              channels["Silver Palace official YouTube"]["channel_listing"]={"returncode":0,"matched_titles":found}
+            except Exception as e: errors.append({"source":"Silver Palace official YouTube","stage":"parse_channel","error":str(e)})
+          else:
+            channels["Silver Palace official YouTube"]["channel_listing"]={"returncode":p.returncode,"stderr":p.stderr[-1800:]}
+            errors.append({"source":"Silver Palace official YouTube","stage":"list_videos","error":p.stderr[-1800:]})
+          # Inspect each official platform / publisher page for embedded official video and downloadable media.
+          page_sources=[
+            ("PlayStation Store official page","https://store.playstation.com/pt-br/concept/10015692/"),
+            ("Epic Games Store official page","https://store.epicgames.com/p/silver-palace-9c18fb"),
+            ("Silver Palace / Elementa official website","https://silverpalace.elementagames.com/en-us"),
+            ("Silver Palace / Elementa official website","https://www.elementagames.com/en-us/newsDetail/?id=14")
+          ]
+          for source,url in page_sources:
+            try:
+              r=requests.get(url,headers=headers,timeout=40); r.raise_for_status()
+              body=html.unescape(r.text)
+              yt=set(re.findall(r'https?://(?:www\.)?(?:youtube\.com/(?:watch\?v=|embed/)[A-Za-z0-9_-]+|youtu\.be/[A-Za-z0-9_-]+)',body))
+              direct=set(re.findall(r'https?://[^\s<>"\']+\.(?:mp4|m3u8|webm)(?:\?[^\s<>"\']*)?',body,re.I))
+              # Normalize escaped query separators and JSON slash escapes.
+              yt={u.replace("\\u0026","&").replace("\\/", "/") for u in yt}
+              direct={u.replace("\\u0026","&").replace("\\/", "/") for u in direct}
+              channels[source]["attempts"].append({"url":url,"http_status":r.status_code,"youtube_embeds_found":len(yt),"direct_media_found":len(direct)})
+              for i,u in enumerate(sorted(yt)): add_youtube(u,"embedded official platform video",source)
+              for i,u in enumerate(sorted(direct)): add_direct(u,"official platform page media "+str(i+1),source)
+            except Exception as e:
+              channels[source]["attempts"].append({"url":url,"error":str(e)})
+              errors.append({"source":source,"url":url,"error":str(e)})
+          # Download all candidate media; record every failure. Each source is measured after ffprobe,
+          # with global SHA-256 deduplication so a mirrored trailer counts only once.
+          downloaded=[]
+          for idx,c in enumerate(candidates):
+            out=MEDIA/(str(idx).zfill(3)+"-"+safe(c["source"])+"-"+safe(c["label"])+".mp4")
+            if c["kind"]=="youtube":
+              cmd=["yt-dlp","--no-warnings","--no-playlist","-f","best[ext=mp4]/best","--merge-output-format","mp4","-o",str(out),c["url"]]
+            else:
+              cmd=["ffmpeg","-nostdin","-y","-loglevel","error","-rw_timeout","30000000","-i",c["url"],"-map","0:v:0","-map","0:a:0?","-c","copy",str(out)]
+            d=run(cmd,900)
+            attempt={"url":c["url"],"label":c["label"],"kind":c["kind"],"returncode":d.returncode,"stderr":d.stderr[-1400:]}
+            channels[c["source"]]["attempts"].append(attempt)
+            if d.returncode!=0 or not out.exists() or out.stat().st_size<20000:
+              errors.append({"source":c["source"],"url":c["url"],"error":d.stderr[-1400:] or "download did not produce a valid media file"})
+            else: downloaded.append((out,c))
+          breakdown={k:0.0 for k in channels}; media=[]; seen={}
+          total=0.0
+          for f,c in downloaded:
+            q=run(["ffprobe","-v","error","-show_entries","format=duration,size","-show_entries","stream=codec_type,width,height,codec_name","-of","json",str(f)],60)
+            row={"file":str(f),"source":c["source"],"url":c["url"],"ffprobe_ok":q.returncode==0,"bytes":f.stat().st_size}
+            if q.returncode==0:
+              try:
+                obj=json.loads(q.stdout); dur=float(obj.get("format",{}).get("duration",0))
+                has_video=any(s.get("codec_type")=="video" for s in obj.get("streams",[]))
+                digest=hashlib.sha256(f.read_bytes()).hexdigest()
+                row.update({"duration_seconds":round(dur,3),"has_video":has_video,"sha256":digest})
+                if dur>0 and has_video and f.stat().st_size>20000:
+                  if digest not in seen:
+                    seen[digest]=c["source"]; row["counted_unique_seconds"]=round(dur,3)
+                    breakdown[c["source"]]+=dur; total+=dur
+                  else:
+                    row["counted_unique_seconds"]=0; row["duplicate_of_source"]=seen[digest]
+                else: row["counted_unique_seconds"]=0
+              except Exception as e: row.update({"counted_unique_seconds":0,"probe_parse_error":str(e)})
+            else: row.update({"counted_unique_seconds":0,"ffprobe_error":q.stderr[-1200:]})
+            media.append(row)
+          # A source is consulted only when its official page/channel was actually requested in this runner.
+          consulted={k:bool(v["urls"]) or bool(v["attempts"]) for k,v in channels.items()}
+          deficit=round(max(0,required-total),3)
+          report={
+            "game":"Silver Palace","posting_date":"2026-12-14","required_unique_seconds":required,
+            "source_breakdown_seconds":{k:round(v,3) for k,v in breakdown.items()},
+            "sources_consulted":consulted,
+            "missing_source_consultations":[k for k,v in consulted.items() if not v],
+            "total_unique_validated_seconds":round(total,3),"deficit_seconds":deficit,
+            "decision":"APPROVED" if total>=required and all(consulted.values()) else "REPROVED",
+            "channels":channels,"media":media,"errors":errors
+          }
+          (ROOT/"report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2))
+          print(json.dumps(report,ensure_ascii=False,indent=2))
+          PY
+          python silver-palace-audit/audit.py
+      - name: Upload audit evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: silver-palace-official-media-audit
+          path: silver-palace-audit/
+          if-no-files-found: warn
+          retention-days: 14
+      - name: Enforce 120-second unique official media gate
+        run: |
+          python - <<'PY'
+          import json,sys
+          r=json.load(open("silver-palace-audit/report.json"))
+          print("Silver Palace official media audit:",r.get("decision"),r.get("total_unique_validated_seconds"),"/",r.get("required_unique_seconds"))
+          print("Source breakdown:",r.get("source_breakdown_seconds"))
+          sys.exit(0 if r.get("decision")=="APPROVED" and float(r.get("total_unique_validated_seconds") or 0)>=120 and not r.get("missing_source_consultations") else 1)
+          PY
