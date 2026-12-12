@@ -1115,6 +1115,8 @@ def main():
             manual = load_manual_brief("production/manual-brief-guns-of-eschaton-2026-12-04.json")
         elif forced_topic_slug == ascii_slug("STAGE TOUR"):
             manual = load_manual_brief("production/manual-brief-stage-tour-2026-12-06.json")
+        elif forced_topic_slug == ascii_slug("Silver Palace"):
+            manual = load_manual_brief("production/manual-brief-silver-palace-2026-12-14.json")
         else:
             manual = None
     if forced_topic_slug == ascii_slug("The Game Awards 2026"):
@@ -1207,6 +1209,7 @@ def main():
                 "manual-schedule-i-game-pass-xbox-2026-12-10": "production/manual-brief-schedule-i-2026-12-06.json",
                 "manual-hollow-knight-silksong-sea-of-sorrow-2026-12-11": "production/manual-brief-hollow-knight-silksong-sea-of-sorrow-2026-12-07.json",
                 "manual-the-game-awards-2026-recap-2026-12-13": "production/manual-brief-the-game-awards-2026-recap-2026-12-13.json",
+                "manual-silver-palace-2026-12-14": "production/manual-brief-silver-palace-2026-12-14.json",
                 "manual-dune-mechanic-survive-the-steampunk-era-2026-12-12": "production/manual-brief-dune-mechanic-survive-the-steampunk-era-2026-12-08.json",
                 "roblox-platform-updates-november-2026": "production/manual-brief-roblox-platform-updates-2026-11-23.json",
             }.get(manual.get("content_id"), "production/manual-brief.json"),

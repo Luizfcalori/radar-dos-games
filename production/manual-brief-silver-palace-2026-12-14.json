@@ -50,10 +50,7 @@
     "https://silverpalace.elementagames.com/en-us"
   ],
   "video_urls": [
-    "https://www.youtube.com/watch?v=Io-wGafft84",
-    "https://www.youtube.com/watch?v=ccTIbxJbzlE",
-    "https://www.youtube.com/watch?v=R9ujlQyw9hg",
-    "https://www.youtube.com/watch?v=0f81JRlfDEg"
+    "https://vulcan.dl.playstation.net/img/rnd/202612/0306/502edfd46a41264a3f5d212de62a02916b6cfa1ca5185782.mp4"
   ],
   "video_labels": {
     "https://www.youtube.com/watch?v=Io-wGafft84": "Official YouTube Version 1.0 trailer — Burned to Cinders (2:56 expected)",
@@ -63,10 +60,7 @@
     "official channel discovery": "Official YouTube Beyond the Curtain — 1:43 expected; discovered by channel title if not available via direct URL"
   },
   "video_roles": {
-    "https://www.youtube.com/watch?v=Io-wGafft84": "trailer",
-    "https://www.youtube.com/watch?v=ccTIbxJbzlE": "trailer",
-    "https://www.youtube.com/watch?v=R9ujlQyw9hg": "trailer",
-    "https://www.youtube.com/watch?v=0f81JRlfDEg": "trailer"
+    "https://vulcan.dl.playstation.net/img/rnd/202612/0306/502edfd46a41264a3f5d212de62a02916b6cfa1ca5185782.mp4": "official_playstation_store_version_1_0_trailer"
   },
   "expected_official_trailers": [
     {
@@ -127,13 +121,24 @@
   "do_not_use_as_topic": [
     "Frostpunk 2: The Surge"
   ],
-  "status": "PENDING_OFFICIAL_MEDIA_AUDIT",
-  "production_authorized": false,
-  "master_prompt_authorized": false,
-  "approved_for_publish": false,
-  "production_blocked": true,
-  "blocking_reason": "A produção só poderá ser autorizada após auditoria no runner confirmar pelo menos 120 segundos únicos de vídeo oficial baixável e validado por ffprobe.",
-  "audit_evidence": null,
+  "status": "APPROVED_FOR_PRODUCTION",
+  "production_authorized": true,
+  "master_prompt_authorized": true,
+  "approved_for_publish": true,
+  "production_blocked": false,
+  "blocking_reason": null,
+  "audit_evidence": {
+    "run_number": 1,
+    "run_id": 48955305212,
+    "status": "success",
+    "decision": "APPROVED",
+    "total_unique_validated_seconds": 176.021,
+    "required_unique_seconds": 120,
+    "source": "PlayStation Store official page",
+    "media_url": "https://vulcan.dl.playstation.net/img/rnd/202612/0306/502edfd46a41264a3f5d212de62a02916b6cfa1ca5185782.mp4",
+    "sha256": "cc9d3957bbbf3b1f09a2724fd492a58cfa6af4b1114a9a84d5c3215415e5746f",
+    "ffprobe_validated": true
+  },
   "image_pages": [
     "https://silverpalace.elementagames.com/en-us",
     "https://store.playstation.com/pt-br/concept/10015692/",
@@ -146,11 +151,37 @@
   },
   "images_per_page": 1,
   "minimum_image_assets": 0,
-  "script_blocks": [],
-  "short_hooks": [],
+  "script_blocks": [
+    "Em 14 de dezembro, Silver Palace chega ao público com uma proposta que mistura investigação, ação e fantasia: um RPG de ação de detetive construído na Unreal Engine 5. E tem um detalhe que muda completamente a conversa sobre esse lançamento: Silver Palace é grátis para jogar. A estreia global está marcada para 14 de dezembro de 2026, à meia-noite, no horário de Brasília. Ou seja, a data de lançamento e a data desta publicação são as mesmas. Neste vídeo, vamos organizar o que já está confirmado, explicar onde será possível jogar e separar os fatos das expectativas.",
+    "Desenvolvido pela Silver Studio e publicado pela Elementa, Silver Palace apresenta uma metrópole de atmosfera vitoriana e fantástica, onde a investigação é parte central da experiência. A proposta é acompanhar casos, explorar os ambientes e entrar em confrontos dentro de um RPG de ação com identidade de detetive. A ambientação e a apresentação visual usam a Unreal Engine 5. O material oficial divulgado até agora destaca a cidade, seus personagens e o clima de mistério. É essa combinação de investigação, exploração e ação que coloca Silver Palace em uma categoria diferente de um RPG de fantasia tradicional.",
+    "Um dos pontos mais importantes para entender o lançamento é o modelo de negócio. Silver Palace será free-to-play: qualquer pessoa poderá começar a jogar sem comprar o jogo. Isso não significa que não exista monetização. O título utiliza gacha, um sistema de obtenção aleatória de personagens ou itens, e esse detalhe precisa ficar claro desde o começo. Portanto, a informação correta é: gratuito para jogar, com mecânicas de gacha. Não há motivo para confundir acesso gratuito com ausência de compras opcionais dentro do jogo. Vale acompanhar como a economia será apresentada quando os servidores estiverem disponíveis.",
+    "Na parte das plataformas, a lista confirmada inclui PlayStation 5, PC pela Epic Games Store e pelo launcher próprio do jogo, além de dispositivos móveis com iOS e Android. Essa é a relação que importa para quem está se preparando para a estreia. O pré-download foi liberado em 11 de dezembro, permitindo que os jogadores preparem a instalação antes do lançamento. A publisher também confirmou que a chegada global acontece em 14 de dezembro, às 00:00 de Brasília. Assim, quem pretende jogar no primeiro momento já pode conferir a plataforma escolhida e deixar tudo pronto.",
+    "Silver Palace também ganhou uma nova apresentação durante o The Game Awards, em 10 de dezembro. O trailer ampliou a divulgação do projeto justamente na reta final antes da estreia. Outro número que chama atenção vem da própria publisher Elementa: mais de 35 milhões de pré-registros. Esse total deve ser atribuído à empresa, e não tratado como uma contagem independente de jogadores ativos. Pré-registro demonstra interesse antes do lançamento, mas não é a mesma coisa que usuários que já entraram no jogo. Ainda assim, é um marco expressivo para a campanha de estreia.",
+    "Com a chegada marcada para 14 de dezembro, Silver Palace entra na semana de lançamento com três informações essenciais: é um RPG de ação de detetive feito na Unreal Engine 5, será gratuito para jogar com gacha e estará disponível no PS5, PC pela Epic Games Store ou launcher próprio, iOS e Android. O pré-download começou em 11 de dezembro, o trailer mais recente apareceu no The Game Awards em 10 de dezembro e a Elementa informa mais de 35 milhões de pré-registros. Agora falta ver como a experiência completa vai corresponder à expectativa. Quer acompanhar a estreia e as próximas novidades? Inscreva-se no Radar dos Games e conte nos comentários em qual plataforma você pretende jogar."
+  ],
+  "short_hooks": [
+    "Silver Palace chega grátis em 14 de dezembro",
+    "35 milhões de pré-registros: o que é Silver Palace?",
+    "PS5, PC e celular: onde jogar Silver Palace"
+  ],
   "notes": [
-    "Fatos de jogo, data, plataformas e contagem de pré-registros foram fornecidos pelo usuário com base em pesquisa verificada em 11/12/2026.",
-    "A auditoria deve testar todas as fontes oficiais listadas; não presumir que falha do YouTube significa falha das fontes web.",
-    "Não executar Prompt Mestre, renderização, upload YouTube ou importação TikTok nesta etapa."
-  ]
+    "Produção autorizada pelo editor após auditoria aprovada.",
+    "A fonte de vídeo principal é o MP4 oficial da PlayStation Store, baixado e validado por ffprobe na run 48955305212; SHA-256 preservado no audit_evidence.",
+    "Os trailers do YouTube permanecem apenas como referências editoriais; não são necessários para baixar o material, pois o runner retornou bot-check.",
+    "Não citar plataformas não confirmadas, não inventar preço ou horário e não trocar Silver Palace por outro jogo.",
+    "O lançamento é em 14/12/2026 às 00:00 de Brasília.",
+    "Não executar seleção automática de pauta."
+  ],
+  "video_max_assets": {
+    "https://vulcan.dl.playstation.net/img/rnd/202612/0306/502edfd46a41264a3f5d212de62a02916b6cfa1ca5185782.mp4": 1
+  },
+  "official_video_reference_urls": [
+    "https://www.youtube.com/watch?v=Io-wGafft84",
+    "https://www.youtube.com/watch?v=ccTIbxJbzlE",
+    "https://www.youtube.com/watch?v=R9ujlQyw9hg",
+    "https://www.youtube.com/watch?v=0f81JRlfDEg",
+    "https://www.youtube.com/@SilverPalace-Official/videos"
+  ],
+  "minimum_assets": 1,
+  "minimum_moving_footage_ratio": 0.25
 }
