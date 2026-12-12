@@ -995,6 +995,9 @@ def main():
     elif forced_topic_slug == ascii_slug("Dune Mechanic"):
         # User-authorized one-run exception: official unique media 109.154s; no 120s gate for this production.
         manual = load_manual_brief("production/manual-brief-dune-mechanic-survive-the-steampunk-era-2026-12-08.json")
+    elif forced_topic_slug == ascii_slug("Silver Palace"):
+        # Lock Silver Palace to its approved 2026-12-14 manual brief in the standard production path.
+        manual = load_manual_brief("production/manual-brief-silver-palace-2026-12-14.json")
     # Execuções explícitas run-only/run-private podem ignorar o brief genérico
     # vigente de outro jogo e carregar somente o brief correspondente ao tema.
     if os.getenv("RADAR_IGNORE_MANUAL_BRIEF", "").strip().lower() in {"1", "true", "yes"}:
