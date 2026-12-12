@@ -78,10 +78,10 @@ jobs:
           cutoff=datetime.now(timezone.utc)-timedelta(hours=72)
           # Search production runs directly; unrelated schedules must not crowd them out.
           runs=api(f"/repos/{repo}/actions/workflows/373069184/runs?per_page=100&created=%3E%3D{cutoff.date().isoformat()}").get("workflow_runs",[])
-          # Prioritize the explicitly requested TGA recap run so unrelated recent artifacts cannot delay its import.
-          tga_run=next((x for x in runs if str(x.get("id"))=="48774655014"),None)
-          if tga_run:
-              runs=[tga_run]+[x for x in runs if str(x.get("id"))!="48774655014"]
+          # Manual recovery priority: Silver Palace run 48956029990 first, then the previous TGA recap.
+          priority_ids=["48956029990","48774655014"]
+          by_id={str(x.get("id")):x for x in runs}
+          runs=[by_id[rid] for rid in priority_ids if rid in by_id]+[x for x in runs if str(x.get("id")) not in priority_ids]
           selected=[]
           Path("candidates").mkdir(exist_ok=True)
 
@@ -199,6 +199,9 @@ jobs:
 
               if chosen:
                   selected.append(chosen)
+                  # This one-off recovery was requested for Silver Palace; import its package first.
+                  if rid=="48956029990":
+                      break
 
           Path("/tmp/radar-tiktok-auto-import.json").write_text(
               json.dumps(selected,ensure_ascii=False,indent=2),encoding="utf-8"
@@ -456,14 +459,11 @@ jobs:
 # Immediate recovery trigger: import Dune Mechanic approved Shorts from production run 48068625852 (2026-12-08); queue-only, no public posting.
 
 
-  tga-official-media-audit:
-    name: TGA 2026 official media audit (120s gate)
-    uses: ./.github/workflows/tga-2026-official-media-audit.yml
-    permissions:
-      contents: read
-      actions: read
+  # TGA media audit removed from this queue-only importer; audits run in production workflow.
 
 # Immediate import recovery requested for The Game Awards 2026 recap production run 48774655014 (2026-12-11); queue-only, no public posting.
 # Prioritize TGA run 48774655014 ahead of other recent artifacts to prevent scan delays.
 
 # Triggered after Silver Palace production run 48956029990 to import its three approved Shorts.
+
+# Silver Palace run 48956029990 is prioritized for immediate queue recovery; import remains queue-only.
