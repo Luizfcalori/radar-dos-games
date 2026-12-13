@@ -317,7 +317,9 @@ def short_cover(meta, short_no, variant=0):
 
     # Encarte editorial tipo tinta/pincel: mancha central irregular, nunca uma caixa.
     panel_top,panel_bottom=690,1250
-    brush=(0,0,0,218)
+    # Overlay editorial leve: o gameplay continua visível por trás do título.
+    # Evita o bloco/quadrado preto que escondia o cenário nas capas anteriores.
+    brush=(0,0,0,132)
     d.polygon([
         (8,panel_top+82),(54,panel_top+53),(118,panel_top+59),(174,panel_top+28),
         (270,panel_top+39),(350,panel_top+12),(452,panel_top+27),(540,panel_top+8),
@@ -330,13 +332,13 @@ def short_cover(meta, short_no, variant=0):
         (24,panel_bottom-18),(45,panel_bottom-104),(5,panel_bottom-145)
     ],fill=brush)
     # Arrastos de cerdas quebram o contorno reto e deixam o fundo respirar.
-    d.polygon([(0,panel_top+118),(245,panel_top+72),(170,panel_top+91),(0,panel_top+151)],fill=(0,0,0,165))
-    d.polygon([(760,panel_top+18),(1080,panel_top+2),(1010,panel_top+35),(835,panel_top+53)],fill=(0,0,0,155))
-    d.polygon([(0,panel_bottom-96),(220,panel_bottom-55),(110,panel_bottom-48),(0,panel_bottom-45)],fill=(0,0,0,175))
-    d.polygon([(820,panel_bottom-42),(1080,panel_bottom-112),(1080,panel_bottom-72),(925,panel_bottom-20)],fill=(0,0,0,170))
+    d.polygon([(0,panel_top+118),(245,panel_top+72),(170,panel_top+91),(0,panel_top+151)],fill=(0,0,0,105))
+    d.polygon([(760,panel_top+18),(1080,panel_top+2),(1010,panel_top+35),(835,panel_top+53)],fill=(0,0,0,100))
+    d.polygon([(0,panel_bottom-96),(220,panel_bottom-55),(110,panel_bottom-48),(0,panel_bottom-45)],fill=(0,0,0,110))
+    d.polygon([(820,panel_bottom-42),(1080,panel_bottom-112),(1080,panel_bottom-72),(925,panel_bottom-20)],fill=(0,0,0,105))
     for yy,offset,alpha,width in [
-        (panel_top+45,18,175,15),(panel_top+66,42,125,8),
-        (panel_bottom-58,12,185,18),(panel_bottom-34,55,115,8)
+        (panel_top+45,18,115,12),(panel_top+66,42,85,6),
+        (panel_bottom-58,12,120,13),(panel_bottom-34,55,80,6)
     ]:
         d.line([(offset,yy),(210,yy-7),(430,yy+3),(650,yy-5),(850,yy+4),(1060-offset,yy-3)],
                fill=(0,0,0,alpha),width=width)
@@ -409,8 +411,8 @@ def short_cover(meta, short_no, variant=0):
         x=(W-line_w)//2
         for word in line:
             color=GREEN if word_index<2 else WHITE
-            d.text((x+4,y+7),word,font=chosen,fill=(0,0,0,245),stroke_width=10,stroke_fill=(0,0,0,245))
-            d.text((x,y),word,font=chosen,fill=color+(255,),stroke_width=5,stroke_fill=(0,0,0,255))
+            d.text((x+4,y+7),word,font=chosen,fill=(0,0,0,175),stroke_width=6,stroke_fill=(0,0,0,185))
+            d.text((x,y),word,font=chosen,fill=color+(255,),stroke_width=3,stroke_fill=(0,0,0,210))
             word_w=d.textbbox((0,0),word,font=chosen,stroke_width=5)[2]
             space_w=d.textbbox((0,0)," ",font=chosen)[2]
             x+=word_w+space_w
