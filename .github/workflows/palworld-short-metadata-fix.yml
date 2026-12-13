@@ -1,0 +1,88 @@
+name: Radar TikTok - Palworld Shorts Metadata Only Fix
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/palworld-short-metadata-fix.yml"
+permissions:
+  contents: read
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install YouTube API client
+        run: python -m pip install --disable-pip-version-check google-api-python-client google-auth-oauthlib
+      - name: Update only the three Shorts descriptions; preserve private schedule
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          python - <<'PY'
+          import os, re, json
+          from google.oauth2.credentials import Credentials
+          from googleapiclient.discovery import build
+
+          ids = ["afc6WxhNOFU", "E_IvBOfvvkw", "_un2tuRSvYU"]
+          hashtags = "#Palworld #SideBySide #TowerBosses #Atualizacao #Games"
+          creds = Credentials(
+              token=None,
+              refresh_token=os.environ["YT_REFRESH_TOKEN"],
+              token_uri="https://oauth2.googleapis.com/token",
+              client_id=os.environ["YT_CLIENT_ID"],
+              client_secret=os.environ["YT_CLIENT_SECRET"],
+              scopes=["https://www.googleapis.com/auth/youtube.force-ssl"],
+          )
+          yt = build("youtube", "v3", credentials=creds, cache_discovery=False)
+          response = yt.videos().list(part="snippet,status", id=",".join(ids)).execute()
+          found = {x["id"]: x for x in response.get("items", [])}
+          if set(found) != set(ids):
+              raise SystemExit(f"Expected exactly 3 Shorts, got: {sorted(found)}")
+          results = []
+          for vid in ids:
+              item = found[vid]
+              status = item.get("status", {})
+              if status.get("privacyStatus") != "private":
+                  raise SystemExit(f"{vid}: privacy is not private: {status}")
+              if status.get("publishAt") != "2026-12-15T09:00:00Z":
+                  raise SystemExit(f"{vid}: schedule mismatch: {status.get('publishAt')}")
+              sn = item["snippet"]
+              desc = sn.get("description", "")
+              lines = desc.splitlines()
+              replaced = False
+              for i, line in enumerate(lines):
+                  if line.lstrip().startswith("#"):
+                      lines[i] = hashtags
+                      replaced = True
+              if not replaced:
+                  lines.extend(["", hashtags])
+              new_desc = "\n".join(lines)
+              payload = {
+                  "id": vid,
+                  "snippet": {
+                      "title": sn["title"],
+                      "description": new_desc,
+                      "categoryId": sn["categoryId"],
+                  }
+              }
+              if "tags" in sn:
+                  payload["snippet"]["tags"] = sn["tags"]
+              for key in ("defaultLanguage", "defaultAudioLanguage"):
+                  if sn.get(key):
+                      payload["snippet"][key] = sn[key]
+              yt.videos().update(part="snippet", body=payload).execute()
+              results.append({
+                  "id": vid,
+                  "title": sn["title"],
+                  "hashtags": hashtags.split(),
+                  "hashtag_count": len(hashtags.split()),
+                  "privacy": status["privacyStatus"],
+                  "publishAt": status["publishAt"],
+                  "metadata_only": True,
+              })
+          print(json.dumps(results, ensure_ascii=False, indent=2))
+          PY
