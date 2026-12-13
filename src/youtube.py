@@ -4,6 +4,7 @@ import json
 import os
 import subprocess
 import sys
+import tempfile
 import time
 from datetime import datetime, timezone
 from pathlib import Path
@@ -111,6 +112,57 @@ def _set_thumbnail(yt, video_id: str, thumbnail: Path | None):
     return response
 
 
+
+def _prepare_upload_file(source_path: str, work_dir: Path) -> Path:
+    """Rebase vídeo e áudio para 00:00 antes do envio, sem descartar a abertura.
+
+    A normalização é feita no arquivo temporário de upload; os masters/Shorts
+    originais permanecem intactos. Reencodar com setpts/asetpts evita que
+    timestamps herdados de concatenações façam o YouTube iniciar a reprodução
+    alguns frames depois do primeiro frame real.
+    """
+    source = Path(source_path)
+    if not source.is_file() or source.stat().st_size < 20_000:
+        raise RuntimeError(f"QUALITY_BLOCK: vídeo ausente ou inválido para upload: {source}")
+
+    prepared = work_dir / f"{source.stem}-start-at-zero.mp4"
+    subprocess.run([
+        "ffmpeg", "-y", "-v", "error", "-fflags", "+genpts", "-i", str(source),
+        "-map", "0:v:0", "-map", "0:a:0?",
+        "-vf", "setpts=PTS-STARTPTS", "-af", "asetpts=PTS-STARTPTS",
+        "-c:v", "libx264", "-preset", "veryfast", "-crf", "18",
+        "-pix_fmt", "yuv420p", "-r", "30", "-c:a", "aac", "-b:a", "192k",
+        "-ar", "48000", "-ac", "2", "-avoid_negative_ts", "make_zero",
+        "-movflags", "+faststart", str(prepared),
+    ], check=True)
+
+    probe = json.loads(subprocess.check_output([
+        "ffprobe", "-v", "error", "-show_entries",
+        "stream=codec_type,start_time:format=start_time,duration", "-of", "json", str(prepared)
+    ], text=True))
+    streams = probe.get("streams") or []
+    video = next((row for row in streams if row.get("codec_type") == "video"), None)
+    if not video:
+        raise RuntimeError("QUALITY_BLOCK: arquivo normalizado sem vídeo")
+    starts = [float(row.get("start_time") or 0) for row in streams]
+    format_start = float((probe.get("format") or {}).get("start_time") or 0)
+    if abs(float(video.get("start_time") or 0)) > 0.01 or abs(format_start) > 0.01 or any(x < -0.01 for x in starts):
+        raise RuntimeError(
+            f"QUALITY_BLOCK: timestamps não normalizados para 00:00 (format={format_start}, streams={starts})"
+        )
+    if not prepared.is_file() or prepared.stat().st_size < 20_000:
+        raise RuntimeError("QUALITY_BLOCK: arquivo normalizado de upload ausente ou inválido")
+    print(json.dumps({
+        "upload_timeline": "zero_based_00_00",
+        "source": str(source),
+        "prepared": str(prepared),
+        "video_start_time": video.get("start_time"),
+        "format_start_time": (probe.get("format") or {}).get("start_time"),
+        "duration": (probe.get("format") or {}).get("duration"),
+    }), flush=True)
+    return prepared
+
+
 def upload(path,meta):
     yt=service()
     cid,title=channel_identity(yt)
@@ -127,24 +179,26 @@ def upload(path,meta):
         },
         'status':_scheduled_status(meta),
     }
-    req=yt.videos().insert(
-        part='snippet,status',
-        body=body,
-        media_body=MediaFileUpload(path,chunksize=8*1024*1024,resumable=True),
-    )
-    resp=None
-    consecutive_errors=0
-    while resp is None:
-        try:
-            _,resp=req.next_chunk()
-            consecutive_errors=0
-        except (TimeoutError, OSError) as exc:
-            consecutive_errors += 1
-            if consecutive_errors > 5:
-                raise
-            wait=min(5 * (2 ** (consecutive_errors - 1)), 60)
-            print(f'Upload temporariamente interrompido ({type(exc).__name__}); retomando em {wait}s...', file=sys.stderr)
-            time.sleep(wait)
+    with tempfile.TemporaryDirectory(prefix='radar-upload-00-00-') as temp_dir:
+        upload_path = _prepare_upload_file(path, Path(temp_dir))
+        req=yt.videos().insert(
+            part='snippet,status',
+            body=body,
+            media_body=MediaFileUpload(str(upload_path),chunksize=8*1024*1024,resumable=True),
+        )
+        resp=None
+        consecutive_errors=0
+        while resp is None:
+            try:
+                _,resp=req.next_chunk()
+                consecutive_errors=0
+            except (TimeoutError, OSError) as exc:
+                consecutive_errors += 1
+                if consecutive_errors > 5:
+                    raise
+                wait=min(5 * (2 ** (consecutive_errors - 1)), 60)
+                print(f'Upload temporariamente interrompido ({type(exc).__name__}); retomando em {wait}s...', file=sys.stderr)
+                time.sleep(wait)
 
     thumb_resp = _set_thumbnail(yt, resp['id'], thumbnail)
     if thumbnail is not None:
@@ -153,6 +207,7 @@ def upload(path,meta):
             'applied': bool(thumb_resp),
             'preservedApprovedCover': bool(meta.get('use_existing_thumbnail')),
         }
+    resp['_radarUploadTimeline'] = 'zero_based_00_00'
     print(json.dumps(resp))
 
 
