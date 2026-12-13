@@ -61,9 +61,10 @@
     "https://youtu.be/3VTO804zopM": "Palworld: Side by Side – Update Announcement Trailer (~41 seconds), official Pocketpair channel"
   },
   "trailer_id_discrepancy": {
-    "status": "TO_VERIFY_DURING_AUDIT",
-    "expected_update_trailer_id": "3VTO804zopM",
-    "note": "Steam news listing includes a minor trailer-ID discrepancy across posts. Do not assume the alternate ID is a new or unique video. Compare title, source, duration and SHA-256; count identical media once."
+    "status": "IDENTIFIED_NOT_COUNTED_AS_NEW_MEDIA",
+    "primary_update_announcement_id": "3VTO804zopM",
+    "alternate_id_seen_in_Steam_free_weekend_announcement": "bGGXkz9LrRI",
+    "note": "A notícia Steam do fim de semana grátis também aponta para bGGXkz9LrRI na seção Side by Side. A notícia específica da atualização e o anúncio Pocketpair apontam para 3VTO804zopM. Não tratar como novo vídeo ou material adicional sem comparar título, duração e SHA-256 no runner. O vídeo 3VTO804zopM foi tentado, mas YouTube bloqueou o download com verificação anti-bot; nenhum dos IDs do YouTube foi contado no total auditado."
   },
   "minimum_video_assets": 1,
   "minimum_unique_video_seconds": 120,
@@ -164,6 +165,7 @@
     "A auditoria oficial é etapa separada e deve atingir no mínimo 120 segundos únicos baixados no runner e validados com ffprobe.",
     "Fontes obrigatórias: Steam, PlayStation Store, Microsoft/Xbox, YouTube oficial da Pocketpair e site oficial Pocketpair.",
     "Trailer principal da atualização tem aproximadamente 41 segundos; insuficiente sozinho para o gate.",
-    "Não executar produção, uploads, publicação ou importação TikTok nesta etapa."
+    "Não executar produção, uploads, publicação ou importação TikTok nesta etapa.",
+    "ID alternativo observado na notícia Steam do fim de semana grátis: bGGXkz9LrRI; ID principal da notícia específica da atualização e Pocketpair: 3VTO804zopM. Divergência registrada, sem assumir vídeo novo."
   ]
 }
