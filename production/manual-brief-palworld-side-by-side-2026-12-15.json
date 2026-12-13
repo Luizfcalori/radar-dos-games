@@ -9,13 +9,13 @@
   "update_name": "Side by Side",
   "locked_topic": true,
   "do_not_switch_topic": true,
-  "status": "PENDING_OFFICIAL_MEDIA_AUDIT",
-  "production_authorized": false,
-  "master_prompt_authorized": false,
-  "approved_for_publish": false,
-  "production_blocked": true,
-  "blocking_reason": "Aguardar auditoria de pelo menos 120 segundos únicos de vídeo oficial baixável e validado por ffprobe no runner. Não produzir nesta etapa.",
-  "editorial_framing": "Palworld v1.1 Side by Side é uma ATUALIZAÇÃO que chega em 15/12/2026; não é lançamento do jogo. A versão 1.0 foi lançada em julho de 2026 (10/07/2026). O destaque confirmado é a possibilidade de recrutar os tower bosses como aliados. A Pocketpair não detalhou como a mecânica funciona; não especular.",
+  "status": "APPROVED_FOR_PRODUCTION",
+  "production_authorized": true,
+  "master_prompt_authorized": true,
+  "approved_for_publish": true,
+  "production_blocked": false,
+  "blocking_reason": null,
+  "editorial_framing": "Palworld v1.1 Side by Side é uma ATUALIZAÇÃO que chega em 15/12/2026, não o lançamento do jogo. A versão 1.0 chegou em julho de 2026. O destaque é a possibilidade de recrutar os chefes das torres como aliados; a Pocketpair não explicou o funcionamento. O horário de desbloqueio não foi anunciado. Não mencionar o fim de semana grátis como oferta ativa em 15/12. O desconto de 30% foi confirmado, mas sua data final não está confirmada.",
   "confirmed_update_facts": [
     "A atualização v1.1 Side by Side chega em 15/12/2026.",
     "Uma das novidades é recrutar os chefes das torres (tower bosses) como aliados.",
@@ -47,18 +47,27 @@
     "https://www.pocketpair.jp/palworld/"
   ],
   "media_source_urls": [
-    "https://store.steampowered.com/app/1623730/Palworld/",
+    "https://www.pocketpair.jp/en/game-news/palworld-side-by-side-arrives-december-15/",
+    "https://store.steampowered.com/news/app/1623730/view/674013973523202364",
+    "https://store.steampowered.com/news/app/1623730/view/677391039676285467",
     "https://store.playstation.com/pt-br/product/UP6360-PPSA23126_00-0112788005082769/",
-    "https://www.xbox.com/pt-BR/games/store/palworld-game-preview/9nkv34xdw014",
-    "https://www.youtube.com/@Palworld_EN/videos",
-    "https://www.pocketpair.jp/palworld/",
-    "https://www.pocketpair.jp/en/game-news/palworld-side-by-side-arrives-december-15/"
+    "https://www.xbox.com/pt-BR/games/store/palworld-game-preview/9nkv34xdw014"
   ],
   "video_urls": [
-    "https://youtu.be/3VTO804zopM"
+    "https://vulcan.dl.playstation.net/img/rnd/202607/1002/b1d00789ab149f7f2d12e39f12f0721f94d06cc5d9cc1e1c.mp4",
+    "https://vulcan.dl.playstation.net/img/rnd/202607/1002/dfa05aa95136d5ecba8c6fd553905dfca1f1d68bdc022733.mp4",
+    "https://vulcan.dl.playstation.net/img/rnd/202607/1002/4ae8f4ec757012d5e9e6b540f5d6c42290de1bf22ad17f93.mp4",
+    "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/13654268679289325/1c820f2a-c2b8-4283-9893-105a4b0432d9/manifest.m3u8",
+    "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/13654268679289325/f0090a91-4886-4d5d-9a8f-fb72ae2cb261/manifest.m3u8",
+    "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/13654268679289325/3d04d98a-429f-4f05-9b26-00226639b4f5/manifest.m3u8"
   ],
   "video_labels": {
-    "https://youtu.be/3VTO804zopM": "Palworld: Side by Side – Update Announcement Trailer (~41 seconds), official Pocketpair channel"
+    "https://vulcan.dl.playstation.net/img/rnd/202607/1002/b1d00789ab149f7f2d12e39f12f0721f94d06cc5d9cc1e1c.mp4": "PlayStation Store official Palworld video 152.811s; SHA-256 ec0415520925012055be5cbc43802d7dc37f4628e157ad4907c773266ba05038",
+    "https://vulcan.dl.playstation.net/img/rnd/202607/1002/dfa05aa95136d5ecba8c6fd553905dfca1f1d68bdc022733.mp4": "PlayStation Store official Palworld video 85.184s; SHA-256 7ab6ab7a5c8349b05caac63b80d62c8ab82771f2a7ea12364eda639165922770",
+    "https://vulcan.dl.playstation.net/img/rnd/202607/1002/4ae8f4ec757012d5e9e6b540f5d6c42290de1bf22ad17f93.mp4": "PlayStation Store official Palworld video 105.003s; SHA-256 6da411a611f55b3601b92b3169b866f7b6728eb0a78b1c23bf4d8c7f93f321f0",
+    "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/13654268679289325/1c820f2a-c2b8-4283-9893-105a4b0432d9/manifest.m3u8": "Microsoft Xbox Store official Palworld video 156.920s; SHA-256 15159e849280acc6e6074d22e3a8621b02be08f547f5db809fb079e6516c963c",
+    "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/13654268679289325/f0090a91-4886-4d5d-9a8f-fb72ae2cb261/manifest.m3u8": "Microsoft Xbox Store official Palworld video 109.166s; SHA-256 0b01aca972790e877b960f7a1cf7db32027a49355c592c16268d2e8db572af72",
+    "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/13654268679289325/3d04d98a-429f-4f05-9b26-00226639b4f5/manifest.m3u8": "Microsoft Xbox Store official Palworld video 90.266s; SHA-256 260c14f86a5a662b0ebe5933ca7533ae3ed4195c7824798b240baaf8e7ba30aa"
   },
   "trailer_id_discrepancy": {
     "status": "IDENTIFIED_NOT_COUNTED_AS_NEW_MEDIA",
@@ -147,7 +156,8 @@
       "Steam oficial: notícias e API appdetails consultadas com HTTP 200; quatro vídeos listados no appdetails, mas nenhum download validado foi contado.",
       "Pocketpair official website consultado com sucesso; nenhum arquivo de vídeo direto foi contado.",
       "Os 699.351 segundos únicos vêm somente dos downloads da PlayStation Store e Xbox Store; hashes SHA-256 distintos impedem duplicação.",
-      "Auditoria passou gate 120s. Aprovação refere-se apenas à disponibilidade/validação de material; não autoriza produção, upload ou publicação."
+      "Auditoria passou gate 120s. Aprovação refere-se apenas à disponibilidade/validação de material; não autoriza produção, upload ou publicação.",
+      "O usuário aprovou explicitamente a produção após o gate de auditoria; essa aprovação não altera os limites de material auditado."
     ]
   },
   "editorial_rules": [
@@ -166,6 +176,54 @@
     "Fontes obrigatórias: Steam, PlayStation Store, Microsoft/Xbox, YouTube oficial da Pocketpair e site oficial Pocketpair.",
     "Trailer principal da atualização tem aproximadamente 41 segundos; insuficiente sozinho para o gate.",
     "Não executar produção, uploads, publicação ou importação TikTok nesta etapa.",
-    "ID alternativo observado na notícia Steam do fim de semana grátis: bGGXkz9LrRI; ID principal da notícia específica da atualização e Pocketpair: 3VTO804zopM. Divergência registrada, sem assumir vídeo novo."
-  ]
+    "ID alternativo observado na notícia Steam do fim de semana grátis: bGGXkz9LrRI; ID principal da notícia específica da atualização e Pocketpair: 3VTO804zopM. Divergência registrada, sem assumir vídeo novo.",
+    "Luiz enviou o Prompt Mestre em 13/12/2026 e autorizou a produção completa de 1 Master + exatamente 3 Shorts.",
+    "Agendamento obrigatório: os quatro vídeos em 15/12/2026 às 06:00 America/Sao_Paulo, simultaneamente; todos privados/agendados. Não usar os slots padrão 10h/11h/13h/15h.",
+    "Produção deve usar apenas os seis vídeos auditados e validados por ffprobe, sem material não auditado; intro oficial Radar permitida.",
+    "Roteiro completo inserido com 6 blocos e exatamente 3 ganchos de Shorts; enquadramento de atualização v1.1, sem hora de desbloqueio, sem prometer jogo grátis e sem data de fim do desconto."
+  ],
+  "content_id": "manual-palworld-side-by-side-2026-12-15",
+  "title": "Palworld recebe atualização v1.1 Side by Side em 15 de dezembro",
+  "headline": "Palworld v1.1 Side by Side: tower bosses como aliados e o que muda na atualização",
+  "primary_source": "https://www.pocketpair.jp/en/game-news/palworld-side-by-side-arrives-december-15/",
+  "posting_schedule": {
+    "date": "2026-12-15",
+    "time_brasilia": "06:00",
+    "timezone": "America/Sao_Paulo",
+    "items": [
+      "master",
+      "short_1",
+      "short_2",
+      "short_3"
+    ],
+    "all_same_time": true,
+    "privacy": "private",
+    "publish_mode": "scheduled",
+    "staggering": false
+  },
+  "script_blocks": [
+    "Palworld está prestes a receber uma atualização importante — mas vamos começar corrigindo uma confusão: não é o lançamento do jogo. O que chega em 15 de dezembro é a versão 1.1, chamada Side by Side. Palworld já teve seu lançamento da versão 1.0 em julho de 2026. Agora, a Pocketpair prepara uma nova etapa de conteúdo, com uma mudança que chama atenção de quem acompanha as batalhas contra os chefes das torres: será possível recrutar esses chefes para que atuem como aliados. É esse o grande destaque confirmado da atualização, e vale entender exatamente o que foi anunciado — sem transformar expectativa em informação oficial.",
+    "A Pocketpair confirmou que Side by Side chega no dia 15 de dezembro. A novidade mais chamativa envolve os tower bosses, os chefes encontrados nas torres de Palworld. A partir da atualização, eles poderão ser recrutados como aliados. Isso muda a forma como esses personagens são apresentados no universo do jogo: em vez de serem apenas adversários importantes, eles passam a fazer parte do grupo de aliados que os jogadores poderão ter. Mas existe um limite importante no que sabemos. O estúdio não detalhou como o recrutamento funciona. Não há confirmação oficial sobre requisitos, etapas, itens necessários, quantidade de chefes disponíveis ou condições para conseguir cada um. Portanto, qualquer explicação específica sobre o processo seria especulação, e não vamos inventar regras que a Pocketpair ainda não revelou.",
+    "O nome Side by Side sugere uma atualização voltada a ampliar as possibilidades de jogar e construir sua equipe, mas o roteiro precisa se apoiar no que foi efetivamente confirmado. O recrutamento dos chefes das torres como aliados é o ponto central divulgado. O trailer oficial da atualização apresenta a identidade visual da novidade, enquanto os materiais oficiais das lojas PlayStation e Xbox oferecem imagens adicionais do universo de Palworld para contextualizar a cobertura. A atualização também merece atenção porque chega como uma versão numerada, v1.1, e não como um produto separado ou um novo lançamento. Para quem já acompanha o jogo, a pergunta agora é como esses chefes vão se encaixar na experiência depois que o conteúdo estiver disponível.",
+    "Também é importante separar a data de chegada do horário de desbloqueio. A Pocketpair confirmou o dia 15 de dezembro, mas não anunciou uma hora oficial para liberar a atualização. Por isso, não existe horário de Brasília confirmado para informar. O fato de este vídeo estar programado para as seis da manhã é apenas o horário de publicação do Radar dos Games; não significa que o update será liberado nesse mesmo momento. Essa distinção evita criar uma expectativa errada para quem pretende entrar no jogo assim que o conteúdo chegar. O correto é dizer simplesmente que Side by Side chega no dia 15.",
+    "Outro detalhe que precisa de contexto é a promoção. A Pocketpair confirmou um desconto de 30%, mas não confirmou de forma inequívoca a data em que ele termina. Então não vamos divulgar prazo de encerramento nem inventar preço ou pacote. E atenção: o fim de semana grátis anunciado na Steam termina na segunda-feira, 14 de dezembro, às três da tarde no horário de Brasília. Como este conteúdo é publicado na terça, dia 15, essa oferta já terá acabado. Portanto, não é correto prometer que Palworld estará gratuito para jogar nessa data. O desconto confirmado e o fim de semana grátis são informações diferentes, com condições e períodos diferentes.",
+    "Em resumo, Palworld recebe em 15 de dezembro a atualização v1.1 Side by Side. O principal destaque confirmado é a possibilidade de recrutar os chefes das torres como aliados, mas a Pocketpair ainda não explicou como essa mecânica vai funcionar. O horário de desbloqueio também não foi anunciado. A versão 1.0 do jogo já chegou em julho de 2026, então estamos falando de uma atualização, não do lançamento de Palworld. O desconto de 30% foi confirmado, mas sem data final confirmada, e o fim de semana grátis da Steam termina antes da publicação deste vídeo. Essas são as informações que podemos afirmar com segurança. E você, qual dos chefes das torres gostaria de ter como aliado? Conta nos comentários e inscreva-se no Radar dos Games para acompanhar as próximas novidades de Palworld e do mundo dos games."
+  ],
+  "short_hooks": [
+    "Palworld v1.1: chefes das torres viram aliados",
+    "Palworld Side by Side: o que muda na atualização?",
+    "Palworld chega dia 15 com a versão 1.1 — atenção ao detalhe"
+  ],
+  "video_max_assets": {
+    "https://vulcan.dl.playstation.net/img/rnd/202607/1002/b1d00789ab149f7f2d12e39f12f0721f94d06cc5d9cc1e1c.mp4": 1,
+    "https://vulcan.dl.playstation.net/img/rnd/202607/1002/dfa05aa95136d5ecba8c6fd553905dfca1f1d68bdc022733.mp4": 1,
+    "https://vulcan.dl.playstation.net/img/rnd/202607/1002/4ae8f4ec757012d5e9e6b540f5d6c42290de1bf22ad17f93.mp4": 1,
+    "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/13654268679289325/1c820f2a-c2b8-4283-9893-105a4b0432d9/manifest.m3u8": 1,
+    "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/13654268679289325/f0090a91-4886-4d5d-9a8f-fb72ae2cb261/manifest.m3u8": 1,
+    "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/13654268679289325/3d04d98a-429f-4f05-9b26-00226639b4f5/manifest.m3u8": 1
+  },
+  "minimum_moving_footage_ratio": 0.25,
+  "allow_same_source_role_fallback": true,
+  "allow_official_subject_fallback": true,
+  "production_media_policy": "Use exclusively the six direct media files from the approved audit, three from PlayStation Store and three from Microsoft/Xbox. The official channel intro is the permanent Radar branding asset. Do not download or use other videos, do not duplicate clips or count loops as new footage. Every source asset max_assets=1."
 }
