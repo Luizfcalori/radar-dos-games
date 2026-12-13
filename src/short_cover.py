@@ -104,7 +104,7 @@ def compose(src:Path,title:str):
 
     # Painel inferior metálico
     panel=(70,1280,1010,1690)
-    d.rounded_rectangle(panel,radius=22,fill=(8,11,16,235),outline=(145,151,160,230),width=4)
+    d.rounded_rectangle(panel,radius=22,fill=(8,11,16,155),outline=(145,151,160,190),width=4)
     d.rounded_rectangle((82,1292,998,1678),radius=18,outline=GREEN+(240,),width=5)
     d.rectangle((82,1330,96,1640),fill=GREEN+(255,))
 
@@ -112,8 +112,8 @@ def compose(src:Path,title:str):
     sf=fit(d,sub,820,68,40)
     hb=d.textbbox((0,0),head,font=hf,stroke_width=5)
     sx=120
-    d.text((sx,1360),head,font=hf,fill=WHITE+(255,),stroke_width=6,stroke_fill=(0,0,0,240))
-    d.text((sx,1485),sub,font=sf,fill=GREEN+(255,),stroke_width=5,stroke_fill=(0,0,0,235))
+    d.text((sx,1360),head,font=hf,fill=WHITE+(255,),stroke_width=4,stroke_fill=(0,0,0,190))
+    d.text((sx,1485),sub,font=sf,fill=GREEN+(255,),stroke_width=3,stroke_fill=(0,0,0,185))
 
     small=font(30)
     d.text((120,1620),"RADAR DOS GAMES • SHORTS",font=small,fill=WHITE+(235,),stroke_width=2,stroke_fill=(0,0,0,200))
