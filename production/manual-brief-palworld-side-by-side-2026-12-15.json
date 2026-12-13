@@ -84,14 +84,70 @@
     "no_relaxation_without_user_approval": true
   },
   "audit_evidence": {
-    "status": "PENDING",
+    "status": "APPROVED",
     "workflow_file": ".github/workflows/palworld-side-by-side-official-media-audit.yml",
+    "run_number": 2,
+    "run_id": 49105326647,
+    "run_url": "https://github.com/Luizfcalori/radar-dos-games/actions/runs/49105326647",
+    "run_conclusion": "success",
     "report_artifact": "palworld-side-by-side-official-media-audit",
+    "artifact_id": 16672477227,
+    "artifact_url": "https://github.com/Luizfcalori/radar-dos-games/actions/runs/49105326647/artifacts/16672477227",
     "required_unique_seconds": 120,
-    "total_unique_validated_seconds": null,
-    "source_breakdown_seconds": null,
-    "run_id": null,
-    "run_url": null
+    "total_unique_validated_seconds": 699.351,
+    "source_breakdown_seconds": {
+      "PlayStation Store official": 342.998,
+      "Microsoft Xbox official": 356.353,
+      "Steam official app 1623730": 0,
+      "Pocketpair official website": 0,
+      "Pocketpair Palworld official YouTube": 0
+    },
+    "validated_assets": [
+      {
+        "source": "PlayStation Store official",
+        "duration_seconds": 152.811,
+        "url": "https://vulcan.dl.playstation.net/img/rnd/202607/1002/b1d00789ab149f7f2d12e39f12f0721f94d06cc5d9cc1e1c.mp4",
+        "sha256": "ec0415520925012055be5cbc43802d7dc37f4628e157ad4907c773266ba05038"
+      },
+      {
+        "source": "PlayStation Store official",
+        "duration_seconds": 85.184,
+        "url": "https://vulcan.dl.playstation.net/img/rnd/202607/1002/dfa05aa95136d5ecba8c6fd553905dfca1f1d68bdc022733.mp4",
+        "sha256": "7ab6ab7a5c8349b05caac63b80d62c8ab82771f2a7ea12364eda639165922770"
+      },
+      {
+        "source": "PlayStation Store official",
+        "duration_seconds": 105.003,
+        "url": "https://vulcan.dl.playstation.net/img/rnd/202607/1002/4ae8f4ec757012d5e9e6b540f5d6c42290de1bf22ad17f93.mp4",
+        "sha256": "6da411a611f55b3601b92b3169b866f7b6728eb0a78b1c23bf4d8c7f93f321f0"
+      },
+      {
+        "source": "Microsoft Xbox official",
+        "duration_seconds": 156.92,
+        "url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/13654268679289325/1c820f2a-c2b8-4283-9893-105a4b0432d9/manifest.m3u8",
+        "sha256": "15159e849280acc6e6074d22e3a8621b02be08f547f5db809fb079e6516c963c"
+      },
+      {
+        "source": "Microsoft Xbox official",
+        "duration_seconds": 109.166,
+        "url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/13654268679289325/f0090a91-4886-4d5d-9a8f-fb72ae2cb261/manifest.m3u8",
+        "sha256": "0b01aca972790e877b960f7a1cf7db32027a49355c592c16268d2e8db572af72"
+      },
+      {
+        "source": "Microsoft Xbox official",
+        "duration_seconds": 90.266,
+        "url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/13654268679289325/3d04d98a-429f-4f05-9b26-00226639b4f5/manifest.m3u8",
+        "sha256": "260c14f86a5a662b0ebe5933ca7533ae3ed4195c7824798b240baaf8e7ba30aa"
+      }
+    ],
+    "notes": [
+      "Auditoria real executada no runner GitHub Actions; seis arquivos únicos baixados e validados com ffprobe.",
+      "YouTube oficial: a listagem @Palworld_EN retornou HTTP 404 e o trailer 3VTO804zopM falhou com bloqueio anti-bot; nenhum segundo do YouTube foi contado.",
+      "Steam oficial: notícias e API appdetails consultadas com HTTP 200; quatro vídeos listados no appdetails, mas nenhum download validado foi contado.",
+      "Pocketpair official website consultado com sucesso; nenhum arquivo de vídeo direto foi contado.",
+      "Os 699.351 segundos únicos vêm somente dos downloads da PlayStation Store e Xbox Store; hashes SHA-256 distintos impedem duplicação.",
+      "Auditoria passou gate 120s. Aprovação refere-se apenas à disponibilidade/validação de material; não autoriza produção, upload ou publicação."
+    ]
   },
   "editorial_rules": [
     "Enquadrar sempre como atualização v1.1 Side by Side, nunca lançamento do jogo.",
