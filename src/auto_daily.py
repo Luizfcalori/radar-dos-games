@@ -897,6 +897,8 @@ def main():
     candidates = json.loads(research_path.read_text(encoding="utf-8")).get("candidates", [])
     forced_topic_slug = ascii_slug(os.getenv("RADAR_TOPIC", "AUTO").strip())
     manual = load_manual_brief()
+    if forced_topic_slug == ascii_slug("Palworld"):
+        manual = load_manual_brief("production/manual-brief-palworld-side-by-side-2026-12-15.json")
     if forced_topic_slug == ascii_slug("The Game Awards 2026"):
         manual = load_manual_brief("production/manual-brief-the-game-awards-2026-recap-2026-12-13.json")
     # Pautas especiais independentes mantêm briefs próprios para não sobrescrever
@@ -1213,6 +1215,7 @@ def main():
                 "manual-hollow-knight-silksong-sea-of-sorrow-2026-12-11": "production/manual-brief-hollow-knight-silksong-sea-of-sorrow-2026-12-07.json",
                 "manual-the-game-awards-2026-recap-2026-12-13": "production/manual-brief-the-game-awards-2026-recap-2026-12-13.json",
                 "manual-silver-palace-2026-12-14": "production/manual-brief-silver-palace-2026-12-14.json",
+                "manual-palworld-side-by-side-2026-12-15": "production/manual-brief-palworld-side-by-side-2026-12-15.json",
                 "manual-dune-mechanic-survive-the-steampunk-era-2026-12-12": "production/manual-brief-dune-mechanic-survive-the-steampunk-era-2026-12-08.json",
                 "roblox-platform-updates-november-2026": "production/manual-brief-roblox-platform-updates-2026-11-23.json",
             }.get(manual.get("content_id"), "production/manual-brief.json"),
