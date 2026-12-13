@@ -1,0 +1,130 @@
+name: Palworld Side by Side 2026-12-15 - Official Media Audit Only
+on:
+  push:
+    branches: [main]
+    paths:
+      - "production/manual-brief-palworld-side-by-side-2026-12-15.json"
+      - ".github/workflows/palworld-side-by-side-official-media-audit.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install media tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          python -m pip install --upgrade pip requests yt-dlp
+      - name: Download official Palworld media and validate unique seconds
+        shell: bash
+        run: |
+          set -uo pipefail
+          mkdir -p palworld-audit/media
+          cat > palworld-audit/audit.py <<'PY'
+          import json,re,subprocess,hashlib,requests
+          from pathlib import Path
+          from urllib.parse import urljoin
+          ROOT=Path("palworld-audit"); MEDIA=ROOT/"media"; MEDIA.mkdir(parents=True,exist_ok=True)
+          H={"User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131 Safari/537.36"}
+          required=120
+          sources={
+            "Pocketpair official website":{"urls":["https://www.pocketpair.jp/en/game-news/palworld-side-by-side-arrives-december-15/","https://www.pocketpair.jp/palworld/"],"attempts":[]},
+            "Steam official app 1623730":{"urls":["https://store.steampowered.com/news/app/1623730/view/674013973523202364","https://store.steampowered.com/news/app/1623730/view/677391039676285467","https://store.steampowered.com/api/appdetails?appids=1623730"],"attempts":[]},
+            "PlayStation Store official":{"urls":["https://store.playstation.com/pt-br/product/UP6360-PPSA23126_00-0112788005082769/"],"attempts":[]},
+            "Microsoft Xbox official":{"urls":["https://www.xbox.com/pt-BR/games/store/palworld-game-preview/9nkv34xdw014"],"attempts":[]},
+            "Pocketpair Palworld official YouTube":{"urls":["https://www.youtube.com/@Palworld_EN/videos"],"attempts":[]}
+          }
+          candidates=[]
+          def run(cmd,timeout=600):
+            try:return subprocess.run(cmd,capture_output=True,text=True,timeout=timeout)
+            except Exception as e:return type("R",(),{"returncode":-1,"stdout":"","stderr":str(e)})()
+          def add(url,label,source,kind="youtube"):
+            if url and url.startswith("http"): candidates.append({"url":url,"label":label,"source":source,"kind":kind})
+          # Required source page consultations and embedded media discovery.
+          for source,meta in sources.items():
+            for url in meta["urls"]:
+              try:
+                r=requests.get(url,headers=H,timeout=40); r.raise_for_status()
+                meta["attempts"].append({"url":url,"http_status":r.status_code,"bytes":len(r.content)})
+                body=r.text
+                for u in set(re.findall(r'https?://[^\s<>"\']+\.(?:mp4|m3u8|webm)(?:\?[^\s<>"\']*)?',body,re.I)):
+                  add(u,"embedded official media",source,"direct")
+              except Exception as e: meta["attempts"].append({"url":url,"error":str(e)})
+          # Enumerate official Pocketpair Palworld channel videos, including older official gameplay/trailers.
+          ch=run(["yt-dlp","--flat-playlist","--playlist-end","120","--dump-single-json","https://www.youtube.com/@Palworld_EN/videos"],180)
+          channel_matches=[]
+          if ch.returncode==0:
+            try:
+              for e in json.loads(ch.stdout).get("entries",[]):
+                title=e.get("title") or ""; low=title.lower()
+                if any(k in low for k in ["palworld","palworld:","palworld -"]):
+                  vid=e.get("id")
+                  if vid:
+                    url="https://www.youtube.com/watch?v="+vid
+                    add(url,title,"Pocketpair Palworld official YouTube")
+                    channel_matches.append({"title":title,"url":url})
+            except Exception as e:sources["Pocketpair Palworld official YouTube"]["attempts"].append({"parse_error":str(e)})
+          else:sources["Pocketpair Palworld official YouTube"]["attempts"].append({"listing_error":ch.stderr[-1200:]})
+          # Steam appdetails contains official trailer MP4 URLs; also check the two supplied Steam news pages.
+          try:
+            j=requests.get("https://store.steampowered.com/api/appdetails",params={"appids":1623730,"cc":"us","l":"english"},headers=H,timeout=40).json()
+            data=j.get("1623730",{}).get("data",{})
+            for m in data.get("movies",[]) or []:
+              mp=m.get("mp4",{}); u=mp.get("max") or mp.get("480")
+              if u:add(u,m.get("name") or "Steam official trailer","Steam official app 1623730","direct")
+            sources["Steam official app 1623730"]["attempts"].append({"appdetails_ok":bool(data),"movie_count":len(data.get("movies") or [])})
+          except Exception as e:sources["Steam official app 1623730"]["attempts"].append({"appdetails_error":str(e)})
+          # Explicitly include the update trailer once; any mirror is deduplicated by SHA-256.
+          add("https://youtu.be/3VTO804zopM","Side by Side update announcement trailer (~41s)","Pocketpair Palworld official YouTube")
+          media=[]; seen={}; breakdown={k:0.0 for k in sources}; total=0.0; errors=[]
+          for i,c in enumerate(candidates):
+            out=MEDIA/(str(i).zfill(3)+".mp4")
+            if c["kind"]=="youtube":
+              p=run(["yt-dlp","--no-warnings","--no-playlist","-f","best[ext=mp4]/best","--merge-output-format","mp4","-o",str(out),c["url"]],900)
+            else:
+              p=run(["ffmpeg","-nostdin","-y","-loglevel","error","-rw_timeout","30000000","-i",c["url"],"-map","0:v:0","-map","0:a:0?","-c","copy",str(out)],400)
+            if p.returncode or not out.exists() or out.stat().st_size<20000:
+              errors.append({"source":c["source"],"url":c["url"],"download_error":p.stderr[-1000:]}); continue
+            q=run(["ffprobe","-v","error","-show_entries","format=duration","-show_entries","stream=codec_type","-of","json",str(out)],60)
+            row={"source":c["source"],"url":c["url"],"label":c["label"],"ffprobe_ok":q.returncode==0,"bytes":out.stat().st_size}
+            if q.returncode==0:
+              try:
+                obj=json.loads(q.stdout); dur=float(obj.get("format",{}).get("duration",0))
+                if dur>0 and any(x.get("codec_type")=="video" for x in obj.get("streams",[])):
+                  sha=hashlib.sha256(out.read_bytes()).hexdigest(); row.update({"duration_seconds":round(dur,3),"sha256":sha})
+                  if sha not in seen:
+                    seen[sha]=c["source"]; breakdown[c["source"]]+=dur; total+=dur; row["counted_unique_seconds"]=round(dur,3)
+                  else:row.update({"counted_unique_seconds":0,"duplicate_of_source":seen[sha]})
+                else:row["counted_unique_seconds"]=0
+              except Exception as e:row.update({"counted_unique_seconds":0,"probe_error":str(e)})
+            media.append(row)
+          missing=[k for k,v in sources.items() if not v["attempts"]]
+          report={"game":"Palworld","update":"v1.1 Side by Side","posting_date":"2026-12-15","required_unique_seconds":required,
+            "source_breakdown_seconds":{k:round(v,3) for k,v in breakdown.items()},
+            "total_unique_validated_seconds":round(total,3),"decision":"APPROVED" if total>=required and not missing else "REPROVED",
+            "missing_source_consultations":missing,"sources":sources,"official_channel_matches":channel_matches,"media":media,"errors":errors}
+          (ROOT/"report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2))
+          print(json.dumps(report,ensure_ascii=False,indent=2))
+          PY
+          python palworld-audit/audit.py
+      - name: Upload audit evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: palworld-side-by-side-official-media-audit
+          path: palworld-audit/
+          if-no-files-found: warn
+          retention-days: 14
+      - name: Enforce 120-second unique official media gate
+        run: |
+          python - <<'PY'
+          import json,sys
+          r=json.load(open("palworld-audit/report.json"))
+          print("Palworld official media audit:",r["decision"],r["total_unique_validated_seconds"],"/",r["required_unique_seconds"])
+          print("By source:",r["source_breakdown_seconds"])
+          sys.exit(0 if r["decision"]=="APPROVED" else 1)
+          PY
