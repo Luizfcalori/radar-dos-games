@@ -1,0 +1,113 @@
+{
+  "game": "Palworld",
+  "developer": "Pocketpair",
+  "publisher": "Pocketpair",
+  "app_id": 1623730,
+  "posting_date_youtube": "2026-12-15",
+  "release_date": "2026-12-15",
+  "release_type": "Update / version 1.1",
+  "update_name": "Side by Side",
+  "locked_topic": true,
+  "do_not_switch_topic": true,
+  "status": "PENDING_OFFICIAL_MEDIA_AUDIT",
+  "production_authorized": false,
+  "master_prompt_authorized": false,
+  "approved_for_publish": false,
+  "production_blocked": true,
+  "blocking_reason": "Aguardar auditoria de pelo menos 120 segundos únicos de vídeo oficial baixável e validado por ffprobe no runner. Não produzir nesta etapa.",
+  "editorial_framing": "Palworld v1.1 Side by Side é uma ATUALIZAÇÃO que chega em 15/12/2026; não é lançamento do jogo. A versão 1.0 foi lançada em julho de 2026 (10/07/2026). O destaque confirmado é a possibilidade de recrutar os tower bosses como aliados. A Pocketpair não detalhou como a mecânica funciona; não especular.",
+  "confirmed_update_facts": [
+    "A atualização v1.1 Side by Side chega em 15/12/2026.",
+    "Uma das novidades é recrutar os chefes das torres (tower bosses) como aliados.",
+    "A Pocketpair não detalhou o funcionamento da mecânica de recrutamento; não inventar etapas, requisitos, limites ou condições.",
+    "O horário de desbloqueio não foi anunciado. Usar somente 'chega dia 15'; não informar horário de Brasília."
+  ],
+  "version_1_0_context": "Palworld saiu do Early Access e lançou a versão 1.0 em 10/07/2026. Não confundir a atualização v1.1 de 15/12/2026 com lançamento do jogo.",
+  "free_weekend": {
+    "status": "EXPIRED_BEFORE_POSTING",
+    "official_end": "2026-12-14T15:00:00-03:00",
+    "source": "Steam official news: free weekend through Dec 14 at 10 AM PST",
+    "editorial_rule": "Na postagem de terça-feira 15/12, nunca prometer jogo grátis nem divulgar o fim de semana grátis como oferta ativa."
+  },
+  "discount": {
+    "confirmed_percent": 30,
+    "confirmation_source": "Pocketpair official announcement and Steam official news/store listing",
+    "end_date": "NOT_CONFIRMED_FOR_EDITORIAL_USE",
+    "editorial_rule": "Desconto de 30% foi anunciado oficialmente. Não informar nem prometer data de encerramento sem reconfirmação inequívoca em fonte oficial imediatamente antes da publicação. Não inventar preço."
+  },
+  "source_urls": [
+    "https://www.pocketpair.jp/en/game-news/palworld-side-by-side-arrives-december-15/",
+    "https://store.steampowered.com/news/app/1623730/view/674013973523202364",
+    "https://store.steampowered.com/news/app/1623730/view/677391039676285467",
+    "https://store.steampowered.com/app/1623730/Palworld/",
+    "https://store.playstation.com/pt-br/product/UP6360-PPSA23126_00-0112788005082769/",
+    "https://www.xbox.com/pt-BR/games/store/palworld-game-preview/9nkv34xdw014",
+    "https://www.youtube.com/@Palworld_EN/videos",
+    "https://youtu.be/3VTO804zopM",
+    "https://www.pocketpair.jp/palworld/"
+  ],
+  "media_source_urls": [
+    "https://store.steampowered.com/app/1623730/Palworld/",
+    "https://store.playstation.com/pt-br/product/UP6360-PPSA23126_00-0112788005082769/",
+    "https://www.xbox.com/pt-BR/games/store/palworld-game-preview/9nkv34xdw014",
+    "https://www.youtube.com/@Palworld_EN/videos",
+    "https://www.pocketpair.jp/palworld/",
+    "https://www.pocketpair.jp/en/game-news/palworld-side-by-side-arrives-december-15/"
+  ],
+  "video_urls": [
+    "https://youtu.be/3VTO804zopM"
+  ],
+  "video_labels": {
+    "https://youtu.be/3VTO804zopM": "Palworld: Side by Side – Update Announcement Trailer (~41 seconds), official Pocketpair channel"
+  },
+  "trailer_id_discrepancy": {
+    "status": "TO_VERIFY_DURING_AUDIT",
+    "expected_update_trailer_id": "3VTO804zopM",
+    "note": "Steam news listing includes a minor trailer-ID discrepancy across posts. Do not assume the alternate ID is a new or unique video. Compare title, source, duration and SHA-256; count identical media once."
+  },
+  "minimum_video_assets": 1,
+  "minimum_unique_video_seconds": 120,
+  "official_media_policy": {
+    "required_unique_downloaded_seconds": 120,
+    "count_only_runner_downloads_validated_by_ffprobe": true,
+    "sources_required": [
+      "Steam official app 1623730 / official news",
+      "PlayStation Store official Palworld page",
+      "Microsoft Xbox official Palworld store page",
+      "Pocketpair official Palworld YouTube channel",
+      "Pocketpair official website and update announcement"
+    ],
+    "deduplicate_media": true,
+    "same_video_from_multiple_sources_counts_once": true,
+    "no_loops_or_repeated_media_counted": true,
+    "youtube_http_429_or_bot_check_must_not_be_counted": true,
+    "no_relaxation_without_user_approval": true
+  },
+  "audit_evidence": {
+    "status": "PENDING",
+    "workflow_file": ".github/workflows/palworld-side-by-side-official-media-audit.yml",
+    "report_artifact": "palworld-side-by-side-official-media-audit",
+    "required_unique_seconds": 120,
+    "total_unique_validated_seconds": null,
+    "source_breakdown_seconds": null,
+    "run_id": null,
+    "run_url": null
+  },
+  "editorial_rules": [
+    "Enquadrar sempre como atualização v1.1 Side by Side, nunca lançamento do jogo.",
+    "A versão 1.0 de Palworld foi lançada em julho de 2026; não dizer que o jogo lança em 15/12.",
+    "Dizer que a atualização chega dia 15/12/2026; não inventar hora de Brasília.",
+    "Informar recrutamento dos tower bosses como aliados, sem inventar como a mecânica funciona.",
+    "Não anunciar fim de semana grátis na postagem de 15/12; terminou em 14/12 às 15h de Brasília.",
+    "Desconto de 30% foi confirmado oficialmente, mas não prometer data de fim sem reconfirmação oficial.",
+    "Nunca inventar preços, pacotes, horários, condições ou detalhes de gameplay.",
+    "Não trocar o tema Palworld por outro jogo."
+  ],
+  "notes": [
+    "Pauta manual criada a pedido de Luiz; tema explicitamente travado.",
+    "A auditoria oficial é etapa separada e deve atingir no mínimo 120 segundos únicos baixados no runner e validados com ffprobe.",
+    "Fontes obrigatórias: Steam, PlayStation Store, Microsoft/Xbox, YouTube oficial da Pocketpair e site oficial Pocketpair.",
+    "Trailer principal da atualização tem aproximadamente 41 segundos; insuficiente sozinho para o gate.",
+    "Não executar produção, uploads, publicação ou importação TikTok nesta etapa."
+  ]
+}
