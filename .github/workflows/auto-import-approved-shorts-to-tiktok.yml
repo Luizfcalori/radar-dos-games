@@ -79,7 +79,7 @@ jobs:
           # Search production runs directly; unrelated schedules must not crowd them out.
           runs=api(f"/repos/{repo}/actions/workflows/373069184/runs?per_page=100&created=%3E%3D{cutoff.date().isoformat()}").get("workflow_runs",[])
           # Manual recovery priority: Silver Palace run 48956029990 first, then the previous TGA recap.
-          priority_ids=["48956029990","48774655014"]
+          priority_ids=["49273699124","48956029990","48774655014"]
           by_id={str(x.get("id")):x for x in runs}
           runs=[by_id[rid] for rid in priority_ids if rid in by_id]+[x for x in runs if str(x.get("id")) not in priority_ids]
           selected=[]
@@ -200,7 +200,7 @@ jobs:
               if chosen:
                   selected.append(chosen)
                   # This one-off recovery was requested for Silver Palace; import its package first.
-                  if rid=="48956029990":
+                  if rid in {"49273699124","48956029990"}:
                       break
 
           Path("/tmp/radar-tiktok-auto-import.json").write_text(
@@ -467,3 +467,5 @@ jobs:
 # Triggered after Silver Palace production run 48956029990 to import its three approved Shorts.
 
 # Silver Palace run 48956029990 is prioritized for immediate queue recovery; import remains queue-only.
+
+# Immediate queue-only recovery: import exactly the three approved Nioh 3 Shorts from production run 49273699124 (2026-12-14); do not rerun production or publish publicly.
