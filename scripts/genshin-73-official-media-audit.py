@@ -35,7 +35,9 @@ sources = {
     "PlayStation Blog": {
         "pages": [
             "https://blog.playstation.com/?s=Genshin+Impact",
-            "https://blog.playstation.com/tag/genshin-impact/"
+            "https://blog.playstation.com/tag/genshin-impact/",
+            "https://blog.playstation.com/archive/2019/08/01/get-your-first-look-at-genshin-impact-a-new-open-world-adventure-coming-to-playstation-next-year/feed/",
+            "https://blog.playstation.com/2020/08/06/genshin-impact-hits-ps4-this-fall/"
         ],
         "attempts": [], "validated_unique_seconds": 0.0
     },
@@ -48,7 +50,8 @@ sources = {
     "Xbox Wire": {
         "pages": [
             "https://news.xbox.com/en-us/?s=genshin+impact",
-            "https://news.xbox.com/en-us/2024/11/19/genshin-impact-xbox-game-pass-ultimate-rewards/"
+            "https://news.xbox.com/en-us/2024/11/19/genshin-impact-xbox-game-pass-ultimate-rewards/",
+            "https://news.xbox.com/en-us/2024/08/20/genshin-impact-coming-to-xbox-on-november-20/"
         ],
         "attempts": [], "validated_unique_seconds": 0.0
     },
@@ -117,11 +120,15 @@ def extract_from_page(body, page, source):
         direct.add(urljoin(page, raw.replace("\\/", "/")))
     embed_pattern = r'https?://(?:www\.)?(?:youtube\.com/(?:watch\?v=|embed/)[A-Za-z0-9_-]+|youtu\.be/[A-Za-z0-9_-]+)'
     embeds = set(re.findall(embed_pattern, body, flags=re.I))
+    # Official blog/news pages sometimes expose only a YouTube thumbnail; use its video ID as a candidate URL.
+    thumbnail_ids = set(re.findall(r'https?://i\.ytimg\.com/vi/([A-Za-z0-9_-]{11})/', body, flags=re.I))
+    embeds.update("https://www.youtube.com/watch?v=" + video_id for video_id in thumbnail_ids)
     # Include iframe/embed URLs and discoverable official detail pages on HoYoverse.
     for url in sorted(direct):
         add_candidate(url, "Mídia direta encontrada em " + page, source, "direct")
     for url in sorted(embeds):
-        add_candidate(url, "Vídeo incorporado em " + page, "YouTube oficial", "youtube")
+        embed_source = "PlayStation Blog" if source == "PlayStation Blog" else "YouTube oficial"
+        add_candidate(url, "Vídeo incorporado/miniatura referenciada em " + page, embed_source, "youtube")
     detail_pages = set()
     if "hoyoverse.com" in urlparse(page).netloc:
         for detail_id in re.findall(r'/(?:m/)?(?:en|pt|ja|es|kr|zh-cn|zh-tw)?/?news/detail/(\d+)', body, flags=re.I):
