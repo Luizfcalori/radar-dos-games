@@ -1,0 +1,87 @@
+name: Nioh 3 Bloody Insurrection - Official Media Audit Only
+on:
+  push:
+    branches: [main]
+    paths:
+      - "production/manual-brief-nioh-3-bloody-insurrection-2026-12-16.json"
+      - "scripts/nioh-3-bloody-insurrection-official-media-audit.py"
+      - ".github/workflows/nioh-3-bloody-insurrection-official-media-audit.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    name: Nioh 3 official media audit (120s gate)
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - name: Initialize fallback report
+        shell: bash
+        run: |
+          mkdir -p nioh-3-audit/media
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          report = {
+            "game": "Nioh 3",
+            "topic": "Bloody Insurrection DLC",
+            "required_unique_seconds": 120,
+            "total_unique_validated_seconds": 0,
+            "source_breakdown_seconds": {
+              "Steam oficial": 0, "PlayStation oficial": 0,
+              "KOEI TECMO America": 0, "Team NINJA oficial": 0,
+              "YouTube oficial": 0
+            },
+            "decision": "INCOMPLETE",
+            "sources": {}, "candidate_inventory": [], "media": [],
+            "errors": [{"stage": "initialization", "error": "Audit script did not complete"}]
+          }
+          Path("nioh-3-audit/report.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+          PY
+      - name: Install FFmpeg and yt-dlp
+        run: |
+          timeout 180 sudo apt-get update
+          timeout 180 sudo apt-get install -y ffmpeg
+          timeout 180 python -m pip install --upgrade pip requests yt-dlp
+      - name: Enumerate, download and validate official unique media
+        id: audit
+        shell: bash
+        run: |
+          set +e
+          python scripts/nioh-3-bloody-insurrection-official-media-audit.py
+          audit_status=$?
+          echo "audit_status=$audit_status" >> "$GITHUB_OUTPUT"
+          if [ ! -s nioh-3-audit/report.json ]; then
+            python3 - <<'PY'
+          import json
+          from pathlib import Path
+          report = {
+            "game": "Nioh 3", "topic": "Bloody Insurrection DLC",
+            "required_unique_seconds": 120, "total_unique_validated_seconds": 0,
+            "source_breakdown_seconds": {
+              "Steam oficial": 0, "PlayStation oficial": 0,
+              "KOEI TECMO America": 0, "Team NINJA oficial": 0,
+              "YouTube oficial": 0
+            },
+            "decision": "INCOMPLETE", "sources": {},
+            "candidate_inventory": [], "media": [],
+            "errors": [{"stage": "runner", "error": "Script failed before report generation"}]
+          }
+          Path("nioh-3-audit/report.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+          PY
+          fi
+          {
+            echo "## Nioh 3 — auditoria de mídia oficial"
+            echo
+            cat nioh-3-audit/report.json
+          } >> "$GITHUB_STEP_SUMMARY"
+          exit "$audit_status"
+      - name: Upload report.json and media inventory
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: nioh-3-bloody-insurrection-official-media-audit
+          path: nioh-3-audit/report.json
+          if-no-files-found: error
+          retention-days: 14
