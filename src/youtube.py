@@ -132,7 +132,7 @@ def _prepare_upload_file(source_path: str, work_dir: Path) -> Path:
         "-vf", "setpts=PTS-STARTPTS", "-af", "asetpts=PTS-STARTPTS",
         "-c:v", "libx264", "-preset", "veryfast", "-crf", "18",
         "-pix_fmt", "yuv420p", "-r", "30", "-c:a", "aac", "-b:a", "192k",
-        "-ar", "48000", "-ac", "2", "-avoid_negative_ts", "make_zero",
+        "-ar", "48000", "-ac", "2", "-avoid_negative_ts", "disabled",
         "-movflags", "+faststart", str(prepared),
     ], check=True)
 
