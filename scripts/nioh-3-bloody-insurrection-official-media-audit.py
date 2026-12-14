@@ -60,9 +60,14 @@ def extract(body,page,source):
  body=html.unescape(body).replace("\\/","/").replace("\\u0026","&")
  direct=set(re.findall(r'https?://[^\s"\'<>\\]+?\.(?:mp4|m3u8|webm)(?:\?[^\s"\'<>\\]*)?',body,re.I))
  # Exclude decorative site chrome/background loops; keep named teaser/trailer/PV assets.
- direct={u for u in direct if not ("/favicon/" in u.lower() or re.search(r"/(?:stage|bg-sp|field-sp)\.webm(?:$|\?)",u,re.I))}
+ def is_decorative(u):
+  low=urlparse(u).path.lower()
+  return ("/favicon/" in low or re.search(r"/(?:stage|bg-sp|field-sp)\.webm$",low) is not None
+          or ("/store_item_assets/" in low and "/extras/" in low))
+ direct={u for u in direct if not is_decorative(u)}
  for u in re.findall(r'(?i)(?:src|videoUrl|video_url|playUrl|manifest)\s*[=:]\s*["\']([^"\']+\.(?:mp4|m3u8|webm)(?:\?[^"\']*)?)',body):
-  direct.add(urljoin(page,u))
+  resolved=urljoin(page,u)
+  if not is_decorative(resolved): direct.add(resolved)
  ids=set(re.findall(r'(?:youtube\.com/(?:embed/|watch\?v=)|youtu\.be/)([A-Za-z0-9_-]{11})',body,re.I))
  ids.update(re.findall(r'https?://i\.ytimg\.com/vi/([A-Za-z0-9_-]{11})/',body,re.I))
  for u in direct: add(u,"Mídia direta referenciada em "+page,source,"direct")
