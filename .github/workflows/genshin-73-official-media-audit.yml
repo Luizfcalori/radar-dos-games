@@ -13,7 +13,7 @@ jobs:
   audit:
     name: Genshin Impact 7.3 official media audit (120s gate)
     runs-on: ubuntu-latest
-    timeout-minutes: 35
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - name: Initialize fallback report
@@ -30,7 +30,10 @@ jobs:
             "required_unique_seconds": 120,
             "source_breakdown_seconds": {
               "PlayStation Store": 0,
+              "PlayStation Blog": 0,
               "Xbox": 0,
+              "Xbox Wire": 0,
+              "HoYoverse oficial": 0,
               "YouTube oficial": 0
             },
             "total_unique_validated_seconds": 0,
@@ -46,9 +49,9 @@ jobs:
           PY
       - name: Install FFmpeg and download tools
         run: |
-          sudo apt-get update
-          sudo apt-get install -y ffmpeg
-          python -m pip install --upgrade pip requests yt-dlp
+          timeout 180 sudo apt-get update
+          timeout 180 sudo apt-get install -y ffmpeg
+          timeout 180 python -m pip install --upgrade pip requests yt-dlp
       - name: Download official media and validate unique seconds
         shell: bash
         run: |
