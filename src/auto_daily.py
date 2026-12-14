@@ -646,7 +646,7 @@ def build_metadata(candidate, parser, privacy):
         if tag_key(h) in {"game", "games", "gaming", "video", "news", "official"}:
             continue
         topic_tags.append(h)
-    master_hashtags = topic_tags[:15]
+    master_hashtags = topic_tags[:5]
     hashtags = topic_tags[:5]
 
     desc = (
@@ -1646,7 +1646,7 @@ def main():
                 topic_tags.append(tag)
                 seen_tag_keys.add(key)
         topic_hashtags = " ".join(topic_tags[:15])
-        short_topic_hashtags = " ".join(topic_tags[:8])
+        short_topic_hashtags = " ".join(topic_tags[:5])
         master_meta["description"] = (
             f"🎮 {headline}\n\n"
             "Especial aprofundado com informações das fontes oficiais consultadas, "
