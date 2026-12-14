@@ -1,0 +1,134 @@
+{
+  "game": "Genshin Impact",
+  "developer": "HoYoverse",
+  "publisher": "HoYoverse",
+  "posting_date_youtube": "2026-12-16",
+  "release_date": "2026-12-16",
+  "release_type": "Update / version 7.3",
+  "update_name": "The World She Loves",
+  "locked_topic": true,
+  "do_not_switch_topic": true,
+  "status": "PENDING_OFFICIAL_MEDIA_AUDIT",
+  "production_authorized": false,
+  "master_prompt_authorized": false,
+  "approved_for_publish": false,
+  "production_blocked": true,
+  "blocking_reason": "Aguardando auditoria de no mínimo 120 segundos únicos de vídeo oficial baixável no runner GitHub Actions e confirmação expressa do usuário.",
+  "editorial_framing": "Genshin Impact versão 7.3 'The World She Loves' é uma ATUALIZAÇÃO que chega em 16/12/2026, não o lançamento do jogo. O conteúdo culmina o capítulo de Teyvat e traz nova Missão do Arconte. Anastasya (a Tsaritsa; Cryo/arco) e Danica (Electro/espadão), ambas 5 estrelas, estreiam na primeira fase dos banners. Só afirmar detalhes corroborados por fontes oficiais consultadas.",
+  "confirmed_update_facts": [
+    "A versão 7.3 The World She Loves chega em 16/12/2026; trata-se de atualização, não lançamento do jogo.",
+    "A atualização leva o capítulo de Teyvat ao clímax e inclui nova Missão do Arconte.",
+    "Anastasya e Danica são as duas novas personagens jogáveis 5 estrelas e estreiam na primeira fase dos banners.",
+    "Anastasya é a Tsaritsa, Cryo e usa arco; Danica é Electro e usa espadão. Validar cada detalhe no material oficial antes de usar no roteiro.",
+    "Plataformas oficiais consideradas: PS5, Xbox Series X|S, PC, Android e iOS. Não listar Steam.",
+    "Não informar horário de manutenção ou desbloqueio em Brasília sem confirmação oficial explícita.",
+    "Os códigos do Special Program expiraram em 07/12/2026; não prometer códigos nem divulgar como ativos."
+  ],
+  "platforms": [
+    "PlayStation 5",
+    "Xbox Series X|S",
+    "PC",
+    "Android",
+    "iOS"
+  ],
+  "excluded_platforms": [
+    "Steam"
+  ],
+  "source_urls": [
+    "https://www.gamespress.com/Genshin-Impact-Version-73-No-Turning-Back-as-Teyvats-Final-Battle-Begi",
+    "https://genshin.hoyoverse.com/",
+    "https://www.playstation.com/en-us/games/genshin-impact/",
+    "https://www.xbox.com/en-US/games/Genshin-Impact",
+    "https://youtu.be/v-8PXQzDsRg",
+    "https://www.youtube.com/embed/OCC5F4cqTdc",
+    "https://www.youtube.com/embed/Zi0amxcAoqs"
+  ],
+  "media_source_urls": [
+    "https://www.playstation.com/en-us/games/genshin-impact/",
+    "https://www.xbox.com/en-US/games/Genshin-Impact",
+    "https://www.youtube.com/@GenshinImpact/videos",
+    "https://youtu.be/v-8PXQzDsRg",
+    "https://www.youtube.com/embed/OCC5F4cqTdc",
+    "https://www.youtube.com/embed/Zi0amxcAoqs"
+  ],
+  "video_urls": [
+    "https://youtu.be/v-8PXQzDsRg",
+    "https://www.youtube.com/embed/OCC5F4cqTdc",
+    "https://www.youtube.com/embed/Zi0amxcAoqs"
+  ],
+  "video_labels": {
+    "https://youtu.be/v-8PXQzDsRg": "Genshin Impact official Version 7.3 trailer; published length approximately 319 seconds; count only if downloaded by runner and validated by ffprobe.",
+    "https://www.youtube.com/embed/OCC5F4cqTdc": "Genshin Impact official Version 7.3 Events Overview; count only if downloaded by runner and validated by ffprobe.",
+    "https://www.youtube.com/embed/Zi0amxcAoqs": "Genshin Impact official Version 7.3 Special Program; count only if downloaded by runner and validated by ffprobe."
+  },
+  "minimum_video_assets": 1,
+  "minimum_unique_video_seconds": 120,
+  "official_media_policy": {
+    "required_unique_downloaded_seconds": 120,
+    "count_only_runner_downloads_validated_by_ffprobe": true,
+    "sources_required": [
+      "PlayStation official Genshin Impact page",
+      "Microsoft Xbox official Genshin Impact page",
+      "Genshin Impact official YouTube channel"
+    ],
+    "deduplicate_media": true,
+    "same_video_from_multiple_sources_counts_once": true,
+    "no_loops_or_repeated_media_counted": true,
+    "youtube_http_429_or_bot_check_must_not_be_counted": true,
+    "no_relaxation_without_user_approval": true,
+    "steam_must_not_be_used": true
+  },
+  "audit_evidence": {
+    "status": "PENDING",
+    "workflow_file": ".github/workflows/genshin-73-official-media-audit.yml",
+    "required_unique_seconds": 120,
+    "total_unique_validated_seconds": 0,
+    "source_breakdown_seconds": {
+      "PlayStation official": 0,
+      "Microsoft Xbox official": 0,
+      "Genshin Impact official YouTube": 0
+    },
+    "notes": [
+      "Nenhuma duração é presumida a partir do tempo exibido em páginas ou do YouTube; somente arquivos baixados no runner e validados com ffprobe serão contabilizados.",
+      "Se o total único ficar abaixo de 120 segundos, manter REPROVED e bloquear produção.",
+      "Não contar duplicatas entre fontes, loops ou material com falha de download."
+    ]
+  },
+  "editorial_rules": [
+    "Enquadrar sempre como atualização da versão 7.3 The World She Loves, nunca lançamento do jogo.",
+    "Dizer que chega em 16/12/2026; não inventar horário de Brasília.",
+    "Confirmar fatos de personagens, banners, elementos, armas e Missão do Arconte em fontes oficiais.",
+    "Não divulgar códigos do Special Program como ativos; expiraram em 07/12/2026.",
+    "Não inventar preços, pacotes, horários ou condições.",
+    "Não mencionar Steam como plataforma.",
+    "Não trocar o tema Genshin Impact 7.3 por outro jogo."
+  ],
+  "content_id": "manual-genshin-impact-version-7-3-the-world-she-loves-2026-12-16",
+  "title": "Genshin Impact recebe a atualização 7.3 The World She Loves em 16 de dezembro",
+  "headline": "Genshin Impact 7.3: clímax de Teyvat, Anastasya e Danica chegam na atualização",
+  "primary_source": "https://www.gamespress.com/Genshin-Impact-Version-73-No-Turning-Back-as-Teyvats-Final-Battle-Begi",
+  "posting_schedule": {
+    "date": "2026-12-16",
+    "time_brasilia": "06:00",
+    "timezone": "America/Sao_Paulo",
+    "items": [
+      "master",
+      "short_1",
+      "short_2",
+      "short_3"
+    ],
+    "all_same_time": true,
+    "privacy": "private",
+    "publish_mode": "scheduled",
+    "staggering": false
+  },
+  "script_blocks": [],
+  "short_hooks": [],
+  "notes": [
+    "Pauta manual multi-fonte oficial criada a pedido do usuário; tema explicitamente travado.",
+    "Esta etapa registra a pauta e executa somente a auditoria de mídia oficial. Não produzir, narrar, renderizar, enviar ao YouTube ou importar para TikTok antes da confirmação expressa do usuário.",
+    "A pauta deve passar pela auditoria de pelo menos 120 segundos únicos de vídeo oficial baixável no runner GitHub Actions, validados por ffprobe.",
+    "Fontes/plataformas: HoYoverse, PlayStation, Microsoft/Xbox e canal oficial Genshin Impact no YouTube; não usar Steam.",
+    "Após aprovação da auditoria, parar e aguardar confirmação do usuário para executar Prompt Mestre padrão: 1 Master e exatamente 3 Shorts, voz Thalita, agendados simultaneamente para 16/12/2026 às 06:00 Brasília, privados/agendados, sem escalonamento; TikTok Helper somente depois da produção."
+  ]
+}
