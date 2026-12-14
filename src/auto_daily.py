@@ -732,6 +732,19 @@ def load_manual_brief(path=None):
         return None
     data["script_blocks"] = blocks
     data["media_source_urls"] = sources
+    # Accept aligned label/role arrays in manual briefs and normalize them to
+    # URL-keyed maps, which is the internal schema used by the media planner.
+    video_urls = list(data.get("video_urls", []) or []) + list(data.get("video_fallback_urls", []) or [])
+    for field in ("video_labels", "video_roles"):
+        raw = data.get(field)
+        if isinstance(raw, list):
+            data[field] = {
+                url: raw[index]
+                for index, url in enumerate(video_urls)
+                if index < len(raw) and isinstance(url, str) and url.startswith("https://")
+            }
+        elif not isinstance(raw, dict):
+            data[field] = {}
     return data
 
 
