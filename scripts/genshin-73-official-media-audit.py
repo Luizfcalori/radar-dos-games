@@ -60,7 +60,11 @@ sources = {
             "https://genshin.hoyoverse.com/en/news/detail/167569",
             "https://genshin.hoyoverse.com/pt/news/detail/167646",
             "https://genshin.hoyoverse.com/pt/news/detail/167569",
-            "https://genshin.hoyoverse.com/m/en/news/detail/167646"
+            "https://genshin.hoyoverse.com/m/en/news/detail/167646",
+            "https://genshin.hoyoverse.com/en/news/detail/167566",
+            "https://genshin.hoyoverse.com/en/news/detail/167656",
+            "https://genshin.hoyoverse.com/en/news/detail/168248",
+            "https://genshin.hoyoverse.com/en/news/detail/168261"
         ],
         "attempts": [], "validated_unique_seconds": 0.0
     },
@@ -117,7 +121,7 @@ def extract_from_page(body, page, source):
     for url in sorted(direct):
         add_candidate(url, "Mídia direta encontrada em " + page, source, "direct")
     for url in sorted(embeds):
-        add_candidate(url, "Vídeo incorporado em " + page, source, "youtube")
+        add_candidate(url, "Vídeo incorporado em " + page, "YouTube oficial", "youtube")
     detail_pages = set()
     if "hoyoverse.com" in urlparse(page).netloc:
         for detail_id in re.findall(r'/(?:m/)?(?:en|pt|ja|es|kr|zh-cn|zh-tw)?/?news/detail/(\d+)', body, flags=re.I):
