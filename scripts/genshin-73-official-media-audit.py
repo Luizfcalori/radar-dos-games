@@ -111,9 +111,9 @@ try:
                 }
                 sources[source].setdefault("page_checks", []).append(page_info)
                 response.raise_for_status()
-                body = html.unescape(response.text).replace("\\\\u0026", "&").replace("\\\\/", "/")
-                direct_pattern = r"https?://[^\\s<>\\\"']+\\.(?:mp4|m3u8|webm)(?:\\?[^\\s<>\\\"']*)?"
-                embed_pattern = r"https?://(?:www\\.)?(?:youtube\\.com/(?:watch\\?v=|embed/)[A-Za-z0-9_-]+|youtu\\.be/[A-Za-z0-9_-]+)"
+                body = html.unescape(response.text).replace("\\u0026", "&").replace("\\/", "/")
+                direct_pattern = r'https?://[^\s"<>]+\.(?:mp4|m3u8|webm)(?:\?[^\s"<>]*)?'
+                embed_pattern = r'https?://(?:www\.)?(?:youtube\.com/(?:watch\?v=|embed/)[A-Za-z0-9_-]+|youtu\.be/[A-Za-z0-9_-]+)'
                 direct = set(re.findall(direct_pattern, body, flags=re.I))
                 embeds = set(re.findall(embed_pattern, body, flags=re.I))
                 page_info["direct_media_discovered"] = len(direct)
