@@ -1,0 +1,138 @@
+{
+  "game": "Nioh 3",
+  "developer": "Team NINJA",
+  "publisher": "KOEI TECMO GAMES",
+  "posting_date_youtube": "2026-12-16",
+  "release_date": "2026-12-17",
+  "release_type": "DLC de história 2 (final)",
+  "dlc_name": "Bloody Insurrection",
+  "locked_topic": true,
+  "do_not_switch_topic": true,
+  "status": "PENDING_OFFICIAL_MEDIA_AUDIT",
+  "production_authorized": false,
+  "master_prompt_authorized": false,
+  "approved_for_publish": false,
+  "production_blocked": true,
+  "blocking_reason": "Produção bloqueada até auditoria de no mínimo 120 segundos únicos de vídeo oficial baixável no runner GitHub Actions e confirmação expressa do usuário.",
+  "editorial_framing": "Nioh 3 recebe amanhã, 17/12/2026, seu segundo e último DLC de história, Bloody Insurrection. É uma expansão de história, não lançamento do jogo. Exige o jogo base. Chega para PS5 e PC via Steam. A estreia da franquia no Xbox será apenas em 28/01/2027 com Nioh 3: Complete Edition.",
+  "confirmed_facts": [
+    "Bloody Insurrection é o segundo e último DLC de história de Nioh 3 e chega em 17/12/2026 para PlayStation 5 e Windows PC via Steam.",
+    "Nioh 3: Complete Edition chega em 28/01/2027 para PS5, PC via Steam e Xbox Series X|S; essa será a estreia da franquia Nioh no Xbox.",
+    "A história leva Takechiyo a Shimabara em 1638, onde enfrenta a conspiração com rebeldes, alquimistas e yokai.",
+    "Retornam Tachibana Muneshige e estreará Amakusa Shiro como figura importante da trama.",
+    "O DLC conclui a história de Takechiyo iniciada nos dois DLCs.",
+    "Adiciona Martial Arts por tipo de arma, Transformed Arts, Ninjutsu, Onmyo Magic e Summoning Seals.",
+    "O endgame Battlefield of Carnage traz batalhas por andares/frentes e chefes.",
+    "Nioh's Journey é a quarta jornada/dificuldade, liberada somente para quem possui os dois DLCs e concluiu Enlightened One's Journey.",
+    "O DLC requer a versão completa do jogo base, vendido separadamente.",
+    "Preço avulso do Bloody Insurrection não foi anunciado oficialmente nas fontes consultadas; não informar preço.",
+    "Horário de desbloqueio em Brasília não foi confirmado; dizer somente que chega amanhã, dia 17."
+  ],
+  "platforms": [
+    "PlayStation 5",
+    "Windows PC via Steam"
+  ],
+  "excluded_platforms": [
+    "Xbox Series X|S em dezembro de 2026"
+  ],
+  "source_urls": [
+    "https://www.koeitecmoamerica.com/news/koei-tecmo-celebrates-the-10th-anniversary-of-the-nioh-franchise-by-announcing-bloody-insurrection-dlc-and-nioh-3-complete-edition/",
+    "https://store.steampowered.com/news/app/3681010/view/716796267953389636",
+    "https://www.playstation.com/en-is/games/nioh-3/",
+    "https://www.teamninja-studio.com/nioh3/us/dlc/",
+    "https://www.youtube.com/embed/ra04S_JrvwY"
+  ],
+  "media_source_urls": [
+    "https://store.steampowered.com/app/3681010/Nioh_3/",
+    "https://store.steampowered.com/news/app/3681010/",
+    "https://store.playstation.com/pt-br/concept/10014010/",
+    "https://www.playstation.com/pt-br/games/nioh-3/",
+    "https://www.teamninja-studio.com/nioh3/us/dlc/",
+    "https://www.teamninja-studio.com/nioh3/us/news/index.html",
+    "https://www.koeitecmoamerica.com/news/koei-tecmo-celebrates-the-10th-anniversary-of-the-nioh-franchise-by-announcing-bloody-insurrection-dlc-and-nioh-3-complete-edition/",
+    "https://www.koeitecmoamerica.com/news/nioh-3s-brutal-and-bloody-first-dlc-hell-rising-launches-worldwide/",
+    "https://www.koeitecmoamerica.com/news/travel-to-the-keian-era-with-hell-rising-the-first-dlc-for-nioh-3-coming-aug-19-2026/",
+    "https://www.koeitecmoamerica.com/news/open-the-gates-of-hell-and-conquer-the-crucible-in-koei-tecmos-nioh-3-now-available/",
+    "https://www.youtube.com/@KoeiTecmoAmerica/videos",
+    "https://www.youtube.com/@TeamNINJAStudio/videos"
+  ],
+  "video_urls": [
+    "https://www.youtube.com/watch?v=ra04S_JrvwY",
+    "https://www.youtube.com/watch?v=NKTfluzN7iE",
+    "https://www.youtube.com/watch?v=kbaQTQsoIVc",
+    "https://www.youtube.com/watch?v=UBFe0EMCVg0",
+    "https://www.youtube.com/watch?v=ZuVyVYrVl-U"
+  ],
+  "minimum_unique_video_seconds": 120,
+  "official_media_policy": {
+    "required_unique_downloaded_seconds": 120,
+    "count_only_runner_downloads_validated_by_ffprobe": true,
+    "sources_required": [
+      "Steam Store/Steam News oficiais",
+      "PlayStation Store/PlayStation oficial",
+      "KOEI TECMO America oficial",
+      "Team NINJA oficial",
+      "YouTube oficial KOEI TECMO/Team NINJA"
+    ],
+    "deduplicate_media": true,
+    "same_video_from_multiple_sources_counts_once": true,
+    "deduplicate_by_content_sha256": true,
+    "youtube_bot_check_or_failed_download_must_not_count": true,
+    "no_loops_or_repeated_media_counted": true,
+    "no_relaxation_without_user_approval": true
+  },
+  "audit_evidence": {
+    "status": "PENDING",
+    "workflow_file": ".github/workflows/nioh-3-bloody-insurrection-official-media-audit.yml",
+    "required_unique_seconds": 120,
+    "total_unique_validated_seconds": 0,
+    "source_breakdown_seconds": {
+      "Steam oficial": 0,
+      "PlayStation oficial": 0,
+      "KOEI TECMO America": 0,
+      "Team NINJA oficial": 0,
+      "YouTube oficial": 0
+    },
+    "notes": [
+      "Durações só entram no total após download no runner e validação por ffprobe.",
+      "Deduplicar globalmente por SHA-256, inclusive cópias do mesmo vídeo em idiomas/canais diferentes.",
+      "Abaixo de 120 segundos: REPROVED e produção bloqueada."
+    ]
+  },
+  "editorial_rules": [
+    "Enquadrar como DLC de história final, não como lançamento de Nioh 3.",
+    "Na postagem de 16/12, usar 'amanhã, dia 17'.",
+    "Informar PS5 e PC via Steam para o DLC; não sugerir Xbox em dezembro.",
+    "Explicar que o Xbox recebe Nioh pela primeira vez em 28/01/2027 com Complete Edition.",
+    "Não inventar preço avulso ou horário de desbloqueio em Brasília.",
+    "Deixar claro que exige o jogo base.",
+    "Usar somente fatos confirmados por fontes oficiais."
+  ],
+  "content_id": "manual-nioh-3-bloody-insurrection-2026-12-16",
+  "title": "Nioh 3 recebe amanhã o DLC final Bloody Insurrection",
+  "headline": "Nioh 3: Bloody Insurrection conclui a história de Takechiyo em 17 de dezembro",
+  "primary_source": "https://www.koeitecmoamerica.com/news/koei-tecmo-celebrates-the-10th-anniversary-of-the-nioh-franchise-by-announcing-bloody-insurrection-dlc-and-nioh-3-complete-edition/",
+  "posting_schedule": {
+    "date": "2026-12-16",
+    "time_brasilia": "06:00",
+    "timezone": "America/Sao_Paulo",
+    "items": [
+      "master",
+      "short_1",
+      "short_2",
+      "short_3"
+    ],
+    "all_same_time": true,
+    "privacy": "private",
+    "publish_mode": "scheduled",
+    "staggering": false
+  },
+  "script_blocks": [],
+  "short_hooks": [],
+  "notes": [
+    "Pauta manual multi-fonte oficial criada para 16/12/2026; tema travado.",
+    "Executar somente auditoria de mídia nesta etapa. Não produzir, narrar, renderizar, enviar ao YouTube ou importar TikTok antes de confirmação expressa.",
+    "Auditoria exige pelo menos 120 segundos únicos baixados no runner e validados com ffprobe.",
+    "Depois de auditoria aprovada, parar e aguardar autorização para Prompt Mestre: 1 Master (~5 min) + exatamente 3 Shorts, voz Thalita, os quatro agendados para 16/12/2026 às 06:00 Brasília; TikTok Helper somente depois."
+  ]
+}
