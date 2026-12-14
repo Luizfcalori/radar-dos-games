@@ -8,12 +8,12 @@
   "dlc_name": "Bloody Insurrection",
   "locked_topic": true,
   "do_not_switch_topic": true,
-  "status": "PENDING_OFFICIAL_MEDIA_AUDIT",
-  "production_authorized": false,
-  "master_prompt_authorized": false,
-  "approved_for_publish": false,
-  "production_blocked": true,
-  "blocking_reason": "Produção bloqueada até auditoria de no mínimo 120 segundos únicos de vídeo oficial baixável no runner GitHub Actions e confirmação expressa do usuário.",
+  "status": "APPROVED_FOR_PRODUCTION",
+  "production_authorized": true,
+  "master_prompt_authorized": true,
+  "approved_for_publish": true,
+  "production_blocked": false,
+  "blocking_reason": null,
   "editorial_framing": "Nioh 3 recebe amanhã, 17/12/2026, seu segundo e último DLC de história, Bloody Insurrection. É uma expansão de história, não lançamento do jogo. Exige o jogo base. Chega para PS5 e PC via Steam. A estreia da franquia no Xbox será apenas em 28/01/2027 com Nioh 3: Complete Edition.",
   "confirmed_facts": [
     "Bloody Insurrection é o segundo e último DLC de história de Nioh 3 e chega em 17/12/2026 para PlayStation 5 e Windows PC via Steam.",
@@ -43,25 +43,22 @@
     "https://www.youtube.com/embed/ra04S_JrvwY"
   ],
   "media_source_urls": [
-    "https://store.steampowered.com/app/3681010/Nioh_3/",
-    "https://store.steampowered.com/news/app/3681010/",
+    "https://store.steampowered.com/app/3681010/Nioh_3/?cc=us&l=english",
+    "https://store.steampowered.com/app/4003950/Nioh_3_Hell_Rising/?cc=us&l=english",
     "https://store.playstation.com/pt-br/concept/10014010/",
-    "https://www.playstation.com/pt-br/games/nioh-3/",
+    "https://www.playstation.com/en-is/games/nioh-3/",
+    "https://www.teamninja-studio.com/nioh3/us/",
     "https://www.teamninja-studio.com/nioh3/us/dlc/",
-    "https://www.teamninja-studio.com/nioh3/us/news/index.html",
-    "https://www.koeitecmoamerica.com/news/koei-tecmo-celebrates-the-10th-anniversary-of-the-nioh-franchise-by-announcing-bloody-insurrection-dlc-and-nioh-3-complete-edition/",
-    "https://www.koeitecmoamerica.com/news/nioh-3s-brutal-and-bloody-first-dlc-hell-rising-launches-worldwide/",
-    "https://www.koeitecmoamerica.com/news/travel-to-the-keian-era-with-hell-rising-the-first-dlc-for-nioh-3-coming-aug-19-2026/",
-    "https://www.koeitecmoamerica.com/news/open-the-gates-of-hell-and-conquer-the-crucible-in-koei-tecmos-nioh-3-now-available/",
-    "https://www.youtube.com/@KoeiTecmoAmerica/videos",
-    "https://www.youtube.com/@TeamNINJAStudio/videos"
+    "https://www.koeitecmoamerica.com/news/koei-tecmo-celebrates-the-10th-anniversary-of-the-nioh-franchise-by-announcing-bloody-insurrection-dlc-and-nioh-3-complete-edition/"
   ],
   "video_urls": [
-    "https://www.youtube.com/watch?v=ra04S_JrvwY",
-    "https://www.youtube.com/watch?v=NKTfluzN7iE",
-    "https://www.youtube.com/watch?v=kbaQTQsoIVc",
-    "https://www.youtube.com/watch?v=UBFe0EMCVg0",
-    "https://www.youtube.com/watch?v=ZuVyVYrVl-U"
+    "https://video.fastly.steamstatic.com/store_trailers/4003950/180670302/81a548097594cefb09ace23873dbc3af42988a27/1786927951/hls_264_master.m3u8?t=1787112014",
+    "https://video.akamai.steamstatic.com/store_trailers/3681010/1001716042/863374c591ca918b0a413d259efa376f9c9b108e/1771985262/hls_264_master.m3u8?t=1771987337",
+    "https://video.akamai.steamstatic.com/store_trailers/3681010/881917439/5a7f015dcdb9fc5c3e6de5c0c2a5d866d8980499/1758692388/hls_264_master.m3u8?t=1758755728",
+    "https://video.akamai.steamstatic.com/store_trailers/3681010/156602689/7779c85f5dbce3c97f70477ec732ed38447e7cad/1771561265/hls_264_master.m3u8?t=1771565584",
+    "https://video.akamai.steamstatic.com/store_trailers/3681010/1050200723/452b09347ae48fc5e71268b3c55a680e778f0c32/1750400309/hls_264_master.m3u8?t=1752636947",
+    "https://video.akamai.steamstatic.com/store_trailers/3681010/1020512657/76dd000dbba983f105fbca0fe2ed4b7c802a71ee/1765514001/hls_264_master.m3u8?t=1765519293",
+    "https://download1.gamecity.ne.jp/2025teaser/teaserPV.webm"
   ],
   "minimum_unique_video_seconds": 120,
   "official_media_policy": {
@@ -82,22 +79,70 @@
     "no_relaxation_without_user_approval": true
   },
   "audit_evidence": {
-    "status": "PENDING",
-    "workflow_file": ".github/workflows/nioh-3-bloody-insurrection-official-media-audit.yml",
+    "status": "APPROVED",
+    "decision": "APPROVED",
+    "run_number": 3,
+    "run_id": 49257189413,
+    "run_url": "https://github.com/Luizfcalori/radar-dos-games/actions/runs/49257189413",
+    "head_sha": "329b0aa7059903abd075341ac7b8bf9ec1ab5656",
+    "artifact_id": 16736802333,
+    "artifact_url": "https://github.com/Luizfcalori/radar-dos-games/actions/runs/49257189413/artifacts/16736802333",
     "required_unique_seconds": 120,
-    "total_unique_validated_seconds": 0,
+    "total_unique_validated_seconds": 483.352,
     "source_breakdown_seconds": {
-      "Steam oficial": 0,
+      "Steam oficial": 459.862,
       "PlayStation oficial": 0,
       "KOEI TECMO America": 0,
-      "Team NINJA oficial": 0,
+      "Team NINJA oficial": 23.49,
       "YouTube oficial": 0
     },
-    "notes": [
-      "Durações só entram no total após download no runner e validação por ffprobe.",
-      "Deduplicar globalmente por SHA-256, inclusive cópias do mesmo vídeo em idiomas/canais diferentes.",
-      "Abaixo de 120 segundos: REPROVED e produção bloqueada."
-    ]
+    "ffprobe_validated": true,
+    "deduplicated": true,
+    "counted_videos": [
+      {
+        "source": "Steam oficial",
+        "seconds": 88.86,
+        "url": "https://video.fastly.steamstatic.com/store_trailers/4003950/180670302/81a548097594cefb09ace23873dbc3af42988a27/1786927951/hls_264_master.m3u8?t=1787112014",
+        "label": "Trailer oficial Nioh 3 — Hell Rising DLC"
+      },
+      {
+        "source": "Steam oficial",
+        "seconds": 75.546,
+        "url": "https://video.akamai.steamstatic.com/store_trailers/3681010/1001716042/863374c591ca918b0a413d259efa376f9c9b108e/1771985262/hls_264_master.m3u8?t=1771987337",
+        "label": "Trailer oficial Nioh 3 — material de gameplay 1"
+      },
+      {
+        "source": "Steam oficial",
+        "seconds": 76.898,
+        "url": "https://video.akamai.steamstatic.com/store_trailers/3681010/881917439/5a7f015dcdb9fc5c3e6de5c0c2a5d866d8980499/1758692388/hls_264_master.m3u8?t=1758755728",
+        "label": "Trailer oficial Nioh 3 — material de gameplay 2"
+      },
+      {
+        "source": "Steam oficial",
+        "seconds": 44.415,
+        "url": "https://video.akamai.steamstatic.com/store_trailers/3681010/156602689/7779c85f5dbce3c97f70477ec732ed38447e7cad/1771561265/hls_264_master.m3u8?t=1771565584",
+        "label": "Trailer oficial Nioh 3 — material de gameplay 3"
+      },
+      {
+        "source": "Steam oficial",
+        "seconds": 113.045,
+        "url": "https://video.akamai.steamstatic.com/store_trailers/3681010/1050200723/452b09347ae48fc5e71268b3c55a680e778f0c32/1750400309/hls_264_master.m3u8?t=1752636947",
+        "label": "Trailer oficial Nioh 3 — material de gameplay 4"
+      },
+      {
+        "source": "Steam oficial",
+        "seconds": 52.724,
+        "url": "https://video.akamai.steamstatic.com/store_trailers/3681010/1020512657/76dd000dbba983f105fbca0fe2ed4b7c802a71ee/1765514001/hls_264_master.m3u8?t=1765519293",
+        "label": "Trailer oficial Nioh 3 — material de gameplay 5"
+      },
+      {
+        "source": "Team NINJA oficial",
+        "seconds": 23.49,
+        "url": "https://download1.gamecity.ne.jp/2025teaser/teaserPV.webm",
+        "label": "Teaser oficial Nioh 3 — Team NINJA"
+      }
+    ],
+    "note": "Produção limitada aos seis trailers Steam de duração integral e ao teaser Team NINJA listados em video_urls; excluídos microtrailer de 8.374s e loops decorativos."
   },
   "editorial_rules": [
     "Enquadrar como DLC de história final, não como lançamento de Nioh 3.",
@@ -109,8 +154,8 @@
     "Usar somente fatos confirmados por fontes oficiais."
   ],
   "content_id": "manual-nioh-3-bloody-insurrection-2026-12-16",
-  "title": "Nioh 3 recebe amanhã o DLC final Bloody Insurrection",
-  "headline": "Nioh 3: Bloody Insurrection conclui a história de Takechiyo em 17 de dezembro",
+  "title": "Nioh 3: Bloody Insurrection chega amanhã — o DLC final",
+  "headline": "Nioh 3 conclui a história de Takechiyo com Bloody Insurrection em 17 de dezembro",
   "primary_source": "https://www.koeitecmoamerica.com/news/koei-tecmo-celebrates-the-10th-anniversary-of-the-nioh-franchise-by-announcing-bloody-insurrection-dlc-and-nioh-3-complete-edition/",
   "posting_schedule": {
     "date": "2026-12-16",
@@ -127,12 +172,68 @@
     "publish_mode": "scheduled",
     "staggering": false
   },
-  "script_blocks": [],
-  "short_hooks": [],
+  "script_blocks": [
+    "Nioh 3 está prestes a receber um novo capítulo — mas atenção ao detalhe mais importante: o que chega amanhã, dia 17 de dezembro, não é o lançamento do jogo. É Bloody Insurrection, o segundo e último DLC de história de Nioh 3. A expansão exige o jogo base e foi anunciada para PlayStation 5 e PC via Steam. A proposta é fechar a jornada de Takechiyo com uma nova crise no Japão feudal, trazendo personagens conhecidos, uma figura histórica que estreia na série e novas opções de combate. Vamos separar o que muda nessa expansão e o que cada jogador precisa saber antes de entrar nela.",
+    "Bloody Insurrection leva a aventura até Shimabara, no ano de 1638. Takechiyo chega a uma região marcada por uma conspiração que envolve rebeldes, alquimistas e yokai. O cenário não é apenas um pano de fundo: ele coloca a história diante de um conflito que ameaça o equilíbrio do Japão e conduz o protagonista ao capítulo final de sua jornada. A expansão também traz de volta Tachibana Muneshige, personagem que os fãs já conhecem, enquanto Amakusa Shiro faz sua estreia importante no universo de Nioh. É a combinação entre retorno e novidade que dá identidade a esse último DLC.",
+    "A principal promessa narrativa é concluir a história de Takechiyo iniciada ao longo dos conteúdos de Nioh 3. Por isso, Bloody Insurrection deve ser encarado como o encerramento da campanha adicional, não como uma aventura independente nem como uma nova versão do jogo. Quem acompanha a série pode esperar o reencontro com figuras conhecidas e o confronto com uma ameaça ligada a Shimabara. A ambientação em 1638, o retorno de Muneshige e a chegada de Amakusa Shiro são os elementos confirmados que ajudam a entender a direção desse capítulo. Para jogar, é necessário possuir Nioh 3; o DLC não substitui nem inclui automaticamente o jogo base.",
+    "Além da história, a expansão amplia as possibilidades de combate. O pacote acrescenta Martial Arts associadas aos tipos de arma, Transformed Arts, novas opções de Ninjutsu e Onmyo Magic, além dos Summoning Seals. Na prática, são ferramentas que expandem as formas de montar uma estratégia e responder aos inimigos. A ideia é dar mais alternativas para quem já domina os sistemas de Nioh 3 e quer experimentar combinações diferentes. O importante é não confundir esses acréscimos com uma promessa de classe ou personagem jogável que não tenha sido confirmada: o que está anunciado são novas artes, técnicas e recursos para o combate.",
+    "Para quem gosta de continuar jogando depois da campanha, Bloody Insurrection também apresenta Battlefield of Carnage, um modo de endgame estruturado em batalhas intensas, com confrontos progressivos e chefes. A expansão ainda prepara uma nova dificuldade chamada Nioh's Journey. Mas existe uma condição importante: ela está vinculada à posse dos dois DLCs e à progressão exigida no conteúdo anterior. Portanto, não é correto tratar essa dificuldade como um modo liberado para qualquer jogador que compre apenas Bloody Insurrection. O pacote final amplia o desafio para quem já acompanhou a jornada completa de Nioh 3 e quer testar sua evolução.",
+    "Bloody Insurrection chega amanhã, dia 17 de dezembro de 2026, para PS5 e PC via Steam. É uma expansão de história e exige o jogo base; não é o lançamento de Nioh 3. O preço avulso ainda não foi anunciado oficialmente e o horário de desbloqueio em Brasília também não foi confirmado. No Xbox, a novidade não chega em dezembro: a franquia estreia na plataforma em 28 de janeiro de 2027, com Nioh 3: Complete Edition. Então, para esta semana, as plataformas do DLC são PlayStation 5 e PC. Essa é a informação confirmada. Inscreva-se no Radar dos Games para acompanhar o encerramento da história de Takechiyo e as próximas novidades do universo Nioh."
+  ],
+  "short_hooks": [
+    "Nioh 3: o DLC final chega amanhã",
+    "Amakusa Shiro estreia em Bloody Insurrection",
+    "Nioh's Journey: o novo desafio de Nioh 3"
+  ],
   "notes": [
-    "Pauta manual multi-fonte oficial criada para 16/12/2026; tema travado.",
-    "Executar somente auditoria de mídia nesta etapa. Não produzir, narrar, renderizar, enviar ao YouTube ou importar TikTok antes de confirmação expressa.",
-    "Auditoria exige pelo menos 120 segundos únicos baixados no runner e validados com ffprobe.",
-    "Depois de auditoria aprovada, parar e aguardar autorização para Prompt Mestre: 1 Master (~5 min) + exatamente 3 Shorts, voz Thalita, os quatro agendados para 16/12/2026 às 06:00 Brasília; TikTok Helper somente depois."
-  ]
+    "Pauta aprovada após a auditoria final run #3: 483.352 segundos únicos oficiais validados com ffprobe.",
+    "Produção autorizada pelo Luiz em 14/12/2026: 1 Master (~5 min) + exatamente 3 Shorts, voz Thalita Multilingual PT-BR V3.",
+    "Agendar os quatro vídeos simultaneamente em 16/12/2026 às 06:00 America/Sao_Paulo; privacidade private; não escalonar.",
+    "Usar exclusivamente os sete vídeos diretos aprovados em video_urls; não usar o microtrailer Steam de 8.374s, loops decorativos, vídeos de terceiros ou downloads do YouTube que não passaram na auditoria.",
+    "Bloquear troca de tema; Bloody Insurrection é o segundo e último DLC de história e exige o jogo base.",
+    "DLC para PS5 e PC via Steam em 17/12/2026; Xbox somente 28/01/2027 com Complete Edition, estreia da franquia na plataforma.",
+    "Não inventar preço avulso nem horário de desbloqueio em Brasília.",
+    "Os três Shorts devem ser independentes, com pelo menos 60 segundos e capa inicial preservada desde 00:00; evitar loops e repetição de gameplay.",
+    "Após upload, importar exatamente os três Shorts para TikTok Helper como approved; não publicar automaticamente no TikTok."
+  ],
+  "video_labels": [
+    "Trailer oficial Nioh 3 — Hell Rising DLC",
+    "Trailer oficial Nioh 3 — material de gameplay 1",
+    "Trailer oficial Nioh 3 — material de gameplay 2",
+    "Trailer oficial Nioh 3 — material de gameplay 3",
+    "Trailer oficial Nioh 3 — material de gameplay 4",
+    "Trailer oficial Nioh 3 — material de gameplay 5",
+    "Teaser oficial Nioh 3 — Team NINJA"
+  ],
+  "video_roles": [
+    "gameplay",
+    "gameplay",
+    "gameplay",
+    "gameplay",
+    "gameplay",
+    "gameplay",
+    "teaser"
+  ],
+  "minimum_video_assets": 1,
+  "minimum_moving_footage_ratio": 0.25,
+  "video_max_assets": {
+    "https://video.fastly.steamstatic.com/store_trailers/4003950/180670302/81a548097594cefb09ace23873dbc3af42988a27/1786927951/hls_264_master.m3u8?t=1787112014": 1,
+    "https://video.akamai.steamstatic.com/store_trailers/3681010/1001716042/863374c591ca918b0a413d259efa376f9c9b108e/1771985262/hls_264_master.m3u8?t=1771987337": 1,
+    "https://video.akamai.steamstatic.com/store_trailers/3681010/881917439/5a7f015dcdb9fc5c3e6de5c0c2a5d866d8980499/1758692388/hls_264_master.m3u8?t=1758755728": 1,
+    "https://video.akamai.steamstatic.com/store_trailers/3681010/156602689/7779c85f5dbce3c97f70477ec732ed38447e7cad/1771561265/hls_264_master.m3u8?t=1771565584": 1,
+    "https://video.akamai.steamstatic.com/store_trailers/3681010/1050200723/452b09347ae48fc5e71268b3c55a680e778f0c32/1750400309/hls_264_master.m3u8?t=1752636947": 1,
+    "https://video.akamai.steamstatic.com/store_trailers/3681010/1020512657/76dd000dbba983f105fbca0fe2ed4b7c802a71ee/1765514001/hls_264_master.m3u8?t=1765519293": 1,
+    "https://download1.gamecity.ne.jp/2025teaser/teaserPV.webm": 1
+  },
+  "production_media_policy": {
+    "use_only_audited_video_urls": true,
+    "approved_video_count": 7,
+    "approved_unique_seconds": 474.978,
+    "exclude_decorative_loops": true,
+    "exclude_short_steam_microtrailer": true,
+    "exclude_unverified_or_non_official_footage": true,
+    "do_not_use_youtube_download_fallbacks": true,
+    "deduplicate_media": true,
+    "no_topic_switch": true
+  }
 }
