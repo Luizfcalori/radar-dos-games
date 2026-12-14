@@ -8,12 +8,17 @@ REPORT=ROOT/"report.json"; REQUIRED=120; CAP=130
 HEADERS={"User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131 Safari/537.36"}
 PAGES={
  "Steam oficial":[
-  "https://store.steampowered.com/app/3681010/Nioh_3/",
+  "https://store.steampowered.com/app/3681010/Nioh_3/?cc=us&l=english",
+  "https://store.steampowered.com/app/4003950/Nioh_3_Hell_Rising/?cc=us&l=english",
+  "https://store.steampowered.com/dlc/3681010/?cc=us&l=english",
+  "https://store.steampowered.com/api/appdetails?appids=3681010&cc=us&l=en",
+  "https://store.steampowered.com/api/appdetails?appids=4003950&cc=us&l=en",
   "https://store.steampowered.com/news/app/3681010/",
   "https://store.steampowered.com/news/app/3681010/view/716796267953389636"
  ],
  "PlayStation oficial":[
   "https://store.playstation.com/pt-br/concept/10014010/",
+  "https://store.playstation.com/pt-br/product/EP4108-PPSA32785_00-NIOH3DLC00000001",
   "https://www.playstation.com/pt-br/games/nioh-3/",
   "https://www.playstation.com/en-is/games/nioh-3/"
  ],
@@ -31,11 +36,13 @@ PAGES={
 }
 CHANNELS={
  "KOEI TECMO America":"https://www.youtube.com/@KoeiTecmoAmerica/videos",
+ "KOEI TECMO Europe":"https://www.youtube.com/@KOEITECMOEUROPE/videos",
+ "KOEI TECMO Japan":"https://www.youtube.com/@KOEITECMOofficial/videos",
  "Team NINJA oficial":"https://www.youtube.com/@TeamNINJAStudio/videos"
 }
 sources={k:{"pages":v,"attempts":[],"validated_unique_seconds":0.0,"page_checks":[]} for k,v in PAGES.items()}
 sources["YouTube oficial"]={"pages":list(CHANNELS.values()),"attempts":[],"validated_unique_seconds":0.0,"page_checks":[]}
-candidates=[]; seen_urls=set(); rows=[]; errors=[]; hashes={}; total=0.0; session=requests.Session()
+candidates=[]; seen_urls=set(); rows=[]; errors=[]; hashes={}; visual_library=[]; total=0.0; session=requests.Session()
 
 def run(args,timeout=110):
  try: return subprocess.run(args,capture_output=True,text=True,timeout=timeout)
@@ -52,6 +59,8 @@ def add(url,label,source,kind):
 def extract(body,page,source):
  body=html.unescape(body).replace("\\/","/").replace("\\u0026","&")
  direct=set(re.findall(r'https?://[^\s"\'<>\\]+?\.(?:mp4|m3u8|webm)(?:\?[^\s"\'<>\\]*)?',body,re.I))
+ # Exclude decorative site chrome/background loops; keep named teaser/trailer/PV assets.
+ direct={u for u in direct if not ("/favicon/" in u.lower() or re.search(r"/(?:stage|bg-sp|field-sp)\.webm(?:$|\?)",u,re.I))}
  for u in re.findall(r'(?i)(?:src|videoUrl|video_url|playUrl|manifest)\s*[=:]\s*["\']([^"\']+\.(?:mp4|m3u8|webm)(?:\?[^"\']*)?)',body):
   direct.add(urljoin(page,u))
  ids=set(re.findall(r'(?:youtube\.com/(?:embed/|watch\?v=)|youtu\.be/)([A-Za-z0-9_-]{11})',body,re.I))
@@ -60,15 +69,37 @@ def extract(body,page,source):
  for vid in ids: add("https://www.youtube.com/watch?v="+vid,"Vídeo incorporado/referenciado em "+page,"YouTube oficial","youtube")
  return {"direct_media_discovered":len(direct),"youtube_video_ids_discovered":len(ids)}
 
+def visual_frames(path):
+ try:
+  p=subprocess.run(["ffmpeg","-v","error","-i",str(path),"-vf","fps=1,scale=16:16:flags=area,format=gray","-frames:v",str(CAP),"-f","rawvideo","-pix_fmt","gray","pipe:1"],capture_output=True,timeout=45)
+  if p.returncode!=0: return []
+  raw=p.stdout; size=256
+  return [bytes((v >> 4) for v in raw[i:i+size]) for i in range(0,len(raw)-size+1,size)]
+ except Exception: return []
+
+def visual_duplicate(frames, previous):
+ if not frames: return None
+ for old_source,old_frames in previous:
+  if not old_frames: continue
+  ratio=min(len(frames),len(old_frames))/max(len(frames),len(old_frames))
+  if ratio < 0.94: continue
+  n=min(len(frames),len(old_frames)); matches=0
+  for i in range(n):
+   a,b=frames[i],old_frames[i]
+   diff=sum(abs(x-y) for x,y in zip(a,b))/(len(a)*15)
+   if diff < 0.12: matches+=1
+  if n and matches/n >= 0.88: return old_source
+ return None
+
 def report(decision="INCOMPLETE",fatal=None):
  for name,d in sources.items():
   d["candidate_urls_discovered"]=sum(c["source"]==name for c in candidates)
   d["unique_urls_attempted"]=len(d["attempts"])
   d["videos_validated"]=sum(r.get("ffprobe_ok") and r.get("has_video") and r["source"]==name for r in rows)
   d["unique_videos_counted"]=sum(r.get("counted_unique_seconds",0)>0 and r["source"]==name for r in rows)
-  d["seconds_by_video"]=[{"title":r.get("label"),"url":r["url"],"seconds":r.get("counted_unique_seconds",0),"sha256":r.get("sha256")} for r in rows if r["source"]==name]
+  d["seconds_by_video"]=[{"title":r.get("label"),"url":r["url"],"seconds":r.get("counted_unique_seconds",0),"sha256":r.get("sha256"),"visual_fingerprint":r.get("visual_fingerprint"),"duplicate_of_source":r.get("duplicate_of_source"),"duplicate_of_visual_source":r.get("duplicate_of_visual_source")} for r in rows if r["source"]==name]
   d["validated_unique_seconds"]=round(d["validated_unique_seconds"],3)
- obj={"game":"Nioh 3","topic":"Bloody Insurrection DLC","posting_date":"2026-12-16","release_date":"2026-12-17","required_unique_seconds":REQUIRED,"sample_cap_per_video_seconds":CAP,"deduplication":"Global URL and SHA-256 content deduplication; copies from different languages/channels count once.","source_breakdown_seconds":{k:v["validated_unique_seconds"] for k,v in sources.items()},"total_unique_validated_seconds":round(total,3),"decision":decision,"sources":sources,"candidate_inventory":candidates,"media":rows,"errors":errors,"fatal_error":fatal}
+ obj={"game":"Nioh 3","topic":"Bloody Insurrection DLC","posting_date":"2026-12-16","release_date":"2026-12-17","required_unique_seconds":REQUIRED,"sample_cap_per_video_seconds":CAP,"deduplication":"Global URL, SHA-256 and normalized low-resolution visual-frame fingerprint comparison; localized/re-encoded copies count once.","source_breakdown_seconds":{k:v["validated_unique_seconds"] for k,v in sources.items()},"total_unique_validated_seconds":round(total,3),"decision":decision,"sources":sources,"candidate_inventory":candidates,"media":rows,"errors":errors,"fatal_error":fatal}
  REPORT.write_text(json.dumps(obj,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
  print(json.dumps(obj,ensure_ascii=False,indent=2),flush=True)
 
@@ -128,10 +159,19 @@ try:
     digest=hashlib.sha256(out.read_bytes()).hexdigest()
     row.update({"duration_seconds":round(duration,3),"has_video":video,"sha256":digest})
     if duration>0 and video:
-     if digest not in hashes:
-      hashes[digest]=c["source"]; row["counted_unique_seconds"]=round(duration,3)
+     frames=visual_frames(out)
+     visual_sig=hashlib.sha256(b"".join(frames)).hexdigest() if frames else None
+     row["visual_fingerprint"]=visual_sig
+     duplicate_visual=visual_duplicate(frames,visual_library) if frames else None
+     if digest in hashes:
+      row["duplicate_of_source"]=hashes[digest]
+     elif duplicate_visual:
+      row["duplicate_of_visual_source"]=duplicate_visual
+     else:
+      hashes[digest]=c["source"]
+      if frames: visual_library.append((c["source"],frames))
+      row["counted_unique_seconds"]=round(duration,3)
       sources[c["source"]]["validated_unique_seconds"]+=duration; total+=duration
-     else: row["duplicate_of_source"]=hashes[digest]
     else: row["validation_error"]="ffprobe não confirmou vídeo e duração positiva"
    except Exception as e: row["validation_error"]=str(e)
   else: row["ffprobe_error"]=p.stderr[-1000:]
