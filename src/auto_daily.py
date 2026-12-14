@@ -1000,6 +1000,9 @@ def main():
     elif forced_topic_slug == ascii_slug("Silver Palace"):
         # Lock Silver Palace to its approved 2026-12-14 manual brief in the standard production path.
         manual = load_manual_brief("production/manual-brief-silver-palace-2026-12-14.json")
+    elif forced_topic_slug == ascii_slug("Nioh 3"):
+        # Lock Nioh 3 production to the approved Bloody Insurrection brief and audited media set.
+        manual = load_manual_brief("production/manual-brief-nioh-3-bloody-insurrection-2026-12-16.json")
     # Execuções explícitas run-only/run-private podem ignorar o brief genérico
     # vigente de outro jogo e carregar somente o brief correspondente ao tema.
     if os.getenv("RADAR_IGNORE_MANUAL_BRIEF", "").strip().lower() in {"1", "true", "yes"}:
@@ -1122,6 +1125,8 @@ def main():
             manual = load_manual_brief("production/manual-brief-stage-tour-2026-12-06.json")
         elif forced_topic_slug == ascii_slug("Silver Palace"):
             manual = load_manual_brief("production/manual-brief-silver-palace-2026-12-14.json")
+        elif forced_topic_slug == ascii_slug("Nioh 3"):
+            manual = load_manual_brief("production/manual-brief-nioh-3-bloody-insurrection-2026-12-16.json")
         else:
             manual = None
     if forced_topic_slug == ascii_slug("The Game Awards 2026"):
@@ -1215,6 +1220,7 @@ def main():
                 "manual-hollow-knight-silksong-sea-of-sorrow-2026-12-11": "production/manual-brief-hollow-knight-silksong-sea-of-sorrow-2026-12-07.json",
                 "manual-the-game-awards-2026-recap-2026-12-13": "production/manual-brief-the-game-awards-2026-recap-2026-12-13.json",
                 "manual-silver-palace-2026-12-14": "production/manual-brief-silver-palace-2026-12-14.json",
+                "manual-nioh-3-bloody-insurrection-2026-12-16": "production/manual-brief-nioh-3-bloody-insurrection-2026-12-16.json",
                 "manual-palworld-side-by-side-2026-12-15": "production/manual-brief-palworld-side-by-side-2026-12-15.json",
                 "manual-dune-mechanic-survive-the-steampunk-era-2026-12-12": "production/manual-brief-dune-mechanic-survive-the-steampunk-era-2026-12-08.json",
                 "roblox-platform-updates-november-2026": "production/manual-brief-roblox-platform-updates-2026-11-23.json",
