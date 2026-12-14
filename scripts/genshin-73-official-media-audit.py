@@ -18,11 +18,17 @@ REQUIRED = 120
 
 sources = {
     "PlayStation Store": {
-        "pages": ["https://www.playstation.com/en-us/games/genshin-impact/"],
+        "pages": [
+            "https://store.playstation.com/en-us/concept/10000896/",
+            "https://www.playstation.com/en-us/games/genshin-impact/"
+        ],
         "attempts": [], "validated_unique_seconds": 0.0
     },
     "Xbox": {
-        "pages": ["https://www.xbox.com/en-US/games/Genshin-Impact"],
+        "pages": [
+            "https://www.xbox.com/en-US/games/store/genshin-impact/9N7TFFRRZCC9/0010",
+            "https://news.xbox.com/en-us/2024/11/19/genshin-impact-xbox-game-pass-ultimate-rewards/"
+        ],
         "attempts": [], "validated_unique_seconds": 0.0
     },
     "YouTube oficial": {
@@ -93,28 +99,32 @@ try:
         "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131 Safari/537.36"
     }
 
-    for source, page in [
-        ("PlayStation Store", "https://www.playstation.com/en-us/games/genshin-impact/"),
-        ("Xbox", "https://www.xbox.com/en-US/games/Genshin-Impact")
-    ]:
-        try:
-            response = requests.get(page, headers=headers, timeout=45)
-            sources[source]["page_http_status"] = response.status_code
-            response.raise_for_status()
-            body = html.unescape(response.text).replace("\\u0026", "&").replace("\\/", "/")
-            direct_pattern = r"https?://[^\s<>\"']+\.(?:mp4|m3u8|webm)(?:\?[^\s<>\"']*)?"
-            embed_pattern = r"https?://(?:www\.)?(?:youtube\.com/(?:watch\?v=|embed/)[A-Za-z0-9_-]+|youtu\.be/[A-Za-z0-9_-]+)"
-            direct = set(re.findall(direct_pattern, body, flags=re.I))
-            embeds = set(re.findall(embed_pattern, body, flags=re.I))
-            sources[source]["direct_media_discovered"] = len(direct)
-            sources[source]["youtube_embeds_discovered"] = len(embeds)
-            for url in sorted(direct):
-                add_candidate(url, "Vídeo direto incorporado na página oficial", source, "direct")
-            for url in sorted(embeds):
-                add_candidate(url, "Vídeo incorporado na página oficial", source, "youtube")
-        except Exception as exc:
-            sources[source]["page_error"] = str(exc)
-            errors.append({"source": source, "stage": "page_fetch", "error": str(exc)})
+    for source in ("PlayStation Store", "Xbox"):
+        for page in sources[source]["pages"]:
+            try:
+                response = requests.get(page, headers=headers, timeout=45)
+                page_info = {
+                    "url": page,
+                    "http_status": response.status_code,
+                    "final_url": response.url,
+                    "redirect_chain": [item.status_code for item in response.history]
+                }
+                sources[source].setdefault("page_checks", []).append(page_info)
+                response.raise_for_status()
+                body = html.unescape(response.text).replace("\\\\u0026", "&").replace("\\\\/", "/")
+                direct_pattern = r"https?://[^\\s<>\\\"']+\\.(?:mp4|m3u8|webm)(?:\\?[^\\s<>\\\"']*)?"
+                embed_pattern = r"https?://(?:www\\.)?(?:youtube\\.com/(?:watch\\?v=|embed/)[A-Za-z0-9_-]+|youtu\\.be/[A-Za-z0-9_-]+)"
+                direct = set(re.findall(direct_pattern, body, flags=re.I))
+                embeds = set(re.findall(embed_pattern, body, flags=re.I))
+                page_info["direct_media_discovered"] = len(direct)
+                page_info["youtube_embeds_discovered"] = len(embeds)
+                for url in sorted(direct):
+                    add_candidate(url, "Vídeo direto incorporado na página oficial " + page, source, "direct")
+                for url in sorted(embeds):
+                    add_candidate(url, "Vídeo incorporado na página oficial " + page, source, "youtube")
+            except Exception as exc:
+                sources[source].setdefault("page_errors", []).append({"url": page, "error": str(exc)})
+                errors.append({"source": source, "stage": "page_fetch", "url": page, "error": str(exc)})
 
     channel = command([
         "yt-dlp", "--flat-playlist", "--playlist-end", "100",
