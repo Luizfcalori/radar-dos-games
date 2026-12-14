@@ -1,0 +1,135 @@
+name: Genshin Impact 7.3 - Official Media Audit Only
+on:
+  push:
+    branches: [main]
+    paths:
+      - "production/manual-brief-genshin-impact-version-7-3-the-world-she-loves-2026-12-16.json"
+      - ".github/workflows/genshin-73-official-media-audit.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    name: Genshin Impact 7.3 official media audit (120s gate)
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install FFmpeg and download tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          python -m pip install --upgrade pip requests yt-dlp
+      - name: Download official media and validate unique seconds
+        shell: bash
+        run: |
+          set -uo pipefail
+          mkdir -p genshin-73-audit/media
+          cat > genshin-73-audit/audit.py <<'PY'
+          import json, re, subprocess, hashlib, requests, html
+          from pathlib import Path
+          ROOT=Path("genshin-73-audit"); MEDIA=ROOT/"media"; MEDIA.mkdir(parents=True,exist_ok=True)
+          brief=json.loads(Path("production/manual-brief-genshin-impact-version-7-3-the-world-she-loves-2026-12-16.json").read_text())
+          required=int(brief["minimum_unique_video_seconds"])
+          headers={"User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131 Safari/537.36"}
+          sources={
+            "PlayStation official":{"pages":["https://www.playstation.com/en-us/games/genshin-impact/"],"attempts":[]},
+            "Microsoft Xbox official":{"pages":["https://www.xbox.com/en-US/games/Genshin-Impact"],"attempts":[]},
+            "Genshin Impact official YouTube":{"pages":["https://www.youtube.com/@GenshinImpact/videos"],"attempts":[]}
+          }
+          candidates=[]; errors=[]
+          def run(cmd,timeout=600):
+            try: return subprocess.run(cmd,capture_output=True,text=True,timeout=timeout)
+            except Exception as e: return type("R",(),{"returncode":-1,"stdout":"","stderr":str(e)})()
+          def add(url,label,source,kind):
+            if url and url.startswith("http") and not any(x["url"]==url for x in candidates):
+              candidates.append({"url":url,"label":label,"source":source,"kind":kind})
+          # Explicit official Genshin Impact channel videos: version trailer, events overview and Special Program.
+          yt_urls=[
+            ("https://www.youtube.com/watch?v=v-8PXQzDsRg","Version 7.3 The World She Loves official trailer"),
+            ("https://www.youtube.com/watch?v=OCC5F4cqTdc","Version 7.3 Events Overview"),
+            ("https://www.youtube.com/watch?v=Zi0amxcAoqs","Version 7.3 Special Program")
+          ]
+          for url,label in yt_urls: add(url,label,"Genshin Impact official YouTube","youtube")
+          # Consult the official platform pages and extract directly hosted media or official video embeds.
+          for source,url in [
+            ("PlayStation official","https://www.playstation.com/en-us/games/genshin-impact/"),
+            ("Microsoft Xbox official","https://www.xbox.com/en-US/games/Genshin-Impact")
+          ]:
+            try:
+              r=requests.get(url,headers=headers,timeout=45); r.raise_for_status()
+              body=html.unescape(r.text).replace("\\u0026","&").replace("\\/","/")
+              direct=set(re.findall(r'https?://[^\\s<>"\\']+\\.(?:mp4|m3u8|webm)(?:\\?[^\\s<>"\\']*)?',body,re.I))
+              embeds=set(re.findall(r'https?://(?:www\\.)?(?:youtube\\.com/(?:watch\\?v=|embed/)[A-Za-z0-9_-]+|youtu\\.be/[A-Za-z0-9_-]+)',body))
+              sources[source]["page_http_status"]=r.status_code
+              sources[source]["direct_media_discovered"]=len(direct)
+              sources[source]["youtube_embeds_discovered"]=len(embeds)
+              for u in sorted(direct): add(u,"embedded official platform video",source,"direct")
+              for u in sorted(embeds): add(u,"embedded official platform video",source,"youtube")
+            except Exception as e:
+              sources[source]["page_error"]=str(e); errors.append({"source":source,"url":url,"error":str(e)})
+          # Query official YouTube channel and record whether runner access works.
+          p=run(["yt-dlp","--flat-playlist","--playlist-end","80","--dump-single-json","https://www.youtube.com/@GenshinImpact/videos"],180)
+          sources["Genshin Impact official YouTube"]["channel_listing"]={"returncode":p.returncode,"stderr":p.stderr[-1200:]}
+          if p.returncode==0:
+            try:
+              entries=json.loads(p.stdout).get("entries",[])
+              for e in entries:
+                title=e.get("title") or ""; low=title.lower()
+                if "version 7.3" in low or "the world she loves" in low:
+                  vid=e.get("id")
+                  if vid: add("https://www.youtube.com/watch?v="+vid,title,"Genshin Impact official YouTube","youtube")
+            except Exception as e: errors.append({"source":"Genshin Impact official YouTube","stage":"parse_channel","error":str(e)})
+          downloaded=[]
+          for i,c in enumerate(candidates):
+            out=MEDIA/(str(i).zfill(3)+"-media.mp4")
+            if c["kind"]=="youtube":
+              cmd=["yt-dlp","--no-warnings","--no-playlist","-f","best[ext=mp4]/best","--merge-output-format","mp4","-o",str(out),c["url"]]
+            else:
+              cmd=["ffmpeg","-nostdin","-y","-loglevel","error","-rw_timeout","30000000","-i",c["url"],"-map","0:v:0","-map","0:a:0?","-c","copy",str(out)]
+            d=run(cmd,900)
+            attempt={"url":c["url"],"label":c["label"],"returncode":d.returncode,"stderr":d.stderr[-1400:]}
+            sources[c["source"]]["attempts"].append(attempt)
+            if d.returncode!=0 or not out.exists() or out.stat().st_size<20000:
+              errors.append({"source":c["source"],"url":c["url"],"error":d.stderr[-1400:] or "download produced no valid file"})
+            else: downloaded.append((out,c))
+          breakdown={k:0.0 for k in sources}; media=[]; seen={}; total=0.0
+          for f,c in downloaded:
+            q=run(["ffprobe","-v","error","-show_entries","format=duration,size","-show_entries","stream=codec_type,width,height,codec_name","-of","json",str(f)],60)
+            row={"file":str(f),"source":c["source"],"url":c["url"],"ffprobe_ok":q.returncode==0,"bytes":f.stat().st_size}
+            if q.returncode==0:
+              try:
+                obj=json.loads(q.stdout); dur=float(obj.get("format",{}).get("duration",0))
+                has_video=any(s.get("codec_type")=="video" for s in obj.get("streams",[]))
+                digest=hashlib.sha256(f.read_bytes()).hexdigest()
+                row.update({"duration_seconds":round(dur,3),"has_video":has_video,"sha256":digest})
+                if dur>0 and has_video and f.stat().st_size>20000:
+                  if digest not in seen:
+                    seen[digest]=c["source"]; row["counted_unique_seconds"]=round(dur,3)
+                    breakdown[c["source"]]+=dur; total+=dur
+                  else:
+                    row["counted_unique_seconds"]=0; row["duplicate_of_source"]=seen[digest]
+                else: row["counted_unique_seconds"]=0
+              except Exception as e: row.update({"counted_unique_seconds":0,"probe_parse_error":str(e)})
+            else: row.update({"counted_unique_seconds":0,"ffprobe_error":q.stderr[-1200:]})
+            media.append(row)
+          report={
+            "game":"Genshin Impact","version":"7.3 The World She Loves","posting_date":"2026-12-16",
+            "required_unique_seconds":required,
+            "source_breakdown_seconds":{k:round(v,3) for k,v in breakdown.items()},
+            "total_unique_validated_seconds":round(total,3),
+            "decision":"APPROVED" if total>=required else "REPROVED",
+            "sources":sources,"media":media,"errors":errors
+          }
+          (ROOT/"report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2))
+          print(json.dumps(report,ensure_ascii=False,indent=2))
+          if total<required: raise SystemExit("QUALITY_BLOCK: official unique downloadable video seconds below 120; production forbidden")
+          PY
+          python genshin-73-audit/audit.py
+      - name: Upload audit report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: genshin-73-official-media-audit
+          path: genshin-73-audit/report.json
+          retention-days: 14
