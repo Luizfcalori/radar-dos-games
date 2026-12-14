@@ -745,6 +745,16 @@ def load_manual_brief(path=None):
             }
         elif not isinstance(raw, dict):
             data[field] = {}
+    if data.get("content_id") == "manual-nioh-3-bloody-insurrection-2026-12-16":
+        # The audit gate is 120s, but the four-video production needs a much
+        # larger bank of unique official footage to avoid reusing gameplay.
+        data["minimum_unique_video_seconds"] = max(
+            float(data.get("minimum_unique_video_seconds", 120) or 120), 450.0
+        )
+        # Allow contextual coverage only from the same game's reviewed,
+        # audited official trailers when a sentence has no exact visual label.
+        data["allow_same_source_role_fallback"] = True
+        data["allow_official_subject_fallback"] = True
     return data
 
 
