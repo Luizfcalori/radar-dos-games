@@ -1,11 +1,29 @@
 {
   "channel": "https://www.youtube.com/@Radardosgamesbr",
   "shorts_url": "https://www.youtube.com/@Radardosgamesbr/shorts",
-  "updated_at": "2026-12-13T23:10:33.316544+00:00",
-  "total_discovered": 280,
-  "ready_for_tiktok": 72,
+  "updated_at": "2026-12-14T10:41:47.952205+00:00",
+  "total_discovered": 283,
+  "ready_for_tiktok": 75,
   "waiting_media": [],
   "items": [
+    {
+      "youtube_id": "dqPVJfrFy3I",
+      "youtube_url": "https://www.youtube.com/shorts/dqPVJfrFy3I",
+      "title": "Silver Palace chega grátis em 14 de dezembro",
+      "status": "approved"
+    },
+    {
+      "youtube_id": "13mQBFpNdeY",
+      "youtube_url": "https://www.youtube.com/shorts/13mQBFpNdeY",
+      "title": "35 milhões de pré-registros: o que é Silver Palace?",
+      "status": "approved"
+    },
+    {
+      "youtube_id": "fLA76nD5HdA",
+      "youtube_url": "https://www.youtube.com/shorts/fLA76nD5HdA",
+      "title": "PS5, PC e celular: onde jogar Silver Palace",
+      "status": "approved"
+    },
     {
       "youtube_id": "z51SMNRjkrc",
       "youtube_url": "https://www.youtube.com/shorts/z51SMNRjkrc",

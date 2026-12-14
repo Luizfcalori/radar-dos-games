@@ -1,7 +1,7 @@
 {
   "version": 2,
   "source_channel": "https://www.youtube.com/@Radardosgamesbr/shorts",
-  "updated_at": "2026-12-13T23:10:33.316544+00:00",
+  "updated_at": "2026-12-14T10:41:47.952205+00:00",
   "items": [
     {
       "id": "49105776619-short-1",
@@ -44,9 +44,13 @@
       "source_run_id": 48956029990,
       "short_number": 1,
       "approved_at": "2026-12-12T09:53:44.053503+00:00",
-      "source": "approved_production_artifact_auto",
+      "source": "youtube_channel",
       "media_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/silver-palace-chega-gratis-em-14-de-dezembro-48956029990-short-1.mp4",
-      "thumbnail_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/silver-palace-chega-gratis-em-14-de-dezembro-48956029990-short-1.jpg"
+      "thumbnail_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/silver-palace-chega-gratis-em-14-de-dezembro-48956029990-short-1.jpg",
+      "youtube_id": "dqPVJfrFy3I",
+      "youtube_url": "https://www.youtube.com/shorts/dqPVJfrFy3I",
+      "youtube_published_at": null,
+      "synced_at": "2026-12-14T10:41:47.952205+00:00"
     },
     {
       "id": "silver-palace-chega-gratis-em-14-de-dezembro-approved-48956029990-short-2",
@@ -56,9 +60,13 @@
       "source_run_id": 48956029990,
       "short_number": 2,
       "approved_at": "2026-12-12T09:53:44.053503+00:00",
-      "source": "approved_production_artifact_auto",
+      "source": "youtube_channel",
       "media_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/silver-palace-chega-gratis-em-14-de-dezembro-48956029990-short-2.mp4",
-      "thumbnail_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/silver-palace-chega-gratis-em-14-de-dezembro-48956029990-short-2.jpg"
+      "thumbnail_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/silver-palace-chega-gratis-em-14-de-dezembro-48956029990-short-2.jpg",
+      "youtube_id": "13mQBFpNdeY",
+      "youtube_url": "https://www.youtube.com/shorts/13mQBFpNdeY",
+      "youtube_published_at": null,
+      "synced_at": "2026-12-14T10:41:47.952205+00:00"
     },
     {
       "id": "silver-palace-chega-gratis-em-14-de-dezembro-approved-48956029990-short-3",
@@ -68,9 +76,13 @@
       "source_run_id": 48956029990,
       "short_number": 3,
       "approved_at": "2026-12-12T09:53:44.053503+00:00",
-      "source": "approved_production_artifact_auto",
+      "source": "youtube_channel",
       "media_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/silver-palace-chega-gratis-em-14-de-dezembro-48956029990-short-3.mp4",
-      "thumbnail_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/silver-palace-chega-gratis-em-14-de-dezembro-48956029990-short-3.jpg"
+      "thumbnail_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/silver-palace-chega-gratis-em-14-de-dezembro-48956029990-short-3.jpg",
+      "youtube_id": "fLA76nD5HdA",
+      "youtube_url": "https://www.youtube.com/shorts/fLA76nD5HdA",
+      "youtube_published_at": null,
+      "synced_at": "2026-12-14T10:41:47.952205+00:00"
     },
     {
       "id": "o-the-game-awards-2026-teve-um-grande-protagonista-gta--approved-48774655014-short-1",
