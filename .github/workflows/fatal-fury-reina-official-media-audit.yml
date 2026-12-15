@@ -1,0 +1,49 @@
+name: Fatal Fury Reina - Official Media Audit Only
+on:
+  push:
+    branches: [main]
+    paths:
+      - "production/manual-brief-fatal-fury-city-of-the-wolves-reina-2026-12-17.json"
+      - "scripts/fatal-fury-reina-official-media-audit.py"
+      - ".github/workflows/fatal-fury-reina-official-media-audit.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    name: Fatal Fury Reina official media audit (120s gate)
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - name: Initialize fallback report
+        run: |
+          mkdir -p fatal-fury-reina-audit/media
+          echo '{"topic":"Fatal Fury: City of the Wolves — Reina","required_unique_seconds":120,"total_unique_validated_seconds":0,"decision":"INCOMPLETE","source_breakdown_seconds":{},"sources":{},"media":[],"errors":[{"stage":"initialization","error":"Audit script did not complete"}]}' > fatal-fury-reina-audit/report.json
+      - name: Install FFmpeg, yt-dlp and requests
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          python -m pip install --upgrade pip requests yt-dlp
+      - name: Enumerate, download and validate official media
+        id: audit
+        shell: bash
+        run: |
+          set +e
+          python scripts/fatal-fury-reina-official-media-audit.py
+          status=$?
+          echo "audit_status=$status" >> "$GITHUB_OUTPUT"
+          {
+            echo "## Fatal Fury: City of the Wolves — Reina"
+            echo
+            cat fatal-fury-reina-audit/report.json
+          } >> "$GITHUB_STEP_SUMMARY"
+          exit "$status"
+      - name: Upload audit report and downloaded media
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: fatal-fury-reina-official-media-audit
+          path: fatal-fury-reina-audit/
+          if-no-files-found: error
+          retention-days: 14
