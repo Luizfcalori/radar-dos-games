@@ -1,0 +1,138 @@
+{
+  "approved_for_publish": false,
+  "blocking_reason": "Aguardando auditoria de mídia oficial com pelo menos 120 segundos únicos baixáveis e validados no runner.",
+  "confirmed_facts": [
+    "Genesis Maidens é a primeira DLC de história de Echoes of Aincrad: Sword Art Online e lança em 18/12/2026.",
+    "Plataformas: PlayStation 5, Xbox Series X|S e PC via Steam.",
+    "A DLC traz uma nova história e missões secundárias em áreas novas dos Andares 1 e 2 de Aincrad.",
+    "Nova aliada: Misumi Tozawa, a Mito, dos filmes Sword Art Online Progressive, com habilidades de combinação e de suporte.",
+    "Mito introduz um novo tipo de arma: a espada curva.",
+    "Novo sistema de aprimoramento de armaduras, com efeitos passivos para personalizar a build.",
+    "Expansion Pack custa US$ 19,99 na Steam e inclui a DLC; o jogo base custa US$ 69,99 na Steam.",
+    "Preço avulso da DLC, preço em reais e horário de desbloqueio em Brasília não confirmados; dizer apenas que chega dia 18."
+  ],
+  "content_id": "manual-echoes-of-aincrad-genesis-maidens-2026-12-18",
+  "developer": "Game Studio Inc.",
+  "dlc_name": "Genesis Maidens",
+  "do_not_switch_topic": true,
+  "editorial_framing": "Echoes of Aincrad: Sword Art Online recebe Genesis Maidens, sua primeira DLC de história, em 18/12/2026. Não é um jogo novo: é conteúdo de expansão para o action JRPG já lançado, com nova história, áreas novas dos Andares 1 e 2 de Aincrad e a nova aliada Mito.",
+  "editorial_rules": [
+    "Enquadrar como primeira DLC de história, nunca como jogo novo ou relançamento de Echoes of Aincrad.",
+    "Usar apenas plataformas confirmadas oficialmente: PS5, Xbox Series X|S e PC via Steam.",
+    "Dizer somente que chega dia 18; não inventar horário de desbloqueio em Brasília.",
+    "Não inventar preço avulso da DLC nem preço em reais.",
+    "Mito é Misumi Tozawa, dos filmes Sword Art Online Progressive; não inventar lore além do material oficial.",
+    "Usar fontes oficiais Bandai Namco, Steam, PlayStation, Xbox/Microsoft e YouTube oficial Bandai Namco; nenhuma fonte isolada basta."
+  ],
+  "game": "Echoes of Aincrad: Sword Art Online",
+  "headline": "Genesis Maidens, primeira DLC de Echoes of Aincrad, chega dia 18",
+  "locked_topic": true,
+  "master_prompt_authorized": true,
+  "media_source_urls": [
+    "https://store.steampowered.com/app/2244210/Echoes_of_Aincrad/",
+    "https://store.steampowered.com/dlc/2244210/"
+  ],
+  "minimum_unique_video_seconds": 120,
+  "minimum_video_assets": 3,
+  "notes": [
+    "Tema travado automaticamente em 15/12/2026 pela autorização permanente do Luiz; produção antecipada a pedido dele em 15/12, mantendo postagem em 18/12/2026 às 06:00 America/Sao_Paulo.",
+    "Teste 100% Muse sem ChatGPT aprovado pelo Luiz em 15/12/2026, sem alterar o padrão do pipeline.",
+    "Agendar Master e exatamente 3 Shorts como privados para 18/12/2026 às 06:00 America/Sao_Paulo.",
+    "Não publicar direto em Instagram, Facebook ou TikTok; redes pela tarefa radar-redes-automatico e TikTok Helper recebe apenas os 3 Shorts aprovados na fila, sem auto-publicação.",
+    "Não trocar o tema nem produzir qualquer conteúdo fora da pauta Genesis Maidens."
+  ],
+  "official_media_policy": {
+    "count_only_runner_downloads_validated_by_ffprobe": true,
+    "deduplicate_by_content_sha256": true,
+    "deduplicate_media": true,
+    "no_loops_or_repeated_media_counted": true,
+    "no_relaxation_without_user_approval": true,
+    "required_unique_downloaded_seconds": 120,
+    "same_video_from_multiple_sources_counts_once": true,
+    "sources_required": [
+      "Steam app 2244210 e DLCs",
+      "PlayStation Store",
+      "Xbox/Microsoft Store",
+      "Bandai Namco oficial",
+      "YouTube oficial Bandai Namco"
+    ],
+    "youtube_bot_check_or_failed_download_must_not_count": true
+  },
+  "platforms": [
+    "PlayStation 5",
+    "Xbox Series X|S",
+    "PC via Steam"
+  ],
+  "posting_date_youtube": "2026-12-18",
+  "posting_schedule": {
+    "date": "2026-12-18",
+    "items": [
+      "master",
+      "short_1",
+      "short_2",
+      "short_3"
+    ],
+    "privacy": "private",
+    "publish_mode": "scheduled",
+    "time_brasilia": "06:00",
+    "timezone": "America/Sao_Paulo"
+  },
+  "price_policy": [
+    "Expansion Pack: US$ 19,99 na Steam, incluindo a DLC Genesis Maidens.",
+    "Jogo base: US$ 69,99 na Steam.",
+    "Preço avulso da DLC e preço em reais não confirmados; não inventar.",
+    "Não citar promoções sem confirmar vigência diretamente na loja no momento da produção."
+  ],
+  "primary_source": "https://www.bandainamcoent.com/news/echoes-of-aincrad-genesis-maidens-dlc-is-coming-this-winter",
+  "production_authorized": false,
+  "production_blocked": true,
+  "production_media_policy": {
+    "deduplicate_media": true,
+    "do_not_use_youtube_download_fallbacks": false,
+    "exclude_unverified_or_non_official_footage": true,
+    "no_topic_switch": true,
+    "use_only_audited_video_urls": true
+  },
+  "publisher": "Bandai Namco Entertainment",
+  "release_date": "2026-12-18",
+  "release_type": "Primeira DLC de história (Expansion DLC)",
+  "script_blocks": [
+    "A aventura em Aincrad ainda não acabou. Hoje, dia 18 de dezembro, Echoes of Aincrad: Sword Art Online recebe Genesis Maidens, a primeira DLC de história do action JRPG da Bandai Namco. E esse detalhe é importante para não confundir: não estamos falando de um jogo novo, nem de um relançamento. É conteúdo de expansão para o jogo que já está disponível, pensado para estender a jornada de quem já explora o castelo flutuante de Aincrad. A DLC chega para PlayStation 5, Xbox Series X e Series S e PC, via Steam. A data confirmada é 18 de dezembro de 2026, mas não há um horário específico de desbloqueio confirmado para Brasília. Por isso, a informação segura é direta: Genesis Maidens chega dia 18.",
+    "O coração da expansão é uma nova história, acompanhada de missões secundárias, em áreas novas dos Andares 1 e 2 de Aincrad. Ou seja, mesmo revisitando os andares iniciais do castelo, os jogadores vão explorar regiões inéditas dentro deles, com conteúdo pensado para prolongar a campanha. Para quem acompanha Sword Art Online, o nome que mais chama atenção na DLC é o da nova aliada: Misumi Tozawa, mais conhecida como Mito, personagem dos filmes Sword Art Online Progressive. Segundo a Bandai Namco, Mito entra para o grupo para apoiar o jogador, ainda lidando com a culpa que carrega por ações do passado. É a estreia dela como aliada jogável ao seu lado nesta expansão, e um dos grandes atrativos de Genesis Maidens para os fãs da franquia.",
+    "Na jogabilidade, Mito não chega só como companhia de história. Ela introduz um novo tipo de arma ao jogo: a espada curva. Além disso, a personagem tem suas próprias habilidades de combinação e habilidades de suporte, o que muda a forma de montar o grupo e de enfrentar os combates ao lado dela. A DLC também adiciona um novo sistema de aprimoramento de armaduras. Com ele, dá para melhorar as armaduras com efeitos passivos, abrindo novas opções para personalizar a sua build. Na prática, Genesis Maidens mexe em três frentes ao mesmo tempo: história nova, uma aliada nova com arma nova e um sistema novo de evolução de equipamento. É um pacote de conteúdo bem completo para uma primeira DLC de história.",
+    "Sobre como garantir a expansão: na Steam, o Expansion Pack custa 19 dólares e 99 centavos e já inclui a DLC Genesis Maidens. Para quem ainda não tem o jogo, o título base custa 69 dólares e 99 centavos na Steam. Atenção a dois pontos importantes: o preço avulso da DLC, separado do Expansion Pack, não foi confirmado oficialmente, e também não vamos inventar um preço em reais sem confirmação nas lojas brasileiras. Promoções podem aparecer nas lojas, mas só vale citar desconto com vigência confirmada diretamente na loja no momento da compra. Então, resumindo o caminho confirmado: quem tem o Expansion Pack recebe Genesis Maidens, e o conteúdo chega dia 18 para PS5, Xbox Series X e Series S e PC via Steam.",
+    "Recapitulando: Genesis Maidens é a primeira DLC de história de Echoes of Aincrad: Sword Art Online e chega hoje, dia 18 de dezembro, para PlayStation 5, Xbox Series X e Series S e PC via Steam. Ela traz nova história e missões secundárias em áreas novas dos Andares 1 e 2 de Aincrad, a nova aliada Mito, dos filmes Sword Art Online Progressive, com habilidades de combinação e suporte, um novo tipo de arma, a espada curva, e o aprimoramento de armaduras com efeitos passivos. O Expansion Pack custa 19 dólares e 99 centavos na Steam e inclui a DLC. Curtiu a novidade? Inscreva-se no Radar dos Games e acompanhe as próximas notícias do mundo gamer."
+  ],
+  "short_hooks": [
+    "Genesis Maidens, DLC de Echoes of Aincrad, chega dia 18",
+    "Mito entra como aliada e traz a espada curva ao jogo",
+    "Nova história nos Andares 1 e 2 e armaduras com efeitos passivos"
+  ],
+  "source_urls": [
+    "https://www.bandainamcoent.com/news/echoes-of-aincrad-genesis-maidens-dlc-is-coming-this-winter",
+    "https://store.steampowered.com/app/2244210/Echoes_of_Aincrad/",
+    "https://store.steampowered.com/app/4337740/Echoes_of_Aincrad__Expansion_Pack/",
+    "https://www.xbox.com/en-US/games/store/x/9NVV6X9LK06Q",
+    "https://www.youtube.com/watch?v=h-lqh2-5Ks0",
+    "https://www.youtube.com/watch?v=r0K_3l7j7E8",
+    "https://www.youtube.com/watch?v=sEy2cirkJwg"
+  ],
+  "status": "AUDIT_PENDING",
+  "steam_app_id": 2244210,
+  "title": "Echoes of Aincrad recebe Genesis Maidens, DLC com a Mito",
+  "video_labels": {
+    "https://video.akamai.steamstatic.com/store_trailers/2244210/1032099141/fa0bb313906c3738374a4d12b978f8eee1c39e04/1775152093/hls_264_master.m3u8?t=1775241392": "Echoes of Aincrad - Story Trailer (Steam oficial, app 2244210)",
+    "https://video.akamai.steamstatic.com/store_trailers/2244210/1293690100/bb4c612a9657ce129062fabfeb1af65eb0a4df02/1779477361/hls_264_master.m3u8?t=1779933614": "Echoes of Aincrad - Gameplay Trailer (Steam oficial, app 2244210)",
+    "https://video.akamai.steamstatic.com/store_trailers/2244210/1678473423/96fcc9fe9ca46bd807f5e558ffa758762db36957/1773182574/hls_264_master.m3u8?t=1773215930": "Echoes of Aincrad - Announcement Trailer (Steam oficial, app 2244210)"
+  },
+  "video_roles": {
+    "https://video.akamai.steamstatic.com/store_trailers/2244210/1032099141/fa0bb313906c3738374a4d12b978f8eee1c39e04/1775152093/hls_264_master.m3u8?t=1775241392": "official_game_trailer",
+    "https://video.akamai.steamstatic.com/store_trailers/2244210/1293690100/bb4c612a9657ce129062fabfeb1af65eb0a4df02/1779477361/hls_264_master.m3u8?t=1779933614": "official_game_trailer",
+    "https://video.akamai.steamstatic.com/store_trailers/2244210/1678473423/96fcc9fe9ca46bd807f5e558ffa758762db36957/1773182574/hls_264_master.m3u8?t=1773215930": "official_game_trailer"
+  },
+  "video_urls": [
+    "https://video.akamai.steamstatic.com/store_trailers/2244210/1293690100/bb4c612a9657ce129062fabfeb1af65eb0a4df02/1779477361/hls_264_master.m3u8?t=1779933614",
+    "https://video.akamai.steamstatic.com/store_trailers/2244210/1032099141/fa0bb313906c3738374a4d12b978f8eee1c39e04/1775152093/hls_264_master.m3u8?t=1775241392",
+    "https://video.akamai.steamstatic.com/store_trailers/2244210/1678473423/96fcc9fe9ca46bd807f5e558ffa758762db36957/1773182574/hls_264_master.m3u8?t=1773215930"
+  ]
+}
