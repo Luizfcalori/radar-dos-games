@@ -188,7 +188,8 @@
     "Não publicar em Instagram, Facebook ou TikTok; TikTok Helper recebe apenas os 3 Shorts aprovados na fila, sem auto-publicação.",
     "Não trocar o tema nem produzir qualquer conteúdo fora da pauta Reina.",
     "Retry de produção após correção da expressão de agendamento do workflow; tentativas anteriores falharam antes da criação de jobs e não enviaram vídeos.",
-    "Workflow de produção validado em commit dedicado antes deste disparo; RADAR_TOPIC=Fatal Fury e agenda 17/12/2026 06:00 Brasília fixados para esta execução."
+    "Workflow de produção validado em commit dedicado antes deste disparo; RADAR_TOPIC=Fatal Fury e agenda 17/12/2026 06:00 Brasília fixados para esta execução.",
+    "Prompt Mestre validado com roteiro factual de 593 palavras; brief agora contém exatamente 3 hooks editoriais aprovados para os Shorts."
   ],
   "minimum_video_assets": 6,
   "video_roles": {
@@ -249,5 +250,10 @@
     "https://video.fastly.steamstatic.com/store_trailers/2492040/871964932/322f388438ecd34a8deb613272b57319075df460/1760424129/hls_264_master.m3u8?t=1762227996": "Trailer oficial do app Steam 2492040 — asset 16; validado por ffprobe na auditoria run 49504468138",
     "https://video.fastly.steamstatic.com/store_trailers/2492040/619588459/60ed138a3459828c42d999ea0cabb5d62f7b637b/1777010507/hls_264_master.m3u8?t=1777014055": "Trailer oficial do app Steam 2492040 — asset 17; validado por ffprobe na auditoria run 49504468138",
     "https://video.fastly.steamstatic.com/store_trailers/2492040/2001728559/1504605faeebd1fe3865b2265a5ba8c92ebc0b2e/1782719869/hls_264_master.m3u8?t=1782720492": "Trailer oficial do app Steam 2492040 — asset 18; validado por ffprobe na auditoria run 49504468138"
-  }
+  },
+  "short_hooks": [
+    "Reina, de Tekken 8, chega a Fatal Fury no dia 17",
+    "Como o estilo agressivo de Reina foi adaptado ao REV System?",
+    "Reina fecha o Season Pass 3; Season 4 chega em janeiro"
+  ]
 }
