@@ -1,0 +1,140 @@
+{
+  "game": "FATAL FURY: City of the Wolves",
+  "developer": "SNK",
+  "publisher": "SNK",
+  "posting_date_youtube": "2026-12-17",
+  "release_date": "2026-12-17",
+  "release_type": "Personagem DLC — última personagem do Season Pass 3",
+  "dlc_name": "Reina (colaboração oficial SNK × Bandai Namco; personagem de TEKKEN 8)",
+  "locked_topic": true,
+  "do_not_switch_topic": true,
+  "status": "PENDING_OFFICIAL_MEDIA_AUDIT",
+  "production_authorized": false,
+  "master_prompt_authorized": false,
+  "approved_for_publish": false,
+  "production_blocked": true,
+  "blocking_reason": "Aguardar auditoria de mídia oficial baixável no runner GitHub Actions: mínimo de 120 segundos únicos, medidos por ffprobe e deduplicados por SHA-256.",
+  "editorial_framing": "Fatal Fury: City of the Wolves recebe Reina, de TEKKEN 8, em 17/12/2026. Trata-se de personagem DLC e colaboração oficial SNK × Bandai Namco, não de jogo novo nem lançamento de Fatal Fury.",
+  "confirmed_facts": [
+    "Reina, personagem de TEKKEN 8, entra em FATAL FURY: City of the Wolves em 17/12/2026 como a última personagem DLC do Season Pass 3.",
+    "É uma colaboração oficial SNK × Bandai Namco.",
+    "Plataformas anunciadas para o jogo/conteúdo: PlayStation 5, PlayStation 4, Xbox Series X|S, Steam, Epic Games Store e Nintendo Switch 2.",
+    "Reina possui histórias próprias no Arcade Mode e em EOST (Episodes of South Town).",
+    "Seu estilo agressivo de TEKKEN foi adaptado ao REV System de Fatal Fury.",
+    "Vozes: Kate Clarke (inglês) e Asami Seto (japonês).",
+    "Season Pass 3 custa US$ 19,99 segundo a SNK. Preço avulso de Reina não confirmado oficialmente.",
+    "Horário de desbloqueio em Brasília não confirmado; dizer apenas que chega dia 17.",
+    "Não inferir lore, parentesco ou relações de Reina além do que a SNK declara.",
+    "Season 4 Rise of the Eclipse começa em janeiro de 2027; não confundir com o Season Pass 3 ou com o lançamento de Reina."
+  ],
+  "platforms": [
+    "PlayStation 5",
+    "PlayStation 4",
+    "Xbox Series X|S",
+    "Steam",
+    "Epic Games Store",
+    "Nintendo Switch 2"
+  ],
+  "price_policy": [
+    "Season Pass 3: US$ 19,99 confirmado pela SNK.",
+    "Preço avulso da Reina não confirmado; não inventar.",
+    "Não citar promoções sem confirmar vigência diretamente na loja no momento da produção."
+  ],
+  "editorial_rules": [
+    "Enquadrar como personagem DLC/colaboração, nunca como jogo novo ou lançamento de Fatal Fury.",
+    "Reina é a última personagem do Season Pass 3; não confundir com Season 4 Rise of the Eclipse, que começa em janeiro de 2027.",
+    "Usar apenas plataformas confirmadas oficialmente.",
+    "Dizer somente chega dia 17; não inventar horário de Brasília.",
+    "Não inventar preço avulso de Reina.",
+    "Não afirmar lore/parentesco além do comunicado SNK.",
+    "Usar fontes oficiais SNK, Steam, PlayStation, Xbox/Microsoft e canal SNK OFFICIAL; nenhuma fonte isolada basta."
+  ],
+  "primary_source": "https://www.snk-corp.co.jp/us/press/2026/tekken-8-newcomer-reina-the-mysterious-purple-lightning-electrifies-in-fatal-fury-city-of-the-wolves-character-trailer-out-now/",
+  "source_urls": [
+    "https://www.snk-corp.co.jp/us/press/2026/tekken-8-newcomer-reina-the-mysterious-purple-lightning-electrifies-in-fatal-fury-city-of-the-wolves-character-trailer-out-now/",
+    "https://youtu.be/DsKLICAsKfY",
+    "https://www.youtube.com/watch?v=yUfX76Br3I0",
+    "https://www.youtube.com/watch?v=0eH34A28Esw",
+    "https://store.steampowered.com/app/2492040/FATAL_FURY_City_of_the_Wolves/",
+    "https://store.playstation.com/pt-br/concept/10009499",
+    "https://www.xbox.com/pt-BR/games/store/fatal-fury-city-of-the-wolves/9P9M35WVGCK9",
+    "https://www.snk-corp.co.jp/us/games/fatalfury-cotw/products/",
+    "https://www.snk-corp.co.jp/us/games/fatalfury-cotw/patchnotes/v3.5.3/"
+  ],
+  "media_source_urls": [
+    "https://store.steampowered.com/app/2492040/FATAL_FURY_City_of_the_Wolves/",
+    "https://store.steampowered.com/dlc/2492040/",
+    "https://store.playstation.com/pt-br/concept/10009499",
+    "https://store.playstation.com/pt-br/product/JP0576-PPSA19359_00-PS5JPGAROU07COTW",
+    "https://www.xbox.com/pt-BR/games/store/fatal-fury-city-of-the-wolves/9P9M35WVGCK9",
+    "https://www.snk-corp.co.jp/us/games/fatalfury-cotw/products/",
+    "https://www.youtube.com/@SNKOFFICIAL/videos",
+    "https://youtu.be/DsKLICAsKfY",
+    "https://www.youtube.com/watch?v=yUfX76Br3I0",
+    "https://www.youtube.com/watch?v=0eH34A28Esw"
+  ],
+  "video_urls": [
+    "https://youtu.be/DsKLICAsKfY",
+    "https://www.youtube.com/watch?v=yUfX76Br3I0",
+    "https://www.youtube.com/watch?v=0eH34A28Esw"
+  ],
+  "minimum_unique_video_seconds": 120,
+  "official_media_policy": {
+    "required_unique_downloaded_seconds": 120,
+    "count_only_runner_downloads_validated_by_ffprobe": true,
+    "sources_required": [
+      "Steam app 2492040 e DLCs/Season Pass",
+      "PlayStation Store",
+      "Xbox/Microsoft Store",
+      "YouTube oficial SNK"
+    ],
+    "deduplicate_media": true,
+    "same_video_from_multiple_sources_counts_once": true,
+    "deduplicate_by_content_sha256": true,
+    "youtube_bot_check_or_failed_download_must_not_count": true,
+    "no_loops_or_repeated_media_counted": true,
+    "no_relaxation_without_user_approval": true
+  },
+  "audit_evidence": {
+    "status": "PENDING",
+    "decision": "PENDING",
+    "required_unique_seconds": 120,
+    "run_url": null,
+    "total_unique_validated_seconds": null,
+    "source_breakdown_seconds": null
+  },
+  "content_id": "manual-fatal-fury-city-of-the-wolves-reina-2026-12-17",
+  "title": "Fatal Fury: City of the Wolves recebe Reina, de Tekken 8",
+  "headline": "Reina chega a Fatal Fury: City of the Wolves em 17 de dezembro",
+  "posting_schedule": {
+    "date": "2026-12-17",
+    "timezone": "America/Sao_Paulo",
+    "privacy": "private",
+    "publish_mode": "scheduled",
+    "items": [
+      "master",
+      "short_1",
+      "short_2",
+      "short_3"
+    ],
+    "time_brasilia": "A definir após autorização de produção"
+  },
+  "notes": [
+    "Pauta registrada, mas produção e Prompt Mestre permanecem bloqueados até aprovação explícita da auditoria de mídia >=120s únicos.",
+    "Não alterar a fila TikTok durante a etapa de auditoria.",
+    "Tema travado: Reina em Fatal Fury: City of the Wolves."
+  ],
+  "minimum_video_assets": 1,
+  "video_roles": [
+    "character_trailer",
+    "trailer",
+    "developer_match"
+  ],
+  "production_media_policy": {
+    "use_only_audited_video_urls": true,
+    "exclude_unverified_or_non_official_footage": true,
+    "do_not_use_youtube_download_fallbacks": false,
+    "deduplicate_media": true,
+    "no_topic_switch": true
+  }
+}
