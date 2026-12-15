@@ -755,6 +755,13 @@ def load_manual_brief(path=None):
         # audited official trailers when a sentence has no exact visual label.
         data["allow_same_source_role_fallback"] = True
         data["allow_official_subject_fallback"] = True
+    if data.get("content_id") == "manual-fatal-fury-city-of-the-wolves-reina-2026-12-17":
+        # Keep the same production footage reserve used by the recent Nioh 3 run.
+        data["minimum_unique_video_seconds"] = max(
+            float(data.get("minimum_unique_video_seconds", 120) or 120), 450.0
+        )
+        data["allow_same_source_role_fallback"] = True
+        data["allow_official_subject_fallback"] = True
     return data
 
 
@@ -1023,6 +1030,9 @@ def main():
     elif forced_topic_slug == ascii_slug("Silver Palace"):
         # Lock Silver Palace to its approved 2026-12-14 manual brief in the standard production path.
         manual = load_manual_brief("production/manual-brief-silver-palace-2026-12-14.json")
+    elif forced_topic_slug == ascii_slug("Fatal Fury: City of the Wolves"):
+        # Lock Reina production to its approved official-media audit and manual editorial brief.
+        manual = load_manual_brief("production/manual-brief-fatal-fury-city-of-the-wolves-reina-2026-12-17.json")
     elif forced_topic_slug == ascii_slug("Nioh 3"):
         # Lock Nioh 3 production to the approved Bloody Insurrection brief and audited media set.
         manual = load_manual_brief("production/manual-brief-nioh-3-bloody-insurrection-2026-12-16.json")
@@ -1244,6 +1254,7 @@ def main():
                 "manual-the-game-awards-2026-recap-2026-12-13": "production/manual-brief-the-game-awards-2026-recap-2026-12-13.json",
                 "manual-silver-palace-2026-12-14": "production/manual-brief-silver-palace-2026-12-14.json",
                 "manual-nioh-3-bloody-insurrection-2026-12-16": "production/manual-brief-nioh-3-bloody-insurrection-2026-12-16.json",
+                "manual-fatal-fury-city-of-the-wolves-reina-2026-12-17": "production/manual-brief-fatal-fury-city-of-the-wolves-reina-2026-12-17.json",
                 "manual-palworld-side-by-side-2026-12-15": "production/manual-brief-palworld-side-by-side-2026-12-15.json",
                 "manual-dune-mechanic-survive-the-steampunk-era-2026-12-12": "production/manual-brief-dune-mechanic-survive-the-steampunk-era-2026-12-08.json",
                 "roblox-platform-updates-november-2026": "production/manual-brief-roblox-platform-updates-2026-11-23.json",
