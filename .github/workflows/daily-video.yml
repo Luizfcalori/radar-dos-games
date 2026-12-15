@@ -294,7 +294,7 @@ jobs:
       - name: Aplicar agenda nativa do YouTube
         if: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.publish) || (github.event_name == 'push' && startsWith(github.event.head_commit.message, '[run-production] TOPIC=')) }}
         env:
-          RADAR_SCHEDULE_DATE: ${{ contains(github.event.head_commit.message, 'TOPIC=Fatal Fury: City of the Wolves') && '2026-12-17' || (contains(github.event.head_commit.message, 'TOPIC=Nioh 3') && '2026-12-16' || (contains(github.event.head_commit.message, 'TOPIC=Palworld') && '2026-12-15' || (contains(github.event.head_commit.message, 'TOPIC=Silver Palace') && '2026-12-14' || '')) }}
+          RADAR_SCHEDULE_DATE: ${{ contains(github.event.head_commit.message, 'TOPIC=Fatal Fury') && '2026-12-17' || (contains(github.event.head_commit.message, 'TOPIC=Nioh 3') && '2026-12-16' || (contains(github.event.head_commit.message, 'TOPIC=Palworld') && '2026-12-15' || (contains(github.event.head_commit.message, 'TOPIC=Silver Palace') && '2026-12-14' || '')) }}
         run: |
           python - <<'PY'
           import json
