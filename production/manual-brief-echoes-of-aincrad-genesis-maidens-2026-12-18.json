@@ -1,6 +1,6 @@
 {
-  "approved_for_publish": false,
-  "blocking_reason": "Aguardando auditoria de mídia oficial com pelo menos 120 segundos únicos baixáveis e validados no runner.",
+  "approved_for_publish": true,
+  "blocking_reason": null,
   "confirmed_facts": [
     "Genesis Maidens é a primeira DLC de história de Echoes of Aincrad: Sword Art Online e lança em 18/12/2026.",
     "Plataformas: PlayStation 5, Xbox Series X|S e PC via Steam.",
@@ -35,11 +35,14 @@
   "minimum_unique_video_seconds": 120,
   "minimum_video_assets": 3,
   "notes": [
+    "Auditoria oficial concluída e aprovada na run #1 (49543396886); total deduplicado 5725.469s, acima do mínimo de 120s.",
+    "Produção autorizada exclusivamente com os 3 trailers oficiais Steam store_trailers incluídos em video_urls (394.963s); extras curtos e assets Xbox bloqueados para edição.",
     "Tema travado automaticamente em 15/12/2026 pela autorização permanente do Luiz; produção antecipada a pedido dele em 15/12, mantendo postagem em 18/12/2026 às 06:00 America/Sao_Paulo.",
     "Teste 100% Muse sem ChatGPT aprovado pelo Luiz em 15/12/2026, sem alterar o padrão do pipeline.",
     "Agendar Master e exatamente 3 Shorts como privados para 18/12/2026 às 06:00 America/Sao_Paulo.",
     "Não publicar direto em Instagram, Facebook ou TikTok; redes pela tarefa radar-redes-automatico e TikTok Helper recebe apenas os 3 Shorts aprovados na fila, sem auto-publicação.",
-    "Não trocar o tema nem produzir qualquer conteúdo fora da pauta Genesis Maidens."
+    "Não trocar o tema nem produzir qualquer conteúdo fora da pauta Genesis Maidens.",
+    "Prompt Mestre com roteiro factual de 613 palavras e exatamente 3 hooks editoriais para os Shorts."
   ],
   "official_media_policy": {
     "count_only_runner_downloads_validated_by_ffprobe": true,
@@ -84,8 +87,8 @@
     "Não citar promoções sem confirmar vigência diretamente na loja no momento da produção."
   ],
   "primary_source": "https://www.bandainamcoent.com/news/echoes-of-aincrad-genesis-maidens-dlc-is-coming-this-winter",
-  "production_authorized": false,
-  "production_blocked": true,
+  "production_authorized": true,
+  "production_blocked": false,
   "production_media_policy": {
     "deduplicate_media": true,
     "do_not_use_youtube_download_fallbacks": false,
@@ -117,7 +120,7 @@
     "https://www.youtube.com/watch?v=r0K_3l7j7E8",
     "https://www.youtube.com/watch?v=sEy2cirkJwg"
   ],
-  "status": "AUDIT_PENDING",
+  "status": "APPROVED_FOR_PRODUCTION",
   "steam_app_id": 2244210,
   "title": "Echoes of Aincrad recebe Genesis Maidens, DLC com a Mito",
   "video_labels": {
@@ -134,5 +137,58 @@
     "https://video.akamai.steamstatic.com/store_trailers/2244210/1293690100/bb4c612a9657ce129062fabfeb1af65eb0a4df02/1779477361/hls_264_master.m3u8?t=1779933614",
     "https://video.akamai.steamstatic.com/store_trailers/2244210/1032099141/fa0bb313906c3738374a4d12b978f8eee1c39e04/1775152093/hls_264_master.m3u8?t=1775241392",
     "https://video.akamai.steamstatic.com/store_trailers/2244210/1678473423/96fcc9fe9ca46bd807f5e558ffa758762db36957/1773182574/hls_264_master.m3u8?t=1773215930"
-  ]
+  ],
+  "blocked_video_urls": [
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2244210/extras/b6728c08826a2f5ea18035f286462c8b.mp4?t=1791165838",
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2244210/extras/289df91ceee69786957174c4d1fcf1b6.mp4?t=1791165838",
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2244210/extras/31ce6163a59447b906ca6fcc36ba0c38.mp4?t=1791165838"
+  ],
+  "audit_evidence": {
+    "status": "APPROVED",
+    "decision": "APPROVED",
+    "run_number": 1,
+    "run_id": 49543396886,
+    "run_url": "https://github.com/Luizfcalori/radar-dos-games/actions/runs/49543396886",
+    "head_sha": "b95d64f",
+    "required_unique_seconds": 120,
+    "total_unique_validated_seconds": 5725.469,
+    "source_breakdown_seconds": {
+      "Steam app 2244210 e DLCs": 422.243,
+      "PlayStation Store": 0.0,
+      "Xbox/Microsoft Store": 5303.226,
+      "Bandai Namco oficial": 0.0,
+      "YouTube oficial Bandai Namco": 0.0
+    },
+    "ffprobe_validated": true,
+    "deduplicated": true,
+    "unique_counted_media_assets": 53,
+    "production_video_urls": [
+      "https://video.akamai.steamstatic.com/store_trailers/2244210/1293690100/bb4c612a9657ce129062fabfeb1af65eb0a4df02/1779477361/hls_264_master.m3u8?t=1779933614",
+      "https://video.akamai.steamstatic.com/store_trailers/2244210/1032099141/fa0bb313906c3738374a4d12b978f8eee1c39e04/1775152093/hls_264_master.m3u8?t=1775241392",
+      "https://video.akamai.steamstatic.com/store_trailers/2244210/1678473423/96fcc9fe9ca46bd807f5e558ffa758762db36957/1773182574/hls_264_master.m3u8?t=1773215930"
+    ],
+    "excluded_low_value_extra_assets": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2244210/extras/b6728c08826a2f5ea18035f286462c8b.mp4?t=1791165838",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2244210/extras/289df91ceee69786957174c4d1fcf1b6.mp4?t=1791165838",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2244210/extras/31ce6163a59447b906ca6fcc36ba0c38.mp4?t=1791165838"
+    ],
+    "source_errors": [
+      {
+        "source": "YouTube oficial Bandai Namco",
+        "stage": "download",
+        "error": "yt-dlp recebeu 'Sign in to confirm you're not a bot' para h-lqh2-5Ks0, r0K_3l7j7E8 e sEy2cirkJwg em todos os clients; contado 0s."
+      },
+      {
+        "source": "PlayStation Store",
+        "stage": "discovery",
+        "error": "Página oficial respondeu HTTP 200, mas nenhum vídeo direto baixável foi encontrado; contado 0s."
+      },
+      {
+        "source": "Bandai Namco oficial",
+        "stage": "discovery",
+        "error": "Página da notícia respondeu HTTP 200, sem vídeo direto baixável; contado 0s."
+      }
+    ],
+    "note": "Gate aprovado com 5725.469s únicos validados por ffprobe (53 assets: Steam 422.243s + Xbox 5303.226s). Para a produção, liberados apenas os 3 trailers oficiais Steam store_trailers do app 2244210 (Gameplay 84.254s, Story 217.171s, Announcement 93.538s = 394.963s), seguindo o padrão das produções recentes; extras curtos da Steam e assets Xbox ficam fora do banco de edição para evitar duplicações de idioma/edição. Nenhum vídeo do YouTube/PlayStation foi considerado aprovado."
+  }
 }
