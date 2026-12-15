@@ -1033,7 +1033,7 @@ def main():
     elif forced_topic_slug in (ascii_slug("Fatal Fury"), ascii_slug("Fatal Fury: City of the Wolves")):
         # Lock Reina production to its approved official-media audit and manual editorial brief.
         manual = load_manual_brief("production/manual-brief-fatal-fury-city-of-the-wolves-reina-2026-12-17.json")
-elif forced_topic_slug in (ascii_slug("Echoes of Aincrad"), ascii_slug("Echoes of Aincrad: Sword Art Online")):
+    elif forced_topic_slug in (ascii_slug("Echoes of Aincrad"), ascii_slug("Echoes of Aincrad: Sword Art Online")):
         # Lock Genesis Maidens production to its approved official-media audit and manual editorial brief.
         manual = load_manual_brief("production/manual-brief-echoes-of-aincrad-genesis-maidens-2026-12-18.json")
     elif forced_topic_slug == ascii_slug("Nioh 3"):
