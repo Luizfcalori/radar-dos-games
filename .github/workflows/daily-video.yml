@@ -267,7 +267,7 @@ jobs:
       - name: Escolher pauta e montar roteiro/plano automaticamente
         env:
           RADAR_TOPIC: "${{ github.event.inputs.topic ||
-            (contains(github.event.head_commit.message, 'TOPIC=Fatal Fury: City of the Wolves') && 'Fatal Fury: City of the Wolves') ||
+            (contains(github.event.head_commit.message, 'TOPIC=Fatal Fury') && 'Fatal Fury') ||
             (contains(github.event.head_commit.message, 'TOPIC=Nioh 3') && 'Nioh 3') ||
             (contains(github.event.head_commit.message, 'TOPIC=Palworld') && 'Palworld') ||
             (contains(github.event.head_commit.message, 'TOPIC=Silver Palace') && 'Silver Palace') ||
