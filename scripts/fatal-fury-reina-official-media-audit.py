@@ -54,6 +54,17 @@ for source,urls in SOURCES.items():
     candidates.append((media_url,"Embedded official media asset",source,"direct"))
   except Exception as e:
    report["errors"].append({"source":source,"stage":"official_page_fetch","url":url,"error":str(e)})
+# Enumerate the SNK OFFICIAL channel for additional Reina/Fatal Fury uploads.
+listing=cmd(["yt-dlp","--flat-playlist","--playlist-end","500","--dump-single-json","https://www.youtube.com/@SNKOFFICIAL/videos"],timeout=150)
+report["sources"]["YouTube oficial SNK"]["channel_enumeration"]={"returncode":listing.returncode,"stderr":listing.stderr[-2000:]}
+if listing.returncode==0:
+ try:
+  for entry in json.loads(listing.stdout).get("entries",[]):
+   title=entry.get("title") or ""
+   if re.search(r"reina|fatal fury|city of the wolves",title,re.I):
+    vid=entry.get("id")
+    if vid:candidates.append(("https://www.youtube.com/watch?v="+vid,title,"YouTube oficial SNK","youtube"))
+ except Exception as e:report["errors"].append({"source":"YouTube oficial SNK","stage":"channel_listing_parse","error":str(e)})
 for url,label,source in VIDEOS:candidates.append((url,label,source,"youtube"))
 # Deduplicate URLs before downloads; identical content from storefront and YouTube will be
 # deduplicated again using the SHA-256 of the actual downloaded media.
