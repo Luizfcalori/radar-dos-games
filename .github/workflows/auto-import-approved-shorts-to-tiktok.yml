@@ -470,3 +470,4 @@ jobs:
 
 # Immediate queue-only recovery: import exactly the three approved Nioh 3 Shorts from production run 49273699124 (2026-12-14); do not rerun production or publish publicly.
 # Immediate import check after Fatal Fury Reina production run 49507138766 (2026-12-15).
+# Immediate import check after Echoes of Aincrad Genesis Maidens production run 49562292741 (2026-12-15).
