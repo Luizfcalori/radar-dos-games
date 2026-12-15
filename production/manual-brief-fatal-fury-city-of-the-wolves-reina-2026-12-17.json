@@ -8,13 +8,13 @@
   "dlc_name": "Reina (colaboração oficial SNK × Bandai Namco; personagem de TEKKEN 8)",
   "locked_topic": true,
   "do_not_switch_topic": true,
-  "status": "PENDING_OFFICIAL_MEDIA_AUDIT",
-  "production_authorized": false,
-  "master_prompt_authorized": false,
-  "approved_for_publish": false,
-  "production_blocked": true,
-  "blocking_reason": "Aguardar auditoria de mídia oficial baixável no runner GitHub Actions: mínimo de 120 segundos únicos, medidos por ffprobe e deduplicados por SHA-256.",
-  "editorial_framing": "Fatal Fury: City of the Wolves recebe Reina, de TEKKEN 8, em 17/12/2026. Trata-se de personagem DLC e colaboração oficial SNK × Bandai Namco, não de jogo novo nem lançamento de Fatal Fury.",
+  "status": "APPROVED_FOR_PRODUCTION",
+  "production_authorized": true,
+  "master_prompt_authorized": true,
+  "approved_for_publish": true,
+  "production_blocked": false,
+  "blocking_reason": null,
+  "editorial_framing": "Fatal Fury: City of the Wolves recebe Reina, personagem de Tekken 8, em 17/12/2026. É a última personagem DLC do Season Pass 3 e uma colaboração oficial SNK × Bandai Namco — não é jogo novo nem lançamento de Fatal Fury.",
   "confirmed_facts": [
     "Reina, personagem de TEKKEN 8, entra em FATAL FURY: City of the Wolves em 17/12/2026 como a última personagem DLC do Season Pass 3.",
     "É uma colaboração oficial SNK × Bandai Namco.",
@@ -63,22 +63,29 @@
   ],
   "media_source_urls": [
     "https://store.steampowered.com/app/2492040/FATAL_FURY_City_of_the_Wolves/",
-    "https://store.steampowered.com/dlc/2492040/",
-    "https://store.playstation.com/pt-br/concept/10009499",
-    "https://store.playstation.com/pt-br/product/JP0576-PPSA19359_00-PS5JPGAROU07COTW",
-    "https://www.xbox.com/pt-BR/games/store/fatal-fury-city-of-the-wolves/9P9M35WVGCK9",
-    "https://www.snk-corp.co.jp/us/games/fatalfury-cotw/products/",
-    "https://www.youtube.com/@SNKOFFICIAL/videos",
-    "https://youtu.be/DsKLICAsKfY",
-    "https://www.youtube.com/watch?v=yUfX76Br3I0",
-    "https://www.youtube.com/watch?v=0eH34A28Esw"
+    "https://store.steampowered.com/dlc/2492040/"
   ],
   "video_urls": [
-    "https://youtu.be/DsKLICAsKfY",
-    "https://www.youtube.com/watch?v=yUfX76Br3I0",
-    "https://www.youtube.com/watch?v=0eH34A28Esw"
+    "https://video.fastly.steamstatic.com/store_trailers/2492040/868028416/ed514e91d7521d0b24287556e296e5cfe65062bc/1762221446/hls_264_master.m3u8?t=1762227985",
+    "https://video.fastly.steamstatic.com/store_trailers/2492040/1520378576/27c443979c2152704a8a5a6d5e79f057cd03f4d6/1772167748/hls_264_master.m3u8?t=1772168507",
+    "https://video.fastly.steamstatic.com/store_trailers/2492040/890254813/dbaa81c3f7b591abb4d9d526e935e1a4fb60fba6/1769071326/hls_264_master.m3u8?t=1769074331",
+    "https://video.fastly.steamstatic.com/store_trailers/2492040/1866612070/078c51d95e92e859e0370ab9d31f3d316a20b795/1750758352/hls_264_master.m3u8?t=1760428955",
+    "https://video.fastly.steamstatic.com/store_trailers/2492040/160281889/230ee58c6e12862fb8ec773e3971d0c1cf5804a4/1750815785/hls_264_master.m3u8?t=1760428969",
+    "https://video.fastly.steamstatic.com/store_trailers/2492040/1451974337/09f9d012b886c53eedbb5aff2a749c108502892a/1750815804/hls_264_master.m3u8?t=1762227989",
+    "https://video.fastly.steamstatic.com/store_trailers/2492040/27873398/0822a049ae4e30e852e67253e53bc613e9173611/1784796888/hls_264_master.m3u8?t=1784802975",
+    "https://video.fastly.steamstatic.com/store_trailers/2492040/1200384178/566999ccc84861e67bf2347e4760f6f3e83b2259/1750751491/hls_264_master.m3u8?t=1760428959",
+    "https://video.fastly.steamstatic.com/store_trailers/2492040/1115536911/0a0b4b634a375e09c4120b740d36e4885bd88704/1750815804/hls_264_master.m3u8?t=1760428965",
+    "https://video.fastly.steamstatic.com/store_trailers/2492040/508977337/f914afa066bae5423681fb8e4a776f09c43cf3b1/1752222726/hls_264_master.m3u8?t=1752376982",
+    "https://video.fastly.steamstatic.com/store_trailers/2492040/568630354/d88df5d83e3e210e967a3af611ada039d6f1ef38/1750815793/hls_264_master.m3u8?t=1747994605",
+    "https://video.fastly.steamstatic.com/store_trailers/2492040/85100464/dd1ab2a34250a0831dc73e7f20b523d002bc573c/1779865658/hls_264_master.m3u8?t=1779866626",
+    "https://video.fastly.steamstatic.com/store_trailers/2492040/1130182202/3500c3598ba77c325a07bec3706db41d679fc090/1760427794/hls_264_master.m3u8?t=1760428952",
+    "https://video.fastly.steamstatic.com/store_trailers/2492040/392237581/e0139a5fa7c4c6137f840128fd615b0abf5a92ff/1773905741/hls_264_master.m3u8?t=1773925207",
+    "https://video.fastly.steamstatic.com/store_trailers/2492040/497042783/ec988292740067427abeae4af3a2438e656ce276/1762221465/hls_264_master.m3u8?t=1762227992",
+    "https://video.fastly.steamstatic.com/store_trailers/2492040/871964932/322f388438ecd34a8deb613272b57319075df460/1760424129/hls_264_master.m3u8?t=1762227996",
+    "https://video.fastly.steamstatic.com/store_trailers/2492040/619588459/60ed138a3459828c42d999ea0cabb5d62f7b637b/1777010507/hls_264_master.m3u8?t=1777014055",
+    "https://video.fastly.steamstatic.com/store_trailers/2492040/2001728559/1504605faeebd1fe3865b2265a5ba8c92ebc0b2e/1782719869/hls_264_master.m3u8?t=1782720492"
   ],
-  "minimum_unique_video_seconds": 120,
+  "minimum_unique_video_seconds": 450,
   "official_media_policy": {
     "required_unique_downloaded_seconds": 120,
     "count_only_runner_downloads_validated_by_ffprobe": true,
@@ -96,16 +103,71 @@
     "no_relaxation_without_user_approval": true
   },
   "audit_evidence": {
-    "status": "PENDING",
-    "decision": "PENDING",
+    "status": "APPROVED",
+    "decision": "APPROVED",
+    "run_number": 4,
+    "run_id": 49504468138,
+    "run_url": "https://github.com/Luizfcalori/radar-dos-games/actions/runs/49504468138",
+    "head_sha": "7f8d98793c650b9e80c41d06da8997be46290e03",
+    "artifact_id": 16860874290,
+    "artifact_url": "https://github.com/Luizfcalori/radar-dos-games/actions/runs/49504468138/artifacts/16860874290",
     "required_unique_seconds": 120,
-    "run_url": null,
-    "total_unique_validated_seconds": null,
-    "source_breakdown_seconds": null
+    "total_unique_validated_seconds": 1775.996,
+    "source_breakdown_seconds": {
+      "Steam app 2492040 e DLCs/Season Pass": 1775.996,
+      "PlayStation Store": 0,
+      "Xbox/Microsoft Store": 0,
+      "YouTube oficial SNK": 0
+    },
+    "ffprobe_validated": true,
+    "deduplicated": true,
+    "unique_counted_media_assets": 20,
+    "production_video_urls": [
+      "https://video.fastly.steamstatic.com/store_trailers/2492040/868028416/ed514e91d7521d0b24287556e296e5cfe65062bc/1762221446/hls_264_master.m3u8?t=1762227985",
+      "https://video.fastly.steamstatic.com/store_trailers/2492040/1520378576/27c443979c2152704a8a5a6d5e79f057cd03f4d6/1772167748/hls_264_master.m3u8?t=1772168507",
+      "https://video.fastly.steamstatic.com/store_trailers/2492040/890254813/dbaa81c3f7b591abb4d9d526e935e1a4fb60fba6/1769071326/hls_264_master.m3u8?t=1769074331",
+      "https://video.fastly.steamstatic.com/store_trailers/2492040/1866612070/078c51d95e92e859e0370ab9d31f3d316a20b795/1750758352/hls_264_master.m3u8?t=1760428955",
+      "https://video.fastly.steamstatic.com/store_trailers/2492040/160281889/230ee58c6e12862fb8ec773e3971d0c1cf5804a4/1750815785/hls_264_master.m3u8?t=1760428969",
+      "https://video.fastly.steamstatic.com/store_trailers/2492040/1451974337/09f9d012b886c53eedbb5aff2a749c108502892a/1750815804/hls_264_master.m3u8?t=1762227989",
+      "https://video.fastly.steamstatic.com/store_trailers/2492040/27873398/0822a049ae4e30e852e67253e53bc613e9173611/1784796888/hls_264_master.m3u8?t=1784802975",
+      "https://video.fastly.steamstatic.com/store_trailers/2492040/1200384178/566999ccc84861e67bf2347e4760f6f3e83b2259/1750751491/hls_264_master.m3u8?t=1760428959",
+      "https://video.fastly.steamstatic.com/store_trailers/2492040/1115536911/0a0b4b634a375e09c4120b740d36e4885bd88704/1750815804/hls_264_master.m3u8?t=1760428965",
+      "https://video.fastly.steamstatic.com/store_trailers/2492040/508977337/f914afa066bae5423681fb8e4a776f09c43cf3b1/1752222726/hls_264_master.m3u8?t=1752376982",
+      "https://video.fastly.steamstatic.com/store_trailers/2492040/568630354/d88df5d83e3e210e967a3af611ada039d6f1ef38/1750815793/hls_264_master.m3u8?t=1747994605",
+      "https://video.fastly.steamstatic.com/store_trailers/2492040/85100464/dd1ab2a34250a0831dc73e7f20b523d002bc573c/1779865658/hls_264_master.m3u8?t=1779866626",
+      "https://video.fastly.steamstatic.com/store_trailers/2492040/1130182202/3500c3598ba77c325a07bec3706db41d679fc090/1760427794/hls_264_master.m3u8?t=1760428952",
+      "https://video.fastly.steamstatic.com/store_trailers/2492040/392237581/e0139a5fa7c4c6137f840128fd615b0abf5a92ff/1773905741/hls_264_master.m3u8?t=1773925207",
+      "https://video.fastly.steamstatic.com/store_trailers/2492040/497042783/ec988292740067427abeae4af3a2438e656ce276/1762221465/hls_264_master.m3u8?t=1762227992",
+      "https://video.fastly.steamstatic.com/store_trailers/2492040/871964932/322f388438ecd34a8deb613272b57319075df460/1760424129/hls_264_master.m3u8?t=1762227996",
+      "https://video.fastly.steamstatic.com/store_trailers/2492040/619588459/60ed138a3459828c42d999ea0cabb5d62f7b637b/1777010507/hls_264_master.m3u8?t=1777014055",
+      "https://video.fastly.steamstatic.com/store_trailers/2492040/2001728559/1504605faeebd1fe3865b2265a5ba8c92ebc0b2e/1782719869/hls_264_master.m3u8?t=1782720492"
+    ],
+    "excluded_low_value_extra_assets": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2492040/extras/b45388a9954421141e3a356ba7348708.mp4?t=1796175627",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2492040/extras/a87454d603153669e54e9bfff2e38ad6.mp4?t=1796175627"
+    ],
+    "source_errors": [
+      {
+        "source": "PlayStation Store",
+        "stage": "discovery",
+        "error": "Página oficial respondeu HTTP 200, mas nenhum vídeo direto baixável foi encontrado e validado por ffprobe; contado 0s."
+      },
+      {
+        "source": "Xbox/Microsoft Store",
+        "stage": "download",
+        "error": "URLs extraídas da página permaneceram escapadas como https:\\\\u002F\\\\u002Fcdn.trailers.xboxservices.com; ffmpeg não resolveu o host; contado 0s."
+      },
+      {
+        "source": "YouTube oficial SNK",
+        "stage": "download",
+        "error": "yt-dlp recebeu 'Sign in to confirm you’re not a bot' para DsKLICAsKfY, yUfX76Br3I0 e 0eH34A28Esw; contado 0s."
+      }
+    ],
+    "note": "O gate de auditoria atingiu 1775.996s por 20 assets únicos da Steam, incluindo 18 trailers HLS e 2 extras curtos. Para a produção, foram liberados os 18 trailers oficiais de store_trailers; os 2 extras de 7.840s e 12.000s foram excluídos do banco de edição por serem assets curtos de extras. Nenhum vídeo do YouTube/PlayStation/Xbox foi considerado aprovado."
   },
   "content_id": "manual-fatal-fury-city-of-the-wolves-reina-2026-12-17",
   "title": "Fatal Fury: City of the Wolves recebe Reina, de Tekken 8",
-  "headline": "Reina chega a Fatal Fury: City of the Wolves em 17 de dezembro",
+  "headline": "Reina, de Tekken 8, chega a Fatal Fury no dia 17",
   "posting_schedule": {
     "date": "2026-12-17",
     "timezone": "America/Sao_Paulo",
@@ -117,24 +179,73 @@
       "short_2",
       "short_3"
     ],
-    "time_brasilia": "A definir após autorização de produção"
+    "time_brasilia": "06:00"
   },
   "notes": [
-    "Pauta registrada, mas produção e Prompt Mestre permanecem bloqueados até aprovação explícita da auditoria de mídia >=120s únicos.",
-    "Não alterar a fila TikTok durante a etapa de auditoria.",
-    "Tema travado: Reina em Fatal Fury: City of the Wolves."
+    "Auditoria oficial concluída e aprovada na run #4; total deduplicado 1775.996s, acima do mínimo de 120s.",
+    "Produção autorizada exclusivamente com os 18 trailers oficiais Steam store_trailers incluídos em video_urls; os 2 extras curtos estão bloqueados.",
+    "Agendar Master e exatamente 3 Shorts como privados para 17/12/2026 às 06:00 America/Sao_Paulo.",
+    "Não publicar em Instagram, Facebook ou TikTok; TikTok Helper recebe apenas os 3 Shorts aprovados na fila, sem auto-publicação.",
+    "Não trocar o tema nem produzir qualquer conteúdo fora da pauta Reina."
   ],
-  "minimum_video_assets": 1,
-  "video_roles": [
-    "character_trailer",
-    "trailer",
-    "developer_match"
-  ],
+  "minimum_video_assets": 6,
+  "video_roles": {
+    "https://video.fastly.steamstatic.com/store_trailers/2492040/868028416/ed514e91d7521d0b24287556e296e5cfe65062bc/1762221446/hls_264_master.m3u8?t=1762227985": "official_game_trailer",
+    "https://video.fastly.steamstatic.com/store_trailers/2492040/1520378576/27c443979c2152704a8a5a6d5e79f057cd03f4d6/1772167748/hls_264_master.m3u8?t=1772168507": "official_game_trailer",
+    "https://video.fastly.steamstatic.com/store_trailers/2492040/890254813/dbaa81c3f7b591abb4d9d526e935e1a4fb60fba6/1769071326/hls_264_master.m3u8?t=1769074331": "official_game_trailer",
+    "https://video.fastly.steamstatic.com/store_trailers/2492040/1866612070/078c51d95e92e859e0370ab9d31f3d316a20b795/1750758352/hls_264_master.m3u8?t=1760428955": "official_game_trailer",
+    "https://video.fastly.steamstatic.com/store_trailers/2492040/160281889/230ee58c6e12862fb8ec773e3971d0c1cf5804a4/1750815785/hls_264_master.m3u8?t=1760428969": "official_game_trailer",
+    "https://video.fastly.steamstatic.com/store_trailers/2492040/1451974337/09f9d012b886c53eedbb5aff2a749c108502892a/1750815804/hls_264_master.m3u8?t=1762227989": "official_game_trailer",
+    "https://video.fastly.steamstatic.com/store_trailers/2492040/27873398/0822a049ae4e30e852e67253e53bc613e9173611/1784796888/hls_264_master.m3u8?t=1784802975": "official_game_trailer",
+    "https://video.fastly.steamstatic.com/store_trailers/2492040/1200384178/566999ccc84861e67bf2347e4760f6f3e83b2259/1750751491/hls_264_master.m3u8?t=1760428959": "official_game_trailer",
+    "https://video.fastly.steamstatic.com/store_trailers/2492040/1115536911/0a0b4b634a375e09c4120b740d36e4885bd88704/1750815804/hls_264_master.m3u8?t=1760428965": "official_game_trailer",
+    "https://video.fastly.steamstatic.com/store_trailers/2492040/508977337/f914afa066bae5423681fb8e4a776f09c43cf3b1/1752222726/hls_264_master.m3u8?t=1752376982": "official_game_trailer",
+    "https://video.fastly.steamstatic.com/store_trailers/2492040/568630354/d88df5d83e3e210e967a3af611ada039d6f1ef38/1750815793/hls_264_master.m3u8?t=1747994605": "official_game_trailer",
+    "https://video.fastly.steamstatic.com/store_trailers/2492040/85100464/dd1ab2a34250a0831dc73e7f20b523d002bc573c/1779865658/hls_264_master.m3u8?t=1779866626": "official_game_trailer",
+    "https://video.fastly.steamstatic.com/store_trailers/2492040/1130182202/3500c3598ba77c325a07bec3706db41d679fc090/1760427794/hls_264_master.m3u8?t=1760428952": "official_game_trailer",
+    "https://video.fastly.steamstatic.com/store_trailers/2492040/392237581/e0139a5fa7c4c6137f840128fd615b0abf5a92ff/1773905741/hls_264_master.m3u8?t=1773925207": "official_game_trailer",
+    "https://video.fastly.steamstatic.com/store_trailers/2492040/497042783/ec988292740067427abeae4af3a2438e656ce276/1762221465/hls_264_master.m3u8?t=1762227992": "official_game_trailer",
+    "https://video.fastly.steamstatic.com/store_trailers/2492040/871964932/322f388438ecd34a8deb613272b57319075df460/1760424129/hls_264_master.m3u8?t=1762227996": "official_game_trailer",
+    "https://video.fastly.steamstatic.com/store_trailers/2492040/619588459/60ed138a3459828c42d999ea0cabb5d62f7b637b/1777010507/hls_264_master.m3u8?t=1777014055": "official_game_trailer",
+    "https://video.fastly.steamstatic.com/store_trailers/2492040/2001728559/1504605faeebd1fe3865b2265a5ba8c92ebc0b2e/1782719869/hls_264_master.m3u8?t=1782720492": "official_game_trailer"
+  },
   "production_media_policy": {
     "use_only_audited_video_urls": true,
     "exclude_unverified_or_non_official_footage": true,
     "do_not_use_youtube_download_fallbacks": false,
     "deduplicate_media": true,
     "no_topic_switch": true
+  },
+  "steam_app_id": 2492040,
+  "script_blocks": [
+    "Tem crossover de peso chegando a Fatal Fury: City of the Wolves. No dia 17 de dezembro, Reina, personagem de Tekken 8, entra no jogo de luta da SNK como a última personagem DLC do Season Pass 3. E esse detalhe é importante: não estamos falando de um novo Fatal Fury, nem de um lançamento do jogo. É uma colaboração oficial entre SNK e Bandai Namco, que leva uma personagem de Tekken para o universo de Fatal Fury. A chegada está marcada para 17/12/2026. A SNK confirmou a data, mas não divulgou um horário específico de desbloqueio para Brasília. Por isso, a informação segura é direta: Reina chega dia 17. O conteúdo encerra a lista de personagens do terceiro passe de temporada, sem antecipar nem substituir o próximo ciclo de conteúdo.",
+    "Reina chega como parte do Season Pass 3 e estará disponível em Fatal Fury: City of the Wolves nas plataformas anunciadas oficialmente para o jogo: PlayStation 5, PlayStation 4, Xbox Series X e Series S, Steam, Epic Games Store e Nintendo Switch 2. A confirmação das plataformas é importante porque o lançamento do conteúdo está ligado ao ecossistema de Fatal Fury, não a uma nova versão de Tekken. A personagem também terá conteúdo narrativo próprio dentro do jogo. A SNK confirmou histórias dedicadas tanto no Arcade Mode quanto em EOST, sigla de Episodes of South Town. Assim, a participação de Reina não fica restrita à seleção de personagem: ela também recebe episódios próprios nos modos de história indicados pela desenvolvedora. Não há confirmação de preço avulso para a personagem, então não existe valor individual que possamos informar com segurança.",
+    "Na jogabilidade, a proposta é adaptar a identidade de combate de Reina ao sistema de Fatal Fury. A SNK descreve seu estilo como agressivo e inspirado em Tekken, mas integrado ao REV System, mecânica central de City of the Wolves. Isso significa que a personagem chega com sua identidade de luta reconhecível, dentro das regras e dos recursos do jogo da SNK. A confirmação oficial também inclui as vozes: Kate Clarke interpreta Reina na versão em inglês, enquanto Asami Seto faz a voz japonesa. Esses são os nomes confirmados pela SNK para a personagem. Não vamos acrescentar relações familiares, detalhes de passado ou interpretações de lore que não estejam no material oficial divulgado para esta colaboração.",
+    "O Season Pass 3 custa US$ 19,99, preço confirmado pela SNK. Esse é o valor do passe completo, não um preço avulso de Reina. Até o momento, o preço individual da personagem não foi confirmado oficialmente. Também não vamos anunciar desconto ou promoção sem uma data de vigência confirmada diretamente na loja. E atenção para não misturar os calendários: a chegada de Reina em 17 de dezembro encerra o conteúdo de personagens do Season Pass 3. Já a Season 4, chamada Rise of the Eclipse, tem início previsto para janeiro de 2027. São etapas diferentes do calendário de suporte de Fatal Fury.",
+    "Resumindo: Reina, de Tekken 8, chega a Fatal Fury: City of the Wolves no dia 17 de dezembro, como a última personagem DLC do Season Pass 3, em uma colaboração oficial entre SNK e Bandai Namco. Ela terá histórias no Arcade Mode e em Episodes of South Town, estilo agressivo adaptado ao REV System e vozes de Kate Clarke em inglês e Asami Seto em japonês. O passe custa US$ 19,99, mas o preço avulso de Reina não foi confirmado. E a Season 4 fica para janeiro de 2027. Curtiu a novidade? Inscreva-se no Radar dos Games e acompanhe as próximas notícias do mundo gamer."
+  ],
+  "blocked_video_urls": [
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2492040/extras/b45388a9954421141e3a356ba7348708.mp4?t=1796175627",
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2492040/extras/a87454d603153669e54e9bfff2e38ad6.mp4?t=1796175627"
+  ],
+  "video_labels": {
+    "https://video.fastly.steamstatic.com/store_trailers/2492040/868028416/ed514e91d7521d0b24287556e296e5cfe65062bc/1762221446/hls_264_master.m3u8?t=1762227985": "Trailer oficial do app Steam 2492040 — asset 01; validado por ffprobe na auditoria run 49504468138",
+    "https://video.fastly.steamstatic.com/store_trailers/2492040/1520378576/27c443979c2152704a8a5a6d5e79f057cd03f4d6/1772167748/hls_264_master.m3u8?t=1772168507": "Trailer oficial do app Steam 2492040 — asset 02; validado por ffprobe na auditoria run 49504468138",
+    "https://video.fastly.steamstatic.com/store_trailers/2492040/890254813/dbaa81c3f7b591abb4d9d526e935e1a4fb60fba6/1769071326/hls_264_master.m3u8?t=1769074331": "Trailer oficial do app Steam 2492040 — asset 03; validado por ffprobe na auditoria run 49504468138",
+    "https://video.fastly.steamstatic.com/store_trailers/2492040/1866612070/078c51d95e92e859e0370ab9d31f3d316a20b795/1750758352/hls_264_master.m3u8?t=1760428955": "Trailer oficial do app Steam 2492040 — asset 04; validado por ffprobe na auditoria run 49504468138",
+    "https://video.fastly.steamstatic.com/store_trailers/2492040/160281889/230ee58c6e12862fb8ec773e3971d0c1cf5804a4/1750815785/hls_264_master.m3u8?t=1760428969": "Trailer oficial do app Steam 2492040 — asset 05; validado por ffprobe na auditoria run 49504468138",
+    "https://video.fastly.steamstatic.com/store_trailers/2492040/1451974337/09f9d012b886c53eedbb5aff2a749c108502892a/1750815804/hls_264_master.m3u8?t=1762227989": "Trailer oficial do app Steam 2492040 — asset 06; validado por ffprobe na auditoria run 49504468138",
+    "https://video.fastly.steamstatic.com/store_trailers/2492040/27873398/0822a049ae4e30e852e67253e53bc613e9173611/1784796888/hls_264_master.m3u8?t=1784802975": "Trailer oficial do app Steam 2492040 — asset 07; validado por ffprobe na auditoria run 49504468138",
+    "https://video.fastly.steamstatic.com/store_trailers/2492040/1200384178/566999ccc84861e67bf2347e4760f6f3e83b2259/1750751491/hls_264_master.m3u8?t=1760428959": "Trailer oficial do app Steam 2492040 — asset 08; validado por ffprobe na auditoria run 49504468138",
+    "https://video.fastly.steamstatic.com/store_trailers/2492040/1115536911/0a0b4b634a375e09c4120b740d36e4885bd88704/1750815804/hls_264_master.m3u8?t=1760428965": "Trailer oficial do app Steam 2492040 — asset 09; validado por ffprobe na auditoria run 49504468138",
+    "https://video.fastly.steamstatic.com/store_trailers/2492040/508977337/f914afa066bae5423681fb8e4a776f09c43cf3b1/1752222726/hls_264_master.m3u8?t=1752376982": "Trailer oficial do app Steam 2492040 — asset 10; validado por ffprobe na auditoria run 49504468138",
+    "https://video.fastly.steamstatic.com/store_trailers/2492040/568630354/d88df5d83e3e210e967a3af611ada039d6f1ef38/1750815793/hls_264_master.m3u8?t=1747994605": "Trailer oficial do app Steam 2492040 — asset 11; validado por ffprobe na auditoria run 49504468138",
+    "https://video.fastly.steamstatic.com/store_trailers/2492040/85100464/dd1ab2a34250a0831dc73e7f20b523d002bc573c/1779865658/hls_264_master.m3u8?t=1779866626": "Trailer oficial do app Steam 2492040 — asset 12; validado por ffprobe na auditoria run 49504468138",
+    "https://video.fastly.steamstatic.com/store_trailers/2492040/1130182202/3500c3598ba77c325a07bec3706db41d679fc090/1760427794/hls_264_master.m3u8?t=1760428952": "Trailer oficial do app Steam 2492040 — asset 13; validado por ffprobe na auditoria run 49504468138",
+    "https://video.fastly.steamstatic.com/store_trailers/2492040/392237581/e0139a5fa7c4c6137f840128fd615b0abf5a92ff/1773905741/hls_264_master.m3u8?t=1773925207": "Trailer oficial do app Steam 2492040 — asset 14; validado por ffprobe na auditoria run 49504468138",
+    "https://video.fastly.steamstatic.com/store_trailers/2492040/497042783/ec988292740067427abeae4af3a2438e656ce276/1762221465/hls_264_master.m3u8?t=1762227992": "Trailer oficial do app Steam 2492040 — asset 15; validado por ffprobe na auditoria run 49504468138",
+    "https://video.fastly.steamstatic.com/store_trailers/2492040/871964932/322f388438ecd34a8deb613272b57319075df460/1760424129/hls_264_master.m3u8?t=1762227996": "Trailer oficial do app Steam 2492040 — asset 16; validado por ffprobe na auditoria run 49504468138",
+    "https://video.fastly.steamstatic.com/store_trailers/2492040/619588459/60ed138a3459828c42d999ea0cabb5d62f7b637b/1777010507/hls_264_master.m3u8?t=1777014055": "Trailer oficial do app Steam 2492040 — asset 17; validado por ffprobe na auditoria run 49504468138",
+    "https://video.fastly.steamstatic.com/store_trailers/2492040/2001728559/1504605faeebd1fe3865b2265a5ba8c92ebc0b2e/1782719869/hls_264_master.m3u8?t=1782720492": "Trailer oficial do app Steam 2492040 — asset 18; validado por ffprobe na auditoria run 49504468138"
   }
 }
