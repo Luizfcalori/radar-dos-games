@@ -50,7 +50,7 @@ for source,urls in SOURCES.items():
     continue
    # Collect direct video assets embedded in official store/site pages. They will still be
    # attributed to the storefront where discovered and deduplicated globally by SHA-256.
-   for media_url in set(re.findall(r'https?://[^"\\s<>]+?\\.(?:mp4|m3u8|webm)(?:\\?[^"\\s<>]*)?',x.text,re.I)):
+   for media_url in set(re.findall(r'https?://[^"\s<>]+?\.(?:mp4|m3u8|webm)(?:\?[^"\s<>]*)?',x.text,re.I)):
     candidates.append((media_url,"Embedded official media asset",source,"direct"))
   except Exception as e:
    report["errors"].append({"source":source,"stage":"official_page_fetch","url":url,"error":str(e)})
@@ -103,7 +103,7 @@ for i,(url,label,source,kind) in enumerate(unique):
 report["source_breakdown_seconds"]={k:round(v["validated_unique_seconds"],3) for k,v in report["sources"].items()}
 report["total_unique_validated_seconds"]=round(total,3)
 report["decision"]="APPROVED" if total>=REQUIRED else "REPROVED"
-(ROOT/"report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
+(ROOT/"report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
 print(json.dumps(report,ensure_ascii=False,indent=2))
 if total<REQUIRED:
  print(f"QUALITY_BLOCK: {total:.3f}s únicos; mínimo {REQUIRED}s.",file=sys.stderr);sys.exit(1)
