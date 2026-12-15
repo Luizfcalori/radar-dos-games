@@ -187,7 +187,8 @@
     "Agendar Master e exatamente 3 Shorts como privados para 17/12/2026 às 06:00 America/Sao_Paulo.",
     "Não publicar em Instagram, Facebook ou TikTok; TikTok Helper recebe apenas os 3 Shorts aprovados na fila, sem auto-publicação.",
     "Não trocar o tema nem produzir qualquer conteúdo fora da pauta Reina.",
-    "Retry de produção após correção da expressão de agendamento do workflow; tentativas anteriores falharam antes da criação de jobs e não enviaram vídeos."
+    "Retry de produção após correção da expressão de agendamento do workflow; tentativas anteriores falharam antes da criação de jobs e não enviaram vídeos.",
+    "Workflow de produção validado em commit dedicado antes deste disparo; RADAR_TOPIC=Fatal Fury e agenda 17/12/2026 06:00 Brasília fixados para esta execução."
   ],
   "minimum_video_assets": 6,
   "video_roles": {
