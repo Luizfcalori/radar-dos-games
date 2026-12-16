@@ -1,11 +1,29 @@
 {
   "channel": "https://www.youtube.com/@Radardosgamesbr",
   "shorts_url": "https://www.youtube.com/@Radardosgamesbr/shorts",
-  "updated_at": "2026-12-14T10:41:47.952205+00:00",
-  "total_discovered": 283,
-  "ready_for_tiktok": 75,
+  "updated_at": "2026-12-16T03:28:48.387685+00:00",
+  "total_discovered": 286,
+  "ready_for_tiktok": 78,
   "waiting_media": [],
   "items": [
+    {
+      "youtube_id": "afc6WxhNOFU",
+      "youtube_url": "https://www.youtube.com/shorts/afc6WxhNOFU",
+      "title": "Palworld v1.1: chefes das torres viram aliados",
+      "status": "approved"
+    },
+    {
+      "youtube_id": "E_IvBOfvvkw",
+      "youtube_url": "https://www.youtube.com/shorts/E_IvBOfvvkw",
+      "title": "Palworld Side by Side: o que muda na atualização?",
+      "status": "approved"
+    },
+    {
+      "youtube_id": "_un2tuRSvYU",
+      "youtube_url": "https://www.youtube.com/shorts/_un2tuRSvYU",
+      "title": "Palworld chega dia 15 com a versão 1.1 — atenção ao detalhe",
+      "status": "approved"
+    },
     {
       "youtube_id": "dqPVJfrFy3I",
       "youtube_url": "https://www.youtube.com/shorts/dqPVJfrFy3I",

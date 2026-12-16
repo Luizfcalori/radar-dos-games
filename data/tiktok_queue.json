@@ -1,7 +1,7 @@
 {
   "version": 2,
   "source_channel": "https://www.youtube.com/@Radardosgamesbr/shorts",
-  "updated_at": "2026-12-15T15:09:58.630302+00:00",
+  "updated_at": "2026-12-16T03:28:48.387685+00:00",
   "items": [
     {
       "id": "genesis-maidens-dlc-de-echoes-of-aincrad-chega-dia-18-approved-49562292741-short-1",
@@ -120,7 +120,12 @@
       "status": "approved",
       "source_run_id": 49105776619,
       "short_number": 1,
-      "approved_at": "2026-12-13T12:23:30.913684+00:00"
+      "approved_at": "2026-12-13T12:23:30.913684+00:00",
+      "youtube_id": "afc6WxhNOFU",
+      "youtube_url": "https://www.youtube.com/shorts/afc6WxhNOFU",
+      "youtube_published_at": null,
+      "source": "youtube_channel",
+      "synced_at": "2026-12-16T03:28:48.387685+00:00"
     },
     {
       "id": "49105776619-short-2",
@@ -131,7 +136,12 @@
       "status": "approved",
       "source_run_id": 49105776619,
       "short_number": 2,
-      "approved_at": "2026-12-13T12:23:30.913704+00:00"
+      "approved_at": "2026-12-13T12:23:30.913704+00:00",
+      "youtube_id": "E_IvBOfvvkw",
+      "youtube_url": "https://www.youtube.com/shorts/E_IvBOfvvkw",
+      "youtube_published_at": null,
+      "source": "youtube_channel",
+      "synced_at": "2026-12-16T03:28:48.387685+00:00"
     },
     {
       "id": "49105776619-short-3",
@@ -142,7 +152,12 @@
       "status": "approved",
       "source_run_id": 49105776619,
       "short_number": 3,
-      "approved_at": "2026-12-13T12:23:30.913709+00:00"
+      "approved_at": "2026-12-13T12:23:30.913709+00:00",
+      "youtube_id": "_un2tuRSvYU",
+      "youtube_url": "https://www.youtube.com/shorts/_un2tuRSvYU",
+      "youtube_published_at": null,
+      "source": "youtube_channel",
+      "synced_at": "2026-12-16T03:28:48.387685+00:00"
     },
     {
       "id": "silver-palace-chega-gratis-em-14-de-dezembro-approved-48956029990-short-1",
