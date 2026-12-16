@@ -1,7 +1,7 @@
 {
   "version": 2,
   "source_channel": "https://www.youtube.com/@Radardosgamesbr/shorts",
-  "updated_at": "2026-12-16T03:28:48.387685+00:00",
+  "updated_at": "2026-12-16T14:44:28.970447+00:00",
   "items": [
     {
       "id": "genesis-maidens-dlc-de-echoes-of-aincrad-chega-dia-18-approved-49562292741-short-1",
@@ -83,9 +83,13 @@
       "source_run_id": 49273699124,
       "short_number": 1,
       "approved_at": "2026-12-14T12:04:03.479157+00:00",
-      "source": "approved_production_artifact_auto",
+      "source": "youtube_channel",
       "media_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/nioh-3-o-dlc-final-chega-amanha-49273699124-short-1.mp4",
-      "thumbnail_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/nioh-3-o-dlc-final-chega-amanha-49273699124-short-1.jpg"
+      "thumbnail_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/nioh-3-o-dlc-final-chega-amanha-49273699124-short-1.jpg",
+      "youtube_id": "SQN_bIY0YrQ",
+      "youtube_url": "https://www.youtube.com/shorts/SQN_bIY0YrQ",
+      "youtube_published_at": null,
+      "synced_at": "2026-12-16T14:44:28.970447+00:00"
     },
     {
       "id": "nioh-3-o-dlc-final-chega-amanha-approved-49273699124-short-2",
@@ -95,9 +99,13 @@
       "source_run_id": 49273699124,
       "short_number": 2,
       "approved_at": "2026-12-14T12:04:03.479157+00:00",
-      "source": "approved_production_artifact_auto",
+      "source": "youtube_channel",
       "media_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/nioh-3-o-dlc-final-chega-amanha-49273699124-short-2.mp4",
-      "thumbnail_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/nioh-3-o-dlc-final-chega-amanha-49273699124-short-2.jpg"
+      "thumbnail_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/nioh-3-o-dlc-final-chega-amanha-49273699124-short-2.jpg",
+      "youtube_id": "WmgU8_dfYik",
+      "youtube_url": "https://www.youtube.com/shorts/WmgU8_dfYik",
+      "youtube_published_at": null,
+      "synced_at": "2026-12-16T14:44:28.970447+00:00"
     },
     {
       "id": "nioh-3-o-dlc-final-chega-amanha-approved-49273699124-short-3",
@@ -107,9 +115,13 @@
       "source_run_id": 49273699124,
       "short_number": 3,
       "approved_at": "2026-12-14T12:04:03.479157+00:00",
-      "source": "approved_production_artifact_auto",
+      "source": "youtube_channel",
       "media_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/nioh-3-o-dlc-final-chega-amanha-49273699124-short-3.mp4",
-      "thumbnail_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/nioh-3-o-dlc-final-chega-amanha-49273699124-short-3.jpg"
+      "thumbnail_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/nioh-3-o-dlc-final-chega-amanha-49273699124-short-3.jpg",
+      "youtube_id": "k8e2cRL26Vg",
+      "youtube_url": "https://www.youtube.com/shorts/k8e2cRL26Vg",
+      "youtube_published_at": null,
+      "synced_at": "2026-12-16T14:44:28.970447+00:00"
     },
     {
       "id": "49105776619-short-1",

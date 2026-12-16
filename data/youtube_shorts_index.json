@@ -1,11 +1,29 @@
 {
   "channel": "https://www.youtube.com/@Radardosgamesbr",
   "shorts_url": "https://www.youtube.com/@Radardosgamesbr/shorts",
-  "updated_at": "2026-12-16T03:28:48.387685+00:00",
-  "total_discovered": 286,
-  "ready_for_tiktok": 78,
+  "updated_at": "2026-12-16T14:44:28.970447+00:00",
+  "total_discovered": 289,
+  "ready_for_tiktok": 81,
   "waiting_media": [],
   "items": [
+    {
+      "youtube_id": "SQN_bIY0YrQ",
+      "youtube_url": "https://www.youtube.com/shorts/SQN_bIY0YrQ",
+      "title": "Nioh 3: o DLC final chega amanhã",
+      "status": "approved"
+    },
+    {
+      "youtube_id": "WmgU8_dfYik",
+      "youtube_url": "https://www.youtube.com/shorts/WmgU8_dfYik",
+      "title": "Amakusa Shiro estreia em Bloody Insurrection",
+      "status": "approved"
+    },
+    {
+      "youtube_id": "k8e2cRL26Vg",
+      "youtube_url": "https://www.youtube.com/shorts/k8e2cRL26Vg",
+      "title": "Nioh's Journey: o novo desafio de Nioh 3",
+      "status": "approved"
+    },
     {
       "youtube_id": "afc6WxhNOFU",
       "youtube_url": "https://www.youtube.com/shorts/afc6WxhNOFU",
