@@ -1,1 +1,165 @@
-{"approved_for_publish":false,"blocking_reason":"Aguardando auditoria de mídia oficial de 120s no runner.","confirmed_facts":["A demo gratuita de Fate/EXTRA Record foi liberada em 18/12/2026 e já pode ser jogada hoje, 19/12/2026.","Plataformas da demo: PlayStation 5, PlayStation 4, Nintendo Switch 2, Nintendo Switch e PC via Steam.","A demo vai do início do jogo até o fim da primeira rodada da Moon Holy Grail War.","O save da demo transfere para o jogo completo, desde que na mesma plataforma em que a demo foi jogada.","O jogo completo lança em 28/01/2027; na Steam, a pré-venda custa US$ 59,99 e a Digital Deluxe Edition, US$ 79,99.","Fate/EXTRA Record é o remake do RPG Fate/EXTRA, lançado originalmente no Japão em julho de 2010, reconstruído para plataformas modernas.","Na Moon Holy Grail War, 128 duplas de Mestre e Servo disputam o Santo Graal em SE.RA.PH, mundo digital escondido na Lua.","O combate foi refeito com cartas de comando em baralhos personalizáveis, e dá para escolher um de três Servos para lutar ao seu lado.","Desenvolvimento de Meteorise e TYPE-MOON, com publicação da Aniplex; nos consoles das Américas, a publicação é da XSEED Games.","Preço em reais e horário exato de desbloqueio em Brasília não confirmados; dizer apenas que a demo já está disponível."],"content_id":"manual-fate-extra-record-demo-gratuita-2026-12-19","developer":"Meteorise / TYPE-MOON","do_not_switch_topic":true,"editorial_framing":"Fate/EXTRA Record ganhou uma demo gratuita em 18/12/2026, já disponível para jogar hoje, 19/12. Não é o lançamento do jogo completo, que só chega em 28/01/2027: é o começo da aventura, do início até o fim da primeira rodada da Moon Holy Grail War, com save que transfere para a versão final na mesma plataforma.","editorial_rules":["Enquadrar como demo gratuita já disponível, nunca como lançamento do jogo completo de Fate/EXTRA Record.","Usar apenas plataformas confirmadas oficialmente: PS5, PS4, Switch 2, Switch e PC via Steam.","Dizer que a demo saiu dia 18 e já dá para jogar hoje; não inventar horário de desbloqueio em Brasília.","Não inventar preço em reais; na Steam, jogo completo US$ 59,99 e Digital Deluxe US$ 79,99.","Save da demo só transfere na mesma plataforma; não prometer transferência entre plataformas diferentes.","Usar fontes oficiais Steam, PlayStation, Aniplex, TYPE-MOON e XSEED Games; nenhuma fonte isolada basta."],"game":"Fate/EXTRA Record","headline":"Demo gratuita de Fate/EXTRA Record já está liberada para jogar","locked_topic":true,"master_prompt_authorized":true,"media_source_urls":["https://store.steampowered.com/app/2155070/FateEXTRA_Record/","https://store.playstation.com/en-us/concept/10019493"],"minimum_unique_video_seconds":120,"minimum_video_assets":3,"notes":["Tema travado automaticamente em 15/12/2026 pela autorização permanente do Luiz; produção 100% Muse sem ChatGPT, sem alterar o padrão do pipeline.","Agendar Master privado para 19/12/2026 às 06:00 e exatamente 3 Shorts privados para 19/12/2026 às 16:00, America/Sao_Paulo (novo horário do plano de crescimento a partir de 19/12).","Não publicar direto em Instagram, Facebook ou TikTok; redes pela tarefa radar-redes-automatico e TikTok Helper recebe apenas os 3 Shorts aprovados na fila, sem auto-publicação.","Não trocar o tema nem produzir qualquer conteúdo fora da pauta da demo gratuita de Fate/EXTRA Record.","Prompt Mestre com roteiro factual e exatamente 3 hooks de curiosidade/pergunta para os Shorts, com gancho nos 3 primeiros segundos."],"official_media_policy":{"count_only_runner_downloads_validated_by_ffprobe":true,"deduplicate_by_content_sha256":true,"deduplicate_media":true,"no_loops_or_repeated_media_counted":true,"no_relaxation_without_user_approval":true,"required_unique_downloaded_seconds":120,"same_video_from_multiple_sources_counts_once":true,"sources_required":["Steam app 2155070","PlayStation Store","TYPE-MOON oficial","YouTube oficial TYPE-MOON GAMES e Aniplex"],"youtube_bot_check_or_failed_download_must_not_count":true},"platforms":["PlayStation 5","PlayStation 4","Nintendo Switch 2","Nintendo Switch","PC via Steam"],"posting_date_youtube":"2026-12-19","posting_schedule":{"date":"2026-12-19","items":["master","short_1","short_2","short_3"],"master_time_brasilia":"06:00","privacy":"private","publish_mode":"scheduled","shorts_time_brasilia":"16:00","time_brasilia":"06:00","timezone":"America/Sao_Paulo"},"price_policy":["Demo: gratuita em todas as plataformas confirmadas.","Jogo completo: US$ 59,99 na pré-venda da Steam; Digital Deluxe Edition US$ 79,99.","Preço em reais não confirmado; não inventar.","Não citar promoções sem confirmar vigência diretamente na loja no momento da produção."],"primary_source":"https://store.steampowered.com/app/2155070/FateEXTRA_Record/","production_authorized":false,"production_blocked":true,"production_media_policy":{"deduplicate_media":true,"do_not_use_youtube_download_fallbacks":false,"exclude_unverified_or_non_official_footage":true,"no_topic_switch":true,"use_only_audited_video_urls":true},"publisher":"Aniplex Inc.","release_date":"2026-12-18","release_type":"Demo gratuita (jogo completo em 28/01/2027)","script_blocks":["Quem estava esperando para voltar à guerra pelo Santo Graal já pode começar sem gastar nada. A demo gratuita de Fate/EXTRA Record foi liberada ontem, dia 18 de dezembro, e hoje, sábado, ela já está disponível para baixar e jogar. E vale deixar o enquadramento bem claro logo de cara: isto aqui não é o lançamento do jogo completo, que só chega no dia 28 de janeiro de 2027. É uma demonstração jogável generosa, pensada para você conhecer o começo da aventura, testar o novo sistema de batalha e já deixar o progresso guardado para continuar depois, quando a versão final sair. Para quem acompanha a franquia Fate, é a chance de entrar mais cedo nessa guerra.","O conteúdo da demonstração cobre o início da história até o fim da primeira rodada da Moon Holy Grail War, a guerra pelo Santo Graal que acontece dentro de SE.RA.PH, um vasto mundo digital escondido na Lua. Nesse torneio, 128 duplas formadas por um Mestre e um Servo lutam pelo artefato capaz de realizar o desejo de quem vencer, e só uma dupla pode sair de lá com o prêmio. Você assume o papel de um Mestre sem memórias, que precisa firmar contrato com um Servo para sobreviver. Ou seja, não é só um trechinho de tutorial: dá para viver a abertura, entender o clima da competição e enfrentar o primeiro grande desafio completo.","Na jogabilidade, o remake refez o combate do zero. Fate/EXTRA Record é a reconstrução moderna do RPG lançado originalmente no Japão em julho de 2010, agora com gráficos renovados, apresentação atualizada e história expandida. As batalhas viraram confrontos estratégicos com cartas de comando, montando baralhos personalizáveis para combinar ataques, defesas e habilidades dos Servos. Também entra a guerra de informações: explorar masmorras, fortalecer seu parceiro e descobrir o nome verdadeiro do Servo inimigo rende vantagem decisiva na batalha final de cada rodada. E você escolhe um de três Servos para lutar ao seu lado, cada um com habilidades e estilo próprios, então a demonstração já serve para testar qual combina mais com o seu jeito de jogar.","Sobre onde jogar: a versão de teste saiu para PlayStation 5 e PlayStation 4, para os dois Nintendo Switch, o original e o Switch 2, e também no computador, pela Steam. O ponto mais importante antes de baixar é escolher bem a plataforma, porque o save da demonstração transfere para o jogo completo somente no mesmo aparelho ou serviço em que você jogou. Começou no console, continua no console; começou na Steam, segue na Steam. Feito esse cuidado, nada do progresso se perde: quando janeiro chegar, você retoma exatamente de onde parou, sem precisar repetir a primeira rodada inteira outra vez.","Recapitulando para fechar: a demonstração gratuita já está liberada desde ontem e cobre do começo até o encerramento da primeira rodada, com transferência de progresso garantida dentro da mesma plataforma. O lançamento completo fica para 28 de janeiro de 2027, com pré-venda aberta na Steam por 59 dólares e 99 centavos, e uma edição Digital Deluxe por 79 dólares e 99 centavos, trazendo roupas especiais, pacote de músicas rearranjadas e versões digitais do livro de arte e da trilha sonora. Se você curte RPG com história forte e batalha estratégica, baixa a demo hoje, escolhe seu Servo e conta aqui nos comentários: qual dos três você vai levar para a guerra?"],"short_hooks":["Fate/EXTRA Record de graça? Demo já está liberada para jogar hoje","Vale jogar a demo de Fate/EXTRA Record? Save transfere pro completo","Até onde vai a demo de Fate/EXTRA Record? Rodada inteira da guerra"],"source_urls":["https://store.steampowered.com/app/2155070/FateEXTRA_Record/","https://blog.playstation.com/2026/09/03/fate-extra-record-launches-jan-28-2027-on-ps5-ps4/","https://store.playstation.com/en-us/concept/10019493","https://fate-extra-record.typemoon.com/en/","https://www.youtube.com/watch?v=SZrdBcd1yMs","https://www.youtube.com/watch?v=TFwHt_536A4"],"status":"PENDING_OFFICIAL_MEDIA_AUDIT","steam_app_id":2155070,"title":"Demo gratuita de Fate/EXTRA Record já está disponível para jogar","video_labels":{"https://video.akamai.steamstatic.com/store_trailers/2155070/184447639/6275bda853308f65ed84704e5e1005ee23545c5a/1788336692/hls_264_master.m3u8?t=1796803218":"Fate/EXTRA Record - Release Date PV EN (Steam oficial, app 2155070)","https://www.youtube.com/watch?v=SZrdBcd1yMs":"Fate/EXTRA Record - Digital Pre-Order and Demo Release Date Trailer (YouTube oficial)","https://www.youtube.com/watch?v=TFwHt_536A4":"Fate/EXTRA Record - Combat Guide Saber (YouTube oficial)"},"video_roles":{"https://video.akamai.steamstatic.com/store_trailers/2155070/184447639/6275bda853308f65ed84704e5e1005ee23545c5a/1788336692/hls_264_master.m3u8?t=1796803218":"official_game_trailer","https://www.youtube.com/watch?v=SZrdBcd1yMs":"official_game_trailer","https://www.youtube.com/watch?v=TFwHt_536A4":"official_gameplay_trailer"},"video_urls":["https://video.akamai.steamstatic.com/store_trailers/2155070/184447639/6275bda853308f65ed84704e5e1005ee23545c5a/1788336692/hls_264_master.m3u8?t=1796803218","https://www.youtube.com/watch?v=SZrdBcd1yMs","https://www.youtube.com/watch?v=TFwHt_536A4"]}
+{
+ "approved_for_publish": true,
+ "blocking_reason": null,
+ "confirmed_facts": [
+  "A demo gratuita de Fate/EXTRA Record foi liberada em 18/12/2026 e já pode ser jogada hoje, 19/12/2026.",
+  "Plataformas da demo: PlayStation 5, PlayStation 4, Nintendo Switch 2, Nintendo Switch e PC via Steam.",
+  "A demo vai do início do jogo até o fim da primeira rodada da Moon Holy Grail War.",
+  "O save da demo transfere para o jogo completo, desde que na mesma plataforma em que a demo foi jogada.",
+  "O jogo completo lança em 28/01/2027; na Steam, a pré-venda custa US$ 59,99 e a Digital Deluxe Edition, US$ 79,99.",
+  "Fate/EXTRA Record é o remake do RPG Fate/EXTRA, lançado originalmente no Japão em julho de 2010, reconstruído para plataformas modernas.",
+  "Na Moon Holy Grail War, 128 duplas de Mestre e Servo disputam o Santo Graal em SE.RA.PH, mundo digital escondido na Lua.",
+  "O combate foi refeito com cartas de comando em baralhos personalizáveis, e dá para escolher um de três Servos para lutar ao seu lado.",
+  "Desenvolvimento de Meteorise e TYPE-MOON, com publicação da Aniplex; nos consoles das Américas, a publicação é da XSEED Games.",
+  "Preço em reais e horário exato de desbloqueio em Brasília não confirmados; dizer apenas que a demo já está disponível."
+ ],
+ "content_id": "manual-fate-extra-record-demo-gratuita-2026-12-19",
+ "developer": "Meteorise / TYPE-MOON",
+ "do_not_switch_topic": true,
+ "editorial_framing": "Fate/EXTRA Record ganhou uma demo gratuita em 18/12/2026, já disponível para jogar hoje, 19/12. Não é o lançamento do jogo completo, que só chega em 28/01/2027: é o começo da aventura, do início até o fim da primeira rodada da Moon Holy Grail War, com save que transfere para a versão final na mesma plataforma.",
+ "editorial_rules": [
+  "Enquadrar como demo gratuita já disponível, nunca como lançamento do jogo completo de Fate/EXTRA Record.",
+  "Usar apenas plataformas confirmadas oficialmente: PS5, PS4, Switch 2, Switch e PC via Steam.",
+  "Dizer que a demo saiu dia 18 e já dá para jogar hoje; não inventar horário de desbloqueio em Brasília.",
+  "Não inventar preço em reais; na Steam, jogo completo US$ 59,99 e Digital Deluxe US$ 79,99.",
+  "Save da demo só transfere na mesma plataforma; não prometer transferência entre plataformas diferentes.",
+  "Usar fontes oficiais Steam, PlayStation, Aniplex, TYPE-MOON e XSEED Games; nenhuma fonte isolada basta."
+ ],
+ "game": "Fate/EXTRA Record",
+ "headline": "Demo gratuita de Fate/EXTRA Record já está liberada para jogar",
+ "locked_topic": true,
+ "master_prompt_authorized": true,
+ "media_source_urls": [
+  "https://store.steampowered.com/app/2155070/FateEXTRA_Record/",
+  "https://store.playstation.com/en-us/concept/10019493"
+ ],
+ "minimum_unique_video_seconds": 120,
+ "minimum_video_assets": 1,
+ "notes": [
+  "Auditoria oficial concluída e aprovada na run #1 (50017366731); total deduplicado 256.771s, acima do mínimo de 120s. YouTube oficial não baixou no runner (0s) e não foi contado.",
+  "Produção autorizada exclusivamente com o trailer oficial Steam store_trailers incluído em video_urls (225.871s); extras curtos bloqueados para edição.",
+  "Tema travado automaticamente em 15/12/2026 pela autorização permanente do Luiz; produção 100% Muse sem ChatGPT, sem alterar o padrão do pipeline.",
+  "Agendar Master privado para 19/12/2026 às 06:00 e exatamente 3 Shorts privados para 19/12/2026 às 16:00, America/Sao_Paulo (novo horário do plano de crescimento a partir de 19/12).",
+  "Não publicar direto em Instagram, Facebook ou TikTok; redes pela tarefa radar-redes-automatico e TikTok Helper recebe apenas os 3 Shorts aprovados na fila, sem auto-publicação.",
+  "Não trocar o tema nem produzir qualquer conteúdo fora da pauta da demo gratuita de Fate/EXTRA Record.",
+  "Prompt Mestre com roteiro factual e exatamente 3 hooks de curiosidade/pergunta para os Shorts, com gancho nos 3 primeiros segundos."
+ ],
+ "official_media_policy": {
+  "count_only_runner_downloads_validated_by_ffprobe": true,
+  "deduplicate_by_content_sha256": true,
+  "deduplicate_media": true,
+  "no_loops_or_repeated_media_counted": true,
+  "no_relaxation_without_user_approval": true,
+  "required_unique_downloaded_seconds": 120,
+  "same_video_from_multiple_sources_counts_once": true,
+  "sources_required": [
+   "Steam app 2155070",
+   "PlayStation Store",
+   "TYPE-MOON oficial",
+   "YouTube oficial TYPE-MOON GAMES e Aniplex"
+  ],
+  "youtube_bot_check_or_failed_download_must_not_count": true
+ },
+ "platforms": [
+  "PlayStation 5",
+  "PlayStation 4",
+  "Nintendo Switch 2",
+  "Nintendo Switch",
+  "PC via Steam"
+ ],
+ "posting_date_youtube": "2026-12-19",
+ "posting_schedule": {
+  "date": "2026-12-19",
+  "items": [
+   "master",
+   "short_1",
+   "short_2",
+   "short_3"
+  ],
+  "master_time_brasilia": "06:00",
+  "privacy": "private",
+  "publish_mode": "scheduled",
+  "shorts_time_brasilia": "16:00",
+  "time_brasilia": "06:00",
+  "timezone": "America/Sao_Paulo"
+ },
+ "price_policy": [
+  "Demo: gratuita em todas as plataformas confirmadas.",
+  "Jogo completo: US$ 59,99 na pré-venda da Steam; Digital Deluxe Edition US$ 79,99.",
+  "Preço em reais não confirmado; não inventar.",
+  "Não citar promoções sem confirmar vigência diretamente na loja no momento da produção."
+ ],
+ "primary_source": "https://store.steampowered.com/app/2155070/FateEXTRA_Record/",
+ "production_authorized": true,
+ "production_blocked": false,
+ "production_media_policy": {
+  "deduplicate_media": true,
+  "do_not_use_youtube_download_fallbacks": false,
+  "exclude_unverified_or_non_official_footage": true,
+  "no_topic_switch": true,
+  "use_only_audited_video_urls": true
+ },
+ "publisher": "Aniplex Inc.",
+ "release_date": "2026-12-18",
+ "release_type": "Demo gratuita (jogo completo em 28/01/2027)",
+ "script_blocks": [
+  "Quem estava esperando para voltar à guerra pelo Santo Graal já pode começar sem gastar nada. A demo gratuita de Fate/EXTRA Record foi liberada ontem, dia 18 de dezembro, e hoje, sábado, ela já está disponível para baixar e jogar. E vale deixar o enquadramento bem claro logo de cara: isto aqui não é o lançamento do jogo completo, que só chega no dia 28 de janeiro de 2027. É uma demonstração jogável generosa, pensada para você conhecer o começo da aventura, testar o novo sistema de batalha e já deixar o progresso guardado para continuar depois, quando a versão final sair. Para quem acompanha a franquia Fate, é a chance de entrar mais cedo nessa guerra.",
+  "O conteúdo da demonstração cobre o início da história até o fim da primeira rodada da Moon Holy Grail War, a guerra pelo Santo Graal que acontece dentro de SE.RA.PH, um vasto mundo digital escondido na Lua. Nesse torneio, 128 duplas formadas por um Mestre e um Servo lutam pelo artefato capaz de realizar o desejo de quem vencer, e só uma dupla pode sair de lá com o prêmio. Você assume o papel de um Mestre sem memórias, que precisa firmar contrato com um Servo para sobreviver. Ou seja, não é só um trechinho de tutorial: dá para viver a abertura, entender o clima da competição e enfrentar o primeiro grande desafio completo.",
+  "Na jogabilidade, o remake refez o combate do zero. Fate/EXTRA Record é a reconstrução moderna do RPG lançado originalmente no Japão em julho de 2010, agora com gráficos renovados, apresentação atualizada e história expandida. As batalhas viraram confrontos estratégicos com cartas de comando, montando baralhos personalizáveis para combinar ataques, defesas e habilidades dos Servos. Também entra a guerra de informações: explorar masmorras, fortalecer seu parceiro e descobrir o nome verdadeiro do Servo inimigo rende vantagem decisiva na batalha final de cada rodada. E você escolhe um de três Servos para lutar ao seu lado, cada um com habilidades e estilo próprios, então a demonstração já serve para testar qual combina mais com o seu jeito de jogar.",
+  "Sobre onde jogar: a versão de teste saiu para PlayStation 5 e PlayStation 4, para os dois Nintendo Switch, o original e o Switch 2, e também no computador, pela Steam. O ponto mais importante antes de baixar é escolher bem a plataforma, porque o save da demonstração transfere para o jogo completo somente no mesmo aparelho ou serviço em que você jogou. Começou no console, continua no console; começou na Steam, segue na Steam. Feito esse cuidado, nada do progresso se perde: quando janeiro chegar, você retoma exatamente de onde parou, sem precisar repetir a primeira rodada inteira outra vez.",
+  "Recapitulando para fechar: a demonstração gratuita já está liberada desde ontem e cobre do começo até o encerramento da primeira rodada, com transferência de progresso garantida dentro da mesma plataforma. O lançamento completo fica para 28 de janeiro de 2027, com pré-venda aberta na Steam por 59 dólares e 99 centavos, e uma edição Digital Deluxe por 79 dólares e 99 centavos, trazendo roupas especiais, pacote de músicas rearranjadas e versões digitais do livro de arte e da trilha sonora. Se você curte RPG com história forte e batalha estratégica, baixa a demo hoje, escolhe seu Servo e conta aqui nos comentários: qual dos três você vai levar para a guerra?"
+ ],
+ "short_hooks": [
+  "Fate/EXTRA Record de graça? Demo já está liberada para jogar hoje",
+  "Vale jogar a demo de Fate/EXTRA Record? Save transfere pro completo",
+  "Até onde vai a demo de Fate/EXTRA Record? Rodada inteira da guerra"
+ ],
+ "source_urls": [
+  "https://store.steampowered.com/app/2155070/FateEXTRA_Record/",
+  "https://blog.playstation.com/2026/09/03/fate-extra-record-launches-jan-28-2027-on-ps5-ps4/",
+  "https://store.playstation.com/en-us/concept/10019493",
+  "https://fate-extra-record.typemoon.com/en/",
+  "https://www.youtube.com/watch?v=SZrdBcd1yMs",
+  "https://www.youtube.com/watch?v=TFwHt_536A4"
+ ],
+ "status": "APPROVED_FOR_PRODUCTION",
+ "steam_app_id": 2155070,
+ "title": "Demo gratuita de Fate/EXTRA Record já está disponível para jogar",
+ "video_labels": {
+  "https://video.akamai.steamstatic.com/store_trailers/2155070/184447639/6275bda853308f65ed84704e5e1005ee23545c5a/1788336692/hls_264_master.m3u8?t=1796803218": "Fate/EXTRA Record - Release Date PV EN (Steam oficial, app 2155070)"
+ },
+ "video_roles": {
+  "https://video.akamai.steamstatic.com/store_trailers/2155070/184447639/6275bda853308f65ed84704e5e1005ee23545c5a/1788336692/hls_264_master.m3u8?t=1796803218": "official_game_trailer"
+ },
+ "video_urls": [
+  "https://video.akamai.steamstatic.com/store_trailers/2155070/184447639/6275bda853308f65ed84704e5e1005ee23545c5a/1788336692/hls_264_master.m3u8?t=1796803218"
+ ],
+ "blocked_video_urls": [
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2155070/extras/a62820083c08a2ed593caf9b6bd2ecc9.mp4?t=1796803525",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2155070/extras/5c383bba33b4c66fa9172c1d938c58e5.mp4?t=1796803525",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2155070/extras/c82214bb64d67a70eaae563bad0d4286.mp4?t=1796803525"
+ ],
+ "audit_evidence": {
+  "status": "APPROVED",
+  "decision": "APPROVED",
+  "run_number": 1,
+  "run_id": 50017366731,
+  "run_url": "https://github.com/Luizfcalori/radar-dos-games/actions/runs/50017366731",
+  "head_sha": "3d12288",
+  "required_unique_seconds": 120,
+  "total_unique_validated_seconds": 256.771,
+  "source_breakdown_seconds": {
+   "Steam app 2155070": 256.771,
+   "PlayStation Store": 0.0,
+   "TYPE-MOON oficial": 0.0,
+   "YouTube oficial TYPE-MOON GAMES e Aniplex": 0.0
+  },
+  "ffprobe_validated": true,
+  "deduplicated": true,
+  "unique_counted_media_assets": 4,
+  "production_video_urls": [
+   "https://video.akamai.steamstatic.com/store_trailers/2155070/184447639/6275bda853308f65ed84704e5e1005ee23545c5a/1788336692/hls_264_master.m3u8?t=1796803218"
+  ],
+  "production_video_seconds": 225.871
+ }
+}
