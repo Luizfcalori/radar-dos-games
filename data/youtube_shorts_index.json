@@ -1,10 +1,16 @@
 {
   "channel": "https://www.youtube.com/@Radardosgamesbr",
   "shorts_url": "https://www.youtube.com/@Radardosgamesbr/shorts",
-  "updated_at": "2026-12-17T15:31:08.630728+00:00",
-  "total_discovered": 292,
+  "updated_at": "2026-12-17T19:57:39.690108+00:00",
+  "total_discovered": 293,
   "ready_for_tiktok": 84,
-  "waiting_media": [],
+  "waiting_media": [
+    {
+      "youtube_id": "skYWwQkt2kg",
+      "title": "🚀 Vem pro Muse comigo! Código: 1NXEW2",
+      "reason": "original_media_not_recovered_yet"
+    }
+  ],
   "items": [
     {
       "youtube_id": "MEUs0jn9k5I",
@@ -1757,6 +1763,12 @@
       "youtube_url": "https://www.youtube.com/shorts/krjnB6c0KvE",
       "title": "MARCUS E DOM ESTÃO DE VOLTA! 🔥 Gears of War: E-Day",
       "status": "published"
+    },
+    {
+      "youtube_id": "skYWwQkt2kg",
+      "youtube_url": "https://www.youtube.com/shorts/skYWwQkt2kg",
+      "title": "🚀 Vem pro Muse comigo! Código: 1NXEW2",
+      "status": "waiting_media"
     }
   ]
 }
