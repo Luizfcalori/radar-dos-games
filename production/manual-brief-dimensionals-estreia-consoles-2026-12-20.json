@@ -1,6 +1,47 @@
 {
-  "approved_for_publish": false,
-  "blocking_reason": "Aguardando auditoria de mídia oficial com pelo menos 120 segundos únicos baixáveis no runner.",
+  "approved_for_publish": true,
+  "audit_evidence": {
+    "decision": "APPROVED",
+    "deduplicated": true,
+    "ffprobe_validated": true,
+    "head_sha": "c5c7ba1",
+    "note": "Gate aprovado com 673.17s únicos (16 assets). Produção liberada só com 3 trailers Steam store_trailers distintos (126.784+52.416+60.014=239.214s); extras curtos, trailer Steam duplicado de mesmo conteúdo, e assets PS/Xbox bloqueados para evitar duplicação de idioma/edição. YouTube oficial 0s no runner, não contado.",
+    "production_video_seconds": 239.214,
+    "production_video_urls": [
+      "https://video.fastly.steamstatic.com/store_trailers/2856450/674569/f6facd32171a65b6e05320ded8cbaa87a000fd33/1750820707/hls_264_master.m3u8?t=1724184476",
+      "https://video.fastly.steamstatic.com/store_trailers/2856450/842070/c41462da8feb8f172701d7f29f0dd05301e1dc18/1750820712/hls_264_master.m3u8?t=1745919187",
+      "https://video.fastly.steamstatic.com/store_trailers/2856450/770586/55f6d975ccaabe9727e8fcbcbeb845ad46c83b9a/1750820708/hls_264_master.m3u8?t=1728688713"
+    ],
+    "required_unique_seconds": 120,
+    "run_id": 50262872806,
+    "run_number": 1,
+    "run_url": "https://github.com/Luizfcalori/radar-dos-games/actions/runs/50262872806",
+    "source_breakdown_seconds": {
+      "PlayStation Store": 64.619,
+      "Steam app 2856450": 408.685,
+      "Xbox Store": 199.866,
+      "YouTube oficial": 0.0
+    },
+    "status": "APPROVED",
+    "total_unique_validated_seconds": 673.17,
+    "unique_counted_media_assets": 16
+  },
+  "blocked_video_urls": [
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2856450/extras/235c564e6b5534084c85024dd826fa1b.mp4?t=1746057103",
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2856450/extras/a18b54d7604871767e5505df3644b6ef.mp4?t=1746057103",
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2856450/extras/916d380bf1aedcc16a19112e8012985b.mp4?t=1746057103",
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2856450/extras/cb86a8c5200d00648235a661a2ac9653.mp4?t=1746057103",
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2856450/extras/4b13ea63dced3df6b6cd51c79cf0c4a2.mp4?t=1746057103",
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2856450/extras/d84df2910eccd8b998a60df540a4ff46.mp4?t=1746057103",
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2856450/extras/dcae41073c4a8049346240b175a50943.mp4?t=1746057103",
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2856450/extras/e5840f2093a101ee7a87db7d287d8e94.mp4?t=1746057103",
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2856450/extras/c491523ff5b7f22881498d56c49048e4.mp4?t=1746057103",
+    "https://video.fastly.steamstatic.com/store_trailers/2856450/787674/f6facd32171a65b6e05320ded8cbaa87a000fd33/1750820710/hls_264_master.m3u8?t=1732027158",
+    "https://vulcan.dl.playstation.net/img/rnd/202611/2009/9e0bbc4b541173400584b6eb098efe362a750ccb79db3982.mp4",
+    "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/13817815791086913/85351943-56b7-4fc7-970a-7bb218dd479c/manifest.m3u8",
+    "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/13817815791086913/dc3a15f2-30cc-4436-9c17-cf0a4b8a1249/manifest.m3u8"
+  ],
+  "blocking_reason": null,
   "confirmed_facts": [
     "Dimensionals estreou nos consoles em 18/12/2026 no PlayStation 5, Xbox Series X|S e Xbox One, com publicação da Hidden Trap; a versão de Nintendo Switch ficou para 2027.",
     "Não é jogo novo: no PC via Steam, entrou em acesso antecipado em 18/11/2024 e teve lançamento completo em 29/04/2025, por US$ 19,99 na Steam (app 2856450).",
@@ -34,14 +75,15 @@
     "https://news.xbox.com/en-us/2026/12/11/next-week-on-xbox-new-games-for-december-14-to-18/"
   ],
   "minimum_unique_video_seconds": 120,
-  "minimum_video_assets": 1,
+  "minimum_video_assets": 3,
   "notes": [
     "Tema travado automaticamente em 17/12/2026 pela autorização permanente do Luiz; produção 100% Muse sem ChatGPT, sem alterar o padrão do pipeline.",
     "Agendar Master privado para 20/12/2026 às 06:00 e exatamente 3 Shorts privados para 20/12/2026 às 16:00, America/Sao_Paulo.",
     "Não publicar direto em Instagram, Facebook ou TikTok; redes pela tarefa radar-redes-automatico e TikTok Helper recebe apenas os 3 Shorts aprovados na fila, sem auto-publicação.",
     "Não trocar o tema nem produzir conteúdo fora da pauta da estreia de Dimensionals nos consoles.",
     "Prompt Mestre com roteiro factual e exatamente 3 hooks de curiosidade/pergunta para os Shorts, com gancho nos 3 primeiros segundos.",
-    "Aguardando auditoria oficial de 120s antes de liberar produção."
+    "Auditoria oficial aprovada na run #1 (50262872806): 673.17s únicos, acima do mínimo de 120s. YouTube oficial não baixou no runner (0s) e não foi contado.",
+    "Produção autorizada exclusivamente com os 3 trailers oficiais Steam em video_urls (239.214s); demais assets contados bloqueados para edição."
   ],
   "official_media_policy": {
     "count_only_runner_downloads_validated_by_ffprobe": true,
@@ -87,8 +129,8 @@
     "Não citar promoções sem confirmar vigência diretamente na loja no momento da produção."
   ],
   "primary_source": "https://store.steampowered.com/app/2856450/",
-  "production_authorized": false,
-  "production_blocked": true,
+  "production_authorized": true,
+  "production_blocked": false,
   "production_media_policy": {
     "deduplicate_media": true,
     "do_not_use_youtube_download_fallbacks": false,
@@ -119,10 +161,22 @@
     "https://www.youtube.com/watch?v=Ue7lWPaGZBw",
     "https://www.gematsu.com/2026/11/dimensionals-coming-to-ps5-xbox-series-and-xbox-one-on-december-18-switch-in-2027"
   ],
-  "status": "AWAITING_OFFICIAL_MEDIA_AUDIT",
+  "status": "APPROVED_FOR_PRODUCTION",
   "steam_app_id": 2856450,
   "title": "Dimensionals chegou aos consoles: estreia no PS5 e Xbox já está liberada",
-  "video_labels": {},
-  "video_roles": {},
-  "video_urls": []
+  "video_labels": {
+    "https://video.fastly.steamstatic.com/store_trailers/2856450/674569/f6facd32171a65b6e05320ded8cbaa87a000fd33/1750820707/hls_264_master.m3u8?t=1724184476": "Dimensionals - trailer oficial Steam 1 (app 2856450, 126.784s)",
+    "https://video.fastly.steamstatic.com/store_trailers/2856450/770586/55f6d975ccaabe9727e8fcbcbeb845ad46c83b9a/1750820708/hls_264_master.m3u8?t=1728688713": "Dimensionals - trailer oficial Steam 3 (app 2856450, 60.014s)",
+    "https://video.fastly.steamstatic.com/store_trailers/2856450/842070/c41462da8feb8f172701d7f29f0dd05301e1dc18/1750820712/hls_264_master.m3u8?t=1745919187": "Dimensionals - trailer oficial Steam 2 (app 2856450, 52.416s)"
+  },
+  "video_roles": {
+    "https://video.fastly.steamstatic.com/store_trailers/2856450/674569/f6facd32171a65b6e05320ded8cbaa87a000fd33/1750820707/hls_264_master.m3u8?t=1724184476": "official_game_trailer",
+    "https://video.fastly.steamstatic.com/store_trailers/2856450/770586/55f6d975ccaabe9727e8fcbcbeb845ad46c83b9a/1750820708/hls_264_master.m3u8?t=1728688713": "official_game_trailer",
+    "https://video.fastly.steamstatic.com/store_trailers/2856450/842070/c41462da8feb8f172701d7f29f0dd05301e1dc18/1750820712/hls_264_master.m3u8?t=1745919187": "official_game_trailer"
+  },
+  "video_urls": [
+    "https://video.fastly.steamstatic.com/store_trailers/2856450/674569/f6facd32171a65b6e05320ded8cbaa87a000fd33/1750820707/hls_264_master.m3u8?t=1724184476",
+    "https://video.fastly.steamstatic.com/store_trailers/2856450/842070/c41462da8feb8f172701d7f29f0dd05301e1dc18/1750820712/hls_264_master.m3u8?t=1745919187",
+    "https://video.fastly.steamstatic.com/store_trailers/2856450/770586/55f6d975ccaabe9727e8fcbcbeb845ad46c83b9a/1750820708/hls_264_master.m3u8?t=1728688713"
+  ]
 }
