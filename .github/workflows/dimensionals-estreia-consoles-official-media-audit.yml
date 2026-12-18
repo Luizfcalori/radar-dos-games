@@ -1,0 +1,49 @@
+name: Dimensionals Estreia Consoles - Official Media Audit Only
+on:
+  push:
+    branches: [main]
+    paths:
+      - "production/manual-brief-dimensionals-estreia-consoles-2026-12-20.json"
+      - "scripts/dimensionals-estreia-consoles-official-media-audit.py"
+      - ".github/workflows/dimensionals-estreia-consoles-official-media-audit.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    name: Dimensionals estreia consoles official media audit (120s gate)
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - name: Initialize fallback report
+        run: |
+          mkdir -p dimensionals-estreia-consoles-audit/media
+          echo '{"topic":"Dimensionals — estreia nos consoles","required_unique_seconds":120,"total_unique_validated_seconds":0,"decision":"INCOMPLETE","source_breakdown_seconds":{},"sources":{},"media":[],"errors":[{"stage":"initialization","error":"Audit script did not complete"}]}' > dimensionals-estreia-consoles-audit/report.json
+      - name: Install FFmpeg, yt-dlp and requests
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          python -m pip install --upgrade pip requests yt-dlp
+      - name: Enumerate, download and validate official media
+        id: audit
+        shell: bash
+        run: |
+          set +e
+          python scripts/dimensionals-estreia-consoles-official-media-audit.py
+          status=$?
+          echo "audit_status=$status" >> "$GITHUB_OUTPUT"
+          {
+            echo "## Dimensionals — estreia nos consoles"
+            echo
+            cat dimensionals-estreia-consoles-audit/report.json
+          } >> "$GITHUB_STEP_SUMMARY"
+          exit "$status"
+      - name: Upload audit report and downloaded media
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: dimensionals-estreia-consoles-official-media-audit
+          path: dimensionals-estreia-consoles-audit/
+          if-no-files-found: error
+          retention-days: 14
