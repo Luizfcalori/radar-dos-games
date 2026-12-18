@@ -1039,6 +1039,9 @@ def main():
     elif forced_topic_slug in (ascii_slug("Fate/EXTRA Record"), ascii_slug("Fate EXTRA Record")):
         # Lock Fate/EXTRA Record free demo production to its approved official-media audit and manual editorial brief.
         manual = load_manual_brief("production/manual-brief-fate-extra-record-demo-gratuita-2026-12-19.json")
+    elif forced_topic_slug == ascii_slug("Dimensionals"):
+        # Lock Dimensionals console debut production to its approved official-media audit and manual editorial brief.
+        manual = load_manual_brief("production/manual-brief-dimensionals-estreia-consoles-2026-12-20.json")
     elif forced_topic_slug == ascii_slug("Nioh 3"):
         # Lock Nioh 3 production to the approved Bloody Insurrection brief and audited media set.
         manual = load_manual_brief("production/manual-brief-nioh-3-bloody-insurrection-2026-12-16.json")
