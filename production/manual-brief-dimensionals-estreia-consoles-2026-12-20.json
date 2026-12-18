@@ -1,0 +1,128 @@
+{
+  "approved_for_publish": false,
+  "blocking_reason": "Aguardando auditoria de mídia oficial com pelo menos 120 segundos únicos baixáveis no runner.",
+  "confirmed_facts": [
+    "Dimensionals estreou nos consoles em 18/12/2026 no PlayStation 5, Xbox Series X|S e Xbox One, com publicação da Hidden Trap; a versão de Nintendo Switch ficou para 2027.",
+    "Não é jogo novo: no PC via Steam, entrou em acesso antecipado em 18/11/2024 e teve lançamento completo em 29/04/2025, por US$ 19,99 na Steam (app 2856450).",
+    "Dimensionals é um roguelike RPG de turnos da Mino Games, com party de 3 heróis de dimensões diferentes e centenas de habilidades combináveis.",
+    "A campanha é contada em cutscenes animadas estilo quadrinhos, dubladas, contra Ragnarath, rei dos Specters, que ataca o multiverso.",
+    "O modo Master Raid é o teste roguelike mais duro, com chefões de Ragnarath, Rogue Rifters, bênçãos e maldições.",
+    "A trilha sonora é de Brad Breek, compositor de Gravity Falls, conforme Steam, PlayStation Store e Xbox.",
+    "No Xbox, a página oficial lista Xbox One e Xbox Series X|S, otimizado para Series X|S, single player e Smart Delivery no Xbox Wire de 11/12/2026.",
+    "Preço em reais e preço final de console não confirmados nas fontes oficiais consultadas; não inventar."
+  ],
+  "content_id": "manual-dimensionals-estreia-consoles-2026-12-20",
+  "developer": "Mino Games",
+  "do_not_switch_topic": true,
+  "editorial_framing": "Dimensionals chegou aos consoles em 18/12/2026 (PS5, Xbox Series X|S e Xbox One, publicação Hidden Trap), e o ângulo de 20/12 é essa estreia. Não é jogo novo: já existia no PC via Steam desde o acesso antecipado de 18/11/2024, com lançamento completo em 29/04/2025. Switch só em 2027.",
+  "editorial_rules": [
+    "Enquadrar como estreia nos consoles, nunca como jogo novo ou lançamento inédito de Dimensionals.",
+    "Usar apenas plataformas confirmadas: PS5, Xbox Series X|S e Xbox One em 18/12/2026; Switch em 2027; PC via Steam já existia.",
+    "Dizer que estreou dia 18 e já dá para jogar hoje, 20/12; não inventar horário de desbloqueio em Brasília.",
+    "Não inventar preço em reais nem preço de console; na Steam, US$ 19,99.",
+    "Usar fontes oficiais Steam, PlayStation Store, Xbox/Xbox Wire e YouTube oficial; nenhuma fonte isolada basta.",
+    "Grafia oficial do compositor nas lojas: Brad Breek."
+  ],
+  "game": "Dimensionals",
+  "headline": "Dimensionals chegou aos consoles: RPG de turnos estreia no PS5 e Xbox",
+  "locked_topic": true,
+  "master_prompt_authorized": true,
+  "media_source_urls": [
+    "https://store.steampowered.com/app/2856450/",
+    "https://store.playstation.com/en-us/concept/10018335",
+    "https://www.xbox.com/en-US/games/store/dimensionals/9mt7r2bb2b5s",
+    "https://news.xbox.com/en-us/2026/12/11/next-week-on-xbox-new-games-for-december-14-to-18/"
+  ],
+  "minimum_unique_video_seconds": 120,
+  "minimum_video_assets": 1,
+  "notes": [
+    "Tema travado automaticamente em 17/12/2026 pela autorização permanente do Luiz; produção 100% Muse sem ChatGPT, sem alterar o padrão do pipeline.",
+    "Agendar Master privado para 20/12/2026 às 06:00 e exatamente 3 Shorts privados para 20/12/2026 às 16:00, America/Sao_Paulo.",
+    "Não publicar direto em Instagram, Facebook ou TikTok; redes pela tarefa radar-redes-automatico e TikTok Helper recebe apenas os 3 Shorts aprovados na fila, sem auto-publicação.",
+    "Não trocar o tema nem produzir conteúdo fora da pauta da estreia de Dimensionals nos consoles.",
+    "Prompt Mestre com roteiro factual e exatamente 3 hooks de curiosidade/pergunta para os Shorts, com gancho nos 3 primeiros segundos.",
+    "Aguardando auditoria oficial de 120s antes de liberar produção."
+  ],
+  "official_media_policy": {
+    "count_only_runner_downloads_validated_by_ffprobe": true,
+    "deduplicate_by_content_sha256": true,
+    "deduplicate_media": true,
+    "no_loops_or_repeated_media_counted": true,
+    "no_relaxation_without_user_approval": true,
+    "required_unique_downloaded_seconds": 120,
+    "same_video_from_multiple_sources_counts_once": true,
+    "sources_required": [
+      "Steam app 2856450",
+      "PlayStation Store",
+      "Xbox Store",
+      "YouTube oficial"
+    ],
+    "youtube_bot_check_or_failed_download_must_not_count": true
+  },
+  "platforms": [
+    "PlayStation 5",
+    "Xbox Series X|S",
+    "Xbox One",
+    "PC via Steam"
+  ],
+  "posting_date_youtube": "2026-12-20",
+  "posting_schedule": {
+    "date": "2026-12-20",
+    "items": [
+      "master",
+      "short_1",
+      "short_2",
+      "short_3"
+    ],
+    "master_time_brasilia": "06:00",
+    "privacy": "private",
+    "publish_mode": "scheduled",
+    "shorts_time_brasilia": "16:00",
+    "time_brasilia": "06:00",
+    "timezone": "America/Sao_Paulo"
+  },
+  "price_policy": [
+    "Steam (PC): US$ 19,99.",
+    "Preço de console e preço em reais não confirmados nas fontes oficiais consultadas; não inventar.",
+    "Não citar promoções sem confirmar vigência diretamente na loja no momento da produção."
+  ],
+  "primary_source": "https://store.steampowered.com/app/2856450/",
+  "production_authorized": false,
+  "production_blocked": true,
+  "production_media_policy": {
+    "deduplicate_media": true,
+    "do_not_use_youtube_download_fallbacks": false,
+    "exclude_unverified_or_non_official_footage": true,
+    "no_topic_switch": true,
+    "use_only_audited_video_urls": true
+  },
+  "publisher": "Hidden Trap (consoles) / Mino Games (PC)",
+  "release_date": "2026-12-18",
+  "release_type": "Estreia nos consoles (PS5, Xbox Series X|S e Xbox One); Switch em 2027; PC via Steam desde 2024/2025",
+  "script_blocks": [
+    "Dimensionals finalmente chegou aos consoles, e essa é a notícia deste domingo no Radar dos Games. O roguelike de RPG por turnos da Mino Games estreou no dia 18 de dezembro no PlayStation 5, no Xbox Series X e S e também no Xbox One, com publicação da Hidden Trap nessas plataformas. Vale deixar o enquadramento bem claro logo na abertura: não se trata de um jogo totalmente novo, e sim da estreia nos consoles de um título que o público do computador já conhece. Quem joga no videogame agora recebe a aventura completa, com campanha, heróis colecionáveis e aquele visual de desenho animado de sábado de manhã.",
+    "A proposta mistura batalha por turnos com estrutura roguelike, então cada tentativa muda o caminho da equipe. Você monta um grupo com três heróis vindos de dimensões diferentes, coleta personagens novos, sobe o nível de cada um e combina centenas de habilidades únicas para criar combos bem malucos. As habilidades podem ser movidas entre os integrantes, o que abre espaço para testar formações, ajustar estratégias e montar construções diferentes a cada partida. Como os encontros são gerados de forma procedural, a graça está em adaptar o trio ao que aparece na frente, e não em decorar uma única solução perfeita para vencer.",
+    "Na história, Ragnarath, o rei tirano dos Specters, lançou um ataque contra todo o multiverso, e cada dimensão tocada pelas forças dele fica perto da destruição. Você assume o papel de um jovem Dimensional da Terra, preso a bordo da nave-mãe dos Dimensionals, e vira a última esperança para reunir os heróis espalhados. A campanha é contada em cenas animadas no estilo de quadrinhos, com dublagem nas vozes dos personagens, chefões desenhados à mão e um clima que remete aos desenhos dos anos noventa. Para completar o pacote, a trilha sonora é de Brad Breek, compositor de Gravity Falls.",
+    "Além da campanha, existe o Master Raid, modo pensado para quem quer o teste roguelike mais duro do jogo. Nele, você enfrenta os chefões de Ragnarath, cruza com os misteriosos Rogue Rifters e tenta chegar ao confronto direto com o próprio vilão, administrando bênçãos poderosas e maldições bem pesadas pelo caminho. Artefatos lendários encontrados na Fenda também concedem vantagens ou punições, então cada decisão pode virar a partida. No computador, a trajetória começou no acesso antecipado da Steam em 18 de novembro de 2024, com lançamento completo em 29 de abril de 2025, custando dezenove dólares e noventa e nove centavos na loja da Valve.",
+    "Recapitulando para fechar o Radar de hoje: a estreia nos consoles aconteceu no dia 18, então neste domingo, dia 20, já dá para jogar no console da Sony e nos dois modelos atuais e anteriores da Microsoft citados na abertura. A versão de Nintendo Switch ficou para 2027, sem data fechada divulgada até aqui, então quem espera pelo portátil vai precisar de um pouco mais de paciência. Se você curte RPG por turnos, montar equipe com sinergia e rejogar tentando combinações novas, Dimensionals merece entrar no seu radar. Conta nos comentários qual trio você montaria primeiro e se prefere campanha ou Master Raid."
+  ],
+  "short_hooks": [
+    "Dimensionals chegou ao PS5 e Xbox? RPG de turnos já está nos consoles",
+    "Vale jogar Dimensionals? Party de 3 heróis com centenas de combos",
+    "O que é o Master Raid de Dimensionals? O teste roguelike mais duro"
+  ],
+  "source_urls": [
+    "https://store.steampowered.com/app/2856450/",
+    "https://store.playstation.com/en-us/concept/10018335",
+    "https://www.xbox.com/en-US/games/store/dimensionals/9mt7r2bb2b5s",
+    "https://news.xbox.com/en-us/2026/12/11/next-week-on-xbox-new-games-for-december-14-to-18/",
+    "https://www.youtube.com/watch?v=Ue7lWPaGZBw",
+    "https://www.gematsu.com/2026/11/dimensionals-coming-to-ps5-xbox-series-and-xbox-one-on-december-18-switch-in-2027"
+  ],
+  "status": "AWAITING_OFFICIAL_MEDIA_AUDIT",
+  "steam_app_id": 2856450,
+  "title": "Dimensionals chegou aos consoles: estreia no PS5 e Xbox já está liberada",
+  "video_labels": {},
+  "video_roles": {},
+  "video_urls": []
+}
