@@ -1,7 +1,7 @@
 {
   "version": 2,
   "source_channel": "https://www.youtube.com/@Radardosgamesbr/shorts",
-  "updated_at": "2026-12-18T11:25:20.830696+00:00",
+  "updated_at": "2026-12-18T12:17:50.912500+00:00",
   "items": [
     {
       "id": "dimensionals-chegou-ao-ps5-e-xbox-rpg-de-turnos-ja-esta-approved-50276025191-short-1",
@@ -83,9 +83,13 @@
       "source_run_id": 49562292741,
       "short_number": 1,
       "approved_at": "2026-12-15T15:09:53.636448+00:00",
-      "source": "approved_production_artifact_auto",
+      "source": "youtube_channel",
       "media_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/genesis-maidens-dlc-de-echoes-of-aincrad-chega-dia-18-49562292741-short-1.mp4",
-      "thumbnail_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/genesis-maidens-dlc-de-echoes-of-aincrad-chega-dia-18-49562292741-short-1.jpg"
+      "thumbnail_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/genesis-maidens-dlc-de-echoes-of-aincrad-chega-dia-18-49562292741-short-1.jpg",
+      "youtube_id": "ZzEli7xep4Q",
+      "youtube_url": "https://www.youtube.com/shorts/ZzEli7xep4Q",
+      "youtube_published_at": null,
+      "synced_at": "2026-12-18T12:17:50.912500+00:00"
     },
     {
       "id": "genesis-maidens-dlc-de-echoes-of-aincrad-chega-dia-18-approved-49562292741-short-2",
@@ -95,9 +99,13 @@
       "source_run_id": 49562292741,
       "short_number": 2,
       "approved_at": "2026-12-15T15:09:53.636448+00:00",
-      "source": "approved_production_artifact_auto",
+      "source": "youtube_channel",
       "media_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/genesis-maidens-dlc-de-echoes-of-aincrad-chega-dia-18-49562292741-short-2.mp4",
-      "thumbnail_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/genesis-maidens-dlc-de-echoes-of-aincrad-chega-dia-18-49562292741-short-2.jpg"
+      "thumbnail_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/genesis-maidens-dlc-de-echoes-of-aincrad-chega-dia-18-49562292741-short-2.jpg",
+      "youtube_id": "PmeQqg7G_BY",
+      "youtube_url": "https://www.youtube.com/shorts/PmeQqg7G_BY",
+      "youtube_published_at": null,
+      "synced_at": "2026-12-18T12:17:50.912500+00:00"
     },
     {
       "id": "genesis-maidens-dlc-de-echoes-of-aincrad-chega-dia-18-approved-49562292741-short-3",
@@ -107,9 +115,13 @@
       "source_run_id": 49562292741,
       "short_number": 3,
       "approved_at": "2026-12-15T15:09:53.636448+00:00",
-      "source": "approved_production_artifact_auto",
+      "source": "youtube_channel",
       "media_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/genesis-maidens-dlc-de-echoes-of-aincrad-chega-dia-18-49562292741-short-3.mp4",
-      "thumbnail_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/genesis-maidens-dlc-de-echoes-of-aincrad-chega-dia-18-49562292741-short-3.jpg"
+      "thumbnail_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/genesis-maidens-dlc-de-echoes-of-aincrad-chega-dia-18-49562292741-short-3.jpg",
+      "youtube_id": "gTddZatf0Jw",
+      "youtube_url": "https://www.youtube.com/shorts/gTddZatf0Jw",
+      "youtube_published_at": null,
+      "synced_at": "2026-12-18T12:17:50.912500+00:00"
     },
     {
       "id": "reina-de-tekken-8-chega-a-fatal-fury-no-dia-17-approved-49507138766-short-1",

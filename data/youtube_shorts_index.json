@@ -1,9 +1,9 @@
 {
   "channel": "https://www.youtube.com/@Radardosgamesbr",
   "shorts_url": "https://www.youtube.com/@Radardosgamesbr/shorts",
-  "updated_at": "2026-12-17T19:57:39.690108+00:00",
-  "total_discovered": 293,
-  "ready_for_tiktok": 84,
+  "updated_at": "2026-12-18T12:17:50.912500+00:00",
+  "total_discovered": 296,
+  "ready_for_tiktok": 87,
   "waiting_media": [
     {
       "youtube_id": "skYWwQkt2kg",
@@ -12,6 +12,24 @@
     }
   ],
   "items": [
+    {
+      "youtube_id": "ZzEli7xep4Q",
+      "youtube_url": "https://www.youtube.com/shorts/ZzEli7xep4Q",
+      "title": "Genesis Maidens, DLC de Echoes of Aincrad, chega dia 18",
+      "status": "approved"
+    },
+    {
+      "youtube_id": "PmeQqg7G_BY",
+      "youtube_url": "https://www.youtube.com/shorts/PmeQqg7G_BY",
+      "title": "Mito entra como aliada e traz a espada curva ao jogo",
+      "status": "approved"
+    },
+    {
+      "youtube_id": "gTddZatf0Jw",
+      "youtube_url": "https://www.youtube.com/shorts/gTddZatf0Jw",
+      "title": "Nova história nos Andares 1 e 2 e armaduras com efeitos passivos",
+      "status": "approved"
+    },
     {
       "youtube_id": "MEUs0jn9k5I",
       "youtube_url": "https://www.youtube.com/shorts/MEUs0jn9k5I",
