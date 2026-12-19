@@ -1042,6 +1042,9 @@ def main():
     elif forced_topic_slug == ascii_slug("Dimensionals"):
         # Lock Dimensionals console debut production to its approved official-media audit and manual editorial brief.
         manual = load_manual_brief("production/manual-brief-dimensionals-estreia-consoles-2026-12-20.json")
+    elif forced_topic_slug == ascii_slug("Cast n Chill"):
+        # Lock Cast n Chill PS5 debut production to its approved official-media audit and manual editorial brief.
+        manual = load_manual_brief("production/manual-brief-cast-n-chill-estreia-ps5-2026-12-21.json")
     elif forced_topic_slug == ascii_slug("Nioh 3"):
         # Lock Nioh 3 production to the approved Bloody Insurrection brief and audited media set.
         manual = load_manual_brief("production/manual-brief-nioh-3-bloody-insurrection-2026-12-16.json")
