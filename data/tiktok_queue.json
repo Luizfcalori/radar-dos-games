@@ -1,7 +1,7 @@
 {
   "version": 2,
   "source_channel": "https://www.youtube.com/@Radardosgamesbr/shorts",
-  "updated_at": "2026-12-19T12:24:28.047985+00:00",
+  "updated_at": "2026-12-19T14:37:52.096662+00:00",
   "items": [
     {
       "id": "cast-n-chill-chegou-ao-ps5-pesca-relaxante-estreia-dia--approved-50478671364-short-1",
@@ -83,9 +83,13 @@
       "source_run_id": 50020677806,
       "short_number": 1,
       "approved_at": "2026-12-17T10:10:04.823879+00:00",
-      "source": "approved_production_artifact_auto",
+      "source": "youtube_channel",
       "media_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/fate-extra-record-de-graca-demo-ja-esta-liberada-para-j-50020677806-short-1.mp4",
-      "thumbnail_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/fate-extra-record-de-graca-demo-ja-esta-liberada-para-j-50020677806-short-1.jpg"
+      "thumbnail_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/fate-extra-record-de-graca-demo-ja-esta-liberada-para-j-50020677806-short-1.jpg",
+      "youtube_id": "twAE9DHeZ2c",
+      "youtube_url": "https://www.youtube.com/shorts/twAE9DHeZ2c",
+      "youtube_published_at": null,
+      "synced_at": "2026-12-19T14:37:52.096662+00:00"
     },
     {
       "id": "fate-extra-record-de-graca-demo-ja-esta-liberada-para-j-approved-50020677806-short-2",
@@ -95,9 +99,13 @@
       "source_run_id": 50020677806,
       "short_number": 2,
       "approved_at": "2026-12-17T10:10:04.823879+00:00",
-      "source": "approved_production_artifact_auto",
+      "source": "youtube_channel",
       "media_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/fate-extra-record-de-graca-demo-ja-esta-liberada-para-j-50020677806-short-2.mp4",
-      "thumbnail_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/fate-extra-record-de-graca-demo-ja-esta-liberada-para-j-50020677806-short-2.jpg"
+      "thumbnail_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/fate-extra-record-de-graca-demo-ja-esta-liberada-para-j-50020677806-short-2.jpg",
+      "youtube_id": "lfdY_HQEGaM",
+      "youtube_url": "https://www.youtube.com/shorts/lfdY_HQEGaM",
+      "youtube_published_at": null,
+      "synced_at": "2026-12-19T14:37:52.096662+00:00"
     },
     {
       "id": "fate-extra-record-de-graca-demo-ja-esta-liberada-para-j-approved-50020677806-short-3",
@@ -107,9 +115,13 @@
       "source_run_id": 50020677806,
       "short_number": 3,
       "approved_at": "2026-12-17T10:10:04.823879+00:00",
-      "source": "approved_production_artifact_auto",
+      "source": "youtube_channel",
       "media_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/fate-extra-record-de-graca-demo-ja-esta-liberada-para-j-50020677806-short-3.mp4",
-      "thumbnail_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/fate-extra-record-de-graca-demo-ja-esta-liberada-para-j-50020677806-short-3.jpg"
+      "thumbnail_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/fate-extra-record-de-graca-demo-ja-esta-liberada-para-j-50020677806-short-3.jpg",
+      "youtube_id": "4CG3F6mrIT4",
+      "youtube_url": "https://www.youtube.com/shorts/4CG3F6mrIT4",
+      "youtube_published_at": null,
+      "synced_at": "2026-12-19T14:37:52.096662+00:00"
     },
     {
       "id": "genesis-maidens-dlc-de-echoes-of-aincrad-chega-dia-18-approved-49562292741-short-1",
