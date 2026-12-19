@@ -1,9 +1,40 @@
 {
  "allow_same_source_role_fallback": false,
- "approved_for_publish": false,
- "audit_evidence": null,
- "blocked_video_urls": [],
- "blocking_reason": "Aguardando auditoria de mídia oficial de 120s no runner.",
+ "approved_for_publish": true,
+ "audit_evidence": {
+  "decision": "APPROVED",
+  "deduplicated": true,
+  "ffprobe_validated": true,
+  "head_sha": "4c5789c",
+  "note": "Gate aprovado com 339.538s únicos (9 assets). Produção liberada só com 4 trailers Steam store_trailers distintos (102.869+63.221+50.188+44.988=261.266s); extras curtos e asset PlayStation Store bloqueados para evitar duplicação de idioma/edição. YouTube oficial 0s no runner (bot check), não contado.",
+  "production_video_seconds": 261.266,
+  "production_video_urls": [
+   "https://video.akamai.steamstatic.com/store_trailers/3483740/240568674/d940c681835364d44194d4f17fc0f439a63f1dfa/1750315702/hls_264_master.m3u8?t=1750089746",
+   "https://video.akamai.steamstatic.com/store_trailers/3483740/704835029/2a32bdfa56f04ea949ede7dd12d5de168ab8af8f/1764549871/hls_264_master.m3u8?t=1764550772",
+   "https://video.akamai.steamstatic.com/store_trailers/3483740/970513407/5aff37c94a6ad224cac871afe1b8761156466571/1782970464/hls_264_master.m3u8?t=1782971439",
+   "https://video.akamai.steamstatic.com/store_trailers/3483740/1909447617/0868b9417a7e6070ef7808050cea978df2fb10b1/1757032451/hls_264_master.m3u8?t=1782971440"
+  ],
+  "required_unique_seconds": 120,
+  "run_id": 50468050527,
+  "run_number": 1,
+  "run_url": "https://github.com/Luizfcalori/radar-dos-games/actions/runs/50468050527",
+  "source_breakdown_seconds": {
+   "PlayStation Store": 52.672,
+   "Steam app 3483740": 286.866,
+   "YouTube oficial": 0.0
+  },
+  "status": "APPROVED",
+  "total_unique_validated_seconds": 339.538,
+  "unique_counted_media_assets": 9
+ },
+ "blocked_video_urls": [
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3483740/extras/cfb26e470231b075a64ced81a8e935bd.mp4?t=1797467270",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3483740/extras/f45ee6be0789af286eaefe1c83d5dbe5.mp4?t=1797467270",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3483740/extras/824e4bf594f6d8568225f672bfbb5464.mp4?t=1797467270",
+  "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3483740/extras/5c1bba229edf75035e396e9b4f0b4bd1.mp4?t=1797467270",
+  "https://vulcan.dl.playstation.net/img/rnd/202610/0211/c285db4aefa2579d2f52d0b5ebd3f878e99dd4b01c052b1e.mp4"
+ ],
+ "blocking_reason": null,
  "confirmed_facts": [
   "Cast n Chill estreia no PlayStation 5 em 21/12/2026, confirmado no PlayStation Blog oficial de 15/12/2026 pelo diretor Mark White, da Wombat Brawler.",
   "É um jogo de pesca relaxante em pixel art ambientado no interior do Canadá e do Alasca, com lagos, rios e águas salgadas.",
@@ -36,13 +67,15 @@
   "https://www.youtube.com/watch?v=UWzN4_ZZP_o"
  ],
  "minimum_unique_video_seconds": 120,
- "minimum_video_assets": 1,
+ "minimum_video_assets": 3,
  "notes": [
   "Tema travado automaticamente em 18/12/2026 pela autorização permanente do Luiz; produção 100% Muse sem ChatGPT, sem alterar o padrão do pipeline.",
   "Agendar Master privado para 21/12/2026 às 06:00 e exatamente 3 Shorts privados para 21/12/2026 às 06:00, America/Sao_Paulo (regra fixa do Luiz de 18/12/2026: sempre 06:00).",
   "Não publicar direto em Instagram, Facebook ou TikTok; redes pela tarefa radar-redes-automatico e TikTok Helper recebe apenas os 3 Shorts aprovados na fila, sem auto-publicação.",
   "Não trocar o tema nem produzir conteúdo fora da pauta da estreia de Cast n Chill no PS5.",
-  "Prompt Mestre com roteiro factual e exatamente 3 hooks de curiosidade/pergunta para os Shorts, com gancho nos 3 primeiros segundos."
+  "Prompt Mestre com roteiro factual e exatamente 3 hooks de curiosidade/pergunta para os Shorts, com gancho nos 3 primeiros segundos.",
+  "Auditoria oficial aprovada na run #1 (50468050527): 339.538s únicos, acima do mínimo de 120s. YouTube oficial não baixou no runner (0s, bot check) e não foi contado.",
+  "Produção autorizada exclusivamente com os 4 trailers oficiais Steam em video_urls (261.266s); demais assets contados bloqueados para edição."
  ],
  "official_media_policy": {
   "count_only_runner_downloads_validated_by_ffprobe": true,
@@ -87,8 +120,8 @@
   "Não citar promoções sem confirmar vigência diretamente na loja no momento da produção."
  ],
  "primary_source": "https://blog.playstation.com/2026/12/15/cast-n-chill-brings-laid-back-fishing-to-ps5-on-december-21/",
- "production_authorized": false,
- "production_blocked": true,
+ "production_authorized": true,
+ "production_blocked": false,
  "production_media_policy": {
   "deduplicate_media": true,
   "do_not_use_youtube_download_fallbacks": false,
@@ -118,10 +151,25 @@
   "https://www.nintendo.com/us/store/products/cast-n-chill-switch/",
   "https://www.youtube.com/watch?v=UWzN4_ZZP_o"
  ],
- "status": "AWAITING_OFFICIAL_MEDIA_AUDIT",
+ "status": "APPROVED_FOR_PRODUCTION",
  "steam_app_id": 3483740,
  "title": "Cast n Chill estreia no PS5 dia 21: pesca relaxante com co-op local",
- "video_labels": {},
- "video_roles": {},
- "video_urls": []
+ "video_labels": {
+  "https://video.akamai.steamstatic.com/store_trailers/3483740/240568674/d940c681835364d44194d4f17fc0f439a63f1dfa/1750315702/hls_264_master.m3u8?t=1750089746": "Cast n Chill - trailer oficial Steam 1 (app 3483740, 102.869s)",
+  "https://video.akamai.steamstatic.com/store_trailers/3483740/704835029/2a32bdfa56f04ea949ede7dd12d5de168ab8af8f/1764549871/hls_264_master.m3u8?t=1764550772": "Cast n Chill - trailer oficial Steam 2 (app 3483740, 63.221s)",
+  "https://video.akamai.steamstatic.com/store_trailers/3483740/970513407/5aff37c94a6ad224cac871afe1b8761156466571/1782970464/hls_264_master.m3u8?t=1782971439": "Cast n Chill - trailer oficial Steam 3 (app 3483740, 50.188s)",
+  "https://video.akamai.steamstatic.com/store_trailers/3483740/1909447617/0868b9417a7e6070ef7808050cea978df2fb10b1/1757032451/hls_264_master.m3u8?t=1782971440": "Cast n Chill - trailer oficial Steam 4 (app 3483740, 44.988s)"
+ },
+ "video_roles": {
+  "https://video.akamai.steamstatic.com/store_trailers/3483740/240568674/d940c681835364d44194d4f17fc0f439a63f1dfa/1750315702/hls_264_master.m3u8?t=1750089746": "official_game_trailer",
+  "https://video.akamai.steamstatic.com/store_trailers/3483740/704835029/2a32bdfa56f04ea949ede7dd12d5de168ab8af8f/1764549871/hls_264_master.m3u8?t=1764550772": "official_game_trailer",
+  "https://video.akamai.steamstatic.com/store_trailers/3483740/970513407/5aff37c94a6ad224cac871afe1b8761156466571/1782970464/hls_264_master.m3u8?t=1782971439": "official_game_trailer",
+  "https://video.akamai.steamstatic.com/store_trailers/3483740/1909447617/0868b9417a7e6070ef7808050cea978df2fb10b1/1757032451/hls_264_master.m3u8?t=1782971440": "official_game_trailer"
+ },
+ "video_urls": [
+  "https://video.akamai.steamstatic.com/store_trailers/3483740/240568674/d940c681835364d44194d4f17fc0f439a63f1dfa/1750315702/hls_264_master.m3u8?t=1750089746",
+  "https://video.akamai.steamstatic.com/store_trailers/3483740/704835029/2a32bdfa56f04ea949ede7dd12d5de168ab8af8f/1764549871/hls_264_master.m3u8?t=1764550772",
+  "https://video.akamai.steamstatic.com/store_trailers/3483740/970513407/5aff37c94a6ad224cac871afe1b8761156466571/1782970464/hls_264_master.m3u8?t=1782971439",
+  "https://video.akamai.steamstatic.com/store_trailers/3483740/1909447617/0868b9417a7e6070ef7808050cea978df2fb10b1/1757032451/hls_264_master.m3u8?t=1782971440"
+ ]
 }
