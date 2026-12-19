@@ -1,0 +1,127 @@
+{
+ "allow_same_source_role_fallback": false,
+ "approved_for_publish": false,
+ "audit_evidence": null,
+ "blocked_video_urls": [],
+ "blocking_reason": "Aguardando auditoria de mídia oficial de 120s no runner.",
+ "confirmed_facts": [
+  "Cast n Chill estreia no PlayStation 5 em 21/12/2026, confirmado no PlayStation Blog oficial de 15/12/2026 pelo diretor Mark White, da Wombat Brawler.",
+  "É um jogo de pesca relaxante em pixel art ambientado no interior do Canadá e do Alasca, com lagos, rios e águas salgadas.",
+  "Não é jogo novo: PC via Steam desde 16/06/2025 por US$ 14,99 (app 3483740) e Nintendo Switch/Switch 2 desde 18/12/2025.",
+  "Tem 16 pontos de pesca, mais de 50 peixes no livro de pesca e 16 capturas lendárias, conforme PlayStation Store.",
+  "Dá para vender a pescaria, melhorar varas, molinetes e equipamentos e comprar e reformar a cabana Old Moose Cabin.",
+  "Idle Mode pesca sozinho enquanto o jogador observa ou descansa; o controle pode ser retomado a qualquer momento.",
+  "Cooperativo local para 2 jogadores no mesmo sofá; sozinho, o cachorro companheiro late quando um peixe grande está perto.",
+  "Pixel art da artista de ambientes Rose; música de Greg, o Space Banjo, conforme o PlayStation Blog.",
+  "Preço do PS5 não anunciado no blog oficial; não inventar preço de PS5 nem em reais. Xbox Series X|S listado como coming soon, sem data — não prometer Xbox em 21/12."
+ ],
+ "content_id": "manual-cast-n-chill-estreia-ps5-2026-12-21",
+ "developer": "Wombat Brawler",
+ "do_not_switch_topic": true,
+ "editorial_framing": "Cast n Chill estreia no PS5 em 21/12/2026 (PlayStation Blog oficial de 15/12/2026), e o ângulo é essa estreia: pesca relaxante em pixel art, co-op local de sofá, Idle Mode e cachorro companheiro. Não é jogo novo: PC via Steam desde 16/06/2025 e Nintendo Switch/Switch 2 desde 18/12/2025. Xbox Series X|S só como coming soon, sem data.",
+ "editorial_rules": [
+  "Enquadrar como estreia no PS5, nunca como jogo novo ou lançamento inédito de Cast n Chill.",
+  "Usar apenas plataformas confirmadas: PS5 em 21/12/2026; PC via Steam e Switch/Switch 2 já existiam; Xbox Series X|S coming soon sem data, não prometer para 21/12.",
+  "Não inventar horário de desbloqueio em Brasília nem preço de PS5 ou em reais; na Steam, US$ 14,99.",
+  "Usar fontes oficiais PlayStation Blog, PlayStation Store, Steam, Nintendo e YouTube oficial PlayStation; nenhuma fonte isolada basta."
+ ],
+ "game": "Cast n Chill",
+ "headline": "Cast n Chill estreia no PS5: pesca relaxante com co-op de sofá",
+ "locked_topic": true,
+ "master_prompt_authorized": true,
+ "media_source_urls": [
+  "https://store.steampowered.com/app/3483740/",
+  "https://store.playstation.com/en-us/concept/10018507",
+  "https://blog.playstation.com/2026/12/15/cast-n-chill-brings-laid-back-fishing-to-ps5-on-december-21/",
+  "https://www.youtube.com/watch?v=UWzN4_ZZP_o"
+ ],
+ "minimum_unique_video_seconds": 120,
+ "minimum_video_assets": 1,
+ "notes": [
+  "Tema travado automaticamente em 18/12/2026 pela autorização permanente do Luiz; produção 100% Muse sem ChatGPT, sem alterar o padrão do pipeline.",
+  "Agendar Master privado para 21/12/2026 às 06:00 e exatamente 3 Shorts privados para 21/12/2026 às 06:00, America/Sao_Paulo (regra fixa do Luiz de 18/12/2026: sempre 06:00).",
+  "Não publicar direto em Instagram, Facebook ou TikTok; redes pela tarefa radar-redes-automatico e TikTok Helper recebe apenas os 3 Shorts aprovados na fila, sem auto-publicação.",
+  "Não trocar o tema nem produzir conteúdo fora da pauta da estreia de Cast n Chill no PS5.",
+  "Prompt Mestre com roteiro factual e exatamente 3 hooks de curiosidade/pergunta para os Shorts, com gancho nos 3 primeiros segundos."
+ ],
+ "official_media_policy": {
+  "count_only_runner_downloads_validated_by_ffprobe": true,
+  "deduplicate_by_content_sha256": true,
+  "deduplicate_media": true,
+  "no_loops_or_repeated_media_counted": true,
+  "no_relaxation_without_user_approval": true,
+  "required_unique_downloaded_seconds": 120,
+  "same_video_from_multiple_sources_counts_once": true,
+  "sources_required": [
+   "Steam app 3483740",
+   "PlayStation Store",
+   "YouTube oficial"
+  ],
+  "youtube_bot_check_or_failed_download_must_not_count": true
+ },
+ "platforms": [
+  "PlayStation 5",
+  "PC via Steam",
+  "Nintendo Switch",
+  "Nintendo Switch 2"
+ ],
+ "posting_date_youtube": "2026-12-21",
+ "posting_schedule": {
+  "date": "2026-12-21",
+  "items": [
+   "master",
+   "short_1",
+   "short_2",
+   "short_3"
+  ],
+  "master_time_brasilia": "06:00",
+  "privacy": "private",
+  "publish_mode": "scheduled",
+  "shorts_time_brasilia": "06:00",
+  "time_brasilia": "06:00",
+  "timezone": "America/Sao_Paulo"
+ },
+ "price_policy": [
+  "Steam (PC): US$ 14,99.",
+  "Preço de PS5 não anunciado no PlayStation Blog oficial e preço em reais não confirmado; não inventar.",
+  "Não citar promoções sem confirmar vigência diretamente na loja no momento da produção."
+ ],
+ "primary_source": "https://blog.playstation.com/2026/12/15/cast-n-chill-brings-laid-back-fishing-to-ps5-on-december-21/",
+ "production_authorized": false,
+ "production_blocked": true,
+ "production_media_policy": {
+  "deduplicate_media": true,
+  "do_not_use_youtube_download_fallbacks": false,
+  "exclude_unverified_or_non_official_footage": true,
+  "no_topic_switch": true,
+  "use_only_audited_video_urls": true
+ },
+ "publisher": "Wombat Brawler",
+ "release_date": "2026-12-21",
+ "release_type": "Estreia no PS5; PC via Steam desde 16/06/2025; Nintendo Switch/Switch 2 desde 18/12/2025; Xbox Series X|S coming soon sem data",
+ "script_blocks": [
+  "Cast n Chill estreia no PlayStation 5 nesta segunda, dia 21 de dezembro, e essa é a notícia de hoje no Radar dos Games. O jogo de pesca relaxante da Wombat Brawler, desenhado em pixel art detalhada, chega ao console da Sony depois de já ter passado pelo computador e pelos consoles da Nintendo. A data foi confirmada no PlayStation Blog oficial, em texto publicado no dia 15 de dezembro pelo diretor Mark White. O cenário é o interior do Canadá e do Alasca, com lagos calmos, rios sinuosos e águas salgadas para explorar sem pressa nenhuma. A ideia central é simples de entender: lançar a isca, esperar a água se acalmar e aproveitar aquele momento quieto antes de fisgar alguma coisa.",
+  "Na prática, a pescaria tem progressão de verdade por trás do clima tranquilo. Você vende o que pescou, junta o dinheiro e investe em varas, molinetes e melhorias melhores para alcançar peixes maiores. São dezesseis pontos de pesca para descobrir, cada um com suas próprias espécies, e mais de cinquenta peixes para registrar no livro de pesca. Entre eles estão dezesseis capturas lendárias, aqueles troféus raros que viram assunto na loja de iscas. Quem economizar bastante ainda pode comprar a Old Moose Cabin, uma cabana de pesca que precisa de reforma, mas depois de arrumada vira um lugar próprio, com lago particular para estocar peixes e pescar do seu próprio deque.",
+  "O visual e o som fazem parte da proposta tanto quanto a mecânica. A artista de ambientes Rose, que é do Canadá e passa o tempo livre acampando e pintando na natureza, assina a pixel art que dá vida a cada cenário fictício. Já a trilha é de Greg, conhecido como Space Banjo, com apresentações íntimas de banjo que parecem tocadas ali do seu lado, na margem do lago. Segundo o próprio blog oficial, tem jogador que usa os sons do jogo para relaxar e até para pegar no sono à noite. É um título pensado para baixar o ritmo, bem diferente da correria dos lançamentos grandes desta época do ano.",
+  "O ritmo, aliás, quem escolhe é você, e aí entram os dois recursos que mais chamam atenção nesta estreia. No modo ativo, você mesmo lança e recolhe a linha, participando de cada fisgada. Já no Idle Mode, o jogo pesca sozinho enquanto você só observa a paisagem, cuida de outra coisa ou descansa, e dá para pegar o controle de volta quando quiser assumir. Também existe cooperativo local para dois jogadores no mesmo sofá: dá para pescar lado a lado, comparar as capturas ou juntar o dinheiro para a próxima melhoria de equipamento. E quem for sozinho leva o cachorro companheiro, que fica ao seu lado na água e late quando um peixe grande está por perto.",
+  "Para fechar, o enquadramento correto: Cast n Chill não é um jogo novo. Ele saiu no PC via Steam em 16 de junho de 2025, por 14,99 dólares, e chegou ao Nintendo Switch e ao Switch 2 em 18 de dezembro de 2025. A novidade desta segunda é especificamente a estreia no PlayStation 5, com cooperativo local, Idle Mode e o cachorro companheiro. O preço da versão de PS5 não foi anunciado no blog oficial, então confira o valor na loja do console antes de decidir. A versão de Xbox Series X e S aparece listada como em breve, sem data, então não conte com ela para o dia 21. Se a ideia de pescar sem pressa, sozinho ou a dois, combina com o seu fim de ano, anota aí: Cast n Chill, segunda, 21 de dezembro, no PS5. Conta nos comentários se você jogaria no modo ativo ou deixaria o jogo pescando sozinho, e até o próximo Radar dos Games."
+ ],
+ "short_hooks": [
+  "Cast n Chill chegou ao PS5? Pesca relaxante estreia dia 21",
+  "Vale jogar Cast n Chill? Ele pesca sozinho no Idle Mode",
+  "Dá para pescar a dois em Cast n Chill? Co-op local no sofá"
+ ],
+ "source_urls": [
+  "https://blog.playstation.com/2026/12/15/cast-n-chill-brings-laid-back-fishing-to-ps5-on-december-21/",
+  "https://store.playstation.com/en-us/concept/10018507",
+  "https://store.steampowered.com/app/3483740/",
+  "https://www.nintendo.com/us/store/products/cast-n-chill-switch/",
+  "https://www.youtube.com/watch?v=UWzN4_ZZP_o"
+ ],
+ "status": "AWAITING_OFFICIAL_MEDIA_AUDIT",
+ "steam_app_id": 3483740,
+ "title": "Cast n Chill estreia no PS5 dia 21: pesca relaxante com co-op local",
+ "video_labels": {},
+ "video_roles": {},
+ "video_urls": []
+}
