@@ -1,5 +1,5 @@
 {
- "allow_same_source_role_fallback": false,
+ "allow_same_source_role_fallback": true,
  "approved_for_publish": true,
  "audit_evidence": {
   "decision": "APPROVED",
@@ -75,7 +75,8 @@
   "Não trocar o tema nem produzir conteúdo fora da pauta da estreia de Cast n Chill no PS5.",
   "Prompt Mestre com roteiro factual e exatamente 3 hooks de curiosidade/pergunta para os Shorts, com gancho nos 3 primeiros segundos.",
   "Auditoria oficial aprovada na run #1 (50468050527): 339.538s únicos, acima do mínimo de 120s. YouTube oficial não baixou no runner (0s, bot check) e não foi contado.",
-  "Produção autorizada exclusivamente com os 4 trailers oficiais Steam em video_urls (261.266s); demais assets contados bloqueados para edição."
+  "Produção autorizada exclusivamente com os 4 trailers oficiais Steam em video_urls (261.266s); demais assets contados bloqueados para edição.",
+  "Retry QA 19/12: run #1125 (50470279289) bloqueou pré-upload na decupagem semântica da cena 1; allow_same_source_role_fallback liberado no brief (precedente Palworld/Silver Palace/Dimensionals, só janelas revisadas do trailer oficial do mesmo jogo). published.json sem Cast n Chill antes do retry, sem duplicar upload."
  ],
  "official_media_policy": {
   "count_only_runner_downloads_validated_by_ffprobe": true,
