@@ -1,0 +1,49 @@
+name: Demon Turf Switch 2 Edition - Official Media Audit Only
+on:
+  push:
+    branches: [main]
+    paths:
+      - "production/manual-brief-demon-turf-switch-2-edition-2026-12-22.json"
+      - "scripts/demon-turf-switch-2-edition-official-media-audit.py"
+      - ".github/workflows/demon-turf-switch-2-edition-official-media-audit.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    name: Demon Turf Switch 2 Edition official media audit (120s gate)
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - name: Initialize fallback report
+        run: |
+          mkdir -p demon-turf-switch-2-edition-audit/media
+          echo '{"topic":"Demon Turf — Nintendo Switch 2 Edition","required_unique_seconds":120,"total_unique_validated_seconds":0,"decision":"INCOMPLETE","source_breakdown_seconds":{},"sources":{},"media":[],"errors":[{"stage":"initialization","error":"Audit script did not complete"}]}' > demon-turf-switch-2-edition-audit/report.json
+      - name: Install FFmpeg, yt-dlp and requests
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          python -m pip install --upgrade pip requests yt-dlp
+      - name: Enumerate, download and validate official media
+        id: audit
+        shell: bash
+        run: |
+          set +e
+          python scripts/demon-turf-switch-2-edition-official-media-audit.py
+          status=$?
+          echo "audit_status=$status" >> "$GITHUB_OUTPUT"
+          {
+            echo "## Demon Turf — Nintendo Switch 2 Edition"
+            echo
+            cat demon-turf-switch-2-edition-audit/report.json
+          } >> "$GITHUB_STEP_SUMMARY"
+          exit "$status"
+      - name: Upload audit report and downloaded media
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: demon-turf-switch-2-edition-official-media-audit
+          path: demon-turf-switch-2-edition-audit/
+          if-no-files-found: error
+          retention-days: 14
