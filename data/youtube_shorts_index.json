@@ -1,11 +1,29 @@
 {
   "channel": "https://www.youtube.com/@Radardosgamesbr",
   "shorts_url": "https://www.youtube.com/@Radardosgamesbr/shorts",
-  "updated_at": "2026-12-19T14:37:52.096662+00:00",
-  "total_discovered": 298,
-  "ready_for_tiktok": 90,
+  "updated_at": "2026-12-20T10:59:28.397188+00:00",
+  "total_discovered": 301,
+  "ready_for_tiktok": 93,
   "waiting_media": [],
   "items": [
+    {
+      "youtube_id": "rUhI8jh57Bc",
+      "youtube_url": "https://www.youtube.com/shorts/rUhI8jh57Bc",
+      "title": "Dimensionals chegou ao PS5 e Xbox? RPG de turnos já está nos consoles",
+      "status": "approved"
+    },
+    {
+      "youtube_id": "13Rd6x4YggY",
+      "youtube_url": "https://www.youtube.com/shorts/13Rd6x4YggY",
+      "title": "Vale jogar Dimensionals? Party de 3 heróis com centenas de combos",
+      "status": "approved"
+    },
+    {
+      "youtube_id": "sc3jqBaWT-4",
+      "youtube_url": "https://www.youtube.com/shorts/sc3jqBaWT-4",
+      "title": "O que é o Master Raid de Dimensionals? O teste roguelike mais duro",
+      "status": "approved"
+    },
     {
       "youtube_id": "twAE9DHeZ2c",
       "youtube_url": "https://www.youtube.com/shorts/twAE9DHeZ2c",
