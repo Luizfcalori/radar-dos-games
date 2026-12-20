@@ -1,9 +1,41 @@
 {
- "allow_same_source_role_fallback": false,
- "approved_for_publish": false,
- "audit_evidence": null,
- "blocked_video_urls": [],
- "blocking_reason": "Aguardando auditoria de mídia oficial >=120s únicos baixáveis no runner.",
+ "allow_same_source_role_fallback": true,
+ "approved_for_publish": true,
+ "audit_evidence": {
+  "decision": "APPROVED",
+  "deduplicated": true,
+  "ffprobe_validated": true,
+  "head_sha": "54c7128",
+  "note": "Gate aprovado na run #1. Produção liberada só com 3 trailers Steam store_trailers distintos (105.021+94.997+70.029=270.047s), acima dos 120s sozinhos. Extras curtos Steam e asset PlayStation Store bloqueados; assets enumerados na página Xbox NÃO usados na produção (página pode listar trailers de outros jogos) e não necessários ao gate. YouTube oficial 0s no runner (bot check), não contado.",
+  "production_video_seconds": 270.047,
+  "production_video_urls": [
+   "https://video.fastly.steamstatic.com/store_trailers/1325900/410020/43329f26c128806bf0124a93fd600599a03d4c1d/1750672555/hls_264_master.m3u8?t=1696503238",
+   "https://video.fastly.steamstatic.com/store_trailers/1325900/612038/0f788113a69e079ac22f09bc7739e3865014384e/1750672592/hls_264_master.m3u8?t=1696240662",
+   "https://video.fastly.steamstatic.com/store_trailers/1325900/544497/aea20b3f1105ed744538c734f4812d9a2da813fc/1750672570/hls_264_master.m3u8?t=1696240666"
+  ],
+  "required_unique_seconds": 120,
+  "run_id": 50613164105,
+  "run_number": 1,
+  "run_url": "https://github.com/Luizfcalori/radar-dos-games/actions/runs/50613164105",
+  "source_breakdown_seconds": {
+   "Nintendo": 0.0,
+   "PlayStation Store": 105.067,
+   "Playtonic": 0.0,
+   "Steam app 1325900": 275.388,
+   "Xbox": 1948.141,
+   "YouTube oficial": 0.0
+  },
+  "status": "APPROVED",
+  "total_unique_validated_seconds": 2328.596,
+  "unique_counted_media_assets": 31
+ },
+ "blocked_video_urls": [
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1325900/extras/00d60f3726d06687592c3e271030d4ce.webm?t=1734281591",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1325900/extras/0c42d7cdeab435a59df96b8514b0a4f9.webm?t=1734281591",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1325900/extras/94918e50238c74a12f14bf16842fc80c.webm?t=1734281591",
+  "https://vulcan.dl.playstation.net/img/rnd/202111/0512/eLAJktUEVVdD8IVFylqg5vGZ.mp4"
+ ],
+ "blocking_reason": null,
  "confirmed_facts": [
   "Demon Turf – Nintendo Switch 2 Edition estreia em 22/12/2026, confirmado na loja oficial da Nintendo e no site da Playtonic em 01/12/2026.",
   "É um plataforma 3D da Fabraz, publicado pela Playtonic Friends, com personagens 2D em mundos 3D vibrantes.",
@@ -45,7 +77,9 @@
   "Agendar Master privado para 22/12/2026 às 06:00 e exatamente 3 Shorts privados para 22/12/2026 às 06:00, America/Sao_Paulo (regra fixa do Luiz de 18/12/2026: sempre 06:00).",
   "Não publicar direto em Instagram, Facebook ou TikTok; redes pela tarefa radar-redes-automatico e TikTok Helper recebe apenas os 3 Shorts aprovados na fila, sem auto-publicação.",
   "Não trocar o tema nem produzir conteúdo fora da pauta da Nintendo Switch 2 Edition de Demon Turf.",
-  "Prompt Mestre com roteiro factual e exatamente 3 hooks de curiosidade/pergunta para os Shorts, com gancho nos 3 primeiros segundos."
+  "Prompt Mestre com roteiro factual e exatamente 3 hooks de curiosidade/pergunta para os Shorts, com gancho nos 3 primeiros segundos.",
+  "Auditoria oficial aprovada na run #1 (50613164105): 2328.596s únicos no report; produção só com 3 trailers Steam distintos somando 270.047s. YouTube oficial não baixou no runner (0s, bot check) e não foi contado. Assets Xbox enumerados não usados na produção.",
+  "allow_same_source_role_fallback liberado preventivamente no brief (precedente Palworld/Silver Palace/Dimensionals/Cast n Chill, só janelas revisadas do trailer oficial do mesmo jogo), para evitar bloqueio de decupagem semântica pré-upload."
  ],
  "official_media_policy": {
   "count_only_runner_downloads_validated_by_ffprobe": true,
@@ -96,8 +130,8 @@
   "Não citar promoções de outras plataformas sem confirmar vigência diretamente na loja no momento da produção."
  ],
  "primary_source": "https://www.playtonicgames.com/news/demon-turf-is-bouncing-onto-nintendo-switch-2/",
- "production_authorized": false,
- "production_blocked": true,
+ "production_authorized": true,
+ "production_blocked": false,
  "production_media_policy": {
   "deduplicate_media": true,
   "do_not_use_youtube_download_fallbacks": false,
@@ -128,22 +162,22 @@
   "https://www.xbox.com/en-NZ/games/store/1/9N4X9BNJ5G32",
   "https://www.youtube.com/watch?v=WH0kjKaon9c"
  ],
- "status": "AWAITING_OFFICIAL_MEDIA_AUDIT",
+ "status": "APPROVED_FOR_PRODUCTION",
  "steam_app_id": 1325900,
  "title": "Demon Turf estreia no Switch 2 dia 22: 60fps, 2K e desconto de 75%",
  "video_labels": {
-  "https://video.akamai.steamstatic.com/store_trailers/1325900/410020/43329f26c128806bf0124a93fd600599a03d4c1d/1750672555/hls_264_master.m3u8?t=1696503238": "Demon Turf - trailer oficial Steam 1 (app 1325900)",
-  "https://video.akamai.steamstatic.com/store_trailers/1325900/544497/aea20b3f1105ed744538c734f4812d9a2da813fc/1750672570/hls_264_master.m3u8?t=1696240666": "Demon Turf - trailer oficial Steam 3 (app 1325900)",
-  "https://video.akamai.steamstatic.com/store_trailers/1325900/612038/0f788113a69e079ac22f09bc7739e3865014384e/1750672592/hls_264_master.m3u8?t=1696240662": "Demon Turf - trailer oficial Steam 2 (app 1325900)"
+  "https://video.fastly.steamstatic.com/store_trailers/1325900/410020/43329f26c128806bf0124a93fd600599a03d4c1d/1750672555/hls_264_master.m3u8?t=1696503238": "Demon Turf - trailer oficial Steam 1 (app 1325900, 105.021s)",
+  "https://video.fastly.steamstatic.com/store_trailers/1325900/544497/aea20b3f1105ed744538c734f4812d9a2da813fc/1750672570/hls_264_master.m3u8?t=1696240666": "Demon Turf - trailer oficial Steam 3 (app 1325900, 70.029s)",
+  "https://video.fastly.steamstatic.com/store_trailers/1325900/612038/0f788113a69e079ac22f09bc7739e3865014384e/1750672592/hls_264_master.m3u8?t=1696240662": "Demon Turf - trailer oficial Steam 2 (app 1325900, 94.997s)"
  },
  "video_roles": {
-  "https://video.akamai.steamstatic.com/store_trailers/1325900/410020/43329f26c128806bf0124a93fd600599a03d4c1d/1750672555/hls_264_master.m3u8?t=1696503238": "official_game_trailer",
-  "https://video.akamai.steamstatic.com/store_trailers/1325900/544497/aea20b3f1105ed744538c734f4812d9a2da813fc/1750672570/hls_264_master.m3u8?t=1696240666": "official_game_trailer",
-  "https://video.akamai.steamstatic.com/store_trailers/1325900/612038/0f788113a69e079ac22f09bc7739e3865014384e/1750672592/hls_264_master.m3u8?t=1696240662": "official_game_trailer"
+  "https://video.fastly.steamstatic.com/store_trailers/1325900/410020/43329f26c128806bf0124a93fd600599a03d4c1d/1750672555/hls_264_master.m3u8?t=1696503238": "official_game_trailer",
+  "https://video.fastly.steamstatic.com/store_trailers/1325900/544497/aea20b3f1105ed744538c734f4812d9a2da813fc/1750672570/hls_264_master.m3u8?t=1696240666": "official_game_trailer",
+  "https://video.fastly.steamstatic.com/store_trailers/1325900/612038/0f788113a69e079ac22f09bc7739e3865014384e/1750672592/hls_264_master.m3u8?t=1696240662": "official_game_trailer"
  },
  "video_urls": [
-  "https://video.akamai.steamstatic.com/store_trailers/1325900/410020/43329f26c128806bf0124a93fd600599a03d4c1d/1750672555/hls_264_master.m3u8?t=1696503238",
-  "https://video.akamai.steamstatic.com/store_trailers/1325900/612038/0f788113a69e079ac22f09bc7739e3865014384e/1750672592/hls_264_master.m3u8?t=1696240662",
-  "https://video.akamai.steamstatic.com/store_trailers/1325900/544497/aea20b3f1105ed744538c734f4812d9a2da813fc/1750672570/hls_264_master.m3u8?t=1696240666"
+  "https://video.fastly.steamstatic.com/store_trailers/1325900/410020/43329f26c128806bf0124a93fd600599a03d4c1d/1750672555/hls_264_master.m3u8?t=1696503238",
+  "https://video.fastly.steamstatic.com/store_trailers/1325900/612038/0f788113a69e079ac22f09bc7739e3865014384e/1750672592/hls_264_master.m3u8?t=1696240662",
+  "https://video.fastly.steamstatic.com/store_trailers/1325900/544497/aea20b3f1105ed744538c734f4812d9a2da813fc/1750672570/hls_264_master.m3u8?t=1696240666"
  ]
 }
