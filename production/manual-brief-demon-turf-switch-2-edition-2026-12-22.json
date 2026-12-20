@@ -1,0 +1,149 @@
+{
+ "allow_same_source_role_fallback": false,
+ "approved_for_publish": false,
+ "audit_evidence": null,
+ "blocked_video_urls": [],
+ "blocking_reason": "Aguardando auditoria de mídia oficial >=120s únicos baixáveis no runner.",
+ "confirmed_facts": [
+  "Demon Turf – Nintendo Switch 2 Edition estreia em 22/12/2026, confirmado na loja oficial da Nintendo e no site da Playtonic em 01/12/2026.",
+  "É um plataforma 3D da Fabraz, publicado pela Playtonic Friends, com personagens 2D em mundos 3D vibrantes.",
+  "Performance Mode: 60fps em 1080p; Quality Mode: configurações gráficas altas, 1080p no portátil e 2K na dock, a 30fps.",
+  "A edição adiciona controles de mouse com sensibilidade de câmera ajustável.",
+  "Quem já tem Demon Turf digital no Nintendo Switch tem 75% de desconto na Nintendo Switch 2 Edition; não é upgrade grátis.",
+  "Não é jogo novo: o original saiu em 04/11/2021 para PC via Steam, Nintendo Switch, PS4, PS5, Xbox One e Xbox Series X|S.",
+  "A protagonista é Beebz, jovem demônia que quer derrotar os líderes dos territórios e o Demon King para virar Demon Queen.",
+  "O jogo permite colocar checkpoints onde o jogador quiser e encadear movimentos acrobáticos; tem Photo Hunt, mods compráveis, tintas e pets, conforme as lojas oficiais.",
+  "A sequência Demon Tides chega ao Nintendo Switch 2 em janeiro de 2027, conforme a Playtonic.",
+  "Preço final da edição de Switch 2 não detalhado no anúncio oficial; não inventar preço nem em reais."
+ ],
+ "content_id": "manual-demon-turf-switch-2-edition-2026-12-22",
+ "developer": "Fabraz",
+ "do_not_switch_topic": true,
+ "editorial_framing": "Demon Turf – Nintendo Switch 2 Edition estreia em 22/12/2026 (Nintendo e Playtonic oficiais), e o ângulo é essa edição: Performance Mode 60fps/1080p, Quality Mode 30fps com 2K na dock, controles de mouse e 75% de desconto para donos digitais da versão de Switch, sem upgrade grátis. Não é jogo novo: original de 04/11/2021. Esquenta antes da sequência Demon Tides no Switch 2 em janeiro de 2027.",
+ "editorial_rules": [
+  "Enquadrar como estreia da Nintendo Switch 2 Edition, nunca como jogo novo ou lançamento inédito de Demon Turf.",
+  "Usar apenas plataformas confirmadas: Switch 2 em 22/12/2026; PC via Steam, Switch, PS4/PS5 e Xbox One/Series já existiam desde 2021.",
+  "Não inventar horário de desbloqueio em Brasília nem preço da edição ou em reais; desconto de 75% só para donos digitais da versão de Switch, sem upgrade grátis.",
+  "Usar fontes oficiais Nintendo, Playtonic, Steam, PlayStation Store, Xbox e YouTube oficial da Playtonic; nenhuma fonte isolada basta."
+ ],
+ "game": "Demon Turf",
+ "headline": "Demon Turf chega ao Switch 2 dia 22: 60fps, 2K e 75% off para quem já tem",
+ "locked_topic": true,
+ "master_prompt_authorized": true,
+ "media_source_urls": [
+  "https://store.steampowered.com/app/1325900/",
+  "https://store.playstation.com/en-au/product/EP1053-PPSA04954_00-4465511545666261/",
+  "https://www.xbox.com/en-NZ/games/store/1/9N4X9BNJ5G32",
+  "https://www.nintendo.com/us/store/products/demon-turf-switch-2/",
+  "https://www.playtonicgames.com/news/demon-turf-is-bouncing-onto-nintendo-switch-2/",
+  "https://www.youtube.com/watch?v=WH0kjKaon9c"
+ ],
+ "minimum_unique_video_seconds": 120,
+ "minimum_video_assets": 3,
+ "notes": [
+  "Tema travado automaticamente em 19/12/2026 pela autorização permanente do Luiz; produção 100% Muse sem ChatGPT, sem alterar o padrão do pipeline.",
+  "Agendar Master privado para 22/12/2026 às 06:00 e exatamente 3 Shorts privados para 22/12/2026 às 06:00, America/Sao_Paulo (regra fixa do Luiz de 18/12/2026: sempre 06:00).",
+  "Não publicar direto em Instagram, Facebook ou TikTok; redes pela tarefa radar-redes-automatico e TikTok Helper recebe apenas os 3 Shorts aprovados na fila, sem auto-publicação.",
+  "Não trocar o tema nem produzir conteúdo fora da pauta da Nintendo Switch 2 Edition de Demon Turf.",
+  "Prompt Mestre com roteiro factual e exatamente 3 hooks de curiosidade/pergunta para os Shorts, com gancho nos 3 primeiros segundos."
+ ],
+ "official_media_policy": {
+  "count_only_runner_downloads_validated_by_ffprobe": true,
+  "deduplicate_by_content_sha256": true,
+  "deduplicate_media": true,
+  "no_loops_or_repeated_media_counted": true,
+  "no_relaxation_without_user_approval": true,
+  "required_unique_downloaded_seconds": 120,
+  "same_video_from_multiple_sources_counts_once": true,
+  "sources_required": [
+   "Steam app 1325900",
+   "PlayStation Store",
+   "Xbox",
+   "Nintendo",
+   "Playtonic",
+   "YouTube oficial"
+  ],
+  "youtube_bot_check_or_failed_download_must_not_count": true
+ },
+ "platforms": [
+  "Nintendo Switch 2",
+  "PC via Steam",
+  "Nintendo Switch",
+  "PlayStation 4",
+  "PlayStation 5",
+  "Xbox One",
+  "Xbox Series X|S"
+ ],
+ "posting_date_youtube": "2026-12-22",
+ "posting_schedule": {
+  "date": "2026-12-22",
+  "items": [
+   "master",
+   "short_1",
+   "short_2",
+   "short_3"
+  ],
+  "master_time_brasilia": "06:00",
+  "privacy": "private",
+  "publish_mode": "scheduled",
+  "shorts_time_brasilia": "06:00",
+  "time_brasilia": "06:00",
+  "timezone": "America/Sao_Paulo"
+ },
+ "price_policy": [
+  "Preço final da Nintendo Switch 2 Edition não detalhado no anúncio oficial da Playtonic; não inventar preço nem em reais.",
+  "Donos digitais da versão de Nintendo Switch têm 75% de desconto na edição de Switch 2; não é upgrade grátis.",
+  "Não citar promoções de outras plataformas sem confirmar vigência diretamente na loja no momento da produção."
+ ],
+ "primary_source": "https://www.playtonicgames.com/news/demon-turf-is-bouncing-onto-nintendo-switch-2/",
+ "production_authorized": false,
+ "production_blocked": true,
+ "production_media_policy": {
+  "deduplicate_media": true,
+  "do_not_use_youtube_download_fallbacks": false,
+  "exclude_unverified_or_non_official_footage": true,
+  "no_topic_switch": true,
+  "use_only_audited_video_urls": true
+ },
+ "publisher": "Playtonic Friends",
+ "release_date": "2026-12-22",
+ "release_type": "Estreia da Nintendo Switch 2 Edition; original de 04/11/2021 em PC via Steam, Nintendo Switch, PS4/PS5 e Xbox One/Series X|S",
+ "script_blocks": [
+  "Demon Turf chega ao Nintendo Switch 2 nesta terça, dia 22 de dezembro, numa edição feita para o console novo. A notícia vem da loja oficial da Nintendo e do anúncio da Playtonic publicado no dia primeiro de dezembro. O plataforma 3D da Fabraz, publicado pela Playtonic Friends, mistura personagens desenhados em 2D com mundos tridimensionais bem coloridos. A protagonista é a Beebz, uma jovem demônia que decidiu tomar os territórios das gangues do Mundo Demoníaco. O plano dela é direto: derrotar cada líder local, encarar o Demon King e sentar no trono como Demon Queen.",
+  "O que muda nesta edição é, primeiro, o desempenho, e são dois modos para escolher. No Performance Mode, o jogo roda a sessenta quadros por segundo em resolução 1080p, tanto na dock quanto no modo portátil. Já o Quality Mode sobe as configurações gráficas e entrega 1080p na telinha e 2K quando o console está ligado na televisão, a trinta quadros por segundo. Também entram os controles de mouse do Switch 2, com sensibilidade de câmera ajustável, uma novidade que combina com um jogo de plataforma tão focado em movimento e precisão.",
+  "Para quem já conhece a Beebz, vale lembrar como Demon Turf joga. Você pula, gira e soca atravessando os territórios, encadeando movimentos acrobáticos para manter o ritmo. Um dos sistemas mais diferentes é o checkpoint livre: em vez de depender só dos pontos fixos da fase, o jogador coloca o checkpoint onde quiser, preparando a tentativa antes de um trecho difícil. Quem quiser desafio pode ignorar essa ajuda e buscar a passagem perfeita. O combate usa física, com empurrões e giros que jogam os inimigos para longe do caminho.",
+  "Fora das fases principais, há bastante coisa para fuçar no Mundo Demoníaco. Depois de libertar um território, dá para voltar em uma volta da vitória e ver o lugar mudado, com alterações mecânicas e no cenário. A cidade central concentra missões paralelas e desafios diferentes. O modo Photo Hunt pede fotos de lugares escondidos e momentos curiosos, e também dá para tirar selfies só por diversão. Com os doces coletados, você compra mods que mudam o estilo de jogo, além de tintas e pets para personalizar a aventura do seu jeito.",
+  "Para fechar, o enquadramento correto: Demon Turf não é um jogo novo. O original saiu em 4 de novembro de 2021 para PC via Steam, Nintendo Switch, PlayStation 4, PlayStation 5, Xbox One e Xbox Series. A novidade desta terça é especificamente a Nintendo Switch 2 Edition, com os dois modos gráficos e os controles de mouse. Quem já tem a versão digital de Switch ganha setenta e cinco por cento de desconto nesta edição, mas atenção: não é upgrade gratuito. O preço final não foi detalhado no anúncio oficial, então confira o valor na loja do console. E tem um motivo extra para olhar agora: a sequência, Demon Tides, chega ao Switch 2 em janeiro de 2027. Conta nos comentários se você jogaria no modo desempenho ou no modo qualidade, e até o próximo Radar dos Games."
+ ],
+ "short_hooks": [
+  "Demon Turf no Switch 2 dia 22? 60fps ou 2K, você escolhe",
+  "Já tem Demon Turf no Switch? A edição nova sai com 75% off",
+  "Checkpoint onde você quiser? É assim que Demon Turf funciona"
+ ],
+ "source_urls": [
+  "https://www.playtonicgames.com/news/demon-turf-is-bouncing-onto-nintendo-switch-2/",
+  "https://www.nintendo.com/us/store/products/demon-turf-switch-2/",
+  "https://store.steampowered.com/app/1325900/",
+  "https://store.playstation.com/en-au/product/EP1053-PPSA04954_00-4465511545666261/",
+  "https://www.xbox.com/en-NZ/games/store/1/9N4X9BNJ5G32",
+  "https://www.youtube.com/watch?v=WH0kjKaon9c"
+ ],
+ "status": "AWAITING_OFFICIAL_MEDIA_AUDIT",
+ "steam_app_id": 1325900,
+ "title": "Demon Turf estreia no Switch 2 dia 22: 60fps, 2K e desconto de 75%",
+ "video_labels": {
+  "https://video.akamai.steamstatic.com/store_trailers/1325900/410020/43329f26c128806bf0124a93fd600599a03d4c1d/1750672555/hls_264_master.m3u8?t=1696503238": "Demon Turf - trailer oficial Steam 1 (app 1325900)",
+  "https://video.akamai.steamstatic.com/store_trailers/1325900/544497/aea20b3f1105ed744538c734f4812d9a2da813fc/1750672570/hls_264_master.m3u8?t=1696240666": "Demon Turf - trailer oficial Steam 3 (app 1325900)",
+  "https://video.akamai.steamstatic.com/store_trailers/1325900/612038/0f788113a69e079ac22f09bc7739e3865014384e/1750672592/hls_264_master.m3u8?t=1696240662": "Demon Turf - trailer oficial Steam 2 (app 1325900)"
+ },
+ "video_roles": {
+  "https://video.akamai.steamstatic.com/store_trailers/1325900/410020/43329f26c128806bf0124a93fd600599a03d4c1d/1750672555/hls_264_master.m3u8?t=1696503238": "official_game_trailer",
+  "https://video.akamai.steamstatic.com/store_trailers/1325900/544497/aea20b3f1105ed744538c734f4812d9a2da813fc/1750672570/hls_264_master.m3u8?t=1696240666": "official_game_trailer",
+  "https://video.akamai.steamstatic.com/store_trailers/1325900/612038/0f788113a69e079ac22f09bc7739e3865014384e/1750672592/hls_264_master.m3u8?t=1696240662": "official_game_trailer"
+ },
+ "video_urls": [
+  "https://video.akamai.steamstatic.com/store_trailers/1325900/410020/43329f26c128806bf0124a93fd600599a03d4c1d/1750672555/hls_264_master.m3u8?t=1696503238",
+  "https://video.akamai.steamstatic.com/store_trailers/1325900/612038/0f788113a69e079ac22f09bc7739e3865014384e/1750672592/hls_264_master.m3u8?t=1696240662",
+  "https://video.akamai.steamstatic.com/store_trailers/1325900/544497/aea20b3f1105ed744538c734f4812d9a2da813fc/1750672570/hls_264_master.m3u8?t=1696240666"
+ ]
+}
