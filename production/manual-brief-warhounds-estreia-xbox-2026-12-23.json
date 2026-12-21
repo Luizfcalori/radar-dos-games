@@ -1,0 +1,140 @@
+{
+ "allow_same_source_role_fallback": false,
+ "approved_for_publish": false,
+ "audit_evidence": null,
+ "blocked_video_urls": [],
+ "blocking_reason": "Aguardando auditoria de mídia oficial >=120s únicos baixáveis no runner.",
+ "confirmed_facts": [
+  "Warhounds estreia no Xbox em 23/12/2026, confirmado no Xbox Wire oficial de 18/12/2026 e na loja Xbox, com Xbox Play Anywhere e US$ 34,99 na loja Xbox dos Estados Unidos.",
+  "Segundo o anúncio oficial do estúdio na Steam em 16/12/2026, a versão de Xbox será a única de console por pelo menos um mês após o lançamento, com versões para outros consoles planejadas para depois.",
+  "Não é jogo novo: Warhounds saiu para PC via Steam em 11/08/2026 (app 3929470).",
+  "É um tático por turnos da The First Studios, publicado pela Brightika, inspirado em XCOM e Jagged Alliance, sobre um esquadrão mercenário de elite com vibe de filme de ação old-school.",
+  "A campanha se passa numa África alternativa de futuro, além de 2035, decidindo o destino da guerra missão a missão, conforme as lojas oficiais.",
+  "Classes confirmadas: Assault, Specialist, Sniper, Machine Gunner e Grenadier, com recrutamento de lutadores únicos e equipamento por missão.",
+  "Entre missões, o jogador comanda a base: recrutamento, melhorias, equipamentos, logística, finanças, suprimentos médicos e descanso, além de facções aliadas, inteligência e operações secretas.",
+  "Combate com balística de verdade, cobertura destrutível, jogo vertical e overwatch em cone; flanquear de perto garante 100% de chance de acerto, sem erro à queima-roupa, conforme a loja Xbox.",
+  "Ferramentas confirmadas incluem drones, scanners de combate, fumaça e camuflagem óptica; uma missão leva de 25 a 40 minutos, segundo a descrição oficial.",
+  "Na loja Xbox: otimizado para Xbox Series X|S, um jogador, conquistas e saves na nuvem do Xbox, classificação Teen por violência e sangue. Preço em reais não confirmado; não inventar."
+ ],
+ "content_id": "manual-warhounds-estreia-xbox-2026-12-23",
+ "developer": "The First Studios",
+ "do_not_switch_topic": true,
+ "editorial_framing": "Warhounds estreia no Xbox em 23/12/2026 (Xbox Wire oficial de 18/12/2026 e loja Xbox), com Xbox Play Anywhere, US$ 34,99 na loja americana e, segundo o estúdio, como único console por pelo menos um mês. Não é jogo novo: PC via Steam desde 11/08/2026. Ângulo: tático por turnos estilo XCOM e Jagged Alliance, esquadrão mercenário, balística de verdade e gestão de base.",
+ "editorial_rules": [
+  "Enquadrar como estreia no Xbox, nunca como jogo novo ou lançamento inédito de Warhounds.",
+  "Usar apenas plataformas confirmadas: Xbox Series X|S e PC via Xbox Play Anywhere em 23/12/2026; PC via Steam desde 11/08/2026; outros consoles só depois, sem data, conforme o estúdio.",
+  "Não inventar horário de desbloqueio em Brasília nem preço em reais; US$ 34,99 é o preço da loja Xbox dos Estados Unidos confirmado em 21/12/2026.",
+  "Usar fontes oficiais Xbox Wire, loja Xbox, Steam, PlayStation Store e YouTube oficial; nenhuma fonte isolada basta. Não enumerar o Xbox Wire, que lista vários jogos, como fonte de mídia."
+ ],
+ "game": "Warhounds",
+ "headline": "Warhounds estreia no Xbox dia 23: tático estilo XCOM e único console por um mês",
+ "locked_topic": true,
+ "master_prompt_authorized": true,
+ "media_source_urls": [
+  "https://store.steampowered.com/app/3929470/",
+  "https://www.xbox.com/en-US/games/store/warhounds/9p293lw5sls6",
+  "https://store.playstation.com/en-us/concept/10020991",
+  "https://www.youtube.com/watch?v=8ZDdEYNzdok",
+  "https://www.youtube.com/watch?v=iC5lxpj5w_E"
+ ],
+ "minimum_unique_video_seconds": 120,
+ "minimum_video_assets": 3,
+ "notes": [
+  "Tema travado automaticamente em 20/12/2026 pela autorização permanente do Luiz; produção 100% Muse sem ChatGPT, sem alterar o padrão do pipeline.",
+  "Agendar Master privado para 23/12/2026 às 06:00 e exatamente 3 Shorts privados para 23/12/2026 às 06:00, America/Sao_Paulo (regra fixa do Luiz de 18/12/2026: sempre 06:00).",
+  "Não publicar direto em Instagram, Facebook ou TikTok; redes pela tarefa radar-redes-automatico e TikTok Helper recebe apenas os 3 Shorts aprovados na fila, sem auto-publicação.",
+  "Não trocar o tema nem produzir conteúdo fora da pauta da estreia de Warhounds no Xbox.",
+  "Prompt Mestre com roteiro factual e exatamente 3 hooks de curiosidade/pergunta para os Shorts, com gancho nos 3 primeiros segundos."
+ ],
+ "official_media_policy": {
+  "count_only_runner_downloads_validated_by_ffprobe": true,
+  "deduplicate_by_content_sha256": true,
+  "deduplicate_media": true,
+  "no_loops_or_repeated_media_counted": true,
+  "no_relaxation_without_user_approval": true,
+  "required_unique_downloaded_seconds": 120,
+  "same_video_from_multiple_sources_counts_once": true,
+  "sources_required": [
+   "Steam app 3929470",
+   "Xbox",
+   "PlayStation Store",
+   "YouTube oficial"
+  ],
+  "youtube_bot_check_or_failed_download_must_not_count": true
+ },
+ "platforms": [
+  "Xbox Series X|S",
+  "PC via Steam",
+  "PC via Xbox Play Anywhere"
+ ],
+ "posting_date_youtube": "2026-12-23",
+ "posting_schedule": {
+  "date": "2026-12-23",
+  "items": [
+   "master",
+   "short_1",
+   "short_2",
+   "short_3"
+  ],
+  "master_time_brasilia": "06:00",
+  "privacy": "private",
+  "publish_mode": "scheduled",
+  "shorts_time_brasilia": "06:00",
+  "time_brasilia": "06:00",
+  "timezone": "America/Sao_Paulo"
+ },
+ "price_policy": [
+  "US$ 34,99 confirmado na loja Xbox dos Estados Unidos e no Xbox Wire de 18/12/2026; não inventar preço em reais.",
+  "Não citar promoções de outras plataformas sem confirmar vigência diretamente na loja no momento da produção."
+ ],
+ "primary_source": "https://news.xbox.com/en-us/2026/12/18/next-week-on-xbox-new-games-for-december-21-to-25/",
+ "production_authorized": false,
+ "production_blocked": true,
+ "production_media_policy": {
+  "deduplicate_media": true,
+  "do_not_use_youtube_download_fallbacks": false,
+  "exclude_unverified_or_non_official_footage": true,
+  "no_topic_switch": true,
+  "use_only_audited_video_urls": true
+ },
+ "publisher": "Brightika, Inc.",
+ "release_date": "2026-12-23",
+ "release_type": "Estreia no Xbox (único console por pelo menos um mês, segundo o estúdio); original de 11/08/2026 em PC via Steam",
+ "script_blocks": [
+  "Warhounds estreia no Xbox nesta quarta, dia 23 de dezembro, e chega com uma promessa bem direta para quem gosta de tática por turnos. A data foi confirmada pelo Xbox Wire oficial e pela página do jogo na loja do Xbox, que também lista o suporte a Xbox Play Anywhere. O tático da The First Studios, publicado pela Brightika, se inspira abertamente em XCOM e Jagged Alliance. Você comanda um esquadrão mercenário de elite, com aquela vibe de filme de ação old-school, numa campanha ambientada numa África alternativa de futuro, além de 2035. Cada missão pesa no destino da guerra, e o estúdio avisa: no lançamento, o Xbox será o único console do jogo por pelo menos um mês.",
+  "Antes de tudo, o enquadramento certo: Warhounds não é um jogo novo. Ele já está no PC, via Steam, desde 11 de agosto de 2026, então a versão de console chega depois de meses de atualizações no computador. Na loja americana do Xbox, o preço confirmado é de trinta e quatro dólares e noventa e nove centavos, sem valor em reais divulgado nas fontes oficiais consultadas. A página também confirma otimização para Xbox Series X e S, modo para um jogador, conquistas e salvamento na nuvem. E como é Play Anywhere, a mesma compra vale para o console e para o PC dentro do ecossistema Xbox.",
+  "No campo de batalha, a ideia central é trocar sorte por planejamento. A descrição oficial promete balística de verdade, cobertura destrutível, jogo vertical e overwatch em cone, calculando linha de tiro e ângulo de flanco a cada turno. O detalhe que mais chama atenção é este: flanquear o inimigo de perto garante cem por cento de chance de acerto, nada de errar à queima-roupa por causa de um dado cruel. Para montar o esquadrão, dá para combinar cinco classes, Assault, Specialist, Sniper, Machine Gunner e Grenadier, escolhendo o equipamento certo para cada contrato e protegendo os operadores mais importantes.",
+  "Entre uma missão e outra, Warhounds vira um jogo de gestão. Na base, você recruta lutadores com personalidade, compra equipamentos e cuida de logística, finanças, suprimentos médicos e do descanso da equipe. Também entram escolhas de facções aliadas, construção de relacionamentos, coleta de inteligência e operações secretas, com consequências reais para o acesso a missões, equipamentos e aliados. No arsenal de ferramentas aparecem drones, scanners de combate, fumaça e camuflagem óptica. E o ritmo é flexível: segundo o estúdio, uma missão leva de vinte e cinco a quarenta minutos, com dificuldade ajustável entre o desafio brutal e uma campanha mais tranquila.",
+  "Para fechar: Warhounds estreia no Xbox nesta quarta, dia 23, como o único console do jogo por pelo menos um mês, com versões para outros consoles planejadas para depois, ainda sem data oficial. Quem joga no PC já conhece o título desde agosto, e agora é a vez de quem prefere o controle na sala testar esse tático de mercenários, base e balística sem piedade. Conta nos comentários: você é do time que planeja cada flanco com calma ou do que avança na raça e aceita o risco? Até o próximo Radar dos Games."
+ ],
+ "short_hooks": [
+  "Warhounds no Xbox dia 23? Único console por um mês",
+  "Errar tiro à queima-roupa? Warhounds promete acabar com isso",
+  "XCOM com mercenários? É assim que Warhounds joga"
+ ],
+ "source_urls": [
+  "https://news.xbox.com/en-us/2026/12/18/next-week-on-xbox-new-games-for-december-21-to-25/",
+  "https://www.xbox.com/en-US/games/store/warhounds/9p293lw5sls6",
+  "https://store.steampowered.com/app/3929470/",
+  "https://store.playstation.com/en-us/concept/10020991",
+  "https://www.youtube.com/watch?v=8ZDdEYNzdok"
+ ],
+ "status": "AWAITING_OFFICIAL_MEDIA_AUDIT",
+ "steam_app_id": 3929470,
+ "title": "Warhounds estreia no Xbox dia 23: único console por um mês",
+ "video_labels": {
+  "https://video.akamai.steamstatic.com/store_trailers/3929470/1472892128/8d02f8e459ed6778cae95aaad226c000f807a6fd/1797519226/hls_264_master.m3u8?t=1797519474": "Warhounds - Patch 1.0.4 oficial Steam (app 3929470)",
+  "https://video.akamai.steamstatic.com/store_trailers/3929470/572691822/d584d2faf3ae7ed6e3a68068d57f307e6a2e8d12/1786465373/hls_264_master.m3u8?t=1786534766": "Warhounds - gameplay de lançamento oficial Steam (app 3929470)",
+  "https://video.akamai.steamstatic.com/store_trailers/3929470/860483154/70c19ec629d5eab87b2a9c3197dd939e07a8a21c/1786460963/hls_264_master.m3u8?t=1786461166": "Warhounds - Highlights oficial Steam (app 3929470)"
+ },
+ "video_roles": {
+  "https://video.akamai.steamstatic.com/store_trailers/3929470/1472892128/8d02f8e459ed6778cae95aaad226c000f807a6fd/1797519226/hls_264_master.m3u8?t=1797519474": "official_game_trailer",
+  "https://video.akamai.steamstatic.com/store_trailers/3929470/572691822/d584d2faf3ae7ed6e3a68068d57f307e6a2e8d12/1786465373/hls_264_master.m3u8?t=1786534766": "official_game_trailer",
+  "https://video.akamai.steamstatic.com/store_trailers/3929470/860483154/70c19ec629d5eab87b2a9c3197dd939e07a8a21c/1786460963/hls_264_master.m3u8?t=1786461166": "official_game_trailer"
+ },
+ "video_urls": [
+  "https://video.akamai.steamstatic.com/store_trailers/3929470/572691822/d584d2faf3ae7ed6e3a68068d57f307e6a2e8d12/1786465373/hls_264_master.m3u8?t=1786534766",
+  "https://video.akamai.steamstatic.com/store_trailers/3929470/860483154/70c19ec629d5eab87b2a9c3197dd939e07a8a21c/1786460963/hls_264_master.m3u8?t=1786461166",
+  "https://video.akamai.steamstatic.com/store_trailers/3929470/1472892128/8d02f8e459ed6778cae95aaad226c000f807a6fd/1797519226/hls_264_master.m3u8?t=1797519474"
+ ]
+}
