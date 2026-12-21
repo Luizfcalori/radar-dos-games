@@ -1048,6 +1048,9 @@ def main():
     elif forced_topic_slug == ascii_slug("Demon Turf"):
         # Lock Demon Turf Switch 2 Edition production to its approved official-media audit and manual editorial brief.
         manual = load_manual_brief("production/manual-brief-demon-turf-switch-2-edition-2026-12-22.json")
+    elif forced_topic_slug == ascii_slug("Warhounds"):
+        # Lock Warhounds Xbox debut production to its approved official-media audit and manual editorial brief.
+        manual = load_manual_brief("production/manual-brief-warhounds-estreia-xbox-2026-12-23.json")
     elif forced_topic_slug == ascii_slug("Nioh 3"):
         # Lock Nioh 3 production to the approved Bloody Insurrection brief and audited media set.
         manual = load_manual_brief("production/manual-brief-nioh-3-bloody-insurrection-2026-12-16.json")
