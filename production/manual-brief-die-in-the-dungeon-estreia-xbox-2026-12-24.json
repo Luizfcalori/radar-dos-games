@@ -1,0 +1,126 @@
+{
+ "allow_same_source_role_fallback": false,
+ "approved_for_publish": false,
+ "audit_evidence": null,
+ "blocked_video_urls": [],
+ "blocking_reason": "Aguardando auditoria de mídia oficial >=120s únicos baixáveis no runner.",
+ "confirmed_facts": [
+  "Die in the Dungeon estreia no Xbox em 24/12/2026, confirmado no Xbox Wire oficial de 18/12/2026 e na loja Xbox, com Xbox Play Anywhere; preço Xbox não listado nas fontes oficiais consultadas em 22/12/2026, não inventar valor em reais.",
+  "Na loja Xbox: desenvolvido pela ATICO, publicado pela HypeTrain Digital (com Sidekick Publishing na edição original), otimizado para Xbox Series X|S, conquistas, saves na nuvem, 11 idiomas e classificação Everyone 10+ por violência de fantasia e sangue leve.",
+  "Não é jogo novo: Die in the Dungeon saiu para PC via Steam em 01/05/2026 (app 2026820, US$ 14,99, com português do Brasil confirmado na Steam) e chegou ao Nintendo Switch em 17/09/2026, primeira versão de console segundo a ATICO; a loja oficial da Nintendo confirma a versão de Switch.",
+  "É um roguelite por turnos de construção de deck em que o deck é feito de DADOS, não cartas: cada dado representa uma ação, como atacar, curar, fortalecer outros dados ou copiar habilidades deles, conforme Xbox e Nintendo.",
+  "Na Steam oficial: quatro guerreiros sapos jogáveis, cada um com estilo próprio e conjunto inicial de dados exclusivo; dá para envenenar inimigos, rerrolar dados e aparar ataques.",
+  "Os dados são personalizáveis: o jogador define as faces, adiciona propriedades únicas e molda o papel de cada um; a posição no tabuleiro faz os dados se fortalecerem e interagirem, num quebra-cabeça espacial.",
+  "Conteúdo confirmado na Steam: 142 relíquias únicas, 31 dados únicos para desbloquear e 36 poções distintas para usar em batalha.",
+  "A masmorra muda a cada partida, com paredes e pisos se deslocando; nem todo encontro é hostil, e relíquias mais fortes trazem desvantagens maiores, segundo a loja Xbox."
+ ],
+ "content_id": "manual-die-in-the-dungeon-estreia-xbox-2026-12-24",
+ "developer": "ATICO",
+ "do_not_switch_topic": true,
+ "editorial_framing": "Die in the Dungeon estreia no Xbox em 24/12/2026 (Xbox Wire oficial de 18/12/2026 e loja Xbox), com Xbox Play Anywhere e otimização para Series X|S. Não é jogo novo: PC via Steam desde 01/05/2026 e Nintendo Switch desde 17/09/2026. Ângulo: roguelite por turnos em que o deck é de dados, não cartas, com quatro guerreiros sapos, 142 relíquias e dados personalizáveis face a face.",
+ "editorial_rules": [
+  "Enquadrar como estreia no Xbox, nunca como jogo novo ou lançamento inédito de Die in the Dungeon.",
+  "Usar apenas plataformas confirmadas: Xbox Series X|S e PC via Xbox Play Anywhere em 24/12/2026; PC via Steam desde 01/05/2026; Nintendo Switch desde 17/09/2026.",
+  "Não inventar horário de desbloqueio em Brasília nem preço em reais ou preço Xbox; US$ 14,99 é o preço da Steam confirmado nas fontes oficiais.",
+  "Usar fontes oficiais Xbox Wire, loja Xbox, Steam, Nintendo e YouTube oficial; nenhuma fonte isolada basta. Não enumerar o Xbox Wire, que lista vários jogos, como fonte de mídia."
+ ],
+ "game": "Die in the Dungeon",
+ "headline": "Die in the Dungeon estreia no Xbox dia 24: o roguelite em que o deck é de dados",
+ "locked_topic": true,
+ "master_prompt_authorized": true,
+ "media_source_urls": [
+  "https://store.steampowered.com/app/2026820/Die_in_the_Dungeon",
+  "https://www.xbox.com/en-us/games/store/die-in-the-dungeon/9nqm8dw8t4qc",
+  "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Die-in-the-Dungeon-3189733.html",
+  "https://www.youtube.com/watch?v=nwwp-8zIBGU"
+ ],
+ "minimum_unique_video_seconds": 120,
+ "minimum_video_assets": 2,
+ "notes": [
+  "Tema travado automaticamente em 21/12/2026 pela autorização permanente do Luiz; produção 100% Muse sem ChatGPT, sem alterar o padrão do pipeline.",
+  "Agendar Master privado para 24/12/2026 às 06:00 e exatamente 3 Shorts privados para 24/12/2026 às 06:00, America/Sao_Paulo (regra fixa do Luiz de 18/12/2026: sempre 06:00).",
+  "Não publicar direto em Instagram, Facebook ou TikTok; redes pela tarefa radar-redes-automatico e TikTok Helper recebe apenas os 3 Shorts aprovados na fila, sem auto-publicação.",
+  "Não trocar o tema nem produzir conteúdo fora da pauta da estreia de Die in the Dungeon no Xbox.",
+  "Prompt Mestre com roteiro factual e exatamente 3 hooks de curiosidade/pergunta para os Shorts, com gancho nos 3 primeiros segundos."
+ ],
+ "official_media_policy": {
+  "count_only_runner_downloads_validated_by_ffprobe": true,
+  "deduplicate_by_content_sha256": true,
+  "deduplicate_media": true,
+  "no_loops_or_repeated_media_counted": true,
+  "no_relaxation_without_user_approval": true,
+  "required_unique_downloaded_seconds": 120,
+  "same_video_from_multiple_sources_counts_once": true,
+  "sources_required": [
+   "Steam app 2026820",
+   "Xbox",
+   "Nintendo",
+   "YouTube oficial"
+  ],
+  "youtube_bot_check_or_failed_download_must_not_count": true
+ },
+ "platforms": [
+  "Xbox Series X|S",
+  "PC via Steam",
+  "PC via Xbox Play Anywhere",
+  "Nintendo Switch"
+ ],
+ "posting_date_youtube": "2026-12-24",
+ "posting_schedule": {
+  "date": "2026-12-24",
+  "items": [
+   "master",
+   "short_1",
+   "short_2",
+   "short_3"
+  ],
+  "master_time_brasilia": "06:00",
+  "privacy": "private",
+  "publish_mode": "scheduled",
+  "shorts_time_brasilia": "06:00",
+  "time_brasilia": "06:00",
+  "timezone": "America/Sao_Paulo"
+ },
+ "price_policy": [
+  "Preço Xbox não listado no Xbox Wire nem na loja Xbox consultados em 22/12/2026; não inventar preço em reais.",
+  "US$ 14,99 é o preço-base confirmado na Steam; não citar promoções sem reconfirmar vigência na loja no momento da produção."
+ ],
+ "primary_source": "https://news.xbox.com/en-us/2026/12/18/next-week-on-xbox-new-games-for-december-21-to-25/",
+ "production_authorized": false,
+ "production_blocked": true,
+ "production_media_policy": {
+  "deduplicate_media": true,
+  "do_not_use_youtube_download_fallbacks": false,
+  "exclude_unverified_or_non_official_footage": true,
+  "no_topic_switch": true,
+  "use_only_audited_video_urls": true
+ },
+ "publisher": "HypeTrain Digital / Sidekick Publishing",
+ "release_date": "2026-12-24",
+ "release_type": "Estreia no Xbox; original de 01/05/2026 em PC via Steam e 17/09/2026 no Nintendo Switch",
+ "script_blocks": [
+  "Die in the Dungeon estreia no Xbox nesta quinta, dia 24 de dezembro, e a proposta dele cabe numa frase que já separa o jogo da multidão: aqui, o seu deck não é feito de cartas, é feito de dados. A data foi confirmada pelo Xbox Wire oficial e pela página do título na loja do Xbox, que também lista o suporte a Xbox Play Anywhere e a otimização para Series X e S. É um roguelite por turnos da ATICO, publicado pela HypeTrain Digital, em que cada dado representa uma ação diferente dentro da batalha. Tem dado que ataca, dado que cura, dado que fortalece o vizinho e até dado que copia a habilidade de outro. A graça está em combinar essas peças no tabuleiro e torcer para a rolagem colaborar.",
+  "Antes de tudo, o enquadramento certo: Die in the Dungeon não é um jogo novo. Ele já está no PC, via Steam, desde primeiro de maio de 2026, e chegou ao Nintendo Switch em dezessete de setembro, na primeira versão de console do estúdio. Agora é a vez do Xbox, fechando o ano do jogo em mais uma plataforma. Na Steam, o preço-base confirmado é de catorze dólares e noventa e nove centavos, com português do Brasil entre os idiomas; já o valor da versão de Xbox não aparecia nas fontes oficiais consultadas, então nada de chutar preço em reais. A loja da Microsoft confirma ainda conquistas, salvamento na nuvem e onze idiomas suportados.",
+  "No combate, você escolhe um entre quatro guerreiros sapos, cada um com estilo próprio e um conjunto inicial de dados exclusivo. A cada turno, os dados rolados vão para o tabuleiro, e a posição importa tanto quanto o número que caiu: dados vizinhos se fortalecem, interagem e podem transformar uma rolagem mediana num combo devastador. Dá para envenenar inimigos, rerrolar quando o resultado vem ruim e até aparar os ataques que vêm na sua direção. O estúdio resume bem a ideia: resolver esse quebra-cabeça espacial é o que prepara os ataques capazes de esmagar os moradores nada amigáveis da masmorra. Sorte ajuda, mas quem manda é o planejamento.",
+  "O sistema que mais chama atenção é a personalização. Em vez de só colecionar dados novos, você constrói cada um do seu jeito: define as faces, adiciona propriedades únicas e molda o papel daquela peça dentro do conjunto. Some a isso cento e quarenta e duas relíquias únicas escondidas nas profundezas, trinta e um dados diferentes para desbloquear e trinta e seis poções para usar no meio da batalha. As relíquias empilham efeitos sobre os dados e sobre os espaços do tabuleiro, criando sinergias poderosas e até bizarras, mas a loja do Xbox faz o alerta: quanto mais forte a relíquia, maiores as desvantagens que ela traz junto. Ganância demais cobra o preço.",
+  "E a masmorra em si nunca fica parada. Forjadas por magia forte, as paredes e os pisos se deslocam o tempo todo, então cada partida desenha um caminho novo, com encontros que nem sempre são hostis, mas que pedem atenção constante. É aquele ciclo clássico do gênero: descer, arriscar, melhorar os dados, montar uma sinergia absurda e descobrir até onde a rolagem te leva. Para fechar: Die in the Dungeon estreia no Xbox nesta quinta, dia 24, com Play Anywhere, depois de passar por PC e Switch ao longo de 2026. Conta nos comentários: você trocaria as cartas pelos dados ou prefere o deck tradicional? Até o próximo Radar dos Games."
+ ],
+ "short_hooks": [
+  "Die in the Dungeon no Xbox dia 24? O deck é de dados",
+  "Sem cartas: em Die in the Dungeon, o dado ataca e cura",
+  "142 relíquias em Die in the Dungeon? Vale a rolagem"
+ ],
+ "source_urls": [
+  "https://news.xbox.com/en-us/2026/12/18/next-week-on-xbox-new-games-for-december-21-to-25/",
+  "https://www.xbox.com/en-us/games/store/die-in-the-dungeon/9nqm8dw8t4qc",
+  "https://store.steampowered.com/app/2026820/Die_in_the_Dungeon",
+  "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Die-in-the-Dungeon-3189733.html",
+  "https://www.youtube.com/watch?v=nwwp-8zIBGU"
+ ],
+ "status": "AWAITING_OFFICIAL_MEDIA_AUDIT",
+ "steam_app_id": 2026820,
+ "title": "Die in the Dungeon estreia no Xbox dia 24: deck de dados, sem cartas",
+ "video_labels": {},
+ "video_roles": {},
+ "video_urls": []
+}
