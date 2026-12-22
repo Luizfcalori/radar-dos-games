@@ -6,11 +6,15 @@
   "deduplicated": true,
   "ffprobe_validated": true,
   "head_sha": "213714e",
-  "note": "Gate aprovado na run #1. Produção só com 2 trailers oficiais distintos: Steam store_trailers 71.354s + Xbox 74.383s = 145.737s, acima dos 120s. Extras curtos da Steam bloqueados (blocked_video_urls). Nintendo 0s e YouTube oficial 0s no runner (bot check), não contados. allow_same_source_role_fallback liberado preventivamente (precedente Demon Turf/Cast n Chill/Warhounds, só janelas do trailer oficial do mesmo jogo).",
-  "production_video_seconds": 145.737,
+  "note": "Gate aprovado na run #1 (190.387s). Correção pós-falha pré-upload do run #1138 (QUALITY_BLOCK 110.405s, sem upload): o manifest mestre do Xbox baixou em 320x180 e foi rejeitado por resolução no media.py; produção usa a variante oficial 1080p do mesmo asset Xbox auditado (Video/6/manifest.m3u8, 74.383s) + trailer Steam 71.354s + 4 extras oficiais Steam 1170x658 (38.9s) = 184.787s. Extra Steam 1170x320 e manifest mestre Xbox bloqueados. Nintendo 0s e YouTube oficial 0s no runner (bot check), não contados. allow_same_source_role_fallback liberado preventivamente (só janelas do trailer oficial do mesmo jogo).",
+  "production_video_seconds": 184.787,
   "production_video_urls": [
    "https://video.fastly.steamstatic.com/store_trailers/2026820/458812929/5a4625d1f24b6005cd862c930ac12511801d4139/1777651409/hls_264_master.m3u8?t=1777658927",
-   "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/13766764688425952/047625b6-710d-4c5c-8f86-31c45e44f6e3/manifest.m3u8"
+   "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/13766764688425952/047625b6-710d-4c5c-8f86-31c45e44f6e3/Video/6/manifest.m3u8",
+   "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2026820/extras/5b854259ec926799c90e3e4032b97504.mp4?t=1789059198",
+   "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2026820/extras/f3007a25777f23440d3362e722065e78.mp4?t=1789059198",
+   "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2026820/extras/7b8504cd537be91ec8b845b708b145af.mp4?t=1789059198",
+   "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2026820/extras/83f44e433dd0cd9b65fbfe43ad3a9463.mp4?t=1789059198"
   ],
   "required_unique_seconds": 120,
   "run_id": 51019579458,
@@ -28,10 +32,7 @@
  },
  "blocked_video_urls": [
   "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2026820/extras/adbd32945660b944c74a4cea381171c4.mp4?t=1789059198",
-  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2026820/extras/5b854259ec926799c90e3e4032b97504.mp4?t=1789059198",
-  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2026820/extras/f3007a25777f23440d3362e722065e78.mp4?t=1789059198",
-  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2026820/extras/7b8504cd537be91ec8b845b708b145af.mp4?t=1789059198",
-  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2026820/extras/83f44e433dd0cd9b65fbfe43ad3a9463.mp4?t=1789059198"
+  "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/13766764688425952/047625b6-710d-4c5c-8f86-31c45e44f6e3/manifest.m3u8"
  ],
  "blocking_reason": null,
  "confirmed_facts": [
@@ -65,7 +66,7 @@
   "https://www.youtube.com/watch?v=nwwp-8zIBGU"
  ],
  "minimum_unique_video_seconds": 120,
- "minimum_video_assets": 2,
+ "minimum_video_assets": 3,
  "notes": [
   "Tema travado automaticamente em 21/12/2026 pela autorização permanente do Luiz; produção 100% Muse sem ChatGPT, sem alterar o padrão do pipeline.",
   "Agendar Master privado para 24/12/2026 às 06:00 e exatamente 3 Shorts privados para 24/12/2026 às 06:00, America/Sao_Paulo (regra fixa do Luiz de 18/12/2026: sempre 06:00).",
@@ -151,15 +152,27 @@
  "steam_app_id": 2026820,
  "title": "Die in the Dungeon estreia no Xbox dia 24: deck de dados, sem cartas",
  "video_labels": {
-  "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/13766764688425952/047625b6-710d-4c5c-8f86-31c45e44f6e3/manifest.m3u8": "Die in the Dungeon - trailer oficial Xbox",
+  "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/13766764688425952/047625b6-710d-4c5c-8f86-31c45e44f6e3/Video/6/manifest.m3u8": "Die in the Dungeon - trailer oficial Xbox 1080p",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2026820/extras/5b854259ec926799c90e3e4032b97504.mp4?t=1789059198": "Die in the Dungeon - vídeo oficial Steam (app 2026820)",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2026820/extras/7b8504cd537be91ec8b845b708b145af.mp4?t=1789059198": "Die in the Dungeon - vídeo oficial Steam (app 2026820)",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2026820/extras/83f44e433dd0cd9b65fbfe43ad3a9463.mp4?t=1789059198": "Die in the Dungeon - vídeo oficial Steam (app 2026820)",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2026820/extras/f3007a25777f23440d3362e722065e78.mp4?t=1789059198": "Die in the Dungeon - vídeo oficial Steam (app 2026820)",
   "https://video.fastly.steamstatic.com/store_trailers/2026820/458812929/5a4625d1f24b6005cd862c930ac12511801d4139/1777651409/hls_264_master.m3u8?t=1777658927": "Die in the Dungeon - trailer oficial Steam (app 2026820)"
  },
  "video_roles": {
-  "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/13766764688425952/047625b6-710d-4c5c-8f86-31c45e44f6e3/manifest.m3u8": "official_game_trailer",
+  "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/13766764688425952/047625b6-710d-4c5c-8f86-31c45e44f6e3/Video/6/manifest.m3u8": "official_game_trailer",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2026820/extras/5b854259ec926799c90e3e4032b97504.mp4?t=1789059198": "official_game_trailer",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2026820/extras/7b8504cd537be91ec8b845b708b145af.mp4?t=1789059198": "official_game_trailer",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2026820/extras/83f44e433dd0cd9b65fbfe43ad3a9463.mp4?t=1789059198": "official_game_trailer",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2026820/extras/f3007a25777f23440d3362e722065e78.mp4?t=1789059198": "official_game_trailer",
   "https://video.fastly.steamstatic.com/store_trailers/2026820/458812929/5a4625d1f24b6005cd862c930ac12511801d4139/1777651409/hls_264_master.m3u8?t=1777658927": "official_game_trailer"
  },
  "video_urls": [
   "https://video.fastly.steamstatic.com/store_trailers/2026820/458812929/5a4625d1f24b6005cd862c930ac12511801d4139/1777651409/hls_264_master.m3u8?t=1777658927",
-  "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/13766764688425952/047625b6-710d-4c5c-8f86-31c45e44f6e3/manifest.m3u8"
+  "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/13766764688425952/047625b6-710d-4c5c-8f86-31c45e44f6e3/Video/6/manifest.m3u8",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2026820/extras/5b854259ec926799c90e3e4032b97504.mp4?t=1789059198",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2026820/extras/f3007a25777f23440d3362e722065e78.mp4?t=1789059198",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2026820/extras/7b8504cd537be91ec8b845b708b145af.mp4?t=1789059198",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2026820/extras/83f44e433dd0cd9b65fbfe43ad3a9463.mp4?t=1789059198"
  ]
 }
