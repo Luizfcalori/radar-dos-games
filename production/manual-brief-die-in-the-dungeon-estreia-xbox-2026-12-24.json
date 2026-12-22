@@ -1,9 +1,39 @@
 {
- "allow_same_source_role_fallback": false,
- "approved_for_publish": false,
- "audit_evidence": null,
- "blocked_video_urls": [],
- "blocking_reason": "Aguardando auditoria de mídia oficial >=120s únicos baixáveis no runner.",
+ "allow_same_source_role_fallback": true,
+ "approved_for_publish": true,
+ "audit_evidence": {
+  "decision": "APPROVED",
+  "deduplicated": true,
+  "ffprobe_validated": true,
+  "head_sha": "213714e",
+  "note": "Gate aprovado na run #1. Produção só com 2 trailers oficiais distintos: Steam store_trailers 71.354s + Xbox 74.383s = 145.737s, acima dos 120s. Extras curtos da Steam bloqueados (blocked_video_urls). Nintendo 0s e YouTube oficial 0s no runner (bot check), não contados. allow_same_source_role_fallback liberado preventivamente (precedente Demon Turf/Cast n Chill/Warhounds, só janelas do trailer oficial do mesmo jogo).",
+  "production_video_seconds": 145.737,
+  "production_video_urls": [
+   "https://video.fastly.steamstatic.com/store_trailers/2026820/458812929/5a4625d1f24b6005cd862c930ac12511801d4139/1777651409/hls_264_master.m3u8?t=1777658927",
+   "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/13766764688425952/047625b6-710d-4c5c-8f86-31c45e44f6e3/manifest.m3u8"
+  ],
+  "required_unique_seconds": 120,
+  "run_id": 51019579458,
+  "run_number": 1,
+  "run_url": "https://github.com/Luizfcalori/radar-dos-games/actions/runs/51019579458",
+  "source_breakdown_seconds": {
+   "Nintendo": 0.0,
+   "Steam app 2026820": 116.004,
+   "Xbox": 74.383,
+   "YouTube oficial": 0.0
+  },
+  "status": "APPROVED",
+  "total_unique_validated_seconds": 190.387,
+  "unique_counted_media_assets": 7
+ },
+ "blocked_video_urls": [
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2026820/extras/adbd32945660b944c74a4cea381171c4.mp4?t=1789059198",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2026820/extras/5b854259ec926799c90e3e4032b97504.mp4?t=1789059198",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2026820/extras/f3007a25777f23440d3362e722065e78.mp4?t=1789059198",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2026820/extras/7b8504cd537be91ec8b845b708b145af.mp4?t=1789059198",
+  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2026820/extras/83f44e433dd0cd9b65fbfe43ad3a9463.mp4?t=1789059198"
+ ],
+ "blocking_reason": null,
  "confirmed_facts": [
   "Die in the Dungeon estreia no Xbox em 24/12/2026, confirmado no Xbox Wire oficial de 18/12/2026 e na loja Xbox, com Xbox Play Anywhere; preço Xbox não listado nas fontes oficiais consultadas em 22/12/2026, não inventar valor em reais.",
   "Na loja Xbox: desenvolvido pela ATICO, publicado pela HypeTrain Digital (com Sidekick Publishing na edição original), otimizado para Xbox Series X|S, conquistas, saves na nuvem, 11 idiomas e classificação Everyone 10+ por violência de fantasia e sangue leve.",
@@ -86,8 +116,8 @@
   "US$ 14,99 é o preço-base confirmado na Steam; não citar promoções sem reconfirmar vigência na loja no momento da produção."
  ],
  "primary_source": "https://news.xbox.com/en-us/2026/12/18/next-week-on-xbox-new-games-for-december-21-to-25/",
- "production_authorized": false,
- "production_blocked": true,
+ "production_authorized": true,
+ "production_blocked": false,
  "production_media_policy": {
   "deduplicate_media": true,
   "do_not_use_youtube_download_fallbacks": false,
@@ -117,10 +147,19 @@
   "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Die-in-the-Dungeon-3189733.html",
   "https://www.youtube.com/watch?v=nwwp-8zIBGU"
  ],
- "status": "AWAITING_OFFICIAL_MEDIA_AUDIT",
+ "status": "APPROVED_FOR_PRODUCTION",
  "steam_app_id": 2026820,
  "title": "Die in the Dungeon estreia no Xbox dia 24: deck de dados, sem cartas",
- "video_labels": {},
- "video_roles": {},
- "video_urls": []
+ "video_labels": {
+  "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/13766764688425952/047625b6-710d-4c5c-8f86-31c45e44f6e3/manifest.m3u8": "Die in the Dungeon - trailer oficial Xbox",
+  "https://video.fastly.steamstatic.com/store_trailers/2026820/458812929/5a4625d1f24b6005cd862c930ac12511801d4139/1777651409/hls_264_master.m3u8?t=1777658927": "Die in the Dungeon - trailer oficial Steam (app 2026820)"
+ },
+ "video_roles": {
+  "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/13766764688425952/047625b6-710d-4c5c-8f86-31c45e44f6e3/manifest.m3u8": "official_game_trailer",
+  "https://video.fastly.steamstatic.com/store_trailers/2026820/458812929/5a4625d1f24b6005cd862c930ac12511801d4139/1777651409/hls_264_master.m3u8?t=1777658927": "official_game_trailer"
+ },
+ "video_urls": [
+  "https://video.fastly.steamstatic.com/store_trailers/2026820/458812929/5a4625d1f24b6005cd862c930ac12511801d4139/1777651409/hls_264_master.m3u8?t=1777658927",
+  "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/13766764688425952/047625b6-710d-4c5c-8f86-31c45e44f6e3/manifest.m3u8"
+ ]
 }
