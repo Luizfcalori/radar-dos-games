@@ -1,11 +1,29 @@
 {
   "channel": "https://www.youtube.com/@Radardosgamesbr",
   "shorts_url": "https://www.youtube.com/@Radardosgamesbr/shorts",
-  "updated_at": "2026-12-22T12:38:03.505727+00:00",
-  "total_discovered": 307,
-  "ready_for_tiktok": 99,
+  "updated_at": "2026-12-23T11:51:03.297948+00:00",
+  "total_discovered": 310,
+  "ready_for_tiktok": 102,
   "waiting_media": [],
   "items": [
+    {
+      "youtube_id": "aRwYawA9MoA",
+      "youtube_url": "https://www.youtube.com/shorts/aRwYawA9MoA",
+      "title": "Warhounds no Xbox dia 23? Único console por um mês",
+      "status": "approved"
+    },
+    {
+      "youtube_id": "ZxbfDIIwWf4",
+      "youtube_url": "https://www.youtube.com/shorts/ZxbfDIIwWf4",
+      "title": "Errar tiro à queima-roupa? Warhounds promete acabar com isso",
+      "status": "approved"
+    },
+    {
+      "youtube_id": "uC7iCyV3TKc",
+      "youtube_url": "https://www.youtube.com/shorts/uC7iCyV3TKc",
+      "title": "XCOM com mercenários? É assim que Warhounds joga",
+      "status": "approved"
+    },
     {
       "youtube_id": "1HpIWSKbRvA",
       "youtube_url": "https://www.youtube.com/shorts/1HpIWSKbRvA",
