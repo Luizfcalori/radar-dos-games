@@ -1,0 +1,128 @@
+{
+  "allow_same_source_role_fallback": true,
+  "approved_for_publish": false,
+  "audit_evidence": null,
+  "blocked_video_urls": [],
+  "blocking_reason": "Aguardando auditoria de mídia oficial >=120s únicos baixáveis no runner.",
+  "confirmed_facts": [
+    "Lumi: A Cat in the Mist lança em 25/12/2026; Steam oficial (app 5288740) lista Planned Release Date Dec 25, 2026, site oficial da Commando Panda confirma 25/12/2026 e a Nintendo lista Release date December 25, 2026 para o Switch.",
+    "FAQ oficial do estúdio na Steam: plataformas de lançamento Steam, Epic Games, Nintendo Switch, Sony PS4 e PS5; Xbox planejado para o começo do ano seguinte (2027).",
+    "FAQ oficial: preço padrão US$ 14,99 na Steam, desconto de lançamento de 20% em torno de US$ 12,99 sujeito a preço regional; Nintendo US lista US$ 19,99. Não inventar preço em reais.",
+    "FAQ oficial: cerca de 6 horas por jogatina nos testes internos (equipe já conhecia níveis e pulava história); 14 conquistas, 3 escondidas; DLC pequeno de skins no lançamento, sem planos de DLC de história/fases; single-player.",
+    "Steam oficial: Lumi volta com amuleto antigo, vila de pescadores coberta por névoa estranha, fantasmas no lugar dos moradores; esgueirar por arbustos/cobertura, subir árvores e telhados, silêncio ou barulho para distrair, quebrar potes/decorações por energia espiritual, amuleto revela objetivos através de paredes, flores sinos encantadas aumentam poder mágico, puzzles para ajudar espíritos a encontrar paz.",
+    "Steam News oficial (Introducing Lumi): Lumi era companheira de Elara, filha do druida Aldren; Caedd buscou o amuleto com ela, o barco bateu na névoa guiado pela luz do farol, ele salvou Lumi e só é encontrado como fantasma; jogo gone gold em todas as plataformas.",
+    "Site oficial Commando Panda: aventura stealth narrativa single-player, desenvolvedora e publicadora Commando Panda; Elara desaparecida, luz sinistra no farol, rotas escondidas e memórias conflitantes dos espíritos.",
+    "Steam traz divulgação do desenvolvedor: algumas imagens promocionais da página foram feitas com IA."
+  ],
+  "content_id": "manual-lumi-a-cat-in-the-mist-2026-12-25",
+  "developer": "Commando Panda",
+  "do_not_switch_topic": true,
+  "editorial_framing": "Lumi: A Cat in the Mist lança em 25/12/2026 (Natal) no PC (Steam/Epic), Nintendo Switch, PS4 e PS5, segundo Steam, FAQ oficial do estúdio, Nintendo, PlayStation Store e site oficial; Xbox só no começo de 2027. Ângulo: aventura stealth narrativa em que uma gatinha volta à ilha natal coberta de névoa, procura a dona desaparecida e ajuda fantasmas, sem combate direto.",
+  "editorial_rules": [
+    "Enquadrar como lançamento em 25/12/2026 nas plataformas confirmadas: PC via Steam e Epic Games, Nintendo Switch, PS4 e PS5; Xbox apenas planejado para o começo de 2027, nunca como lançamento de dezembro.",
+    "Não inventar horário de desbloqueio em Brasília nem preço em reais; US$ 14,99 padrão e cerca de US$ 12,99 com desconto são da Steam segundo o FAQ oficial, sujeitos a preço regional; Nintendo US lista US$ 19,99.",
+    "Usar fontes oficiais Steam, Nintendo, PlayStation Store, site oficial da Commando Panda e YouTube oficial se houver; nenhuma fonte isolada basta. Não enumerar páginas com vários jogos como fonte de mídia.",
+    "Mencionar a divulgação da Steam de que algumas imagens promocionais foram feitas com IA, sem transformar isso no tema principal."
+  ],
+  "game": "Lumi: A Cat in the Mist",
+  "headline": "Lumi: A Cat in the Mist estreia no Natal: a gatinha furtiva numa vila de fantasmas",
+  "locked_topic": true,
+  "master_prompt_authorized": true,
+  "media_source_urls": [
+    "https://store.steampowered.com/app/5288740/",
+    "https://www.nintendo.com/us/store/products/lumi-a-cat-in-the-mist-switch/",
+    "https://store.playstation.com/concept/10021161",
+    "https://commandopanda.com/lumi-a-cat-in-the-mist/"
+  ],
+  "minimum_unique_video_seconds": 120,
+  "minimum_video_assets": 3,
+  "notes": [
+    "Tema travado automaticamente em 22/12/2026 pela autorização permanente do Luiz; produção 100% Muse sem ChatGPT, sem alterar o padrão do pipeline.",
+    "Agendar Master privado para 25/12/2026 às 06:00 e exatamente 3 Shorts privados para 25/12/2026 às 06:00, America/Sao_Paulo (regra fixa do Luiz de 18/12/2026: sempre 06:00).",
+    "Não publicar direto em Instagram, Facebook ou TikTok; redes pela tarefa radar-redes-automatico e TikTok Helper recebe apenas os 3 Shorts aprovados na fila, sem auto-publicação.",
+    "Não trocar o tema nem produzir conteúdo fora da pauta do lançamento de Lumi: A Cat in the Mist."
+  ],
+  "official_media_policy": {
+    "count_only_runner_downloads_validated_by_ffprobe": true,
+    "deduplicate_by_content_sha256": true,
+    "deduplicate_media": true,
+    "no_loops_or_repeated_media_counted": true,
+    "no_relaxation_without_user_approval": true,
+    "required_unique_downloaded_seconds": 120,
+    "same_video_from_multiple_sources_counts_once": true,
+    "sources_required": [
+      "Steam app 5288740",
+      "Nintendo",
+      "PlayStation Store",
+      "Site oficial Commando Panda"
+    ],
+    "youtube_bot_check_or_failed_download_must_not_count": true
+  },
+  "platforms": [
+    "PC via Steam",
+    "PC via Epic Games",
+    "Nintendo Switch",
+    "PlayStation 4",
+    "PlayStation 5"
+  ],
+  "posting_date_youtube": "2026-12-25",
+  "posting_schedule": {
+    "date": "2026-12-25",
+    "items": [
+      "master",
+      "short_1",
+      "short_2",
+      "short_3"
+    ],
+    "master_time_brasilia": "06:00",
+    "privacy": "private",
+    "publish_mode": "scheduled",
+    "shorts_time_brasilia": "06:00",
+    "time_brasilia": "06:00",
+    "timezone": "America/Sao_Paulo"
+  },
+  "price_policy": [
+    "US$ 14,99 padrão e cerca de US$ 12,99 com desconto de lançamento de 20% são valores da Steam segundo o FAQ oficial, sujeitos a preço regional; não inventar preço em reais.",
+    "Nintendo US lista US$ 19,99; conferir a plataforma antes de citar valor final."
+  ],
+  "primary_source": "https://store.steampowered.com/news/app/5288740/view/680769372964259991",
+  "production_authorized": true,
+  "production_blocked": true,
+  "production_media_policy": {
+    "deduplicate_media": true,
+    "do_not_use_youtube_download_fallbacks": false,
+    "exclude_unverified_or_non_official_footage": true,
+    "no_topic_switch": true,
+    "use_only_audited_video_urls": true
+  },
+  "publisher": "Commando Panda",
+  "release_date": "2026-12-25",
+  "release_type": "Lançamento em 25/12/2026 no PC (Steam/Epic), Nintendo Switch, PS4 e PS5; Xbox planejado para o começo de 2027",
+  "script_blocks": [
+    "Lumi: A Cat in the Mist estreia nesta sexta, dia 25 de dezembro, bem no Natal, e a proposta é daquelas que param o dedo na tela: você é uma gatinha que volta para casa e encontra a vila inteira tomada por névoa e fantasmas. A data está confirmada na página oficial da Steam, no site da Commando Panda e na loja da Nintendo. Segundo o FAQ oficial publicado pelo estúdio na Steam, o lançamento acontece no PC pela Steam e pela Epic Games, no Nintendo Switch e também no PlayStation 4 e no PlayStation 5. Quem joga no Xbox vai precisar esperar um pouco mais, porque a versão para os consoles da Microsoft ficou planejada para o começo do ano que vem.",
+    "A história começa com um retorno que dá errado. Lumi era a companheira de Elara, filha do druida da vila, Aldren. Quando os problemas começaram na ilha, Aldren mandou a gatinha buscar um amuleto antigo em outra ilha, acompanhada por Caedd, um amigo da família. Na volta, já com o amuleto em mãos, o barco de Caedd bateu por causa da névoa espessa e da luz enganosa do farol. Ele conseguiu salvar Lumi, mas o destino dele foi o mesmo dos moradores: quando você assume o controle, a vila de pescadores está vazia, as ruas estão desertas e quem anda por ali são espíritos. A dona de Lumi desapareceu, e descobrir o que aconteceu vira o coração da aventura.",
+    "Na prática, é uma aventura de furtividade narrativa, para jogar sozinho, sem combate direto. Alguns fantasmas precisam da sua ajuda, mas outros nunca podem encontrar você. Para atravessar a vila, Lumi se esgueira por arbustos, se esconde atrás de cobertura, sobe em árvores e atravessa telhados procurando rotas próprias. Dá para ficar em silêncio e passar despercebido, ou fazer barulho de propósito para distrair um espírito perigoso e abrir caminho. O estúdio promete um sistema de escalada acessível, pensado mais para escolher bem a rota e o momento de se mover do que para exigir reflexo rápido no controle, e o FAQ oficial diz que teclado e mouse funcionam bem.",
+    "O amuleto é a peça que amarra exploração e puzzle. No começo, ele revela os objetivos através das paredes, para você não se perder na névoa. Depois, passa a alimentar mecanismos espalhados pela ilha e libera quebra-cabeças mais complexos, de navegação e de lógica, ligados aos mistérios druídicos do lugar. A energia mágica vem de um gesto bem felino: quebrar potes, decorações e pertences antigos dos moradores, que ainda guardam fragmentos de memória. Coletar flores sinos encantadas aumenta o poder mágico de Lumi. Ou seja, achar o objetivo é a parte fácil; o desafio de verdade é chegar até ele sem ser visto.",
+    "Nem todo fantasma é ameaça, e é aí que o jogo tenta emocionar. Você ouve as histórias dos espíritos presos na névoa, resolve puzzles para ajudá-los a encontrar paz e monta, pedaço a pedaço, o que aconteceu com a vila a partir de rumores e memórias fragmentadas, às vezes contraditórias. A Commando Panda descreve Lumi como uma aventura curta sobre lembrar de quem a gente ama, aprender a deixar ir e reconstruir depois de uma perda. Nos testes internos do estúdio, uma jogatina dura cerca de seis horas, com o aviso honesto de que a equipe já conhecia os níveis e pulava a história, então a primeira vez pode levar mais tempo. São catorze conquistas no total, três delas escondidas.",
+    "Para fechar, o preço e os cuidados. No FAQ oficial, o estúdio anunciou preço padrão de quatorze dólares e noventa e nove centavos na Steam, com desconto de lançamento de vinte por cento, algo em torno de doze dólares e noventa e nove, sujeito ao preço regional da loja. Na loja americana da Nintendo, o valor listado é de dezenove dólares e noventa e nove, então confira a sua plataforma antes de comprar e não converta no chute. O jogo chega com um DLC pequeno de skins, apenas como apoio extra ao estúdio, sem planos de DLC de história ou de fases por enquanto. A Steam também traz o aviso do próprio desenvolvedor de que algumas imagens promocionais da página foram feitas com inteligência artificial. Lumi: A Cat in the Mist sai dia 25 de dezembro no PC, no Switch, no PS4 e no PS5. Se você curte gato, mistério e furtividade sem tiroteio, coloca na lista e me conta: você teria coragem de voltar para uma vila onde só restaram fantasmas?"
+  ],
+  "short_hooks": [
+    "Lumi: A Cat in the Mist no Natal? A gatinha volta pra vila de fantasmas",
+    "Sem combate: em Lumi, você se esconde dos fantasmas no telhado",
+    "6 horas de névoa? Lumi estreia dia 25 no Switch, PS4 e PS5"
+  ],
+  "source_urls": [
+    "https://store.steampowered.com/app/5288740/",
+    "https://store.steampowered.com/news/app/5288740/view/680769372964259991",
+    "https://store.steampowered.com/news/app/5288740/view/680769372964259983",
+    "https://www.nintendo.com/us/store/products/lumi-a-cat-in-the-mist-switch/",
+    "https://store.playstation.com/concept/10021161",
+    "https://commandopanda.com/lumi-a-cat-in-the-mist/"
+  ],
+  "status": "AWAITING_OFFICIAL_MEDIA_AUDIT",
+  "steam_app_id": 5288740,
+  "title": "Lumi: A Cat in the Mist estreia dia 25: a gatinha furtiva da vila de fantasmas",
+  "video_labels": {},
+  "video_roles": {},
+  "video_urls": []
+}
