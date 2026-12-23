@@ -1,0 +1,132 @@
+{
+  "allow_same_source_role_fallback": true,
+  "approved_for_publish": true,
+  "audit_evidence": {
+    "decision": "APPROVED",
+    "deduplicated": true,
+    "ffprobe_validated": true,
+    "run_id": 51296717931,
+    "head_sha": "fb17ec9",
+    "note": "Lumi reprovou no gate (74.554s, run 51293025645) e o auto-lock travou o próximo candidato que passou: Interwoven Dream APPROVED com 353.559s únicos na auditoria de candidatos 25/12 (run 51296717931): trailer Steam 240.038s 1920x1080 + trailer Steam 113.521s 1920x1080. Shardfall 99.054s e TrapMates 106.451s reprovaram. Produção só com os 2 trailers oficiais Steam contados.",
+    "total_unique_validated_seconds": 353.559,
+    "source_breakdown_seconds": {
+      "Steam app 3854080": 353.559
+    },
+    "counted_assets": 2
+  },
+  "blocked_video_urls": [],
+  "blocking_reason": null,
+  "confirmed_facts": [
+    "Interwoven Dream foi anunciado pela Millennium Nocturnes/Wise Games para 25/12/2026 no PC via Steam, por US$ 19,99, com versão Nintendo Switch planejada para depois sem data (press release do anúncio, 24/11/2026, reproduzido pela imprensa). A página Steam consultada em 23/12/2026 ainda listava Q4 2026 — enquadrar como data anunciada e mandar conferir a loja.",
+    "Steam oficial (app 3854080): visual novel inspirada em eventos históricos reais com elementos de CRPG; quatro protagonistas, mistérios em sete dias, desaparecimento de jovens e assassinatos em série, com transformação social como pano de fundo.",
+    "Steam oficial: dois protagonistas principais jogáveis, o detetive particular Gilbert Peterson e a jornalista Marguerite Gulden, com traços, especialidades, conexões e defeitos distintos; expansão futura possível para Ramsey Corbin e Eleanor Vost, já aliados opcionais na demo.",
+    "Steam oficial: direção estratégica, perspectiva narrativa e estilo de storytelling; narrativa ramificada ampla, várias linhas de mundo e destinos influenciáveis pelo jogador.",
+    "Steam oficial: Millennium Nocturnes é estúdio pequeno de dois produtores; localização ainda em trabalho/refino para o lançamento; aviso de conteúdo maduro (violência e temas sensíveis em forma narrativa).",
+    "Demo jogável na Steam com prólogo completo e dois primeiros capítulos (página da demo, app 4042110)."
+  ],
+  "content_id": "manual-interwoven-dream-2026-12-25",
+  "developer": "Millennium Nocturnes",
+  "do_not_switch_topic": true,
+  "editorial_framing": "Interwoven Dream anunciado para 25/12/2026 no PC via Steam (Millennium Nocturnes/Wise Games, US$ 19,99 no anúncio; Steam ainda listava Q4 2026 na consulta, conferir a loja). Tema trocado por auto-lock após Lumi reprovar na auditoria de 120s (74.554s) e Shardfall/TrapMates também reprovarem; Interwoven Dream aprovou com 353.559s. Ângulo: visual novel de mistério vitoriano com animais antropomórficos, investigação por perspectivas cruzadas e escolhas.",
+  "editorial_rules": [
+    "Enquadrar 25/12/2026 como data anunciada pelo estúdio/publicadora para PC via Steam; a Steam listava Q4 2026 na consulta de 23/12/2026, então mandar conferir a loja e nunca inventar horário de desbloqueio.",
+    "Não inventar preço em reais; US$ 19,99 é o valor do anúncio. Nintendo Switch apenas planejado para depois, sem data.",
+    "Tratar os crimes do enredo com sobriedade, sem sensacionalismo nem detalhe gráfico; mencionar o aviso de conteúdo maduro.",
+    "Usar fontes oficiais Steam e anúncio da publicadora; nenhuma fonte isolada basta. Não enumerar páginas com vários jogos como fonte de mídia."
+  ],
+  "game": "Interwoven Dream",
+  "headline": "Interwoven Dream estreia no Natal: mistério vitoriano com animais investigadores",
+  "locked_topic": true,
+  "master_prompt_authorized": true,
+  "media_source_urls": [
+    "https://store.steampowered.com/app/3854080/"
+  ],
+  "minimum_unique_video_seconds": 120,
+  "minimum_video_assets": 2,
+  "notes": [
+    "Tema travado por auto-lock em 23/12/2026 após Lumi: A Cat in the Mist reprovar na auditoria (74.554s < 120s, run 51293025645); Shardfall 99.054s e TrapMates 106.451s também reprovaram; Interwoven Dream aprovou com 353.559s (run 51296717931). Produção 100% Muse sem ChatGPT, sem alterar o padrão do pipeline.",
+    "Agendar Master privado para 25/12/2026 às 06:00 e exatamente 3 Shorts privados para 25/12/2026 às 06:00, America/Sao_Paulo (regra fixa do Luiz de 18/12/2026: sempre 06:00).",
+    "Não publicar direto em Instagram, Facebook ou TikTok; redes pela tarefa radar-redes-automatico e TikTok Helper recebe apenas os 3 Shorts aprovados na fila, sem auto-publicação."
+  ],
+  "official_media_policy": {
+    "count_only_runner_downloads_validated_by_ffprobe": true,
+    "deduplicate_by_content_sha256": true,
+    "deduplicate_media": true,
+    "no_loops_or_repeated_media_counted": true,
+    "no_relaxation_without_user_approval": true,
+    "required_unique_downloaded_seconds": 120,
+    "same_video_from_multiple_sources_counts_once": true,
+    "sources_required": [
+      "Steam app 3854080"
+    ],
+    "youtube_bot_check_or_failed_download_must_not_count": true
+  },
+  "platforms": [
+    "PC via Steam"
+  ],
+  "posting_date_youtube": "2026-12-25",
+  "posting_schedule": {
+    "date": "2026-12-25",
+    "items": [
+      "master",
+      "short_1",
+      "short_2",
+      "short_3"
+    ],
+    "master_time_brasilia": "06:00",
+    "privacy": "private",
+    "publish_mode": "scheduled",
+    "shorts_time_brasilia": "06:00",
+    "time_brasilia": "06:00",
+    "timezone": "America/Sao_Paulo"
+  },
+  "price_policy": [
+    "US$ 19,99 é o preço do anúncio da publicadora; não inventar preço em reais e conferir a Steam no lançamento."
+  ],
+  "primary_source": "https://store.steampowered.com/app/3854080/",
+  "production_authorized": true,
+  "production_blocked": false,
+  "production_media_policy": {
+    "deduplicate_media": true,
+    "do_not_use_youtube_download_fallbacks": false,
+    "exclude_unverified_or_non_official_footage": true,
+    "no_topic_switch": true,
+    "use_only_audited_video_urls": true
+  },
+  "publisher": "Wise Games",
+  "release_date": "2026-12-25",
+  "release_type": "Lançamento anunciado para 25/12/2026 no PC via Steam (Steam listava Q4 2026 na consulta); Nintendo Switch planejado para depois",
+  "script_blocks": [
+    "Interwoven Dream foi anunciado para esta sexta, dia 25 de dezembro, no PC pela Steam, e é o lançamento de Natal mais diferente da semana: uma visual novel de mistério vitoriano em que os personagens são animais antropomórficos. O anúncio veio da Millennium Nocturnes, que desenvolve o jogo, com a Wise Games publicando. Um cuidado importante antes de tudo: na página da Steam consultada nesta produção, a janela ainda aparecia como quarto trimestre de 2026, então trate o dia 25 como a data anunciada pelo estúdio e pela publicadora, e confira a loja no lançamento. O preço divulgado no anúncio é de dezenove dólares e noventa e nove centavos, sem valor em reais confirmado aqui.",
+    "A história se passa numa Londres vitoriana de 1884, inspirada em eventos históricos reais, e gira em torno de desaparecimentos e de uma série de crimes que abalam a cidade ao longo de sete dias. Na página oficial, o estúdio promete quatro protagonistas desvendando vários mistérios, com consequências que vão além do caso e mexem com a própria sociedade daquele mundo. É um tema pesado, e o próprio jogo traz aviso de conteúdo maduro, com violência e temas sensíveis tratados de forma narrativa. Então já fica o alerta: apesar do visual com animais, Interwoven Dream não é um joguinho leve de Natal, é um suspense adulto de investigação.",
+    "O truque principal está nos pontos de vista. Você pode conduzir a investigação com Gilbert Peterson, um detetive particular afiado, ou com Marguerite Gulden, uma jornalista ambiciosa e observadora. Cada um tem personalidade, especialidade, conexões sociais e defeitos próprios, o que muda o acesso às pistas e o jeito de ler as pessoas. A página oficial diz que o jogo pode expandir para quatro personagens jogáveis no futuro, incluindo Ramsey Corbin, um político charmoso, e Eleanor Vost, uma jovem viúva misteriosa. Os dois já aparecem na demonstração como aliados opcionais em momentos-chave, então a estrutura de perspectivas cruzadas já está plantada desde o começo.",
+    "Na jogabilidade, Interwoven Dream mistura visual novel com elementos leves de RPG de computador. Em vez de só clicar e ler, você participa do caso por várias perspectivas, procura pistas e decide como agir. O material oficial resume bem a ideia com três frentes: direção estratégica, porque algumas coisas você resolve pessoalmente e outras é melhor deixar para outra pessoa; perspectiva narrativa, porque quem parece inocente e leal pode mostrar outra cara; e estilo de contar a história, porque há quem arrombe portas com os punhos e quem destrua reputações com a caneta. Investigar, nesse jogo, também é escolher a ferramenta certa para cada situação.",
+    "A promessa de rejogabilidade vem da narrativa ramificada. O estúdio fala em texto rico, várias linhas de mundo e destinos que o jogador realmente influencia, incluindo o futuro dos personagens e os rumos da história. Isso combina com a proposta de olhar o mesmo caso por olhos diferentes: uma pista que para o detetive é prova, para a jornalista pode virar manchete, e para um político pode virar problema. A Millennium Nocturnes é um estúdio pequeno, formado por dois produtores, e a página avisa que a localização ainda está sendo trabalhada e refinada para o lançamento, outro ponto para conferir idioma e legendas na Steam antes de comprar.",
+    "Para fechar, o pacote: Interwoven Dream chega ao PC pela Steam na data anunciada de 25 de dezembro, por dezenove dólares e noventa e nove centavos segundo o anúncio, com uma versão de Nintendo Switch planejada para depois, ainda sem data. Existe uma demonstração jogável na Steam com o prólogo completo e os dois primeiros capítulos, ótima para testar o tom antes de pagar. Se você gosta de mistério vitoriano, investigação com escolhas e histórias contadas por vários lados, esse é o nome para ficar de olho no Natal. E me conta aqui embaixo: numa investigação assim, você começaria pelo detetive ou pela jornalista?"
+  ],
+  "short_hooks": [
+    "Interwoven Dream no Natal? Mistério vitoriano com animais",
+    "Detetive ou jornalista? Em Interwoven Dream, você escolhe o olhar",
+    "7 dias, 4 protagonistas: Interwoven Dream estreia dia 25 na Steam"
+  ],
+  "source_urls": [
+    "https://store.steampowered.com/app/3854080/",
+    "https://store.steampowered.com/app/4042110/_Demo/",
+    "https://thegg.net/press-releases/the-narrative-driven-detective-mystery-game-interwoven-dream-is-coming-to-pc-on-december-25th/"
+  ],
+  "status": "APPROVED_FOR_PRODUCTION",
+  "steam_app_id": 3854080,
+  "title": "Interwoven Dream estreia dia 25: mistério vitoriano com animais investigadores",
+  "video_labels": {
+    "https://video.fastly.steamstatic.com/store_trailers/3854080/893434043/953458adc007d20cbe4020c104d6292d3/1765898246/movie_max.mp4": "Interwoven Dream - trailer oficial Steam 1",
+    "https://video.fastly.steamstatic.com/store_trailers/3854080/1629420608/cfe6c8361429cdd4afeb439731d6658/1765898254/movie_max.mp4": "Interwoven Dream - trailer oficial Steam 2"
+  },
+  "video_roles": {
+    "https://video.fastly.steamstatic.com/store_trailers/3854080/893434043/953458adc007d20cbe4020c104d6292d3/1765898246/movie_max.mp4": "official_game_trailer",
+    "https://video.fastly.steamstatic.com/store_trailers/3854080/1629420608/cfe6c8361429cdd4afeb439731d6658/1765898254/movie_max.mp4": "official_game_trailer"
+  },
+  "video_urls": [
+    "https://video.fastly.steamstatic.com/store_trailers/3854080/893434043/953458adc007d20cbe4020c104d6292d3/1765898246/movie_max.mp4",
+    "https://video.fastly.steamstatic.com/store_trailers/3854080/1629420608/cfe6c8361429cdd4afeb439731d6658/1765898254/movie_max.mp4"
+  ]
+}
