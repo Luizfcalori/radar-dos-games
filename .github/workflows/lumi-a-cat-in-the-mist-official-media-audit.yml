@@ -1,0 +1,49 @@
+name: Lumi A Cat in the Mist - Official Media Audit Only
+on:
+  push:
+    branches: [main]
+    paths:
+      - "production/manual-brief-lumi-a-cat-in-the-mist-2026-12-25.json"
+      - "scripts/lumi-a-cat-in-the-mist-official-media-audit.py"
+      - ".github/workflows/lumi-a-cat-in-the-mist-official-media-audit.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    name: Lumi A Cat in the Mist official media audit (120s gate)
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - name: Initialize fallback report
+        run: |
+          mkdir -p lumi-a-cat-in-the-mist-audit/media
+          echo '{"topic":"Lumi: A Cat in the Mist — lançamento 25/12/2026","required_unique_seconds":120,"total_unique_validated_seconds":0,"decision":"INCOMPLETE","source_breakdown_seconds":{},"sources":{},"media":[],"errors":[{"stage":"initialization","error":"Audit script did not complete"}]}' > lumi-a-cat-in-the-mist-audit/report.json
+      - name: Install FFmpeg, yt-dlp and requests
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          python -m pip install --upgrade pip requests yt-dlp
+      - name: Enumerate, download and validate official media
+        id: audit
+        shell: bash
+        run: |
+          set +e
+          python scripts/lumi-a-cat-in-the-mist-official-media-audit.py
+          status=$?
+          echo "audit_status=$status" >> "$GITHUB_OUTPUT"
+          {
+            echo "## Lumi: A Cat in the Mist — lançamento 25/12/2026"
+            echo
+            cat lumi-a-cat-in-the-mist-audit/report.json
+          } >> "$GITHUB_STEP_SUMMARY"
+          exit "$status"
+      - name: Upload audit report and downloaded media
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: lumi-a-cat-in-the-mist-official-media-audit
+          path: lumi-a-cat-in-the-mist-audit/
+          if-no-files-found: error
+          retention-days: 14
