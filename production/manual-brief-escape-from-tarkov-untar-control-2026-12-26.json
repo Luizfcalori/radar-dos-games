@@ -1,0 +1,115 @@
+{
+  "allow_same_source_role_fallback": true,
+  "approved_for_publish": false,
+  "audit_evidence": null,
+  "blocked_video_urls": [],
+  "blocking_reason": "Aguardando auditoria de mídia oficial >=120s no runner.",
+  "confirmed_facts": [
+    "Nikita Buyanov (Battlestate Games) moveu em 17/12/2026 o alvo da Season 2 UNTAR Control de perto de 24/12 para 26/12/2026, dizendo que a data ainda não é final; sem horário de início, manutenção, preload ou tamanho divulgados até 24/12.",
+    "Site oficial escapefromtarkov.com (17/12/2026): início da temporada UNTAR Control chegando junto da promoção de Natal; descontos até 11/01/2027 17:59 GMT; Standard Edition -25%.",
+    "Steam oficial (app 3932890, consultado 24/12/2026): Escape from Tarkov, Battlestate Games, US$ 49,99 por US$ 37,49 (-25%); extraction FPS em que cada raid é uma aposta e só a extração decide se você sai com o loot.",
+    "Divulgação oficial da temporada: presença UNTAR (capacetes azuis) atacando Scavs e PMCs que quebrarem suas regras; inverno/neve; Battle Pass UNTAR Control gratuito por toda a temporada, com troca entre passes.",
+    "End of the Line: novo local confirmado por Buyanov em 22/12/2026 para todos os modos, não só o sazonal; arte oficial de Povodyr, novo boss, no mesmo dia; detalhes de saúde/guardas/loot/spawn não anunciados.",
+    "Regras oficiais de extração (18/12/2026): extrações comuns fechadas no início da raid e podendo exigir item ou nível de habilidade; extrações pacificadoras a qualquer momento se a UNTAR não estiver hostil; algumas só para solo.",
+    "Peace Market (regra oficial divulgada em 15/12/2026): Flea Market sazonal desbloqueado por tarefa global e negociando só em euros; detalhes da tarefa não anunciados.",
+    "Só o personagem sazonal reseta na virada; progresso principal PvP e PvE permanece. FAMAS/G3 citadas em teasers/roteiro preliminar, sujeitas a mudança até as notas finais."
+  ],
+  "content_id": "manual-escape-from-tarkov-untar-control-2026-12-26",
+  "developer": "Battlestate Games",
+  "do_not_switch_topic": true,
+  "editorial_framing": "Escape from Tarkov Season 2 UNTAR Control com data-alvo 26/12/2026 ainda não final (Buyanov, 17/12), sem horário divulgado. Ângulo: capacetes azuis da UNTAR mudando as raids, End of the Line em todos os modos, boss Povodyr, extrações novas, Peace Market só em euros e Battle Pass gratuito.",
+  "editorial_rules": [
+    "Enquadrar 26/12/2026 sempre como data-alvo ainda não final; nunca inventar horário de desbloqueio, manutenção, preload ou tamanho do patch.",
+    "Não inventar preço em reais; US$ 49,99 -> US$ 37,49 é o preço Steam consultado em 24/12/2026, conferir a loja.",
+    "FAMAS/G3 e itens de roteiro preliminar são plano sujeito a mudança, não promessa fechada.",
+    "Usar fontes oficiais (site Battlestate, Steam, conta oficial/Buyanov); nenhuma fonte isolada basta. Não enumerar páginas com vários jogos como fonte de mídia."
+  ],
+  "game": "Escape from Tarkov",
+  "headline": "Tarkov Season 2 UNTAR Control mira dia 26: capacetes azuis mudam as raids",
+  "locked_topic": true,
+  "master_prompt_authorized": true,
+  "media_source_urls": [
+    "https://store.steampowered.com/app/3932890/Escape_from_Tarkov/",
+    "https://www.escapefromtarkov.com/news/id/425"
+  ],
+  "minimum_unique_video_seconds": 120,
+  "minimum_video_assets": 2,
+  "notes": [
+    "Tema travado em 23/12/2026 (auto-lock) para postagem 26/12/2026; produção 24/12 pela tarefa fixa, 100% Muse sem ChatGPT, sem alterar o padrão do pipeline.",
+    "Agendar Master privado para 26/12/2026 às 06:00 e exatamente 3 Shorts privados para 26/12/2026 às 06:00, America/Sao_Paulo (regra fixa do Luiz de 18/12/2026: sempre 06:00).",
+    "Não publicar direto em Instagram, Facebook ou TikTok; redes pela tarefa radar-redes-automatico e TikTok Helper recebe apenas os 3 Shorts aprovados na fila, sem auto-publicação."
+  ],
+  "official_media_policy": {
+    "count_only_runner_downloads_validated_by_ffprobe": true,
+    "deduplicate_by_content_sha256": true,
+    "deduplicate_media": true,
+    "no_loops_or_repeated_media_counted": true,
+    "no_relaxation_without_user_approval": true,
+    "required_unique_downloaded_seconds": 120,
+    "same_video_from_multiple_sources_counts_once": true,
+    "sources_required": [
+      "Steam app 3932890",
+      "escapefromtarkov.com"
+    ],
+    "youtube_bot_check_or_failed_download_must_not_count": true
+  },
+  "platforms": [
+    "PC via Steam e site oficial"
+  ],
+  "posting_date_youtube": "2026-12-26",
+  "posting_schedule": {
+    "date": "2026-12-26",
+    "items": [
+      "master",
+      "short_1",
+      "short_2",
+      "short_3"
+    ],
+    "master_time_brasilia": "06:00",
+    "privacy": "private",
+    "publish_mode": "scheduled",
+    "shorts_time_brasilia": "06:00",
+    "time_brasilia": "06:00",
+    "timezone": "America/Sao_Paulo"
+  },
+  "price_policy": [
+    "US$ 49,99 -> US$ 37,49 (-25%) é o preço Steam consultado em 24/12/2026; não inventar preço em reais e conferir a loja. Promoção oficial até 11/01/2027."
+  ],
+  "primary_source": "https://www.escapefromtarkov.com/news/id/425",
+  "production_authorized": true,
+  "production_blocked": true,
+  "production_media_policy": {
+    "deduplicate_media": true,
+    "do_not_use_youtube_download_fallbacks": false,
+    "exclude_unverified_or_non_official_footage": true,
+    "no_topic_switch": true,
+    "use_only_audited_video_urls": true
+  },
+  "publisher": "Battlestate Games",
+  "release_date": "2026-12-26",
+  "release_type": "Season 2 UNTAR Control com data-alvo 26/12/2026 ainda não final; sem horário divulgado",
+  "script_blocks": [
+    "Escape from Tarkov tem data-alvo para a segunda temporada, e ela cai logo depois do Natal: sábado, dia 26 de dezembro, é o dia marcado para UNTAR Control começar. Mas presta atenção no enquadramento, porque aqui tem uma pegadinha importante. O próprio Nikita Buyanov, chefe da Battlestate Games, avisou em 17 de dezembro que essa data ainda não é final, embora a equipe esteja trabalhando nela como alvo. A temporada estava prevista para perto do dia 24 e foi empurrada para o dia 26. Então nada de horário de desbloqueio inventado: até esta produção, o estúdio não divulgou hora de início, janela de manutenção nem tamanho do download.",
+    "O nome UNTAR Control já entrega a mudança de clima dentro das raids. A UNTAR é a força de paz ligada à ONU na história do jogo, e nesta temporada os capacetes azuis passam a ocupar áreas dos mapas como presença ativa. Segundo o material oficial divulgado, eles atacam Scavs e também PMCs que quebrarem as regras deles. Isso muda a leitura de cada raid, porque um terceiro lado armado entra no tabuleiro: nem todo tiroteio vai ser só entre jogadores e IA conhecida. E tem o inverno junto, com neve mudando a cara de Tarkov bem no fim de dezembro.",
+    "Entre as novidades divulgadas está um local novo chamado End of the Line. Em 22 de dezembro, Buyanov confirmou que essa área abre para todos os modos, e não só para o personagem sazonal da temporada. Isso é um detalhe grande, porque conteúdo novo costuma ficar preso ao modo da estação, e aqui a promessa é o contrário. No mesmo dia, a conta oficial mostrou a arte de Povodyr, o novo boss citado no roteiro da temporada. Saúde, guardas, loot e ponto de surgimento dele ainda não foram anunciados, então qualquer número sobre isso hoje seria chute.",
+    "As regras de extração também mudam, e esse talvez seja o ponto que mais mexe com o seu instinto. Pelo post oficial de 18 de dezembro, as extrações comuns ficam fechadas no começo da raid e podem exigir um item ou nível de habilidade. Já as extrações dos pacificadores funcionam a qualquer momento, desde que as tropas da ONU não estejam hostis com você. E algumas saídas serão só para quem joga sozinho. Traduzindo: correr para a saída conhecida logo no início pode simplesmente não funcionar mais, e a sua relação com a UNTAR vira parte da rota de fuga.",
+    "Outro sistema que muda é o mercado. A primeira regra divulgada da temporada é o Peace Market: o Flea Market sazonal abre por meio de uma tarefa global da comunidade e, depois de liberado, negocia quase tudo, mas só em euros. Nada de rublos ou dólares nessa prateleira. Os detalhes da tarefa global ainda não foram anunciados, então não dá para saber quanto tempo a comunidade vai levar para abrir o mercado. Junto disso, o Battle Pass de UNTAR Control será gratuito durante toda a temporada, segundo a conta oficial, com um sistema de troca para quem tem mais de um passe.",
+    "Para fechar, o que reseta e o que fica: o progresso que zera é o do personagem sazonal, para todo mundo começar a temporada do mesmo ponto. Seu progresso principal em PvP e PvE não é apagado por essa virada. Quem ainda não tem o jogo encontra a edição padrão com 25% de desconto na Steam nesta produção, de quarenta e nove dólares e noventa e nove por trinta e sete e quarenta e nove, e a promoção de Natal oficial vai até 11 de janeiro de 2027. FAMAS e G3 apareceram em teasers e no roteiro preliminar, mas trate como plano que pode mudar até as notas finais do patch. E me conta: você vai respeitar as regras da UNTAR ou vai arrumar briga com os capacetes azuis?"
+  ],
+  "short_hooks": [
+    "Tarkov Season 2 dia 26? UNTAR Control ainda não é data final",
+    "Capacetes azuis em Tarkov: a UNTAR ataca quem quebrar as regras",
+    "Peace Market só em euros? O Flea de Tarkov muda na Season 2"
+  ],
+  "source_urls": [
+    "https://www.escapefromtarkov.com/news/id/425",
+    "https://store.steampowered.com/app/3932890/Escape_from_Tarkov/",
+    "https://steamcommunity.com/games/3932890/announcements"
+  ],
+  "status": "AWAITING_OFFICIAL_MEDIA_AUDIT",
+  "steam_app_id": 3932890,
+  "title": "Escape from Tarkov Season 2 UNTAR Control mira dia 26: o que muda nas raids",
+  "video_labels": {},
+  "video_roles": {},
+  "video_urls": []
+}
