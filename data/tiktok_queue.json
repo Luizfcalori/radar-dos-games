@@ -1,7 +1,7 @@
 {
   "version": 2,
   "source_channel": "https://www.youtube.com/@Radardosgamesbr/shorts",
-  "updated_at": "2026-12-24T10:49:12.613677+00:00",
+  "updated_at": "2026-12-24T10:55:27.038713+00:00",
   "items": [
     {
       "id": "tarkov-season-2-dia-26-untar-control-ainda-nao-e-data-f-approved-51556336536-short-1",
@@ -83,9 +83,13 @@
       "source_run_id": 51040499770,
       "short_number": 1,
       "approved_at": "2026-12-22T12:20:09.780173+00:00",
-      "source": "approved_production_artifact_auto",
+      "source": "youtube_channel",
       "media_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/die-in-the-dungeon-no-xbox-dia-24-o-deck-e-de-dados-51040499770-short-1.mp4",
-      "thumbnail_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/die-in-the-dungeon-no-xbox-dia-24-o-deck-e-de-dados-51040499770-short-1.jpg"
+      "thumbnail_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/die-in-the-dungeon-no-xbox-dia-24-o-deck-e-de-dados-51040499770-short-1.jpg",
+      "youtube_id": "MwDU9jSHLcw",
+      "youtube_url": "https://www.youtube.com/shorts/MwDU9jSHLcw",
+      "youtube_published_at": null,
+      "synced_at": "2026-12-24T10:55:27.038713+00:00"
     },
     {
       "id": "die-in-the-dungeon-no-xbox-dia-24-o-deck-e-de-dados-approved-51040499770-short-2",
@@ -95,9 +99,13 @@
       "source_run_id": 51040499770,
       "short_number": 2,
       "approved_at": "2026-12-22T12:20:09.780173+00:00",
-      "source": "approved_production_artifact_auto",
+      "source": "youtube_channel",
       "media_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/die-in-the-dungeon-no-xbox-dia-24-o-deck-e-de-dados-51040499770-short-2.mp4",
-      "thumbnail_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/die-in-the-dungeon-no-xbox-dia-24-o-deck-e-de-dados-51040499770-short-2.jpg"
+      "thumbnail_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/die-in-the-dungeon-no-xbox-dia-24-o-deck-e-de-dados-51040499770-short-2.jpg",
+      "youtube_id": "VJ6SzjPgCRA",
+      "youtube_url": "https://www.youtube.com/shorts/VJ6SzjPgCRA",
+      "youtube_published_at": null,
+      "synced_at": "2026-12-24T10:55:27.038713+00:00"
     },
     {
       "id": "die-in-the-dungeon-no-xbox-dia-24-o-deck-e-de-dados-approved-51040499770-short-3",
@@ -107,9 +115,13 @@
       "source_run_id": 51040499770,
       "short_number": 3,
       "approved_at": "2026-12-22T12:20:09.780173+00:00",
-      "source": "approved_production_artifact_auto",
+      "source": "youtube_channel",
       "media_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/die-in-the-dungeon-no-xbox-dia-24-o-deck-e-de-dados-51040499770-short-3.mp4",
-      "thumbnail_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/die-in-the-dungeon-no-xbox-dia-24-o-deck-e-de-dados-51040499770-short-3.jpg"
+      "thumbnail_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/die-in-the-dungeon-no-xbox-dia-24-o-deck-e-de-dados-51040499770-short-3.jpg",
+      "youtube_id": "W8LMJCKcyys",
+      "youtube_url": "https://www.youtube.com/shorts/W8LMJCKcyys",
+      "youtube_published_at": null,
+      "synced_at": "2026-12-24T10:55:27.038713+00:00"
     },
     {
       "id": "warhounds-no-xbox-dia-23-unico-console-por-um-mes-approved-50769385485-short-1",

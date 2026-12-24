@@ -1,11 +1,29 @@
 {
   "channel": "https://www.youtube.com/@Radardosgamesbr",
   "shorts_url": "https://www.youtube.com/@Radardosgamesbr/shorts",
-  "updated_at": "2026-12-23T11:51:03.297948+00:00",
-  "total_discovered": 310,
-  "ready_for_tiktok": 102,
+  "updated_at": "2026-12-24T10:55:27.038713+00:00",
+  "total_discovered": 313,
+  "ready_for_tiktok": 105,
   "waiting_media": [],
   "items": [
+    {
+      "youtube_id": "MwDU9jSHLcw",
+      "youtube_url": "https://www.youtube.com/shorts/MwDU9jSHLcw",
+      "title": "Die in the Dungeon no Xbox dia 24? O deck é de dados",
+      "status": "approved"
+    },
+    {
+      "youtube_id": "VJ6SzjPgCRA",
+      "youtube_url": "https://www.youtube.com/shorts/VJ6SzjPgCRA",
+      "title": "Sem cartas: em Die in the Dungeon, o dado ataca e cura",
+      "status": "approved"
+    },
+    {
+      "youtube_id": "W8LMJCKcyys",
+      "youtube_url": "https://www.youtube.com/shorts/W8LMJCKcyys",
+      "title": "142 relíquias em Die in the Dungeon? Vale a rolagem",
+      "status": "approved"
+    },
     {
       "youtube_id": "aRwYawA9MoA",
       "youtube_url": "https://www.youtube.com/shorts/aRwYawA9MoA",
