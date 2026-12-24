@@ -1057,6 +1057,9 @@ def main():
     elif forced_topic_slug == ascii_slug("Interwoven Dream"):
         # Lock Interwoven Dream production to its approved official-media audit and manual editorial brief.
         manual = load_manual_brief("production/manual-brief-interwoven-dream-2026-12-25.json")
+    elif forced_topic_slug == ascii_slug("Escape from Tarkov"):
+        # Lock Escape from Tarkov UNTAR Control production to its approved official-media audit and manual editorial brief.
+        manual = load_manual_brief("production/manual-brief-escape-from-tarkov-untar-control-2026-12-26.json")
     elif forced_topic_slug == ascii_slug("Nioh 3"):
         # Lock Nioh 3 production to the approved Bloody Insurrection brief and audited media set.
         manual = load_manual_brief("production/manual-brief-nioh-3-bloody-insurrection-2026-12-16.json")
