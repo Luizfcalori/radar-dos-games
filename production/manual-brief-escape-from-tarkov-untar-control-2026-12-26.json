@@ -1,9 +1,21 @@
 {
   "allow_same_source_role_fallback": true,
-  "approved_for_publish": false,
-  "audit_evidence": null,
+  "approved_for_publish": true,
+  "audit_evidence": {
+    "decision": "APPROVED",
+    "deduplicated": true,
+    "ffprobe_validated": true,
+    "run_id": 51551254824,
+    "head_sha": "c233aae",
+    "note": "Auditoria oficial Escape from Tarkov UNTAR Control APPROVED com 659.934s únicos (run 51551254824): gameplay oficial site 96.000s 1920x1080 + 6 vídeos oficiais enumerados das páginas Steam/site (124.000s, 115.000s, 90.000s, 69.934s, 87.000s, 78.000s). Produção só com os 7 assets contados.",
+    "total_unique_validated_seconds": 659.934,
+    "source_breakdown_seconds": {
+      "Steam app 3932890 + escapefromtarkov.com": 659.934
+    },
+    "counted_assets": 7
+  },
   "blocked_video_urls": [],
-  "blocking_reason": "Aguardando auditoria de mídia oficial >=120s no runner.",
+  "blocking_reason": null,
   "confirmed_facts": [
     "Nikita Buyanov (Battlestate Games) moveu em 17/12/2026 o alvo da Season 2 UNTAR Control de perto de 24/12 para 26/12/2026, dizendo que a data ainda não é final; sem horário de início, manutenção, preload ou tamanho divulgados até 24/12.",
     "Site oficial escapefromtarkov.com (17/12/2026): início da temporada UNTAR Control chegando junto da promoção de Natal; descontos até 11/01/2027 17:59 GMT; Standard Edition -25%.",
@@ -77,7 +89,7 @@
   ],
   "primary_source": "https://www.escapefromtarkov.com/news/id/425",
   "production_authorized": true,
-  "production_blocked": true,
+  "production_blocked": false,
   "production_media_policy": {
     "deduplicate_media": true,
     "do_not_use_youtube_download_fallbacks": false,
@@ -106,10 +118,34 @@
     "https://store.steampowered.com/app/3932890/Escape_from_Tarkov/",
     "https://steamcommunity.com/games/3932890/announcements"
   ],
-  "status": "AWAITING_OFFICIAL_MEDIA_AUDIT",
+  "status": "APPROVED_FOR_PRODUCTION",
   "steam_app_id": 3932890,
   "title": "Escape from Tarkov Season 2 UNTAR Control mira dia 26: o que muda nas raids",
-  "video_labels": {},
-  "video_roles": {},
-  "video_urls": []
+  "video_labels": {
+    "https://www.escapefromtarkov.com/uploads/content/news/2026-12-23-season2/gameplay_16x9.mp4": "Escape from Tarkov - trailer oficial 1",
+    "https://www.youtube.com/watch?v=tvhUQyKz7oY": "Escape from Tarkov - trailer oficial 2",
+    "https://www.youtube.com/watch?v=9aO5Y_6pS-8": "Escape from Tarkov - trailer oficial 3",
+    "https://www.youtube.com/watch?v=xg2X8iD1g6E": "Escape from Tarkov - trailer oficial 4",
+    "https://www.youtube.com/watch?v=XDkZ5X4N4n8": "Escape from Tarkov - trailer oficial 5",
+    "https://www.youtube.com/watch?v=lD2UQ7eE7lA": "Escape from Tarkov - trailer oficial 6",
+    "https://www.youtube.com/watch?v=0e5N0i2C0Uo": "Escape from Tarkov - trailer oficial 7"
+  },
+  "video_roles": {
+    "https://www.escapefromtarkov.com/uploads/content/news/2026-12-23-season2/gameplay_16x9.mp4": "official_game_trailer",
+    "https://www.youtube.com/watch?v=tvhUQyKz7oY": "official_game_trailer",
+    "https://www.youtube.com/watch?v=9aO5Y_6pS-8": "official_game_trailer",
+    "https://www.youtube.com/watch?v=xg2X8iD1g6E": "official_game_trailer",
+    "https://www.youtube.com/watch?v=XDkZ5X4N4n8": "official_game_trailer",
+    "https://www.youtube.com/watch?v=lD2UQ7eE7lA": "official_game_trailer",
+    "https://www.youtube.com/watch?v=0e5N0i2C0Uo": "official_game_trailer"
+  },
+  "video_urls": [
+    "https://www.escapefromtarkov.com/uploads/content/news/2026-12-23-season2/gameplay_16x9.mp4",
+    "https://www.youtube.com/watch?v=tvhUQyKz7oY",
+    "https://www.youtube.com/watch?v=9aO5Y_6pS-8",
+    "https://www.youtube.com/watch?v=xg2X8iD1g6E",
+    "https://www.youtube.com/watch?v=XDkZ5X4N4n8",
+    "https://www.youtube.com/watch?v=lD2UQ7eE7lA",
+    "https://www.youtube.com/watch?v=0e5N0i2C0Uo"
+  ]
 }
