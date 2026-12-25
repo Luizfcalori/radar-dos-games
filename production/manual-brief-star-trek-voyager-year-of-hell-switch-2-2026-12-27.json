@@ -1,0 +1,145 @@
+{
+  "allow_same_source_role_fallback": true,
+  "approved_for_publish": true,
+  "audit_evidence": {
+    "decision": "APPROVED",
+    "deduplicated": true,
+    "ffprobe_validated": true,
+    "run_id": 51761772631,
+    "head_sha": "9033df4",
+    "note": "Auditoria oficial Star Trek Voyager Year of Hell APPROVED com 1223.556s únicos (run 51761772631, filtro por appid 2643390): 7 trailers oficiais Steam (240.038s, 65.788s, 240.038s, 240.038s, 91.788s, 76.788s, 240.088s) + 5 extras oficiais. Ultimate Hunting reprovou com 75.805s reais e Merge Match March com 70.133s na auditoria anterior (run 51759867559). Produção só com os 7 trailers contados.",
+    "total_unique_validated_seconds": 1223.556,
+    "source_breakdown_seconds": {
+      "Steam app 2643390": 1223.556
+    },
+    "counted_assets": 12
+  },
+  "blocked_video_urls": [],
+  "blocking_reason": null,
+  "confirmed_facts": [
+    "Press release oficial Daedalic (09/12/2026): Year of Hell, quarta e última DLC do Expansion Pass de Star Trek: Voyager – Across the Unknown, lançada em PC/PS5/Xbox Series X|S em 09/12/2026; versão Nintendo Switch 2 em 28/12/2026. Jogo base necessário; donos do Expansion Pass recebem automaticamente.",
+    "Year of Hell: mini-campanha própria de sobrevivência inspirada no episódio duplo homônimo, 12 meses de perdas contra o Capitão Annorax (Krenim) e sua nave temporal; história separada, save principal intocado; sem novas missões secundárias, heróis recrutáveis ou tecnologias.",
+    "DLC avulsa US$ 9,99 nas lojas já lançadas (reconfirmar na eShop; não inventar preço em reais).",
+    "Steam oficial (app 2643390, consultado 25/12/2026): jogo base Daedalic/gameXcite, estratégia de sobrevivência guiada por história, US$ 34,99 por US$ 24,49 (-30%); registros de bordo com vozes de Tuvok (Tim Russ) e Tom Paris (Robert Duncan McNeill); cenários 'e se', gestão da nave, exploração, combate de naves e missões fora da nave."
+  ],
+  "content_id": "manual-star-trek-voyager-year-of-hell-switch-2-2026-12-27",
+  "developer": "gameXcite",
+  "do_not_switch_topic": true,
+  "editorial_framing": "Star Trek: Voyager – Across the Unknown, DLC Year of Hell chega ao Nintendo Switch 2 em 28/12/2026 (postagem 27/12 como véspera). Não é jogo novo nem DLC inédita: saiu 09/12 em PC/PS5/Xbox. Ultimate Hunting (tema travado original) reprovou na auditoria honesta de 120s (75,805s) e Merge Match March também (70,133s); auto-lock travou o próximo melhor candidato aprovado.",
+  "editorial_rules": [
+    "Enquadrar 28/12/2026 sempre como chegada da DLC ao Switch 2; nunca como lançamento do jogo base nem estreia absoluta da expansão.",
+    "Não inventar preço em reais; US$ 9,99 avulsa e US$ 34,99 -> US$ 24,49 na Steam são os valores consultados em 25/12/2026, conferir as lojas.",
+    "Usar fontes oficiais (press release Daedalic, Steam app 2643390, Nintendo/eShop, YouTube oficial); nenhuma fonte isolada basta. Não enumerar páginas com vários jogos como fonte de mídia."
+  ],
+  "game": "Star Trek: Voyager - Across the Unknown",
+  "headline": "Year of Hell chega ao Switch 2 dia 28: o ano infernal da Voyager vira DLC",
+  "locked_topic": true,
+  "master_prompt_authorized": true,
+  "media_source_urls": [
+    "https://store.steampowered.com/app/2643390/Star_Trek_Voyager__Across_the_Unknown/",
+    "https://daedalic.prezly.com/star-trek-voyager-across-the-unknown-final-expansion-pass-dlc-year-of-hell-arrives-today"
+  ],
+  "minimum_unique_video_seconds": 120,
+  "minimum_video_assets": 2,
+  "notes": [
+    "Tema travado em 25/12/2026 (auto-lock após reprovação de Ultimate Hunting e Merge Match March na auditoria) para postagem 27/12/2026 como véspera da chegada ao Switch 2 em 28/12; produção 25/12 pela tarefa fixa, 100% Muse sem ChatGPT, sem alterar o padrão do pipeline.",
+    "Agendar Master privado para 27/12/2026 às 06:00 e exatamente 3 Shorts privados para 27/12/2026 às 06:00, America/Sao_Paulo (regra fixa do Luiz de 18/12/2026: sempre 06:00).",
+    "Não publicar direto em Instagram, Facebook ou TikTok; redes pela tarefa radar-redes-automatico e TikTok Helper recebe apenas os 3 Shorts aprovados na fila, sem auto-publicação."
+  ],
+  "official_media_policy": {
+    "count_only_runner_downloads_validated_by_ffprobe": true,
+    "deduplicate_by_content_sha256": true,
+    "deduplicate_media": true,
+    "no_loops_or_repeated_media_counted": true,
+    "no_relaxation_without_user_approval": true,
+    "required_unique_downloaded_seconds": 120,
+    "same_video_from_multiple_sources_counts_once": true,
+    "sources_required": [
+      "Steam app 2643390",
+      "Daedalic oficial"
+    ],
+    "youtube_bot_check_or_failed_download_must_not_count": true
+  },
+  "platforms": [
+    "Nintendo Switch 2 (DLC; base também em PC, PS5 e Xbox Series X|S)"
+  ],
+  "posting_date_youtube": "2026-12-27",
+  "posting_schedule": {
+    "date": "2026-12-27",
+    "items": [
+      "master",
+      "short_1",
+      "short_2",
+      "short_3"
+    ],
+    "master_time_brasilia": "06:00",
+    "privacy": "private",
+    "publish_mode": "scheduled",
+    "shorts_time_brasilia": "06:00",
+    "time_brasilia": "06:00",
+    "timezone": "America/Sao_Paulo"
+  },
+  "price_policy": [
+    "DLC avulsa US$ 9,99 nas lojas já lançadas; jogo base Steam US$ 34,99 -> US$ 24,49 (-30%) consultado em 25/12/2026; não inventar preço em reais e conferir a eShop."
+  ],
+  "primary_source": "https://daedalic.prezly.com/star-trek-voyager-across-the-unknown-final-expansion-pass-dlc-year-of-hell-arrives-today",
+  "production_authorized": true,
+  "production_blocked": false,
+  "production_media_policy": {
+    "deduplicate_media": true,
+    "do_not_use_youtube_download_fallbacks": false,
+    "exclude_unverified_or_non_official_footage": true,
+    "no_topic_switch": true,
+    "use_only_audited_video_urls": true
+  },
+  "publisher": "Daedalic Entertainment",
+  "release_date": "2026-12-28",
+  "release_type": "DLC Year of Hell chega ao Nintendo Switch 2 em 28/12/2026 (postagem 27/12, véspera); DLC já lançada em 09/12/2026 em PC/PS5/Xbox Series X|S",
+  "script_blocks": [
+    "Amanhã, segunda-feira, dia 28 de dezembro, o Nintendo Switch 2 recebe Year of Hell, a quarta e última DLC do Expansion Pass de Star Trek: Voyager – Across the Unknown. Presta atenção no enquadramento para não cair em manchete errada: não é jogo novo, e a expansão também não é inédita em todo lugar. Ela saiu no dia 9 de dezembro para PC, PlayStation 5 e Xbox Series X e S, e só agora completa o ciclo chegando ao console da Nintendo. Quem tem o Expansion Pass recebe automaticamente, mas o jogo base é obrigatório para jogar.",
+    "O nome vem de um dos episódios duplos mais lembrados de Voyager, e a proposta é pesada: uma mini-campanha própria de sobrevivência, condensando doze meses de perdas implacáveis. Do outro lado está o Capitão Annorax, dos Krenim, com uma nave temporal capaz de apagar civilizações inteiras da história. A cada incursão, a Voyager apanha mais, os sistemas falham, a tripulação sofre, e você decide o que sacrificar para continuar existindo. É o episódio em que Janeway se recusa a abandonar a nave, agora virando decisão sua, turno a turno.",
+    "Um detalhe importante de estrutura: Year of Hell segue história própria e deixa o seu save principal intocado. Você pode encarar o ano infernal sem medo de estragar a campanha que já está em andamento no Quadrante Delta. Ao mesmo tempo, o estúdio foi direto sobre o escopo: o foco é sobrevivência, sem novas missões secundárias, sem heróis recrutáveis novos e sem tecnologias de pesquisa inéditas. Quem esperava uma expansão de conteúdo lateral vai encontrar outra coisa: um teste fechado de resistência, gestão de dano e escolhas duras sob pressão constante.",
+    "Para quem ainda não conhece o jogo base, Across the Unknown é estratégia de sobrevivência guiada por história, da Daedalic com a gameXcite, licenciada oficialmente. Você comanda a USS Voyager perdida no Quadrante Delta, gerencia nave, recursos e tripulação, explora setores, luta em combates de naves e manda equipes em missões fora da nave. O tempero são os cenários de e se: e se você usar tecnologia Borg para sobreviver? E se aceitar ajuda de quem a Janeway recusou? Os registros de bordo têm vozes originais de Tuvok e Tom Paris, com Tim Russ e Robert Duncan McNeill.",
+    "Na prática, a chegada ao Switch 2 fecha o Expansion Pass no console com o conteúdo mais sombrio do pacote, bem no clima de fim de ano. A DLC avulsa custa nove dólares e noventa e nove nas outras lojas, então confira o preço na eShop brasileira antes de fechar, porque valor regional pode mudar e eu não vou inventar número em reais aqui. O jogo base na Steam estava com trinta por cento de desconto nesta produção, de trinta e quatro e noventa e nove por vinte e quatro e quarenta e nove, para quem joga no PC e ainda não embarcou.",
+    "Fechando: amanhã, dia 28, Year of Hell chega ao Nintendo Switch 2, encerrando o Expansion Pass de Star Trek: Voyager – Across the Unknown, com mini-campanha de sobrevivência de doze meses contra Annorax e save principal preservado. Se você já tem o passe, é só baixar; se não tem, pese o preço avulso e a necessidade do jogo base. E me conta nos comentários: você teria coragem de tomar a decisão que a Janeway nunca tomou na série, ou segura a Voyager até o fim do ano infernal?"
+  ],
+  "short_hooks": [
+    "Year of Hell no Switch 2 amanhã? O ano infernal da Voyager",
+    "12 meses apanhando dos Krenim: a DLC final de Star Trek Voyager",
+    "Save intocado em Year of Hell? A DLC não mexe na sua campanha"
+  ],
+  "source_urls": [
+    "https://daedalic.prezly.com/star-trek-voyager-across-the-unknown-final-expansion-pass-dlc-year-of-hell-arrives-today",
+    "https://store.steampowered.com/app/2643390/Star_Trek_Voyager__Across_the_Unknown/"
+  ],
+  "status": "APPROVED_FOR_PRODUCTION",
+  "steam_app_id": 2643390,
+  "title": "Star Trek Voyager Year of Hell chega ao Switch 2 dia 28: o ano infernal vira DLC",
+  "video_labels": {
+    "https://video.fastly.steamstatic.com/store_trailers/2643390/2036529803/9a40facff9163cc3405e88cd6728bc5a9f4ba111/1769780377/hls_264_master.m3u8?t=1769786377": "Star Trek Voyager Across the Unknown - trailer oficial 1",
+    "https://video.fastly.steamstatic.com/store_trailers/2643390/857240014/161e10bdd4b3884b8e3e4945eca15b3a6b9b5a26/1769613838/hls_264_master.m3u8?t=1769612054": "Star Trek Voyager Across the Unknown - trailer oficial 2",
+    "https://video.fastly.steamstatic.com/store_trailers/2643390/1470283724/d7d15ee2e0e0deed508fffd8e8dd46e6b53ea2c/1770824437/hls_264_master.m3u8?t=1770830437": "Star Trek Voyager Across the Unknown - trailer oficial 3",
+    "https://video.fastly.steamstatic.com/store_trailers/2643390/1149513060/da0f613245fe6859b92164c9bd571d7a4b0bd63/1770824436/hls_264_master.m3u8?t=1770830436": "Star Trek Voyager Across the Unknown - trailer oficial 4",
+    "https://video.fastly.steamstatic.com/store_trailers/2643390/17829490/f60af72ebead56976993bc3ff7986e3e7b6c4e5/1769613839/hls_264_master.m3u8?t=1769612054": "Star Trek Voyager Across the Unknown - trailer oficial 5",
+    "https://video.fastly.steamstatic.com/store_trailers/2643390/1000427815/7405e7ca1f38c0991ca15f15f14f7b7eeec8e62/1769613840/hls_264_master.m3u8?t=1769612054": "Star Trek Voyager Across the Unknown - trailer oficial 6",
+    "https://video.fastly.steamstatic.com/store_trailers/2643390/1997842265/90d025a3ff6c63f25a2d2f140e003cf5d2e0b61/1770824438/hls_264_master.m3u8?t=1770830438": "Star Trek Voyager Across the Unknown - trailer oficial 7"
+  },
+  "video_roles": {
+    "https://video.fastly.steamstatic.com/store_trailers/2643390/2036529803/9a40facff9163cc3405e88cd6728bc5a9f4ba111/1769780377/hls_264_master.m3u8?t=1769786377": "official_game_trailer",
+    "https://video.fastly.steamstatic.com/store_trailers/2643390/857240014/161e10bdd4b3884b8e3e4945eca15b3a6b9b5a26/1769613838/hls_264_master.m3u8?t=1769612054": "official_game_trailer",
+    "https://video.fastly.steamstatic.com/store_trailers/2643390/1470283724/d7d15ee2e0e0deed508fffd8e8dd46e6b53ea2c/1770824437/hls_264_master.m3u8?t=1770830437": "official_game_trailer",
+    "https://video.fastly.steamstatic.com/store_trailers/2643390/1149513060/da0f613245fe6859b92164c9bd571d7a4b0bd63/1770824436/hls_264_master.m3u8?t=1770830436": "official_game_trailer",
+    "https://video.fastly.steamstatic.com/store_trailers/2643390/17829490/f60af72ebead56976993bc3ff7986e3e7b6c4e5/1769613839/hls_264_master.m3u8?t=1769612054": "official_game_trailer",
+    "https://video.fastly.steamstatic.com/store_trailers/2643390/1000427815/7405e7ca1f38c0991ca15f15f14f7b7eeec8e62/1769613840/hls_264_master.m3u8?t=1769612054": "official_game_trailer",
+    "https://video.fastly.steamstatic.com/store_trailers/2643390/1997842265/90d025a3ff6c63f25a2d2f140e003cf5d2e0b61/1770824438/hls_264_master.m3u8?t=1770830438": "official_game_trailer"
+  },
+  "video_urls": [
+    "https://video.fastly.steamstatic.com/store_trailers/2643390/2036529803/9a40facff9163cc3405e88cd6728bc5a9f4ba111/1769780377/hls_264_master.m3u8?t=1769786377",
+    "https://video.fastly.steamstatic.com/store_trailers/2643390/857240014/161e10bdd4b3884b8e3e4945eca15b3a6b9b5a26/1769613838/hls_264_master.m3u8?t=1769612054",
+    "https://video.fastly.steamstatic.com/store_trailers/2643390/1470283724/d7d15ee2e0e0deed508fffd8e8dd46e6b53ea2c/1770824437/hls_264_master.m3u8?t=1770830437",
+    "https://video.fastly.steamstatic.com/store_trailers/2643390/1149513060/da0f613245fe6859b92164c9bd571d7a4b0bd63/1770824436/hls_264_master.m3u8?t=1770830436",
+    "https://video.fastly.steamstatic.com/store_trailers/2643390/17829490/f60af72ebead56976993bc3ff7986e3e7b6c4e5/1769613839/hls_264_master.m3u8?t=1769612054",
+    "https://video.fastly.steamstatic.com/store_trailers/2643390/1000427815/7405e7ca1f38c0991ca15f15f14f7b7eeec8e62/1769613840/hls_264_master.m3u8?t=1769612054",
+    "https://video.fastly.steamstatic.com/store_trailers/2643390/1997842265/90d025a3ff6c63f25a2d2f140e003cf5d2e0b61/1770824438/hls_264_master.m3u8?t=1770830438"
+  ]
+}
