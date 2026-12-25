@@ -1,11 +1,29 @@
 {
   "channel": "https://www.youtube.com/@Radardosgamesbr",
   "shorts_url": "https://www.youtube.com/@Radardosgamesbr/shorts",
-  "updated_at": "2026-12-24T10:55:27.038713+00:00",
-  "total_discovered": 313,
-  "ready_for_tiktok": 105,
+  "updated_at": "2026-12-25T09:29:47.656761+00:00",
+  "total_discovered": 316,
+  "ready_for_tiktok": 108,
   "waiting_media": [],
   "items": [
+    {
+      "youtube_id": "lm7gS50fK0Q",
+      "youtube_url": "https://www.youtube.com/shorts/lm7gS50fK0Q",
+      "title": "Interwoven Dream no Natal? Mistério vitoriano com animais",
+      "status": "approved"
+    },
+    {
+      "youtube_id": "fb2INjtIxsU",
+      "youtube_url": "https://www.youtube.com/shorts/fb2INjtIxsU",
+      "title": "Detetive ou jornalista? Em Interwoven Dream, você escolhe o olhar",
+      "status": "approved"
+    },
+    {
+      "youtube_id": "PL5LqZrXSb4",
+      "youtube_url": "https://www.youtube.com/shorts/PL5LqZrXSb4",
+      "title": "7 dias, 4 protagonistas: Interwoven Dream estreia dia 25 na Steam",
+      "status": "approved"
+    },
     {
       "youtube_id": "MwDU9jSHLcw",
       "youtube_url": "https://www.youtube.com/shorts/MwDU9jSHLcw",
