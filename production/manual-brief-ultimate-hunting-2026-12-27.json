@@ -1,0 +1,113 @@
+{
+  "allow_same_source_role_fallback": true,
+  "approved_for_publish": false,
+  "audit_evidence": null,
+  "blocked_video_urls": [],
+  "blocking_reason": "Aguardando auditoria de mídia oficial >=120s no runner.",
+  "confirmed_facts": [
+    "Anúncio oficial do desenvolvedor na Steam em 22/12/2026: Ultimate Hunting entra em Early Access na Steam em 28/12/2026; sem horário de desbloqueio divulgado e sem preço final publicado na página até 25/12/2026.",
+    "Steam oficial (app 1376880, consultado 25/12/2026): Wildlands Interactive (3 desenvolvedores) / Ultimate Games S.A., PC via Steam, single-player; multiplayer não faz parte do jogo e não está confirmado.",
+    "Early Access: mapa da África refeito após a demo, 4 biomas, 47 modelos de plantas feitos à mão, 6 missões principais, mais de 500 atualizações internas desde a demo.",
+    "8 espécies: elefante-africano, zebra-de-burchell, gnu-azul, girafa-sul-africana, babuíno-chacma, javali, lebre-da-savana-africana e crocodilo-do-nilo; estúdio admitiu que prometeu 10 em março e entrega 8; pontuação de troféu incompleta, várias espécies só por peso.",
+    "10 armas (4 rifles, 3 espingardas, 2 revólveres, 1 arco), 24 variantes de munição em 8 calibres, balística refeita, 9 miras com só 2 completas no início, rastreamento por pegadas/fezes/sangue e iscas de cheiro refeitas.",
+    "Carro off-road com física nova, 2 reboques, mapa com marcadores/névoa de guerra/torres, salvamento rápido/automático com viagem rápida; estúdio avisa bugs, desempenho e desequilíbrios; estimativa de 12 a 18 meses de Early Access, podendo demorar mais."
+  ],
+  "content_id": "manual-ultimate-hunting-2026-12-27",
+  "developer": "Wildlands Interactive",
+  "do_not_switch_topic": true,
+  "editorial_framing": "Ultimate Hunting entra em Early Access na Steam em 28/12/2026 (postagem 27/12 como véspera; 27/12 sem lançamento próprio viável). Early access distinto de lançamento completo; sem preço final nem horário divulgados. Ângulo: mapa da África refeito, 8 espécies (promessa era 10), transparência do estúdio de 3 pessoas.",
+  "editorial_rules": [
+    "Enquadrar 28/12/2026 sempre como Early Access, nunca lançamento completo; nunca inventar horário de desbloqueio nem preço final (faixa antiga de US$ 5-10 não é preço confirmado).",
+    "Multiplayer não confirmado: nunca prometer modo online, consoles ou VR.",
+    "Usar fontes oficiais (Steam app 1376880, anúncio oficial de 22/12, site do jogo, trailer oficial); nenhuma fonte isolada basta. Não enumerar páginas com vários jogos como fonte de mídia."
+  ],
+  "game": "Ultimate Hunting",
+  "headline": "Ultimate Hunting entra em Early Access dia 28: 8 espécies e mapa da África refeito",
+  "locked_topic": true,
+  "master_prompt_authorized": true,
+  "media_source_urls": [
+    "https://store.steampowered.com/app/1376880/Ultimate_Hunting/",
+    "https://store.steampowered.com/news/app/1376880/view/756205396310362087"
+  ],
+  "minimum_unique_video_seconds": 120,
+  "minimum_video_assets": 2,
+  "notes": [
+    "Tema travado em 24/12/2026 (auto-lock) para postagem 27/12/2026 como véspera do Early Access de 28/12; produção 25/12 pela tarefa fixa, 100% Muse sem ChatGPT, sem alterar o padrão do pipeline.",
+    "Agendar Master privado para 27/12/2026 às 06:00 e exatamente 3 Shorts privados para 27/12/2026 às 06:00, America/Sao_Paulo (regra fixa do Luiz de 18/12/2026: sempre 06:00).",
+    "Não publicar direto em Instagram, Facebook ou TikTok; redes pela tarefa radar-redes-automatico e TikTok Helper recebe apenas os 3 Shorts aprovados na fila, sem auto-publicação."
+  ],
+  "official_media_policy": {
+    "count_only_runner_downloads_validated_by_ffprobe": true,
+    "deduplicate_by_content_sha256": true,
+    "deduplicate_media": true,
+    "no_loops_or_repeated_media_counted": true,
+    "no_relaxation_without_user_approval": true,
+    "required_unique_downloaded_seconds": 120,
+    "same_video_from_multiple_sources_counts_once": true,
+    "sources_required": [
+      "Steam app 1376880",
+      "ultimate-hunting.com",
+      "YouTube oficial"
+    ],
+    "youtube_bot_check_or_failed_download_must_not_count": true
+  },
+  "platforms": [
+    "PC via Steam"
+  ],
+  "posting_date_youtube": "2026-12-27",
+  "posting_schedule": {
+    "date": "2026-12-27",
+    "items": [
+      "master",
+      "short_1",
+      "short_2",
+      "short_3"
+    ],
+    "master_time_brasilia": "06:00",
+    "privacy": "private",
+    "publish_mode": "scheduled",
+    "shorts_time_brasilia": "06:00",
+    "time_brasilia": "06:00",
+    "timezone": "America/Sao_Paulo"
+  },
+  "price_policy": [
+    "Preço final não publicado na Steam até 25/12/2026; faixa antiga de US$ 5-10 (março/2026) não é preço confirmado; não inventar preço em reais."
+  ],
+  "primary_source": "https://store.steampowered.com/news/app/1376880/view/756205396310362087",
+  "production_authorized": true,
+  "production_blocked": true,
+  "production_media_policy": {
+    "deduplicate_media": true,
+    "do_not_use_youtube_download_fallbacks": false,
+    "exclude_unverified_or_non_official_footage": true,
+    "no_topic_switch": true,
+    "use_only_audited_video_urls": true
+  },
+  "publisher": "Ultimate Games S.A.",
+  "release_date": "2026-12-28",
+  "release_type": "Early Access na Steam em 28/12/2026 (postagem 27/12, véspera); sem horário nem preço final divulgados",
+  "script_blocks": [
+    "Amanhã, segunda-feira, dia 28 de dezembro, Ultimate Hunting entra em Early Access na Steam, e o estúdio fez questão de avisar sem maquiagem o que você vai encontrar lá dentro. São só três desenvolvedores na Wildlands Interactive, trabalhando há anos neste simulador de caça em primeira pessoa. A ideia do acesso antecipado é trocar mais um ano de portas fechadas pelo retorno de quem joga: você testa, aponta o problema, eles corrigem e constroem em cima. E atenção ao enquadramento: Early Access não é lançamento completo, não tem horário de desbloqueio divulgado e o preço final ainda não aparecia na página da Steam nesta produção.",
+    "O cenário é um único mapa da África, completamente refeito depois do feedback da demo. São quatro biomas diferentes, com vegetação feita à mão para este mapa: acácias, baobás, dracenas, moringas, uapacas, paquípódios e gramíneas. O estúdio fala em mais de quinhentas atualizações internas desde a demo, que foi a primeira aparição pública da savana e, nas palavras deles, estava bem áspera. Você caça sozinho, no seu ritmo, ou seguindo seis missões principais. Nada de multiplayer: a página oficial diz que ele não faz parte do jogo e não está confirmado, então compre só pelo que existe hoje.",
+    "Os animais são oito espécies no total: elefante-africano, zebra-de-burchell, gnu-azul, girafa-sul-africana, babuíno-chacma, javali, lebre-da-savana-africana e crocodilo-do-nilo. Aqui entra a parte mais honesta do anúncio: em março, o estúdio prometeu pelo menos dez espécies no Early Access, e entrega oito. A inteligência artificial dos bichos foi melhorada, mas a pontuação de troféu ainda não está pronta para todos; várias espécies serão avaliadas só pelo peso no começo. É o tipo de transparência rara que ajuda você a decidir se entra agora ou espera a versão madura.",
+    "No arsenal, são dez armas: quatro rifles, três espingardas, dois revólveres e um arco recurvo, com vinte e quatro variantes de munição em oito calibres. Tem balística refeita, com queda do projétil, penetração e expansão, então calibre, tipo de munição e ponto do impacto pesam de verdade no resultado. As miras são nove no total, mas só duas funcionam por completo no lançamento do acesso antecipado; as outras sete seguem em polimento. O rastreamento agora lê pegadas, fezes e sangue, e as iscas de cheiro foram refeitas, incluindo urina para atrair o animal certo.",
+    "Para se mover pela savana, há um carro off-road com física nova de suspensão e aderência, dois reboques, mapa com marcadores, pontos de referência, névoa de guerra e torres para descobrir. Entram ainda animações novas de braços e armas, impactos de bala com feridas visíveis de entrada e saída, salvamento rápido, salvamento automático e pontos de salvamento com viagem rápida. Ao mesmo tempo, o estúdio avisa para esperar bugs, problemas de desempenho e desequilíbrios, com manuseio de arma e animações ainda precisando de acabamento. A estimativa é ficar de doze a dezoito meses em Early Access, podendo demorar mais.",
+    "Fechando: Ultimate Hunting chega amanhã, dia 28, só no PC via Steam, em acesso antecipado, single-player, com mapa da África refeito, oito espécies, dez armas e seis missões. Preço final e horário não foram divulgados até esta produção, então confira a página da loja no dia, sem cair em número inventado por aí. Se a proposta de paciência antes do gatilho, seguindo pegadas e preparando cada tiro, combina com você, a demo gratuita continua sendo o teste mais seguro antes de pagar. E me conta: você entra no Early Access agora ou espera o jogo sair completo?"
+  ],
+  "short_hooks": [
+    "Ultimate Hunting amanhã? Early Access dia 28 com 8 espécies",
+    "Prometeram 10 animais, entregam 8: Ultimate Hunting foi honesto?",
+    "Sem multiplayer em Ultimate Hunting? O estúdio avisou na Steam"
+  ],
+  "source_urls": [
+    "https://store.steampowered.com/news/app/1376880/view/756205396310362087",
+    "https://store.steampowered.com/app/1376880/Ultimate_Hunting/",
+    "https://steamcommunity.com/app/1376880"
+  ],
+  "status": "AWAITING_OFFICIAL_MEDIA_AUDIT",
+  "steam_app_id": 1376880,
+  "title": "Ultimate Hunting entra em Early Access dia 28: 8 espécies e mapa da África refeito",
+  "video_labels": {},
+  "video_roles": {},
+  "video_urls": []
+}
