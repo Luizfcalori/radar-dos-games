@@ -1063,6 +1063,9 @@ def main():
     elif forced_topic_slug == ascii_slug("Star Trek: Voyager - Across the Unknown"):
         # Lock Star Trek Voyager Year of Hell Switch 2 production to its approved official-media audit and manual editorial brief.
         manual = load_manual_brief("production/manual-brief-star-trek-voyager-year-of-hell-switch-2-2026-12-27.json")
+    elif forced_topic_slug == ascii_slug("Vivid World"):
+        # Vivid World — estreia Switch e Switch 2 no Ocidente; postagem 28/12/2026; Master 06:00 e 3 Shorts 06:00 Brasília.
+        manual = load_manual_brief("production/manual-brief-vivid-world-estreia-switch-2026-12-28.json")
     elif forced_topic_slug == ascii_slug("Nioh 3"):
         # Lock Nioh 3 production to the approved Bloody Insurrection brief and audited media set.
         manual = load_manual_brief("production/manual-brief-nioh-3-bloody-insurrection-2026-12-16.json")
