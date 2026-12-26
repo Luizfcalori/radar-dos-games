@@ -1,0 +1,136 @@
+{
+  "allow_same_source_role_fallback": true,
+  "approved_for_publish": true,
+  "audit_evidence": {
+    "counted_assets": 4,
+    "decision": "APPROVED",
+    "deduplicated": true,
+    "ffprobe_validated": true,
+    "head_sha": "9033df4",
+    "note": "Auditoria oficial Vivid World APPROVED com 264.075s únicos (run 51761772631, filtro por appid 2468550, candidatos auditados em 25/12/2026 junto com Star Trek Year of Hell e Ghost Keeper). Produção só com os 4 trailers oficiais Steam contados (ReleaseTrailer_EN, VividWorld_PV_EN, DEMO trailer_EN, Gameplay Trailer_2024_EN).",
+    "run_id": 51761772631,
+    "source_breakdown_seconds": {
+      "Steam app 2468550": 264.075
+    },
+    "total_unique_validated_seconds": 264.075
+  },
+  "blocked_video_urls": [],
+  "blocking_reason": null,
+  "confirmed_facts": [
+    "Steam News oficial Asobism (Winter Sale, consultado 26/12/2026): Vivid World US$ 19,99 -> US$ 15,99 (-20%, 17/12 a 04/01); chegando ao Nintendo Switch e Switch 2 em 24/12 (Ásia) e 28/12 (Américas, Europa e Austrália).",
+    "Anúncio Asobism via Gematsu (11/12/2026): Vivid World para Switch 2 e Switch em 24/12/2026 no Japão, Coreia, Hong Kong, Taiwan e Sudeste Asiático, e 28/12/2026 nas Américas, Europa e Austrália; lançamento digital. No Japão, versões Switch e Switch 2 separadas, ¥2.300 cada; preço ocidental não anunciado, páginas da eShop ocidental abrem no dia 28.",
+    "Steam oficial (app 2468550, consultado 26/12/2026): party-building roguelike auto-battler da Asobism, sequência de Vivid Knight (2021), no PC desde novembro de 2025; heróis transformados em joias, Lemuria no Submundo governado por demônios, batalhas automáticas apoiadas por Gems combináveis, Orbs equipáveis, símbolos/sinergias, comprar/vender/fundir joias na loja da masmorra, cooperativo online."
+  ],
+  "content_id": "manual-vivid-world-estreia-switch-2026-12-28",
+  "developer": "Asobism",
+  "do_not_switch_topic": true,
+  "editorial_framing": "Vivid World estreia no Nintendo Switch e Switch 2 nas Américas/Europa/Austrália em 28/12/2026 (postagem no dia). Não é jogo inédito: PC Steam desde novembro de 2025 e consoles na Ásia desde 24/12/2026. Tema travado em 25/12 (auto-lock) após Star Trek Year of Hell ser usado em 27/12.",
+  "editorial_rules": [
+    "Enquadrar 28/12/2026 sempre como estreia ocidental no Switch/Switch 2; nunca como lançamento inédito do jogo.",
+    "Não inventar preço em reais nem preço ocidental de eShop (não anunciado; páginas abrem dia 28); US$ 19,99 -> US$ 15,99 é o valor Steam consultado em 26/12/2026.",
+    "Usar fontes oficiais (Steam app 2468550, Steam News Asobism, anúncio Asobism); nenhuma fonte isolada basta. Não enumerar páginas com vários jogos como fonte de mídia."
+  ],
+  "game": "Vivid World",
+  "headline": "Vivid World estreia no Switch e Switch 2 dia 28: heróis viram joias",
+  "locked_topic": true,
+  "master_prompt_authorized": true,
+  "media_source_urls": [
+    "https://store.steampowered.com/app/2468550/Vivid_World/",
+    "https://store.steampowered.com/news/app/2468550/view/668385108316651714"
+  ],
+  "minimum_unique_video_seconds": 120,
+  "minimum_video_assets": 2,
+  "notes": [
+    "Tema travado em 25/12/2026 (auto-lock) para postagem 28/12/2026; auditoria já aprovada em 25/12 com 264,075s (run 51761772631, filtro por appid 2468550). Produção 26/12 pela tarefa fixa, 100% Muse sem ChatGPT, sem alterar o padrão do pipeline.",
+    "Agendar Master privado para 28/12/2026 às 06:00 e exatamente 3 Shorts privados para 28/12/2026 às 06:00, America/Sao_Paulo (regra fixa do Luiz de 18/12/2026: sempre 06:00).",
+    "Não publicar direto em Instagram, Facebook ou TikTok; redes pela tarefa radar-redes-automatico e TikTok Helper recebe apenas os 3 Shorts aprovados na fila, sem auto-publicação."
+  ],
+  "official_media_policy": {
+    "count_only_runner_downloads_validated_by_ffprobe": true,
+    "deduplicate_by_content_sha256": true,
+    "deduplicate_media": true,
+    "no_loops_or_repeated_media_counted": true,
+    "no_relaxation_without_user_approval": true,
+    "required_unique_downloaded_seconds": 120,
+    "same_video_from_multiple_sources_counts_once": true,
+    "sources_required": [
+      "Steam app 2468550"
+    ],
+    "youtube_bot_check_or_failed_download_must_not_count": true
+  },
+  "platforms": [
+    "Nintendo Switch 2",
+    "Nintendo Switch (estreia ocidental 28/12/2026; PC Steam desde novembro de 2025)"
+  ],
+  "posting_date_youtube": "2026-12-28",
+  "posting_schedule": {
+    "date": "2026-12-28",
+    "items": [
+      "master",
+      "short_1",
+      "short_2",
+      "short_3"
+    ],
+    "master_time_brasilia": "06:00",
+    "privacy": "private",
+    "publish_mode": "scheduled",
+    "shorts_time_brasilia": "06:00",
+    "time_brasilia": "06:00",
+    "timezone": "America/Sao_Paulo"
+  },
+  "price_policy": [
+    "Steam US$ 19,99 -> US$ 15,99 (-20% Winter Sale até 04/01) consultado em 26/12/2026; preço ocidental de eShop não anunciado, não inventar preço em reais."
+  ],
+  "primary_source": "https://store.steampowered.com/news/app/2468550/view/668385108316651714",
+  "production_authorized": true,
+  "production_blocked": false,
+  "production_media_policy": {
+    "deduplicate_media": true,
+    "do_not_use_youtube_download_fallbacks": false,
+    "exclude_unverified_or_non_official_footage": true,
+    "no_topic_switch": true,
+    "use_only_audited_video_urls": true
+  },
+  "publisher": "Asobism",
+  "release_date": "2026-12-28",
+  "release_type": "Estreia Nintendo Switch e Switch 2 nas Américas/Europa/Austrália em 28/12/2026; Ásia 24/12/2026; PC Steam desde novembro de 2025",
+  "script_blocks": [
+    "Segunda-feira, dia 28 de dezembro, Vivid World estreia no Nintendo Switch e no Nintendo Switch 2 nas Américas, na Europa e na Austrália, e presta atenção no enquadramento para não cair em manchete errada: não é jogo inédito. O roguelike da Asobism já está no PC, via Steam, desde novembro de 2025, e a versão de console saiu primeiro no Japão e no resto da Ásia, no dia 24. O que acontece no dia 28 é a chegada ocidental aos dois consoles da Nintendo, em lançamento digital, bem naquela semana quieta entre o Natal e o Ano Novo.",
+    "Para quem não conhece, Vivid World é a sequência de Vivid Knight, aquele sucesso charmoso de 2021, mas com elenco redesenhado e mundo novo. A protagonista Lemuria e os colegas de classe são arrastados para o Submundo, uma terra governada por demônios, e os heróis acabam transformados em joias. Sim, a sua party inteira vira pedra preciosa: você monta o grupo com personagens-joia, atravessa masmorras geradas de forma procedural e tenta resgatar todo mundo enquanto descobre os segredos sombrios daquele lugar.",
+    "O coração do jogo é montar party, não apertar botão na hora da pancada. As batalhas avançam automaticamente, no estilo auto-battler, e o seu trabalho é apoiar o grupo usando Gems, as gemas que atacam, curam e podem ser combinadas entre si para efeitos maiores. Juntar várias joias iguais fortalece a unidade e faz os buffs e as sinergias explodirem, e cada personagem pertence a um símbolo, uma categoria que amarra a composição. Por cima disso ainda entram os Orbs, equipamentos que mudam o papel de cada herói e multiplicam as combinações possíveis.",
+    "Tem um detalhe que resume bem a maluquice do sistema: como os heróis são joias, eles podem ser comprados e vendidos na loja de joalheria dentro da masmorra. Você gerencia recurso o tempo todo, decidindo entre comprar tipos diferentes de joia para diversificar o grupo ou fundir várias iguais numa só para criar um monstro de sinergia, sempre respeitando o limite de tamanho da party. Ganância demais tem preço: a própria descrição oficial avisa que, se exagerar, você pode ser sugado para uma masmorra do Submundo da qual não consegue sair.",
+    "Na prática, a estreia nos consoles fecha o ano da Asobism com o jogo em três frentes: PC, Switch e Switch 2. No Japão, as duas versões de console são produtos separados, cada uma por dois mil e trezentos ienes, com caminho de upgrade barato para quem comprou a do Switch, mas atenção: preço ocidental ainda não foi anunciado, e as páginas da eShop das Américas e da Europa só abrem no dia do lançamento. Então nada de inventar valor em reais aqui; confira a eShop brasileira no dia 28 antes de fechar a compra.",
+    "Quem joga no PC já pode entrar agora: na Steam, Vivid World custa dezenove dólares e noventa e nove, e está com vinte por cento de desconto na promoção de inverno, saindo por quinze e noventa e nove até o começo de janeiro, com cooperativo online para atravessar as masmorras com um amigo. Fechando o resumo: dia 28, Vivid World chega ao Switch e ao Switch 2 no Ocidente, com heróis-joia, batalha automática e aquela gestão de comprar, vender e fundir aliados. E me conta nos comentários: você venderia um herói da sua party para fortalecer outro, ou segura todo mundo até o fim da masmorra?"
+  ],
+  "short_hooks": [
+    "Vivid World no Switch dia 28? Seus heróis viram joias",
+    "Vender herói na joalheria? O roguelike Vivid World chega ao Switch 2",
+    "Batalha automática em Vivid World: você só monta a party de joias"
+  ],
+  "source_urls": [
+    "https://store.steampowered.com/app/2468550/Vivid_World/",
+    "https://store.steampowered.com/news/app/2468550/view/668385108316651714",
+    "https://www.gematsu.com/2026/12/vivid-world-coming-to-switch-2-and-switch-on-december-24-in-japan-and-asia-december-28-in-the-west"
+  ],
+  "status": "APPROVED_FOR_PRODUCTION",
+  "steam_app_id": 2468550,
+  "title": "Vivid World estreia no Switch e Switch 2 dia 28: heróis viram joias",
+  "video_labels": {
+    "https://video.akamai.steamstatic.com/store_trailers/2468550/1756318392/0007d49452d8f747f4f26d32cc7f585c8b1ddf78/1762334441/hls_264_master.m3u8?t=1762339447": "Vivid World - trailer oficial 1",
+    "https://video.akamai.steamstatic.com/store_trailers/2468550/601762/d7116c8448052f1aa19e7970662310c621aacfc8/1750922216/hls_264_master.m3u8?t=1694401313": "Vivid World - trailer oficial 2",
+    "https://video.akamai.steamstatic.com/store_trailers/2468550/765416/77a7a5b30d3c8ac1a0657a21d3f6ed92f652d00f/1750922220/hls_264_master.m3u8?t=1727879761": "Vivid World - trailer oficial 3",
+    "https://video.akamai.steamstatic.com/store_trailers/2468550/769714/20887fde8c7aa6cfd5d1e141f0082dda89f767e6/1750922222/hls_264_master.m3u8?t=1728562025": "Vivid World - trailer oficial 4"
+  },
+  "video_roles": {
+    "https://video.akamai.steamstatic.com/store_trailers/2468550/1756318392/0007d49452d8f747f4f26d32cc7f585c8b1ddf78/1762334441/hls_264_master.m3u8?t=1762339447": "official_game_trailer",
+    "https://video.akamai.steamstatic.com/store_trailers/2468550/601762/d7116c8448052f1aa19e7970662310c621aacfc8/1750922216/hls_264_master.m3u8?t=1694401313": "official_game_trailer",
+    "https://video.akamai.steamstatic.com/store_trailers/2468550/765416/77a7a5b30d3c8ac1a0657a21d3f6ed92f652d00f/1750922220/hls_264_master.m3u8?t=1727879761": "official_game_trailer",
+    "https://video.akamai.steamstatic.com/store_trailers/2468550/769714/20887fde8c7aa6cfd5d1e141f0082dda89f767e6/1750922222/hls_264_master.m3u8?t=1728562025": "official_game_trailer"
+  },
+  "video_urls": [
+    "https://video.akamai.steamstatic.com/store_trailers/2468550/1756318392/0007d49452d8f747f4f26d32cc7f585c8b1ddf78/1762334441/hls_264_master.m3u8?t=1762339447",
+    "https://video.akamai.steamstatic.com/store_trailers/2468550/601762/d7116c8448052f1aa19e7970662310c621aacfc8/1750922216/hls_264_master.m3u8?t=1694401313",
+    "https://video.akamai.steamstatic.com/store_trailers/2468550/765416/77a7a5b30d3c8ac1a0657a21d3f6ed92f652d00f/1750922220/hls_264_master.m3u8?t=1727879761",
+    "https://video.akamai.steamstatic.com/store_trailers/2468550/769714/20887fde8c7aa6cfd5d1e141f0082dda89f767e6/1750922222/hls_264_master.m3u8?t=1728562025"
+  ]
+}
