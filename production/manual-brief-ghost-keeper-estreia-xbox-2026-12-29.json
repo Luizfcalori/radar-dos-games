@@ -1,0 +1,140 @@
+{
+  "allow_same_source_role_fallback": true,
+  "approved_for_publish": true,
+  "audit_evidence": {
+    "decision": "APPROVED",
+    "deduplicated": true,
+    "ffprobe_validated": true,
+    "run_id": 51761772631,
+    "head_sha": "9033df4",
+    "total_unique_validated_seconds": 161.262,
+    "source_breakdown_seconds": {
+      "Steam app 2708880": 161.262
+    },
+    "counted_assets": 6,
+    "note": "Auditoria oficial Ghost Keeper APPROVED com 161.262s únicos (run 51761772631, filtro por appid 2708880, candidatos auditados em 25/12/2026). Produção só com os trailers oficiais Steam contados."
+  },
+  "blocked_video_urls": [],
+  "blocking_reason": null,
+  "confirmed_facts": [
+    "Loja Xbox oficial (consultado 27/12/2026): Ghost Keeper, Quest Craft S.A., data de lançamento 29/12/2026, otimizado para Xbox Series X|S, US$ 14,99 na loja dos EUA (€14,99 na loja europeia); suporte a teclado e mouse no console, salvamento na nuvem e conquistas listados na página da loja. Sem Game Pass anunciado.",
+    "Steam oficial (app 2708880, consultado 27/12/2026): estratégia sobrenatural da Quest Craft (publicação Quest Craft/Gaming Factory no PC); acesso antecipado em 28/01/2026 e versão 1.0 em 16/07/2026, US$ 12,99; comandar fantasmas, demônios e feras na Inglaterra do século XIX contra os vivos e a Brotherhood (Irmandade).",
+    "Campanha 1.0: 9 fantasmas únicos (William, Shadowmaw, Night Blade, Phineas, Voraglast, Ratahell, Dr. Percival, Sir Pounce de Léon e Madame Lysandra Vale) e 8 locais (mansão do William, propriedade do Phineas, esgotos, cemitério, vila, mercado de peixe, hospital do dentista maluco e posto secreto da Brotherhood); PS5 desde 08/12/2026 por US$ 14,99."
+  ],
+  "content_id": "manual-ghost-keeper-estreia-xbox-2026-12-29",
+  "developer": "Quest Craft",
+  "do_not_switch_topic": true,
+  "editorial_framing": "Ghost Keeper estreia no Xbox Series X|S em 29/12/2026 (postagem no dia). Não é jogo inédito: PC Steam em acesso antecipado desde 28/01/2026, versão 1.0 em 16/07/2026 e PS5 desde 08/12/2026. Tema travado em 26/12 (auto-lock, plano B aprovado na auditoria de 25/12).",
+  "editorial_rules": [
+    "Enquadrar 29/12/2026 sempre como estreia no Xbox Series X|S; nunca como lançamento inédito do jogo.",
+    "Não inventar preço em reais; US$ 14,99 é o valor da loja Xbox dos EUA consultado em 27/12/2026, US$ 12,99 é o valor Steam e US$ 14,99 o do PS5.",
+    "Usar fontes oficiais (loja Xbox, Steam app 2708880); nenhuma fonte isolada basta. Não enumerar páginas com vários jogos como fonte de mídia."
+  ],
+  "game": "Ghost Keeper",
+  "headline": "Ghost Keeper estreia no Xbox Series dia 29: comande os fantasmas",
+  "locked_topic": true,
+  "master_prompt_authorized": true,
+  "media_source_urls": [
+    "https://store.steampowered.com/app/2708880/Ghost_Keeper/",
+    "https://www.xbox.com/el-GR/games/store/ghost-keeper/9P4S025X0FJ8"
+  ],
+  "minimum_unique_video_seconds": 120,
+  "minimum_video_assets": 2,
+  "notes": [
+    "Tema travado em 26/12/2026 (auto-lock) para postagem 29/12/2026; auditoria já aprovada em 25/12 com 161,262s (run 51761772631, filtro por appid 2708880). Produção 27/12 pela tarefa fixa, 100% Muse sem ChatGPT, sem alterar o padrão do pipeline.",
+    "Agendar Master privado para 29/12/2026 às 06:00 e exatamente 3 Shorts privados para 29/12/2026 às 06:00, America/Sao_Paulo (regra fixa do Luiz de 18/12/2026: sempre 06:00).",
+    "Não publicar direto em Instagram, Facebook ou TikTok; redes pela tarefa radar-redes-automatico e TikTok Helper recebe apenas os 3 Shorts aprovados na fila, sem auto-publicação."
+  ],
+  "official_media_policy": {
+    "count_only_runner_downloads_validated_by_ffprobe": true,
+    "deduplicate_by_content_sha256": true,
+    "deduplicate_media": true,
+    "no_loops_or_repeated_media_counted": true,
+    "no_relaxation_without_user_approval": true,
+    "required_unique_downloaded_seconds": 120,
+    "same_video_from_multiple_sources_counts_once": true,
+    "sources_required": [
+      "Steam app 2708880"
+    ],
+    "youtube_bot_check_or_failed_download_must_not_count": true
+  },
+  "platforms": [
+    "Xbox Series X|S (estreia 29/12/2026; PC Steam 1.0 desde 16/07/2026; PS5 desde 08/12/2026)"
+  ],
+  "posting_date_youtube": "2026-12-29",
+  "posting_schedule": {
+    "date": "2026-12-29",
+    "items": [
+      "master",
+      "short_1",
+      "short_2",
+      "short_3"
+    ],
+    "master_time_brasilia": "06:00",
+    "privacy": "private",
+    "publish_mode": "scheduled",
+    "shorts_time_brasilia": "06:00",
+    "time_brasilia": "06:00",
+    "timezone": "America/Sao_Paulo"
+  },
+  "price_policy": [
+    "Loja Xbox EUA US$ 14,99 e Steam US$ 12,99 consultados em 27/12/2026; não inventar preço em reais."
+  ],
+  "primary_source": "https://www.xbox.com/el-GR/games/store/ghost-keeper/9P4S025X0FJ8",
+  "production_authorized": true,
+  "production_blocked": false,
+  "production_media_policy": {
+    "deduplicate_media": true,
+    "do_not_use_youtube_download_fallbacks": false,
+    "exclude_unverified_or_non_official_footage": true,
+    "no_topic_switch": true,
+    "use_only_audited_video_urls": true
+  },
+  "publisher": "Quest Craft S.A.",
+  "release_date": "2026-12-29",
+  "release_type": "Estreia Xbox Series X|S em 29/12/2026; PC Steam 1.0 em 16/07/2026 (acesso antecipado desde 28/01/2026); PS5 em 08/12/2026",
+  "script_blocks": [
+    "Terça-feira, dia 29 de dezembro, Ghost Keeper estreia no Xbox Series X e no Xbox Series S, e já deixo o enquadramento certo para ninguém cair em manchete exagerada: não é um jogo inédito. O título da Quest Craft já passou pelo acesso antecipado no PC, lançou a versão um ponto zero na Steam em julho e chegou ao PlayStation cinco no começo de dezembro. O que acontece no dia 29 é a vez do console da Microsoft, com a loja do Xbox listando o jogo otimizado para Series X e S, por quatorze dólares e noventa e nove nos Estados Unidos.",
+    "A proposta inverte o terror clássico: aqui você não é a vítima fugindo da casa mal-assombrada, você é o motivo de a casa ser mal-assombrada. Na pele do Ghost Keeper, na Inglaterra do século dezenove, você comanda um grupo de fantasmas, demônios e feras peculiares e usa as habilidades de cada um para assustar os mortais, expulsar todo mundo do lugar ou, se a estratégia pedir, aterrorizar até as últimas consequências. É estratégia sobrenatural com humor grotesco, bem na linhagem dos clássicos de gerenciar monstros.",
+    "São nove fantasmas jogáveis, cada um com estilo próprio e habilidades que você combina e desenvolve ao longo da campanha. Tem o poeta desprezado William, a fera Shadowmaw, o assassino Night Blade, o Phineas e vários outros, e a graça está em montar a combinação certa para cada sala: apagar a luz aqui, sussurrar ali, preparar a armadilha e deixar o mortal caminhar direto para o susto. Cada cenário pede leitura do ambiente, porque nem sempre matar resolve; às vezes o objetivo é espantar, e o excesso de violência pode custar a missão.",
+    "A campanha completa passa por oito locais diferentes, da mansão do William aos esgotos da cidade, do cemitério ao mercado de peixe, até um hospital de dentista maluco e o posto secreto da Irmandade. E é essa Irmandade, a Brotherhood, que funciona como o caçador de fantasmas da história: eles patrulham os mapas com equipamento especializado, e se um dos seus monstros ficar exposto tempo demais, pode ser capturado e sair de cena. Eliminar membros da Irmandade e roubar os segredos deles é perigoso, mas rende recompensa.",
+    "Na versão de Xbox, a loja ainda destaca suporte a teclado e mouse no console, o que faz sentido para um jogo de comandar várias unidades ao mesmo tempo, além de salvamento na nuvem e conquistas. Não é lançamento de Game Pass, então é compra direta: quatorze e noventa e nove na loja americana, e o preço brasileiro você confere na loja do Xbox no dia 29, porque aqui a gente não inventa valor em reais. Quem joga no PC encontra o jogo na Steam por doze dólares e noventa e nove, e no PlayStation cinco ele já está disponível desde o dia oito de dezembro.",
+    "Fechando o resumo: dia 29 de dezembro, Ghost Keeper chega ao Xbox Series X e S com nove fantasmas, oito cenários vitorianos e aquela fantasia de ser o vilão da casa mal-assombrada. Se você curte estratégia diferente, de planejar susto em vez de fugir dele, fica de olho. E me conta nos comentários: na sua primeira mansão, você expulsa todo mundo só no susto ou já parte para aterrorizar sem piedade?"
+  ],
+  "short_hooks": [
+    "Ghost Keeper no Xbox dia 29? Você comanda os fantasmas",
+    "Assustar ou matar? Ghost Keeper chega ao Xbox Series",
+    "9 fantasmas contra a Irmandade em Ghost Keeper"
+  ],
+  "source_urls": [
+    "https://www.xbox.com/el-GR/games/store/ghost-keeper/9P4S025X0FJ8",
+    "https://store.steampowered.com/app/2708880/Ghost_Keeper/"
+  ],
+  "status": "APPROVED_FOR_PRODUCTION",
+  "steam_app_id": 2708880,
+  "title": "Ghost Keeper estreia no Xbox Series dia 29: comande os fantasmas",
+  "video_labels": {
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2708880/extras/4a977658217a72b7df6dfeb2ba46c9f6.webm?t=1784392129": "Ghost Keeper - trailer oficial 1",
+    "https://video.fastly.steamstatic.com/store_trailers/2708880/161136388/4be22f7ec534a0e646b0d4a01253d2c2989db14d/1769603838/hls_264_master.m3u8?t=1769612054": "Ghost Keeper - trailer oficial 2",
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2708880/extras/b86fbe10423a9a48853c282468ea5a75.webm?t=1784392129": "Ghost Keeper - trailer oficial 3",
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2708880/extras/9ff6abfd536797a5e09a629352af6dc4.webm?t=1784392129": "Ghost Keeper - trailer oficial 4",
+    "https://video.fastly.steamstatic.com/store_trailers/2708880/2059939658/eb811d993cd3a9ab8b318b21a3c6a94653767b63/1783594535/hls_264_master.m3u8?t=1783612736": "Ghost Keeper - trailer oficial 5",
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2708880/extras/ef8db80a03ea077ea19e49f5f97f2898.webm?t=1784392129": "Ghost Keeper - trailer oficial 6"
+  },
+  "video_roles": {
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2708880/extras/4a977658217a72b7df6dfeb2ba46c9f6.webm?t=1784392129": "official_game_trailer",
+    "https://video.fastly.steamstatic.com/store_trailers/2708880/161136388/4be22f7ec534a0e646b0d4a01253d2c2989db14d/1769603838/hls_264_master.m3u8?t=1769612054": "official_game_trailer",
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2708880/extras/b86fbe10423a9a48853c282468ea5a75.webm?t=1784392129": "official_game_trailer",
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2708880/extras/9ff6abfd536797a5e09a629352af6dc4.webm?t=1784392129": "official_game_trailer",
+    "https://video.fastly.steamstatic.com/store_trailers/2708880/2059939658/eb811d993cd3a9ab8b318b21a3c6a94653767b63/1783594535/hls_264_master.m3u8?t=1783612736": "official_game_trailer",
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2708880/extras/ef8db80a03ea077ea19e49f5f97f2898.webm?t=1784392129": "official_game_trailer"
+  },
+  "video_urls": [
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2708880/extras/4a977658217a72b7df6dfeb2ba46c9f6.webm?t=1784392129",
+    "https://video.fastly.steamstatic.com/store_trailers/2708880/161136388/4be22f7ec534a0e646b0d4a01253d2c2989db14d/1769603838/hls_264_master.m3u8?t=1769612054",
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2708880/extras/b86fbe10423a9a48853c282468ea5a75.webm?t=1784392129",
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2708880/extras/9ff6abfd536797a5e09a629352af6dc4.webm?t=1784392129",
+    "https://video.fastly.steamstatic.com/store_trailers/2708880/2059939658/eb811d993cd3a9ab8b318b21a3c6a94653767b63/1783594535/hls_264_master.m3u8?t=1783612736",
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2708880/extras/ef8db80a03ea077ea19e49f5f97f2898.webm?t=1784392129"
+  ]
+}
