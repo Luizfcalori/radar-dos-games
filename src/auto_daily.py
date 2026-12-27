@@ -1066,10 +1066,14 @@ def main():
     elif forced_topic_slug == ascii_slug("Vivid World"):
         # Vivid World — estreia Switch e Switch 2 no Ocidente; postagem 28/12/2026; Master 06:00 e 3 Shorts 06:00 Brasília.
         manual = load_manual_brief("production/manual-brief-vivid-world-estreia-switch-2026-12-28.json")
+    elif forced_topic_slug == ascii_slug("Ghost Keeper"):
+        # Lock Ghost Keeper Xbox debut production to its approved official-media audit and manual editorial brief.
+        manual = load_manual_brief("production/manual-brief-ghost-keeper-estreia-xbox-2026-12-29.json")
     elif forced_topic_slug == ascii_slug("Nioh 3"):
         # Lock Nioh 3 production to the approved Bloody Insurrection brief and audited media set.
         manual = load_manual_brief("production/manual-brief-nioh-3-bloody-insurrection-2026-12-16.json")
     # Execuções explícitas run-only/run-private podem ignorar o brief genérico
+
     # vigente de outro jogo e carregar somente o brief correspondente ao tema.
     if os.getenv("RADAR_IGNORE_MANUAL_BRIEF", "").strip().lower() in {"1", "true", "yes"}:
         if forced_topic_slug == ascii_slug("The Game Awards 2026"):
