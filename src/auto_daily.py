@@ -1069,6 +1069,9 @@ def main():
     elif forced_topic_slug == ascii_slug("Ghost Keeper"):
         # Lock Ghost Keeper Xbox debut production to its approved official-media audit and manual editorial brief.
         manual = load_manual_brief("production/manual-brief-ghost-keeper-estreia-xbox-2026-12-29.json")
+    elif forced_topic_slug == ascii_slug("Ananta"):
+        # Lock Ananta global free launch production to its approved official-media audit and manual editorial brief.
+        manual = load_manual_brief("production/manual-brief-ananta-lancamento-global-gratis-2026-12-30.json")
     elif forced_topic_slug == ascii_slug("Nioh 3"):
         # Lock Nioh 3 production to the approved Bloody Insurrection brief and audited media set.
         manual = load_manual_brief("production/manual-brief-nioh-3-bloody-insurrection-2026-12-16.json")
