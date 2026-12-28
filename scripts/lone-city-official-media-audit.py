@@ -10,19 +10,15 @@ MEDIA = ROOT / "media"
 ROOT.mkdir(parents=True, exist_ok=True); MEDIA.mkdir(parents=True, exist_ok=True)
 REQ = 120.0
 GAMES = {
-    "Lone City": ["https://store.steampowered.com/app/3764180/Lone_City/", "https://store.steampowered.com/news/app/3764180/view/675139239859455285"],
-    "Mourning Tide": ["https://store.steampowered.com/app/2799050/Mourning_Tide/"],
-    "Overbooked": ["https://store.steampowered.com/app/4482970/Overbooked/", "https://store.steampowered.com/app/4915850/Overbooked_Demo/"],
-    "99 Nights in the Apocalypse": ["https://store.steampowered.com/app/4362490/"],
-    "Massive Frontier": ["https://store.steampowered.com/app/4578730/"],
-    "Trouble Thief": ["https://store.steampowered.com/app/5075030/Trouble_Thief/"],
+    "Armatus": ["https://store.steampowered.com/app/3660710/"],
+    "Emberville": ["https://store.steampowered.com/app/2295170/", "https://store.steampowered.com/app/5355880/"],
+    "Massive Frontier": ["https://store.steampowered.com/app/4578730/", "https://www.massivefrontier.com/press"],
+    "Lone City": ["https://store.steampowered.com/app/3764180/Lone_City/", "https://store.steampowered.com/app/3764220/"],
+    "Captain Nemo Hidden Objects": ["https://store.steampowered.com/app/788970/", "https://www.xbox.com/en-us/games/store/-/9N1HM5RM2GTJ"],
+    "Mourning Tide": ["https://store.steampowered.com/app/2799050/Mourning_Tide/", "https://www.xbox.com/en-us/games/store/-/9NGL55F7D1FW"],
 }
-EXPLICIT = {
-    "Lone City": ["https://www.youtube.com/watch?v=PmC-q79AQIw"],
-    "Mourning Tide": ["https://www.youtube.com/watch?v=8D3iN0oh9J8", "https://www.youtube.com/watch?v=R4edXUeTpkI", "https://www.youtube.com/watch?v=eHNBYPzpZpI"],
-    "Massive Frontier": ["https://www.youtube.com/watch?v=MKqup5tLcdM"],
-}
-APPIDS = {"Lone City": ["3764180"], "Mourning Tide": ["2799050"], "Overbooked": ["4482970", "4915850"], "99 Nights in the Apocalypse": ["4362490"], "Massive Frontier": ["4578730"], "Trouble Thief": ["5075030"]}
+EXPLICIT = {}
+APPIDS = {"Armatus": ["3660710"], "Emberville": ["2295170", "5355880"], "Massive Frontier": ["4578730"], "Lone City": ["3764180", "3764220"], "Captain Nemo Hidden Objects": ["788970"], "Mourning Tide": ["2799050"]}
 HEADERS = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131 Safari/537.36"}
 
 def norm(u):
