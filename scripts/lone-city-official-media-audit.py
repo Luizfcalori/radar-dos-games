@@ -10,12 +10,19 @@ MEDIA = ROOT / "media"
 ROOT.mkdir(parents=True, exist_ok=True); MEDIA.mkdir(parents=True, exist_ok=True)
 REQ = 120.0
 GAMES = {
-    "Lone City": ["https://store.steampowered.com/app/3764180/Lone_City/"],
+    "Lone City": ["https://store.steampowered.com/app/3764180/Lone_City/", "https://store.steampowered.com/news/app/3764180/view/675139239859455285"],
     "Mourning Tide": ["https://store.steampowered.com/app/2799050/Mourning_Tide/"],
-    "Overbooked": ["https://store.steampowered.com/app/4482970/Overbooked/"],
+    "Overbooked": ["https://store.steampowered.com/app/4482970/Overbooked/", "https://store.steampowered.com/app/4915850/Overbooked_Demo/"],
+    "99 Nights in the Apocalypse": ["https://store.steampowered.com/app/4362490/"],
+    "Massive Frontier": ["https://store.steampowered.com/app/4578730/"],
+    "Trouble Thief": ["https://store.steampowered.com/app/5075030/Trouble_Thief/"],
 }
-EXPLICIT = {}
-APPIDS = {"Lone City": ["3764180"], "Mourning Tide": ["2799050"], "Overbooked": ["4482970"]}
+EXPLICIT = {
+    "Lone City": ["https://www.youtube.com/watch?v=PmC-q79AQIw"],
+    "Mourning Tide": ["https://www.youtube.com/watch?v=8D3iN0oh9J8", "https://www.youtube.com/watch?v=R4edXUeTpkI", "https://www.youtube.com/watch?v=eHNBYPzpZpI"],
+    "Massive Frontier": ["https://www.youtube.com/watch?v=MKqup5tLcdM"],
+}
+APPIDS = {"Lone City": ["3764180"], "Mourning Tide": ["2799050"], "Overbooked": ["4482970", "4915850"], "99 Nights in the Apocalypse": ["4362490"], "Massive Frontier": ["4578730"], "Trouble Thief": ["5075030"]}
 HEADERS = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131 Safari/537.36"}
 
 def norm(u):
