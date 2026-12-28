@@ -10,15 +10,15 @@ MEDIA = ROOT / "media"
 ROOT.mkdir(parents=True, exist_ok=True); MEDIA.mkdir(parents=True, exist_ok=True)
 REQ = 120.0
 GAMES = {
-    "Armatus": ["https://store.steampowered.com/app/3660710/"],
-    "Emberville": ["https://store.steampowered.com/app/2295170/", "https://store.steampowered.com/app/5355880/"],
-    "Massive Frontier": ["https://store.steampowered.com/app/4578730/", "https://www.massivefrontier.com/press"],
-    "Lone City": ["https://store.steampowered.com/app/3764180/Lone_City/", "https://store.steampowered.com/app/3764220/"],
-    "Captain Nemo Hidden Objects": ["https://store.steampowered.com/app/788970/", "https://www.xbox.com/en-us/games/store/-/9N1HM5RM2GTJ"],
-    "Mourning Tide": ["https://store.steampowered.com/app/2799050/Mourning_Tide/", "https://www.xbox.com/en-us/games/store/-/9NGL55F7D1FW"],
+    "Stranger Than Heaven": ["https://store.steampowered.com/app/4260840/"],
+    "Danganronpa 2x2": ["https://store.steampowered.com/app/3751230/"],
+    "Ananta": ["https://store.steampowered.com/app/4814120/"],
+    "Ember and Blade": ["https://store.steampowered.com/app/3470500/", "https://store.steampowered.com/app/3758770/"],
+    "99 Nights in the Apocalypse": ["https://store.steampowered.com/app/4362490/"],
+    "Massive Frontier": ["https://store.steampowered.com/app/4578730/"],
 }
 EXPLICIT = {}
-APPIDS = {"Armatus": ["3660710"], "Emberville": ["2295170", "5355880"], "Massive Frontier": ["4578730"], "Lone City": ["3764180", "3764220"], "Captain Nemo Hidden Objects": ["788970"], "Mourning Tide": ["2799050"]}
+APPIDS = {"Stranger Than Heaven": ["4260840"], "Danganronpa 2x2": ["3751230"], "Ananta": ["4814120"], "Ember and Blade": ["3470500", "3758770"], "99 Nights in the Apocalypse": ["4362490"], "Massive Frontier": ["4578730"]}
 HEADERS = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131 Safari/537.36"}
 
 def norm(u):
