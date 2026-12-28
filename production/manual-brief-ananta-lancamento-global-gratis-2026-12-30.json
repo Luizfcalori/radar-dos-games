@@ -1,0 +1,135 @@
+{
+  "allow_same_source_role_fallback": true,
+  "approved_for_publish": true,
+  "audit_evidence": {
+    "counted_assets": 1,
+    "decision": "APPROVED",
+    "deduplicated": true,
+    "ffprobe_validated": true,
+    "head_sha": "67ac5b4",
+    "note": "Auditoria oficial Ananta APPROVED com 489.55s únicos no runner (run 52283191850, workflow lone-city-official-media-audit v4, 28/12/2026): trailers oficiais da página Steam app 4814120 contados como um conjunto. Lone City (63.739s), Mourning Tide (59.7s), Overbooked (78.534s), 99 Nights (117.5s), Massive Frontier (113.6s), Armatus (66s), Emberville (101.585s) e Danganronpa 2x2 (99.7s) reprovaram no gate de 120s nas auditorias v1-v4; Ember and Blade aprovou com 152.017s e fica travado para 31/12. Produção só com mídia oficial do app 4814120.",
+    "run_id": 52283191850,
+    "source_breakdown_seconds": {
+      "Steam app 4814120": 489.55
+    },
+    "total_unique_validated_seconds": 489.55
+  },
+  "blocked_video_urls": [],
+  "blocking_reason": null,
+  "confirmed_facts": [
+    "Steam oficial (app 4814120, consultado 28/12/2026): ANANTA, RPG urbano de mundo aberto da Naked Rain com publicação da NetEase Games; lançamento global em 15/01/2027; duas cidades (Nova City e Chongxiao), virar influenciador e salvar o mundo, combate de artes marciais, vida noturna, personagens como oficial da NCCA, hacker e líder de gangue, exploração com carro, moto, barco e balanço entre prédios.",
+    "Anúncio oficial da NetEase (gamescom Opening Night Live, 25/08/2026) e lojas oficiais: lançamento mundial simultâneo em 15/01/2027 no PC (Steam e cliente oficial), PlayStation 5, iOS e Android, free to play com compras opcionais; pré-registro aberto no site oficial. Sem versão de Xbox anunciada. Steam exibe 14/01 no campo de data em algumas regiões pelo fuso do desbloqueio; a data global oficial é 15/01/2027."
+  ],
+  "content_id": "manual-ananta-lancamento-global-gratis-2026-12-30",
+  "developer": "Naked Rain",
+  "do_not_switch_topic": true,
+  "editorial_framing": "Postagem 30/12/2026 antecipa o lançamento global GRÁTIS de Ananta em 15/01/2027 (PC Steam, PS5, iOS, Android). Não é Early Access. Tema entrou por auto-lock após Lone City e planos B reprovarem na auditoria de 120s (v1-v4, 28/12); Ananta aprovou com 489.55s. Semana morta sem lançamento viável em 30/12: melhor tema oficial aprovado da janela.",
+  "editorial_rules": [
+    "Enquadrar 15/01/2027 como lançamento global completo e gratuito; nunca como Early Access.",
+    "Não inventar horário de desbloqueio nem preço de compras internas; free to play com compras opcionais.",
+    "Não afirmar versão de Xbox (não anunciada) nem suporte a português brasileiro sem confirmação na loja.",
+    "Usar fontes oficiais (Steam app 4814120, NetEase); nenhuma fonte isolada basta. Não enumerar páginas com vários jogos como fonte de mídia."
+  ],
+  "game": "Ananta",
+  "headline": "Ananta grátis dia 15 de janeiro: RPG urbano no PC, PS5 e celular",
+  "locked_topic": true,
+  "master_prompt_authorized": true,
+  "media_source_urls": [
+    "https://store.steampowered.com/app/4814120/"
+  ],
+  "minimum_unique_video_seconds": 120,
+  "minimum_video_assets": 2,
+  "notes": [
+    "Auto-lock 28/12/2026 após reprovação de Lone City/planos B na auditoria de 120s; Ananta APPROVED 489.55s (run 52283191850). Produção 28/12 pela tarefa fixa, 100% Muse sem ChatGPT, sem alterar o padrão do pipeline.",
+    "Agendar Master privado para 30/12/2026 às 06:00 e exatamente 3 Shorts privados para 30/12/2026 às 06:00, America/Sao_Paulo (regra fixa do Luiz de 18/12/2026: sempre 06:00).",
+    "Não publicar direto em Instagram, Facebook ou TikTok; redes pela tarefa radar-redes-automatico e TikTok Helper recebe apenas os 3 Shorts aprovados na fila, sem auto-publicação."
+  ],
+  "official_media_policy": {
+    "count_only_runner_downloads_validated_by_ffprobe": true,
+    "deduplicate_by_content_sha256": true,
+    "deduplicate_media": true,
+    "no_loops_or_repeated_media_counted": true,
+    "no_relaxation_without_user_approval": true,
+    "required_unique_downloaded_seconds": 120,
+    "same_video_from_multiple_sources_counts_once": true,
+    "sources_required": [
+      "Steam app 4814120"
+    ],
+    "youtube_bot_check_or_failed_download_must_not_count": true
+  },
+  "platforms": [
+    "PC Steam, PlayStation 5, iOS e Android (lançamento global grátis em 15/01/2027)"
+  ],
+  "posting_date_youtube": "2026-12-30",
+  "posting_schedule": {
+    "date": "2026-12-30",
+    "items": [
+      "master",
+      "short_1",
+      "short_2",
+      "short_3"
+    ],
+    "master_time_brasilia": "06:00",
+    "privacy": "private",
+    "publish_mode": "scheduled",
+    "shorts_time_brasilia": "06:00",
+    "time_brasilia": "06:00",
+    "timezone": "America/Sao_Paulo"
+  },
+  "price_policy": [
+    "Free to play no lançamento global de 15/01/2027, com compras opcionais dentro do jogo; não inventar preços de itens."
+  ],
+  "primary_source": "https://store.steampowered.com/app/4814120/",
+  "production_authorized": true,
+  "production_blocked": false,
+  "production_media_policy": {
+    "deduplicate_media": true,
+    "do_not_use_youtube_download_fallbacks": false,
+    "exclude_unverified_or_non_official_footage": true,
+    "no_topic_switch": true,
+    "use_only_audited_video_urls": true
+  },
+  "publisher": "NetEase Games",
+  "release_date": "2027-01-15",
+  "release_type": "Lançamento global gratuito em 15/01/2027 no PC (Steam), PlayStation 5, iOS e Android; postagem 30/12/2026 antecipa a estreia",
+  "script_blocks": [
+    "Quarta-feira, dia 30 de dezembro, e o Radar antecipa o primeiro grande lançamento gratuito de 2027: Ananta estreia no dia 15 de janeiro, ao mesmo tempo no PC pela Steam, no PlayStation cinco, no iPhone e no Android. É o RPG urbano de mundo aberto da NetEase, desenvolvido pelo estúdio Naked Rain, e o modelo é free to play: baixar e jogar não custa nada, com compras opcionais dentro do jogo para quem quiser. Já deixo o enquadramento certo: não é acesso antecipado, é o lançamento global completo.",
+    "A proposta mistura cidade grande, anime e vida de influenciador. Você chega a Nova City como um estranho, começa a fazer seu nome, monta um time com personagens bem diferentes e, ao mesmo tempo em que constrói reputação nas redes do jogo, enfrenta ameaças escondidas nas sombras da cidade. A página oficial resume sem rodeio: virar influenciador e salvar o mundo. Entre uma missão e outra, dá para aproveitar a vida noturna sob o neon, porque a escolha de como viver na cidade é sua.",
+    "E não é uma cidade só: são duas. Além de Nova City, uma passagem de avião leva de volta a Chongxiao, a cidade natal do protagonista, cheia de segredos escondidos mesmo para quem conhece cada rua. A exploração é o coração do jogo: dirigir carro, pilotar moto, navegar de barco e até se balançar entre prédios para atravessar a cidade pelo alto. A promessa oficial é direta: se você consegue ver um lugar, consegue chegar até ele.",
+    "Quando a briga começa, o combate é de artes marciais em plena rua, com golpes pensados para viralizar, como se cada luta fosse um vídeo esperando para bombar. E o elenco jogável muda completamente o ponto de vista: dá para viver a cidade como oficial da NCCA, como hacker genial ou como líder de gangue, conhecendo gente de todos os tipos pelo caminho. Num dia, drama digno de novela; no outro, corrida de rua às três da manhã. Nenhum dia é igual ao outro em Ananta.",
+    "Sobre plataformas e bolso, o resumo oficial é este: lançamento global em 15 de janeiro de 2027, grátis no PC pela Steam, no PlayStation cinco, no iOS e no Android, sem versão de Xbox anunciada até agora. O pré-registro segue aberto no site oficial do jogo. Como todo free to play, espere compras opcionais dentro do jogo, então a dica do Radar é entrar sem gastar nada no começo, testar a cidade e só depois decidir se vale abrir a carteira.",
+    "Fechando: dia 15 de janeiro, Ananta chega grátis com duas cidades, combate de artes marciais, vida de influenciador e exploração sem limites no PC, no PlayStation cinco e no celular. Se você curte mundo aberto urbano, já coloca na lista de desejos da Steam e faz o pré-registro para não perder a estreia. E me conta nos comentários: na sua primeira noite em Nova City, você vai salvar o mundo ou só curtir a vida noturna?"
+  ],
+  "short_hooks": [
+    "Ananta grátis dia 15? O RPG urbano da NetEase explicado",
+    "Virar influenciador e salvar o mundo em Ananta?",
+    "Duas cidades em Ananta: Nova City ou Chongxiao?"
+  ],
+  "source_urls": [
+    "https://store.steampowered.com/app/4814120/"
+  ],
+  "status": "APPROVED_FOR_PRODUCTION",
+  "steam_app_id": 4814120,
+  "title": "Ananta grátis dia 15 de janeiro: RPG urbano no PC, PS5 e celular",
+  "video_labels": {
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4814120/extras/4fba169dd5c445a29c649d78c6e6084d.webm?t=1798443062": "Ananta - vídeo oficial Steam 1",
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4814120/extras/241e269c3e02205fb3d559678a06cb64.webm?t=1798443062": "Ananta - vídeo oficial Steam 2",
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4814120/extras/0bf1d60c235544d63ebf1e4b2930f8e6.webm?t=1798443062": "Ananta - vídeo oficial Steam 3",
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4814120/extras/e2b83e8919f900674913158b1b5353dd.webm?t=1798443062": "Ananta - vídeo oficial Steam 4",
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4814120/extras/c825c9a9cd346484c158653525ccad26.webm?t=1798443062": "Ananta - vídeo oficial Steam 5"
+  },
+  "video_roles": {
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4814120/extras/4fba169dd5c445a29c649d78c6e6084d.webm?t=1798443062": "official_game_trailer",
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4814120/extras/241e269c3e02205fb3d559678a06cb64.webm?t=1798443062": "official_game_trailer",
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4814120/extras/0bf1d60c235544d63ebf1e4b2930f8e6.webm?t=1798443062": "official_game_trailer",
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4814120/extras/e2b83e8919f900674913158b1b5353dd.webm?t=1798443062": "official_game_trailer",
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4814120/extras/c825c9a9cd346484c158653525ccad26.webm?t=1798443062": "official_game_trailer"
+  },
+  "video_urls": [
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4814120/extras/4fba169dd5c445a29c649d78c6e6084d.webm?t=1798443062",
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4814120/extras/241e269c3e02205fb3d559678a06cb64.webm?t=1798443062",
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4814120/extras/0bf1d60c235544d63ebf1e4b2930f8e6.webm?t=1798443062",
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4814120/extras/e2b83e8919f900674913158b1b5353dd.webm?t=1798443062",
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4814120/extras/c825c9a9cd346484c158653525ccad26.webm?t=1798443062"
+  ]
+}
