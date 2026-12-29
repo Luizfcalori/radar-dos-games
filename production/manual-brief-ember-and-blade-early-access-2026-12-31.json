@@ -1,0 +1,130 @@
+{
+  "allow_same_source_role_fallback": true,
+  "approved_for_publish": true,
+  "audit_evidence": {
+    "counted_assets": 2,
+    "decision": "APPROVED",
+    "deduplicated": true,
+    "ffprobe_validated": true,
+    "head_sha": "67ac5b4",
+    "note": "Auditoria oficial Ember and Blade APPROVED com 152.017s unicos no runner (run 52283191850, 28/12/2026): Steam app 3470500 somou 60.0s e a demo oficial Steam app 3758770 somou 92.017s. Producao so com os assets contados dessas duas paginas oficiais; YouTube oficial nao contou (bot-check no runner).",
+    "run_id": 52283191850,
+    "source_breakdown_seconds": {
+      "Steam app 3470500": 60.0,
+      "Steam demo app 3758770": 92.017
+    },
+    "total_unique_validated_seconds": 152.017
+  },
+  "blocked_video_urls": [],
+  "blocking_reason": null,
+  "confirmed_facts": [
+    "Steam oficial (app 3470500, consultado 29/12/2026): Ember and Blade, roguelite hack-and-slash dark fantasy da LINE Games (Nine Lives Studio); Early Access com Prologo ao Ato 4, cinco armas e endgame com pontuacao; versao completa planejada para o 1o semestre de 2027 com ato final, arma nova e mais endgame; pagina exibe 07/01/2027 em algumas regioes pelo fuso do desbloqueio.",
+    "Anuncio oficial LINE Games (showcase 24/12/2026) e Epic Games Store: Early Access em 08/01/2027 no PC (Steam e Epic Games Store), US$ 19,99 com pre-compra de US$ 15,99 (-20%) ate a estreia na Epic; demo gratuita ja disponivel na Steam (app 3758770, progresso nao transfere); +110 mil wishlists na Steam em dezembro de 2026; PS5 e Xbox planejados para depois do Early Access, sem data. Preco Steam nao exibido na pagina em 29/12/2026."
+  ],
+  "content_id": "manual-ember-and-blade-early-access-2026-12-31",
+  "developer": "Nine Lives Studio (LINE Games)",
+  "do_not_switch_topic": true,
+  "editorial_framing": "Postagem 31/12/2026: demo gratuita ja disponivel na Steam + Early Access em 08/01/2027 (Steam/Epic). Nao e 1.0. Tema travado em 28/12 com auditoria aprovada de 152.017s.",
+  "editorial_rules": [
+    "Enquadrar 08/01/2027 como Early Access, nunca como lancamento completo; versao completa no 1o semestre de 2027.",
+    "Nao inventar horario de desbloqueio nem preco em reais; Epic US$ 19,99 / pre-compra US$ 15,99, preco Steam conferir na loja.",
+    "Nao afirmar data de PS5/Xbox (planejados para depois do Early Access, sem data).",
+    "Usar fontes oficiais (Steam app 3470500, demo app 3758770, LINE Games, Epic); nenhuma fonte isolada basta. Nao enumerar paginas com varios jogos como fonte de midia."
+  ],
+  "game": "Ember and Blade",
+  "headline": "Ember and Blade: demo grátis agora e Early Access dia 8 de janeiro",
+  "locked_topic": true,
+  "master_prompt_authorized": true,
+  "media_source_urls": [
+    "https://store.steampowered.com/app/3470500/",
+    "https://store.steampowered.com/app/3758770/"
+  ],
+  "minimum_unique_video_seconds": 120,
+  "minimum_video_assets": 2,
+  "notes": [
+    "Tema travado 28/12/2026; auditoria APPROVED 152.017s (run 52283191850: Steam app 3470500 60.0s + demo app 3758770 92.017s). Producao 29/12 pela tarefa fixa, 100% Muse sem ChatGPT, sem alterar o padrao do pipeline.",
+    "Agendar Master privado para 31/12/2026 as 06:00 e exatamente 3 Shorts privados para 31/12/2026 as 06:00, America/Sao_Paulo (regra fixa do Luiz de 18/12/2026: sempre 06:00).",
+    "Nao publicar direto em Instagram, Facebook ou TikTok; redes pela tarefa radar-redes-automatico e TikTok Helper recebe apenas os 3 Shorts aprovados na fila, sem auto-publicacao."
+  ],
+  "official_media_policy": {
+    "count_only_runner_downloads_validated_by_ffprobe": true,
+    "deduplicate_by_content_sha256": true,
+    "deduplicate_media": true,
+    "no_loops_or_repeated_media_counted": true,
+    "no_relaxation_without_user_approval": true,
+    "required_unique_downloaded_seconds": 120,
+    "same_video_from_multiple_sources_counts_once": true,
+    "sources_required": [
+      "Steam app 3470500",
+      "Steam demo app 3758770"
+    ],
+    "youtube_bot_check_or_failed_download_must_not_count": true
+  },
+  "platforms": [
+    "PC Steam e Epic Games Store (Early Access em 08/01/2027); demo gratuita na Steam ja disponivel; PS5/Xbox planejados sem data"
+  ],
+  "posting_date_youtube": "2026-12-31",
+  "posting_schedule": {
+    "date": "2026-12-31",
+    "items": [
+      "master",
+      "short_1",
+      "short_2",
+      "short_3"
+    ],
+    "master_time_brasilia": "06:00",
+    "privacy": "private",
+    "publish_mode": "scheduled",
+    "shorts_time_brasilia": "06:00",
+    "time_brasilia": "06:00",
+    "timezone": "America/Sao_Paulo"
+  },
+  "price_policy": [
+    "Epic Games Store US$ 19,99, pre-compra US$ 15,99 (-20%) ate a estreia; preco Steam nao exibido em 29/12/2026, conferir na loja; nao inventar preco em reais. Demo gratuita na Steam."
+  ],
+  "primary_source": "https://store.steampowered.com/app/3470500/",
+  "production_authorized": true,
+  "production_blocked": false,
+  "production_media_policy": {
+    "deduplicate_media": true,
+    "do_not_use_youtube_download_fallbacks": false,
+    "exclude_unverified_or_non_official_footage": true,
+    "no_topic_switch": true,
+    "use_only_audited_video_urls": true
+  },
+  "publisher": "LINE Games",
+  "release_date": "2027-01-08",
+  "release_type": "Early Access em 08/01/2027 no PC (Steam e Epic Games Store), com demo gratuita ja disponivel na Steam; postagem 31/12/2026",
+  "script_blocks": [
+    "Quinta-feira, dia 31 de dezembro, último dia do ano, e o Radar fecha 2026 com um jogo que você já pode testar de graça hoje: Ember and Blade tem demo gratuita disponível na Steam, e o Early Access chega no dia 8 de janeiro de 2027 no PC, pela Steam e pela Epic Games Store. Já deixo o enquadramento certo: não é lançamento completo, é acesso antecipado, e a versão final está planejada para o primeiro semestre de 2027. Na Epic, o preço é de 19 dólares e 99 centavos, com pré-compra por 15 dólares e 99 centavos até a estreia; na Steam o preço ainda não aparece na página, então confira na loja antes de decidir.",
+    "A proposta mistura hack and slash com roguelite de hordas: um mar de demônios, um único caçador mergulhando no meio da multidão, combos amplos de arma e magia angelical na mesma luta. Você é Fenrix, um caçador de demônios que, à beira da morte, faz um pacto com um anjo e ganha uma imortalidade temporária. Ele é enviado para dentro do selo que prende o arquidemônio Asmodeus, um selo que está rachando depois de quinhentos anos, para impedir a fuga antes que seja tarde demais.",
+    "Dentro do selo espera Ariella, a guardiã enigmática que vigia aquele lugar há cinco séculos, e também outra mulher idêntica a ela, que se chama de sombra de Ariella e age de um jeito completamente diferente. O que liga a guardiã a sua sombra, e a sombra a Asmodeus, é o mistério que a história promete revelar. Enquanto isso, o combate não para: ataques leves e pesados encadeiam combos que mandam demônios voando, e cada arma tem ritmo próprio, da espada rápida e ampla ao martelo esmagador e a escopeta que dispara em todas as direções.",
+    "O sistema que muda cada partida são as Bênçãos, poderes mágicos concedidos pelos anjos que explodem ao seu redor na hora certa. Você liga uma Bênção ao ataque leve, ao ataque pesado ou ao dash, e a mesma magia muda de padrão, alcance e tempo dependendo de onde foi ligada: presa a um golpe amplo ela vira tempestade, presa ao dash ela deixa um rastro de destruição pelo caminho. Contra elites e chefes o ritmo muda: é preciso ler os ataques, desviar no tempo certo e quebrar a barra de Break do chefe para atordoá-lo e bater sem piedade.",
+    "Morrer faz parte do ciclo: ao cair em batalha, Fenrix renasce no Santuário, fortalece o personagem com a Graça da Árvore, forja armas novas, afia tudo com Runas e carrega Relíquias passivas e Artefatos que você ativa na hora que escolher. No Early Access entram o Prólogo até o Ato 4, cinco armas jogáveis e conteúdo de endgame com pontuação para repetir as partidas; o ato final com o desfecho da história, uma arma nova e mais endgame ficam para a versão completa. A demo gratuita já mostra o começo dessa jornada, mas atenção: o progresso da demo não é levado para o jogo completo.",
+    "Fechando: Ember and Blade já passou de 110 mil listas de desejos na Steam em dezembro, tem demo grátis para testar agora no PC e entra em Early Access no dia 8 de janeiro na Steam e na Epic, com PlayStation 5 e Xbox planejados para depois, ainda sem data. Um detalhe de calendário: a página da Steam em algumas regiões mostra 7 de janeiro por causa do fuso do desbloqueio, então confira a sua loja na semana da estreia. E me conta nos comentários: você vai testar a demo gratuita agora ou esperar o Early Access completo?"
+  ],
+  "short_hooks": [
+    "Demo grátis de Ember and Blade já dá pra jogar?",
+    "Um caçador imortal contra hordas em Ember and Blade?",
+    "Ember and Blade no PS5 e Xbox? O que foi confirmado"
+  ],
+  "source_urls": [
+    "https://store.steampowered.com/app/3470500/",
+    "https://store.steampowered.com/app/3758770/"
+  ],
+  "status": "APPROVED_FOR_PRODUCTION",
+  "steam_app_id": 3470500,
+  "title": "Ember and Blade: demo grátis agora e Early Access dia 8 de janeiro",
+  "video_labels": {
+    "https://video.akamai.steamstatic.com/store_trailers/3470500/2067135860/9c00d4b4fedfe4043581a02e3927a3bf9e6589a6/1792119478/hls_264_master.m3u8?t=1792119478": "Ember and Blade - video oficial Steam 1",
+    "https://video.akamai.steamstatic.com/store_trailers/3758770/2036848867/ac49114f7539de4646bedb8b5f3118e6d0892842/1788351061/hls_264_master.m3u8?t=1788351061": "Ember and Blade - video oficial Steam 2"
+  },
+  "video_roles": {
+    "https://video.akamai.steamstatic.com/store_trailers/3470500/2067135860/9c00d4b4fedfe4043581a02e3927a3bf9e6589a6/1792119478/hls_264_master.m3u8?t=1792119478": "official_game_trailer",
+    "https://video.akamai.steamstatic.com/store_trailers/3758770/2036848867/ac49114f7539de4646bedb8b5f3118e6d0892842/1788351061/hls_264_master.m3u8?t=1788351061": "official_game_trailer"
+  },
+  "video_urls": [
+    "https://video.akamai.steamstatic.com/store_trailers/3470500/2067135860/9c00d4b4fedfe4043581a02e3927a3bf9e6589a6/1792119478/hls_264_master.m3u8?t=1792119478",
+    "https://video.akamai.steamstatic.com/store_trailers/3758770/2036848867/ac49114f7539de4646bedb8b5f3118e6d0892842/1788351061/hls_264_master.m3u8?t=1788351061"
+  ]
+}
