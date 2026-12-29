@@ -1,7 +1,7 @@
 {
   "version": 2,
   "source_channel": "https://www.youtube.com/@Radardosgamesbr/shorts",
-  "updated_at": "2026-12-29T09:57:17.915078+00:00",
+  "updated_at": "2026-12-29T13:03:25.163798+00:00",
   "items": [
     {
       "id": "demo-gratis-de-ember-and-blade-ja-da-pra-jogar-approved-52488778465-short-1",
@@ -83,9 +83,13 @@
       "source_run_id": 52087549138,
       "short_number": 1,
       "approved_at": "2026-12-27T10:00:54.937342+00:00",
-      "source": "approved_production_artifact_auto",
+      "source": "youtube_channel",
       "media_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/ghost-keeper-no-xbox-dia-29-voce-comanda-os-fantasmas-52087549138-short-1.mp4",
-      "thumbnail_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/ghost-keeper-no-xbox-dia-29-voce-comanda-os-fantasmas-52087549138-short-1.jpg"
+      "thumbnail_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/ghost-keeper-no-xbox-dia-29-voce-comanda-os-fantasmas-52087549138-short-1.jpg",
+      "youtube_id": "EjU3wR900iY",
+      "youtube_url": "https://www.youtube.com/shorts/EjU3wR900iY",
+      "youtube_published_at": null,
+      "synced_at": "2026-12-29T13:03:25.163798+00:00"
     },
     {
       "id": "ghost-keeper-no-xbox-dia-29-voce-comanda-os-fantasmas-approved-52087549138-short-2",
@@ -95,9 +99,13 @@
       "source_run_id": 52087549138,
       "short_number": 2,
       "approved_at": "2026-12-27T10:00:54.937342+00:00",
-      "source": "approved_production_artifact_auto",
+      "source": "youtube_channel",
       "media_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/ghost-keeper-no-xbox-dia-29-voce-comanda-os-fantasmas-52087549138-short-2.mp4",
-      "thumbnail_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/ghost-keeper-no-xbox-dia-29-voce-comanda-os-fantasmas-52087549138-short-2.jpg"
+      "thumbnail_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/ghost-keeper-no-xbox-dia-29-voce-comanda-os-fantasmas-52087549138-short-2.jpg",
+      "youtube_id": "7ufH-lLL0cg",
+      "youtube_url": "https://www.youtube.com/shorts/7ufH-lLL0cg",
+      "youtube_published_at": null,
+      "synced_at": "2026-12-29T13:03:25.163798+00:00"
     },
     {
       "id": "ghost-keeper-no-xbox-dia-29-voce-comanda-os-fantasmas-approved-52087549138-short-3",
@@ -107,9 +115,13 @@
       "source_run_id": 52087549138,
       "short_number": 3,
       "approved_at": "2026-12-27T10:00:54.937342+00:00",
-      "source": "approved_production_artifact_auto",
+      "source": "youtube_channel",
       "media_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/ghost-keeper-no-xbox-dia-29-voce-comanda-os-fantasmas-52087549138-short-3.mp4",
-      "thumbnail_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/ghost-keeper-no-xbox-dia-29-voce-comanda-os-fantasmas-52087549138-short-3.jpg"
+      "thumbnail_url": "https://github.com/Luizfcalori/radar-dos-games/releases/download/tiktok-approved-assets/ghost-keeper-no-xbox-dia-29-voce-comanda-os-fantasmas-52087549138-short-3.jpg",
+      "youtube_id": "3KZZeFQrCzY",
+      "youtube_url": "https://www.youtube.com/shorts/3KZZeFQrCzY",
+      "youtube_published_at": null,
+      "synced_at": "2026-12-29T13:03:25.163798+00:00"
     },
     {
       "id": "vivid-world-no-switch-dia-28-seus-herois-viram-joias-approved-51938465728-short-1",
