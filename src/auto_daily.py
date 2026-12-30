@@ -1075,6 +1075,9 @@ def main():
     elif forced_topic_slug == ascii_slug("Ember and Blade"):
         # Lock Ember and Blade Early Access production to its approved official-media audit and manual editorial brief.
         manual = load_manual_brief("production/manual-brief-ember-and-blade-early-access-2026-12-31.json")
+    elif forced_topic_slug == ascii_slug("Forza Horizon 6"):
+        # Lock Forza Horizon 6 PS5 debut production to its approved official-media audit and manual editorial brief.
+        manual = load_manual_brief("production/manual-brief-forza-horizon-6-estreia-ps5-2027-01-01.json")
     
     elif forced_topic_slug == ascii_slug("Nioh 3"):
         # Lock Nioh 3 production to the approved Bloody Insurrection brief and audited media set.
