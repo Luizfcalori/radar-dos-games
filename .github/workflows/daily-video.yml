@@ -92,6 +92,7 @@ on:
       - "production/manual-brief-ghost-keeper-estreia-xbox-2026-12-29.json"      
       - "production/manual-brief-ananta-lancamento-global-gratis-2026-12-30.json"
       - "production/manual-brief-ember-and-blade-early-access-2026-12-31.json"
+      - "production/manual-brief-forza-horizon-6-estreia-ps5-2027-01-01.json"
       - "production/manual-brief-professor-layton-and-the-new-world-of-steam-2026-12-05.json"
       - "production/manual-brief-warframe-tau-2026-12-05.json"
       - "production/manual-brief-the-blood-of-dawnwalker-2026-10-23.json"
@@ -293,7 +294,7 @@ jobs:
 
       - name: Escolher pauta e montar roteiro/plano automaticamente
         env:
-          RADAR_TOPIC: "${{ github.event.inputs.topic || 'Ember and Blade' }}"
+          RADAR_TOPIC: "${{ github.event.inputs.topic || 'Forza Horizon 6' }}"
           RADAR_IGNORE_MANUAL_BRIEF: "${{ (contains(github.event.head_commit.message, 'TOPIC=Schedule I') || contains(github.event.head_commit.message, 'TOPIC=STAGE TOUR') || contains(github.event.head_commit.message, 'TOPIC=Metaphor: ReFantazio') || contains(github.event.head_commit.message, 'TOPIC=Marvel Rivals') || contains(github.event.head_commit.message, 'TOPIC=Warhammer 40,000: Dawn of War IV') || contains(github.event.head_commit.message, 'TOPIC=Monster Hunter Wilds') || contains(github.event.head_commit.message, 'TOPIC=DERELIKT') || contains(github.event.head_commit.message, 'TOPIC=Roblox Rivals') || contains(github.event.head_commit.message, 'TOPIC=Roblox') || contains(github.event.head_commit.message, 'TOPIC=Apex Legends') || contains(github.event.head_commit.message, 'TOPIC=Where Winds Meet') || (contains(github.event.head_commit.message, 'TOPIC=DOOM: The Dark Ages') || contains(github.event.head_commit.message, 'TOPIC=Attack on Titan 3') || contains(github.event.head_commit.message, 'TOPIC=The Witcher 4') || contains(github.event.head_commit.message, 'TOPIC=ROB RUN'))) && '0' || (github.event_name == 'push' && (startsWith(github.event.head_commit.message, '[run-only]') || startsWith(github.event.head_commit.message, '[run-private]')) && '1' || '0') }}"
           PUBLISH_PRIVACY: ${{ (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && (inputs.publish || inputs.private_upload)) || (github.event_name == 'push' && startsWith(github.event.head_commit.message, '[run-production] TOPIC=')) || (github.event_name == 'push' && startsWith(github.event.head_commit.message, '[run-private] TOPIC='))) && 'private' || 'unlisted' }}
         run: python src/auto_daily.py
@@ -316,7 +317,7 @@ jobs:
       - name: Aplicar agenda nativa do YouTube
         if: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.publish) || (github.event_name == 'push' && startsWith(github.event.head_commit.message, '[run-production] TOPIC=')) }}
         env:
-          RADAR_SCHEDULE_DATE: "2026-12-31"
+          RADAR_SCHEDULE_DATE: "2027-01-01"
         run: |
           python - <<'PY'
           import json
@@ -329,7 +330,7 @@ jobs:
           import os
           from datetime import date
           requested_date = os.getenv('RADAR_SCHEDULE_DATE', '').strip()
-          if requested_date in ('2026-12-21', '2026-12-22', '2026-12-23', '2026-12-24', '2026-12-25', '2026-12-26', '2026-12-27', '2026-12-28', '2026-12-29', '2026-12-30', '2026-12-31'):
+          if requested_date in ('2026-12-21', '2026-12-22', '2026-12-23', '2026-12-24', '2026-12-25', '2026-12-26', '2026-12-27', '2026-12-28', '2026-12-29', '2026-12-30', '2026-12-31', '2027-01-01'):
             # Regra fixa do Luiz: Master 06:00 e 3 Shorts 06:00 Brasília (America/Sao_Paulo), nunca 16:00.
             slots = {
                 'master-youtube.json': time(6, 0),
