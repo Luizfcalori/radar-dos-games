@@ -50,6 +50,8 @@ def steam_candidates(appid):
                     if isinstance(v,dict):
                         for q in ["max","480"]:
                             if v.get(q): urls.append(v[q])
+                if isinstance(m.get("hls_h264"),str) and m["hls_h264"]:
+                    urls.append(m["hls_h264"])
             # also scan serialized data for movie CDN mp4/webm links
             blob=json.dumps(data)
             urls += re.findall(r"https?://[^\"' ]+\.(?:mp4|webm)(?:\?[^\"' ]*)?",blob)
@@ -103,7 +105,7 @@ def download(url,dest_base):
     return max(files,key=lambda p:p.stat().st_size)
 
 def main():
-    report={"topic":"Ultimate Hunting 27/12/2026 (+ Merge Match March)","required_unique_seconds":REQ,"total_unique_validated_seconds":0,"decision":"REPROVED","games":{},"errors":[]}
+    report={"topic":"Forza Horizon 6 01/01/2027 (+ Titan Quest II) v2 HLS","required_unique_seconds":REQ,"total_unique_validated_seconds":0,"decision":"REPROVED","games":{},"errors":[]}
     seen_hashes={}
     for name in GAMES:
         g={"decision":"REPROVED","total_unique_validated_seconds":0,"candidates":[],"media":[]}
@@ -113,6 +115,8 @@ def main():
             report["errors"].append({"game":name,"stage":"enumerate","error":str(e)}); candidates=[]
         g["candidates"]=candidates
         print(name,"candidates",len(candidates),flush=True)
+        candidates=[u for u in candidates if not re.match(r"https://store\.steampowered\.com/app/\d+/?$",u.strip())]
+        g["candidates"]=candidates
         for i,url in enumerate(candidates,1):
             if g["total_unique_validated_seconds"]>=REQ and name==list(GAMES)[0]:
                 pass
