@@ -1,0 +1,135 @@
+{
+  "allow_same_source_role_fallback": true,
+  "approved_for_publish": true,
+  "audit_evidence": {
+    "counted_assets": 3,
+    "decision": "APPROVED",
+    "deduplicated": true,
+    "ffprobe_validated": true,
+    "head_sha": "83783c8",
+    "note": "Auditoria oficial Forza Horizon 6 APPROVED com 188.888s unicos no runner (run 52725591186, 30/12/2026, v2 HLS): Steam app 2483190, Accolades Trailer 30.03s + Racers Paradise Reveal Trailer 63.363s + Launch Trailer 95.495s. Producao so com os 3 trailers oficiais HLS contados; pagina da loja nao contou como asset.",
+    "run_id": 52725591186,
+    "source_breakdown_seconds": {
+      "Steam app 2483190 Accolades Trailer": 30.03,
+      "Steam app 2483190 Racers Paradise Reveal Trailer": 63.363,
+      "Steam app 2483190 Launch Trailer": 95.495
+    },
+    "total_unique_validated_seconds": 188.888
+  },
+  "blocked_video_urls": [],
+  "blocking_reason": null,
+  "confirmed_facts": [
+    "Forza Support/forza.net (FAQ oficial PS5, consultado 30/12/2026): Forza Horizon 6 chega ao PS5 em 26/01/2027 (Standard/Deluxe), com Early Access da Premium Edition a partir de 21/01/2027; desbloqueio global 8am PT / 16h UTC nas duas datas (13h de Brasília); pré-venda de qualquer edição na PlayStation Store antes de 26/01 dá Ferrari J50 pré-tunada após o prólogo; versão PS5 da Panic Button com Playground Games e Turn 10 Studios; cross-play e cross-save com Xbox e Steam; versão PS5 é produto separado; primeira expansão premium Racers Paradise (Okinawa) em 21/01/2027 em todas as plataformas + atualização gratuita junto à estreia no PS5.",
+    "PlayStation oficial pt-BR (consultado 30/12/2026): lançamento PS5 26/01/2027 16h UTC; Standard R$ 299 na PlayStation Store brasileira; Deluxe com Welcome Pack e Car Pass; Premium com acesso antecipado de até 5 dias, expansões 1 e 2, Car Pass, dois pacotes de carros, VIP e Welcome Pack; mais de 550 carros reais, Japão como maior mapa Horizon, Tóquio maior área urbana da série, Ilha das Lendas, Touge Battles, The Eliminator e Hide & Seek.",
+    "Steam oficial (app 2483190, consultado 30/12/2026): Forza Horizon 6, Playground Games / Xbox Game Studios, lançado no PC em 18/05/2026; já disponível em Xbox Series X|S e PC, inclusive Game Pass."
+  ],
+  "content_id": "manual-forza-horizon-6-estreia-ps5-2027-01-01",
+  "developer": "Playground Games (versão PS5: Panic Button, com Playground Games e Turn 10 Studios)",
+  "do_not_switch_topic": true,
+  "editorial_framing": "Postagem 01/01/2027: estreia de Forza Horizon 6 no PS5 em 26/01/2027 (Premium 21/01). Não é jogo novo: já saiu em Xbox/PC em 2026. Tema travado em 29/12 por pauta buscável (franquia gigante, estreia em nova plataforma).",
+  "editorial_rules": [
+    "Enquadrar 26/01/2027 como estreia no PS5, nunca como lançamento do jogo; já disponível em Xbox Series X|S e PC desde 2026.",
+    "Preço só o conferido na fonte oficial: Standard R$ 299 na PlayStation Store BR (30/12/2026); demais edições conferir na loja, não inventar.",
+    "Desbloqueio oficial 16h UTC = 13h de Brasília em 21/01 (Premium) e 26/01 (Standard/Deluxe); não inventar outro horário.",
+    "Usar fontes oficiais (Forza Support/forza.net, PlayStation, Steam app 2483190); nenhuma fonte isolada basta. Não enumerar páginas com vários jogos como fonte de mídia."
+  ],
+  "game": "Forza Horizon 6",
+  "headline": "Forza Horizon 6 no PS5 dia 26 de janeiro: preço, Premium e expansão",
+  "locked_topic": true,
+  "master_prompt_authorized": true,
+  "media_source_urls": [
+    "https://store.steampowered.com/app/2483190/",
+    "https://www.playstation.com/pt-br/games/forza-horizon-6/"
+  ],
+  "minimum_unique_video_seconds": 120,
+  "minimum_video_assets": 2,
+  "notes": [
+    "Tema travado 29/12/2026 (pauta buscável); auditoria oficial no runner antes da produção. Produção 30/12 pela tarefa fixa, 100% Muse sem ChatGPT, sem alterar o padrão do pipeline.",
+    "Agendar Master privado para 01/01/2027 às 06:00 e exatamente 3 Shorts privados para 01/01/2027 às 06:00, America/Sao_Paulo (regra fixa do Luiz de 18/12/2026: sempre 06:00).",
+    "Não publicar direto em Instagram, Facebook ou TikTok; redes pela tarefa radar-redes-automatico e TikTok Helper recebe apenas os 3 Shorts aprovados na fila, sem auto-publicação."
+  ],
+  "official_media_policy": {
+    "count_only_runner_downloads_validated_by_ffprobe": true,
+    "deduplicate_by_content_sha256": true,
+    "deduplicate_media": true,
+    "no_loops_or_repeated_media_counted": true,
+    "no_relaxation_without_user_approval": true,
+    "required_unique_downloaded_seconds": 120,
+    "same_video_from_multiple_sources_counts_once": true,
+    "sources_required": [
+      "Steam app 2483190"
+    ],
+    "youtube_bot_check_or_failed_download_must_not_count": true
+  },
+  "platforms": [
+    "PlayStation 5 (estreia em 26/01/2027; Premium Edition com acesso antecipado em 21/01/2027); já disponível em Xbox Series X|S e PC (Steam/Microsoft Store, Game Pass)"
+  ],
+  "posting_date_youtube": "2027-01-01",
+  "posting_schedule": {
+    "date": "2027-01-01",
+    "items": [
+      "master",
+      "short_1",
+      "short_2",
+      "short_3"
+    ],
+    "master_time_brasilia": "06:00",
+    "privacy": "private",
+    "publish_mode": "scheduled",
+    "shorts_time_brasilia": "06:00",
+    "time_brasilia": "06:00",
+    "timezone": "America/Sao_Paulo"
+  },
+  "price_policy": [
+    "PlayStation Store BR: Standard R$ 299 (conferido 30/12/2026 na página oficial pt-BR); Deluxe/Premium conferir na loja; não inventar preço."
+  ],
+  "primary_source": "https://support.forza.net/hc/en-us/articles/56161269430675-Forza-Horizon-6-on-PlayStation-5-FAQ",
+  "production_authorized": true,
+  "production_blocked": false,
+  "production_media_policy": {
+    "deduplicate_media": true,
+    "do_not_use_youtube_download_fallbacks": false,
+    "exclude_unverified_or_non_official_footage": true,
+    "no_topic_switch": true,
+    "use_only_audited_video_urls": true
+  },
+  "publisher": "Xbox Game Studios",
+  "release_date": "2027-01-26",
+  "release_type": "Estreia no PlayStation 5 em 26/01/2027 (Premium Edition com acesso antecipado em 21/01/2027); jogo já lançado em Xbox Series X|S e PC em 2026; postagem 01/01/2027",
+  "script_blocks": [
+    "Sexta-feira, dia 1º de janeiro de 2027, primeiro dia do ano, e o Radar abre 2027 com um dos nomes mais procurados dos games: Forza Horizon 6 vai estrear no PlayStation 5 no dia 26 de janeiro. Já deixo o enquadramento certo logo no começo: não é um jogo novo saindo do zero, porque ele já está disponível no Xbox Series X e S e no PC desde maio de 2026. A novidade de janeiro é a chegada ao console da Sony, com pré-venda aberta na PlayStation Store e a edição Standard por 299 reais, preço conferido na página oficial brasileira.",
+    "O cenário é o Japão, no maior mapa já feito para a série Horizon, com Tóquio como a maior área urbana da franquia, dos subúrbios e ruas do centro até as docas e zonas industriais. Você começa como turista e entra no Horizon Invitational para provar que merece um lugar no Festival, subindo de pulseira em pulseira até virar lenda e receber o convite para a Ilha das Lendas. São mais de 550 carros reais para colecionar, incluindo clássicos do mercado interno japonês, com estações bem marcadas e até neve o ano todo na região alpina do mapa.",
+    "Quem quiser jogar antes tem caminho oficial: a Premium Edition libera o acesso antecipado de até cinco dias, a partir de 21 de janeiro, e o desbloqueio é global, às 16 horas no horário UTC, o que dá 13 horas de Brasília nas duas datas, tanto no acesso antecipado quanto na estreia do dia 26. A Premium inclui ainda as duas expansões, o Passe de Carros, dois pacotes de carros, a assinatura VIP e o Pacote de Boas-Vindas. E qualquer edição comprada na pré-venda antes do dia 26 garante uma Ferrari J50 pré-ajustada na garagem, entregue depois de completar o prólogo.",
+    "Tem mais um detalhe que muda o calendário: no mesmo dia 21 de janeiro chega a primeira expansão premium, Forza Horizon 6: Racers Paradise, que leva o festival para Okinawa, em todas as plataformas. Ou seja, quem entrar no PS5 pela Premium já estreia com a expansão no primeiro dia, enquanto quem já joga no Xbox e no PC recebe o conteúdo novo na mesma data. Junto da estreia no console da Sony também foi confirmada uma atualização gratuita de conteúdo, então janeiro concentra acesso antecipado, expansão e lançamento no PS5 em menos de uma semana.",
+    "A versão de PlayStation 5 foi desenvolvida pela Panic Button, o mesmo estúdio que fez a versão de PS5 de Forza Horizon 5, em colaboração com a Playground Games e a Turn 10 Studios. E o ponto que mais interessa para quem tem amigos em outras plataformas: vai ter cross-play e cross-save com as versões de Xbox e Steam, então a comunidade joga junta e o progresso acompanha você. Só atenção a um detalhe: a versão de PS5 é um produto separado, ou seja, quem já tem o jogo no Xbox ou no PC precisa comprar de novo para jogar no console da Sony, e lá não tem Game Pass.",
+    "Fechando o resumo para você se programar: Forza Horizon 6 chega ao PlayStation 5 no dia 26 de janeiro de 2027 nas edições Standard e Deluxe, com acesso antecipado da Premium a partir do dia 21, desbloqueio às 13 horas de Brasília, Ferrari J50 de bônus na pré-venda e a expansão Racers Paradise estreando junto. No Xbox e no PC ele já está disponível, inclusive no Game Pass. Agora me conta nos comentários: você vai esperar a estreia no PS5, jogar antes com a Premium ou já está acelerando pelo Japão em outra plataforma?"
+  ],
+  "short_hooks": [
+    "Forza Horizon 6 no PS5: quando libera e quanto custa?",
+    "Jogar Forza Horizon 6 antes no PS5? O acesso da Premium",
+    "Ferrari J50 grátis no Forza Horizon 6? O bônus da pré-venda"
+  ],
+  "source_urls": [
+    "https://support.forza.net/hc/en-us/articles/56161269430675-Forza-Horizon-6-on-PlayStation-5-FAQ",
+    "https://www.playstation.com/pt-br/games/forza-horizon-6/",
+    "https://store.steampowered.com/app/2483190/"
+  ],
+  "status": "APPROVED_FOR_PRODUCTION",
+  "steam_app_id": 2483190,
+  "title": "Forza Horizon 6 no PS5 dia 26 de janeiro: preço, Premium e expansão",
+  "video_labels": {
+    "https://video.akamai.steamstatic.com/store_trailers/2483190/2058949366/d739456da33f95f5cc4b083fba09e203d39a2a1b/1779911769/hls_264_master.m3u8?t=1779912019": "Forza Horizon 6 - video oficial Steam 1",
+    "https://video.akamai.steamstatic.com/store_trailers/2483190/1002533580/eeb483e2fd19720083b2c4a06cfd3cc2bc90d4ca/1797378794/hls_264_master.m3u8?t=1797379307": "Forza Horizon 6 - video oficial Steam 2",
+    "https://video.akamai.steamstatic.com/store_trailers/2483190/1133501958/842a46e433376224f42832ce35c55f1f85bbe440/1778255437/hls_264_master.m3u8?t=1778259303": "Forza Horizon 6 - video oficial Steam 3"
+  },
+  "video_roles": {
+    "https://video.akamai.steamstatic.com/store_trailers/2483190/2058949366/d739456da33f95f5cc4b083fba09e203d39a2a1b/1779911769/hls_264_master.m3u8?t=1779912019": "official_game_trailer",
+    "https://video.akamai.steamstatic.com/store_trailers/2483190/1002533580/eeb483e2fd19720083b2c4a06cfd3cc2bc90d4ca/1797378794/hls_264_master.m3u8?t=1797379307": "official_game_trailer",
+    "https://video.akamai.steamstatic.com/store_trailers/2483190/1133501958/842a46e433376224f42832ce35c55f1f85bbe440/1778255437/hls_264_master.m3u8?t=1778259303": "official_game_trailer"
+  },
+  "video_urls": [
+    "https://video.akamai.steamstatic.com/store_trailers/2483190/2058949366/d739456da33f95f5cc4b083fba09e203d39a2a1b/1779911769/hls_264_master.m3u8?t=1779912019",
+    "https://video.akamai.steamstatic.com/store_trailers/2483190/1002533580/eeb483e2fd19720083b2c4a06cfd3cc2bc90d4ca/1797378794/hls_264_master.m3u8?t=1797379307",
+    "https://video.akamai.steamstatic.com/store_trailers/2483190/1133501958/842a46e433376224f42832ce35c55f1f85bbe440/1778255437/hls_264_master.m3u8?t=1778259303"
+  ]
+}
