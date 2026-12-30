@@ -1,11 +1,29 @@
 {
   "channel": "https://www.youtube.com/@Radardosgamesbr",
   "shorts_url": "https://www.youtube.com/@Radardosgamesbr/shorts",
-  "updated_at": "2026-12-29T13:03:25.163798+00:00",
-  "total_discovered": 328,
-  "ready_for_tiktok": 120,
+  "updated_at": "2026-12-30T16:31:25.749905+00:00",
+  "total_discovered": 331,
+  "ready_for_tiktok": 123,
   "waiting_media": [],
   "items": [
+    {
+      "youtube_id": "2sAba85mrbw",
+      "youtube_url": "https://www.youtube.com/shorts/2sAba85mrbw",
+      "title": "Ananta grátis dia 15? O RPG urbano da NetEase explicado",
+      "status": "approved"
+    },
+    {
+      "youtube_id": "uR0ZuBSzOkc",
+      "youtube_url": "https://www.youtube.com/shorts/uR0ZuBSzOkc",
+      "title": "Virar influenciador e salvar o mundo em Ananta?",
+      "status": "approved"
+    },
+    {
+      "youtube_id": "kTPjHciHQVA",
+      "youtube_url": "https://www.youtube.com/shorts/kTPjHciHQVA",
+      "title": "Duas cidades em Ananta: Nova City ou Chongxiao?",
+      "status": "approved"
+    },
     {
       "youtube_id": "EjU3wR900iY",
       "youtube_url": "https://www.youtube.com/shorts/EjU3wR900iY",
