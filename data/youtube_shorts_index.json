@@ -1,11 +1,29 @@
 {
   "channel": "https://www.youtube.com/@Radardosgamesbr",
   "shorts_url": "https://www.youtube.com/@Radardosgamesbr/shorts",
-  "updated_at": "2026-12-30T16:31:25.749905+00:00",
-  "total_discovered": 331,
-  "ready_for_tiktok": 123,
+  "updated_at": "2026-12-31T10:00:22.459614+00:00",
+  "total_discovered": 334,
+  "ready_for_tiktok": 126,
   "waiting_media": [],
   "items": [
+    {
+      "youtube_id": "tCxoDvRP4lc",
+      "youtube_url": "https://www.youtube.com/shorts/tCxoDvRP4lc",
+      "title": "Demo grátis de Ember and Blade já dá pra jogar?",
+      "status": "approved"
+    },
+    {
+      "youtube_id": "YqVhZurbWW8",
+      "youtube_url": "https://www.youtube.com/shorts/YqVhZurbWW8",
+      "title": "Um caçador imortal contra hordas em Ember and Blade?",
+      "status": "approved"
+    },
+    {
+      "youtube_id": "EJDf47DCUFM",
+      "youtube_url": "https://www.youtube.com/shorts/EJDf47DCUFM",
+      "title": "Ember and Blade no PS5 e Xbox? O que foi confirmado",
+      "status": "approved"
+    },
     {
       "youtube_id": "2sAba85mrbw",
       "youtube_url": "https://www.youtube.com/shorts/2sAba85mrbw",
