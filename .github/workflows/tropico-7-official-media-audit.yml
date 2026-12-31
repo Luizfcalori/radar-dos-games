@@ -1,0 +1,48 @@
+name: Tropico 7 - Official Media Audit Only
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/tropico-7-official-media-audit.py"
+      - ".github/workflows/tropico-7-official-media-audit.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    name: Tropico 7 official media audit (120s gate)
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - name: Initialize fallback report
+        run: |
+          mkdir -p tropico-7-03-01-audit/media
+          echo '{"topic":"Tropico 7 03/01/2027 (+ Danganronpa 2x2)","required_unique_seconds":120,"total_unique_validated_seconds":0,"decision":"INCOMPLETE","games":{},"errors":[{"stage":"initialization","error":"Audit script did not complete"}]}' > tropico-7-03-01-audit/report.json
+      - name: Install FFmpeg, yt-dlp and requests
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          python -m pip install --upgrade pip requests yt-dlp
+      - name: Enumerate, download and validate official media
+        id: audit
+        shell: bash
+        run: |
+          set +e
+          python scripts/tropico-7-official-media-audit.py
+          status=$?
+          echo "audit_status=$status" >> "$GITHUB_OUTPUT"
+          {
+            echo "## Tropico 7 03/01/2027 (+ Danganronpa 2x2)"
+            echo
+            cat tropico-7-03-01-audit/report.json
+          } >> "$GITHUB_STEP_SUMMARY"
+          exit "$status"
+      - name: Upload audit report and downloaded media
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: tropico-7-official-media-audit
+          path: tropico-7-03-01-audit/
+          if-no-files-found: error
+          retention-days: 14
