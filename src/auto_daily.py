@@ -1078,6 +1078,9 @@ def main():
     elif forced_topic_slug == ascii_slug("Forza Horizon 6"):
         # Lock Forza Horizon 6 PS5 debut production to its approved official-media audit and manual editorial brief.
         manual = load_manual_brief("production/manual-brief-forza-horizon-6-estreia-ps5-2027-01-01.json")
+    elif forced_topic_slug == ascii_slug("Titan Quest II"):
+        # Lock Titan Quest II 1.0/console debut production to its approved official-media audit and manual editorial brief.
+        manual = load_manual_brief("production/manual-brief-titan-quest-ii-1-0-consoles-2027-01-02.json")
     
     elif forced_topic_slug == ascii_slug("Nioh 3"):
         # Lock Nioh 3 production to the approved Bloody Insurrection brief and audited media set.
