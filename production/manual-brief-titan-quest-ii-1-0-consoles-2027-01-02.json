@@ -1,0 +1,147 @@
+{
+  "allow_same_source_role_fallback": true,
+  "approved_for_publish": true,
+  "audit_evidence": {
+    "counted_assets": 5,
+    "decision": "APPROVED",
+    "deduplicated": true,
+    "ffprobe_validated": true,
+    "head_sha": "83783c8",
+    "note": "Auditoria oficial Titan Quest II APPROVED com 575.725s unicos no runner (run 52725591186, 30/12/2026, v2 HLS, mesmo run do Forza Horizon 6): 5 trailers oficiais HLS da Steam app 1154030 contados (75.0 + 142.4 + 70.283 + 131.2 + 156.842). Producao so com os 5 trailers oficiais HLS contados; pagina da loja nao contou como asset.",
+    "run_id": 52725591186,
+    "source_breakdown_seconds": {
+      "Steam app 1154030 Launch Date Trailer": 75.0,
+      "Steam app 1154030 Early Access Summons Trailer": 142.4,
+      "Steam app 1154030 Early Access Showcase 2025 Trailer": 70.283,
+      "Steam app 1154030 Showcase 2024 Trailer": 131.2,
+      "Steam app 1154030 Announcement Trailer": 156.842
+    },
+    "total_unique_validated_seconds": 575.725
+  },
+  "blocked_video_urls": [],
+  "blocking_reason": null,
+  "confirmed_facts": [
+    "THQ Nordic oficial (23/09/2026, consultado 31/12/2026): Titan Quest II deixa o Early Access e lança a versão 1.0 em 19/01/2027 para PC, PlayStation 5 e Xbox Series X|S; Grimlore Games / THQ Nordic; preço sugerido US$ 49,99 no PC e US$ 59,99 nos consoles (preço BR conferir nas lojas, não inventar); cerca de um ano e meio de Early Access; sistema de maestrias.",
+    "THQ Nordic oficial (28/10/2026, consultado 31/12/2026): pré-venda PS5/Xbox Series X|S nas duas edições com 96h de acesso antecipado a partir de 15/01/2027 + Cosmic Turtle Companion; Standard US$ 59,99 (10% de desconto de fidelidade para quem tem o Titan Quest original digital no Xbox/PlayStation); Ultimate US$ 79,99 com Titan Quest original + expansões Ragnarök e Atlantis jogáveis imediatamente após a pré-venda; sem pré-venda no PC (já em Early Access); preço do Early Access no PC subiu para US$ 39,99 em 06/11/2026 e a 1.0 custará US$ 49,99; co-op multiplayer; Nêmesis quer trazer Cronos de volta.",
+    "THQ Nordic oficial (17/12/2026, consultado 31/12/2026): 1.0 traz capítulo final da campanha nas Montanhas Taigeto, Ciclopes e Autômatos, confronto final com Nêmesis e o primeiro endgame (Kaos Curses/Surges: dificuldade maior em troca de recompensas e materiais para amuletos/relíquias); quem entrar no Early Access do PC antes de 19/01/2027 recebe Chelonaki; pré-venda nos consoles recebe Cosmic Turtle Companion.",
+    "Steam oficial (app 1154030, consultado 31/12/2026): Titan Quest II, Grimlore Games / THQ Nordic, Early Access no PC desde 01/08/2025; idiomas listados sem português (inglês, alemão, chinês simplificado, francês, russo, ucraniano) — não prometer pt-BR."
+  ],
+  "content_id": "manual-titan-quest-ii-1-0-consoles-2027-01-02",
+  "developer": "Grimlore Games",
+  "do_not_switch_topic": true,
+  "editorial_framing": "Postagem 02/01/2027: Titan Quest II sai do Early Access (versão 1.0) e estreia no PS5/Xbox Series X|S em 19/01/2027, com 96h de acesso antecipado na pré-venda dos consoles a partir de 15/01/2027. Não é jogo novo: Early Access no PC desde 01/08/2025. Tema travado em 30/12 por pauta buscável (sequência do clássico Titan Quest, franquia conhecida de ARPG).",
+  "editorial_rules": [
+    "Enquadrar 19/01/2027 como saída do Early Access (1.0) no PC + estreia nos consoles, nunca como lançamento do jogo do zero; Early Access no PC desde 01/08/2025.",
+    "Preços só os sugeridos oficiais em dólar (PC US$ 49,99; consoles Standard US$ 59,99, Ultimate US$ 79,99); preço em reais conferir nas lojas, não inventar.",
+    "Horário de desbloqueio do dia 19/01 não confirmado oficialmente — não inventar; acesso antecipado dos consoles é 96h a partir de 15/01/2027.",
+    "Português não consta nos idiomas da página Steam (31/12/2026) — não prometer pt-BR.",
+    "Usar fontes oficiais (THQ Nordic, Steam app 1154030, lojas Xbox/PlayStation); nenhuma fonte isolada basta. Não enumerar páginas com vários jogos como fonte de mídia."
+  ],
+  "game": "Titan Quest II",
+  "headline": "Titan Quest II sai do Early Access dia 19 de janeiro: PS5, Xbox e preço",
+  "locked_topic": true,
+  "master_prompt_authorized": true,
+  "media_source_urls": [
+    "https://store.steampowered.com/app/1154030/"
+  ],
+  "minimum_unique_video_seconds": 120,
+  "minimum_video_assets": 2,
+  "notes": [
+    "Tema travado 30/12/2026 (pauta buscável); auditoria oficial aprovada em 30/12/2026 no run 52725591186 (575,725s, 5 trailers HLS Steam app 1154030). Produção 31/12 pela tarefa fixa, 100% Muse sem ChatGPT, sem alterar o padrão do pipeline.",
+    "Agendar Master privado para 02/01/2027 às 06:00 e exatamente 3 Shorts privados para 02/01/2027 às 06:00, America/Sao_Paulo (regra fixa do Luiz de 18/12/2026: sempre 06:00).",
+    "Não publicar direto em Instagram, Facebook ou TikTok; redes pela tarefa radar-redes-automatico e TikTok Helper recebe apenas os 3 Shorts aprovados na fila, sem auto-publicação."
+  ],
+  "official_media_policy": {
+    "count_only_runner_downloads_validated_by_ffprobe": true,
+    "deduplicate_by_content_sha256": true,
+    "deduplicate_media": true,
+    "no_loops_or_repeated_media_counted": true,
+    "no_relaxation_without_user_approval": true,
+    "required_unique_downloaded_seconds": 120,
+    "same_video_from_multiple_sources_counts_once": true,
+    "sources_required": [
+      "Steam app 1154030"
+    ],
+    "youtube_bot_check_or_failed_download_must_not_count": true
+  },
+  "platforms": [
+    "PC (Steam/Epic, versão 1.0 em 19/01/2027; Early Access desde 01/08/2025)",
+    "PlayStation 5 (estreia em 19/01/2027; pré-venda com 96h de acesso antecipado a partir de 15/01/2027)",
+    "Xbox Series X|S (estreia em 19/01/2027; pré-venda com 96h de acesso antecipado a partir de 15/01/2027)"
+  ],
+  "posting_date_youtube": "2027-01-02",
+  "posting_schedule": {
+    "date": "2027-01-02",
+    "items": [
+      "master",
+      "short_1",
+      "short_2",
+      "short_3"
+    ],
+    "master_time_brasilia": "06:00",
+    "privacy": "private",
+    "publish_mode": "scheduled",
+    "shorts_time_brasilia": "06:00",
+    "time_brasilia": "06:00",
+    "timezone": "America/Sao_Paulo"
+  },
+  "price_policy": [
+    "Preços sugeridos oficiais THQ Nordic: PC US$ 49,99 (1.0), consoles Standard US$ 59,99 e Ultimate US$ 79,99; preço em reais conferir nas lojas oficiais, não inventar."
+  ],
+  "primary_source": "https://thqnordic.com/news/a-special-delivery-from-hermes-titan-quest-ii-launches-january-2027-on-pc-and-consoles",
+  "production_authorized": true,
+  "production_blocked": false,
+  "production_media_policy": {
+    "deduplicate_media": true,
+    "do_not_use_youtube_download_fallbacks": false,
+    "exclude_unverified_or_non_official_footage": true,
+    "no_topic_switch": true,
+    "use_only_audited_video_urls": true
+  },
+  "publisher": "THQ Nordic",
+  "release_date": "2027-01-19",
+  "release_type": "Saída do Early Access (versão 1.0) no PC e estreia no PlayStation 5 e Xbox Series X|S em 19/01/2027, com 96h de acesso antecipado na pré-venda dos consoles a partir de 15/01/2027; Early Access no PC desde 01/08/2025; postagem 02/01/2027",
+  "script_blocks": [
+    "Sábado, dia 2 de janeiro de 2027, e o Radar traz um nome que muita gente procura há anos: Titan Quest II tem data para sair do Early Access e estrear nos consoles. Já deixo o enquadramento certo logo no começo: não é um jogo novo saindo do zero, porque ele já está jogável no PC, em acesso antecipado na Steam e na Epic, desde agosto de 2025. A novidade oficial da THQ Nordic é a versão 1.0 no dia 19 de janeiro de 2027, ao mesmo tempo no PC, no PlayStation 5 e no Xbox Series X e S, encerrando cerca de um ano e meio de Early Access.",
+    "A história coloca você contra Nêmesis, a deusa da retribuição, que quer trazer de volta o titã Cronos e quebrar a ordem do mundo, enquanto Zeus finge que o problema não é dele. É um RPG de ação na Grécia antiga, no estilo clássico de caçar monstros, coletar equipamentos e montar a própria build, com o sistema de maestrias que dá liberdade para combinar poderes e criar um herói do seu jeito. Também tem multiplayer cooperativo, então dá para enfrentar a campanha acompanhado, e não só no modo solo.",
+    "O que a versão 1.0 adiciona foi detalhado pela THQ Nordic em dezembro: o capítulo final da campanha leva os heróis até as Montanhas Taigeto, com inimigos novos como Ciclopes e Autômatos, chefes desafiadores e o confronto final contra Nêmesis. Depois da história, estreia o primeiro sistema de endgame do jogo, com as Maldições e os Surtos de Kaos, que aumentam a dificuldade fortalecendo os inimigos ou impondo penalidades ao seu personagem em troca de recompensas maiores e materiais para melhorar amuletos e relíquias.",
+    "Quem joga no console pode começar antes: as duas edições de pré-venda nos consoles da Sony e da Microsoft incluem 96 horas de acesso antecipado, ou seja, a jornada começa já no dia 15 de janeiro de 2027, além do companheiro tartaruga cósmica de bônus. A edição Standard dos consoles custa 59 dólares e 99 centavos no preço sugerido oficial, com 10 por cento de desconto de fidelidade para quem já tem o Titan Quest original digital no Xbox ou no PlayStation. Já a Ultimate, por 79 dólares e 99, inclui ainda o jogo original com as expansões Ragnarök e Atlantis, jogáveis imediatamente após a pré-venda.",
+    "No PC o caminho é outro: como o jogo já está em Early Access, não há pré-venda, e quem entrar no acesso antecipado antes do dia 19 de janeiro ainda recebe a tartaruguinha Chelonaki. O preço sugerido oficial da versão 1.0 no PC é 49 dólares e 99 centavos, então entrar antes sai mais barato que esperar o lançamento completo. Só um aviso importante para o público brasileiro: na página da Steam, o português não aparece entre os idiomas listados hoje, então confira esse detalhe na loja antes de comprar, principalmente se você depende de legenda para acompanhar a história.",
+    "Fechando o resumo para você se programar: Titan Quest II sai do Early Access e chega à versão 1.0 no dia 19 de janeiro de 2027 no PC e nos consoles, com capítulo final, endgame novo e pré-venda nos consoles liberando o jogo já no dia 15. O horário exato de desbloqueio do dia 19 ainda não foi confirmado oficialmente, então nada de inventar hora: quando a THQ Nordic anunciar, o Radar avisa. Agora me conta nos comentários: você vai entrar no Early Access do PC, esperar a estreia nos consoles ou já está jogando desde 2025?"
+  ],
+  "short_hooks": [
+    "Titan Quest II no PS5 e Xbox: quando libera e quanto custa?",
+    "Jogar Titan Quest II 4 dias antes nos consoles? A pré-venda",
+    "Tartaruga cósmica grátis no Titan Quest II? O bônus explicado"
+  ],
+  "source_urls": [
+    "https://thqnordic.com/news/a-special-delivery-from-hermes-titan-quest-ii-launches-january-2027-on-pc-and-consoles",
+    "https://thqnordic.com/news/how-to-kill-a-goddess-in-3-steps-pre-orders-for-titan-quest-ii-start-today",
+    "https://thqnordic.com/news/the-road-to-1-0-titan-quest-ii-unveils-its-final-campaign-chapter-endgame-systems-and-more",
+    "https://store.steampowered.com/app/1154030/"
+  ],
+  "status": "APPROVED_FOR_PRODUCTION",
+  "steam_app_id": 1154030,
+  "title": "Titan Quest II sai do Early Access dia 19 de janeiro: PS5, Xbox e preço",
+  "video_labels": {
+    "https://video.akamai.steamstatic.com/store_trailers/1154030/456147547/87fa19d57103482905beeb9f8a76066f7d004516/1790172543/hls_264_master.m3u8?t=1790226434": "Titan Quest II - video oficial Steam 1",
+    "https://video.akamai.steamstatic.com/store_trailers/1154030/2099406335/236abf24bbde3cab573f82b12e57626d8696236c/1777283725/hls_264_master.m3u8?t=1777285635": "Titan Quest II - video oficial Steam 2",
+    "https://video.akamai.steamstatic.com/store_trailers/1154030/1014729865/14fd466dfe20c0d98bfab705bb6546dd08dfdedb/1753424630/hls_264_master.m3u8?t=1754074729": "Titan Quest II - video oficial Steam 3",
+    "https://video.akamai.steamstatic.com/store_trailers/1154030/735749/42bca945ea78c33f5159c1bd7d59e13b44129535/1751196239/hls_264_master.m3u8?t=1722848108": "Titan Quest II - video oficial Steam 4",
+    "https://video.akamai.steamstatic.com/store_trailers/1154030/594001/9603a8b7802d3817e7342840c007a26d5464a8d0/1751196238/hls_264_master.m3u8?t=1691781151": "Titan Quest II - video oficial Steam 5"
+  },
+  "video_roles": {
+    "https://video.akamai.steamstatic.com/store_trailers/1154030/456147547/87fa19d57103482905beeb9f8a76066f7d004516/1790172543/hls_264_master.m3u8?t=1790226434": "official_game_trailer",
+    "https://video.akamai.steamstatic.com/store_trailers/1154030/2099406335/236abf24bbde3cab573f82b12e57626d8696236c/1777283725/hls_264_master.m3u8?t=1777285635": "official_game_trailer",
+    "https://video.akamai.steamstatic.com/store_trailers/1154030/1014729865/14fd466dfe20c0d98bfab705bb6546dd08dfdedb/1753424630/hls_264_master.m3u8?t=1754074729": "official_game_trailer",
+    "https://video.akamai.steamstatic.com/store_trailers/1154030/735749/42bca945ea78c33f5159c1bd7d59e13b44129535/1751196239/hls_264_master.m3u8?t=1722848108": "official_game_trailer",
+    "https://video.akamai.steamstatic.com/store_trailers/1154030/594001/9603a8b7802d3817e7342840c007a26d5464a8d0/1751196238/hls_264_master.m3u8?t=1691781151": "official_game_trailer"
+  },
+  "video_urls": [
+    "https://video.akamai.steamstatic.com/store_trailers/1154030/456147547/87fa19d57103482905beeb9f8a76066f7d004516/1790172543/hls_264_master.m3u8?t=1790226434",
+    "https://video.akamai.steamstatic.com/store_trailers/1154030/2099406335/236abf24bbde3cab573f82b12e57626d8696236c/1777283725/hls_264_master.m3u8?t=1777285635",
+    "https://video.akamai.steamstatic.com/store_trailers/1154030/1014729865/14fd466dfe20c0d98bfab705bb6546dd08dfdedb/1753424630/hls_264_master.m3u8?t=1754074729",
+    "https://video.akamai.steamstatic.com/store_trailers/1154030/735749/42bca945ea78c33f5159c1bd7d59e13b44129535/1751196239/hls_264_master.m3u8?t=1722848108",
+    "https://video.akamai.steamstatic.com/store_trailers/1154030/594001/9603a8b7802d3817e7342840c007a26d5464a8d0/1751196238/hls_264_master.m3u8?t=1691781151"
+  ]
+}
