@@ -1,0 +1,144 @@
+{
+  "allow_same_source_role_fallback": true,
+  "approved_for_publish": true,
+  "audit_evidence": {
+    "counted_assets": 6,
+    "decision": "APPROVED",
+    "deduplicated": true,
+    "ffprobe_validated": true,
+    "head_sha": "dd88ba5",
+    "note": "Auditoria oficial Tropico 7 APPROVED com 671.2s unicos no runner (run 52937278199, 31/12/2026): 6 trailers oficiais HLS da Steam app 1853440 contados (30.0 + 149.167 + 156.433 + 30.0 + 149.167 + 156.433). Producao usa os 3 primeiros assets contados (335.6s, duracoes distintas) para nao duplicar variantes de idioma do mesmo trailer; pagina da loja nao contou como asset.",
+    "run_id": 52937278199,
+    "source_breakdown_seconds": {
+      "Steam app 1853440 trailer 1": 30.0,
+      "Steam app 1853440 trailer 2": 149.167,
+      "Steam app 1853440 trailer 3": 156.433,
+      "Steam app 1853440 trailer 5": 30.0,
+      "Steam app 1853440 trailer 6": 149.167,
+      "Steam app 1853440 trailer 7": 156.433
+    },
+    "total_unique_validated_seconds": 671.2
+  },
+  "blocked_video_urls": [],
+  "blocking_reason": null,
+  "confirmed_facts": [
+    "Kalypso Media oficial (FAQ Tropico 7, atualizado 11/12/2026, consultado 01/01/2027): lançamento em 28/01/2027 com Xbox Game Pass Ultimate e PC Game Pass, e no PC (Steam, Epic Games Store), Xbox on PC, Xbox Series X|S, PlayStation 5 e Nintendo Switch 2; Gaming Minds Studios / Kalypso Media; Deluxe com fachada Bunker, roupa Revolutionary, 7 itens de decoração, compêndio digital e trilha sonora, e pré-venda da Deluxe com acesso 48h antes do lançamento oficial; campanha em 5 mapas com Victoria Guerra, terraformação inédita na série, 8 facções, 4 eras, 100+ pesquisas, 10 missões de cenário, mapas até 4x maiores; multiplayer fora do lançamento, planejado como atualização gratuita posterior; português brasileiro na interface e legendas, sem voz.",
+    "Steam oficial (app 1853440, consultado 01/01/2027): Coming Jan 28, 2027; Standard US$ 54,99 com 10% off na pré-compra (US$ 49,49, oferta até 28/01), Deluxe US$ 69,99 com 10% off (US$ 62,99) e Advance Access a partir de 26/01 (48h antes, bônus Early Toucan com roupa Supervillain); requisitos mínimos Windows 11, 16 GB RAM, 6 GB VRAM (RTX 2060 / RX 5600 XT), 40 GB; preço BR conferir na loja, não inventar.",
+    "Steam Community Announcements oficial (anúncio de 16/12/2026, consultado 01/01/2027): demo gratuita de Tropico 7 disponível até 06/01/2027, com atualização (velocidade 4x, conselheiros menores) e saves da versão anterior da demo incompatíveis.",
+    "Loja Xbox oficial (consultado 01/01/2027): Tropico 7 (PC e Xbox Series X|S) em pré-venda, lançamento 28/01/2027, US$ 54,99 com desconto de pré-venda para US$ 49,49; Deluxe com lançamento antecipado em 26/01/2027."
+  ],
+  "content_id": "manual-tropico-7-lancamento-game-pass-2027-01-03",
+  "developer": "Gaming Minds Studios",
+  "do_not_switch_topic": true,
+  "editorial_framing": "Postagem 03/01/2027: Tropico 7 lança em 28/01/2027 (PC Steam/Epic, Xbox on PC, Xbox Series X|S, PS5, Switch 2) com Game Pass Ultimate/PC Game Pass no dia 1, Deluxe com acesso 48h antes a partir de 26/01 e demo gratuita na Steam só até 06/01/2027. Tema travado em 31/12 por pauta buscável (franquia conhecida de city-builder, Game Pass dia 1, urgência da demo).",
+  "editorial_rules": [
+    "Enquadrar 28/01/2027 como lançamento completo; demo gratuita na Steam até 06/01/2027; Deluxe jogável 48h antes, a partir de 26/01/2027.",
+    "Preços só os oficiais em dólar (Standard US$ 54,99, Deluxe US$ 69,99, pré-venda digital com 10% off até 28/01); preço em reais conferir nas lojas, não inventar.",
+    "Game Pass somente Ultimate e PC Game Pass no dia 1 — não prometer em outros planos.",
+    "Horário exato de desbloqueio do dia 28/01 não confirmado em fonte oficial consultada — não inventar.",
+    "Multiplayer fora do lançamento (atualização gratuita posterior, sem data); pt-BR confirmado na interface e legendas, sem dublagem.",
+    "Usar fontes oficiais (Kalypso Media, Steam app 1853440, loja Xbox); nenhuma fonte isolada basta. Não enumerar páginas com vários jogos como fonte de mídia."
+  ],
+  "game": "Tropico 7",
+  "headline": "Tropico 7 chega dia 28 de janeiro no Game Pass: demo grátis até dia 6",
+  "locked_topic": true,
+  "master_prompt_authorized": true,
+  "media_source_urls": [
+    "https://store.steampowered.com/app/1853440/"
+  ],
+  "minimum_unique_video_seconds": 120,
+  "minimum_video_assets": 2,
+  "notes": [
+    "Tema travado 31/12/2026 (pauta buscável); auditoria oficial aprovada em 31/12/2026 no run 52937278199 (671,2s únicos, trailers oficiais Steam app 1853440). Produção 01/01/2027 pela tarefa fixa, 100% Muse sem ChatGPT, sem alterar o padrão do pipeline.",
+    "Agendar Master privado para 03/01/2027 às 06:00 e exatamente 3 Shorts privados para 03/01/2027 às 06:00, America/Sao_Paulo (regra fixa do Luiz de 18/12/2026: sempre 06:00).",
+    "Não publicar direto em Instagram, Facebook ou TikTok; redes pela tarefa radar-redes-automatico e TikTok Helper recebe apenas os 3 Shorts aprovados na fila, sem auto-publicação."
+  ],
+  "official_media_policy": {
+    "count_only_runner_downloads_validated_by_ffprobe": true,
+    "deduplicate_by_content_sha256": true,
+    "deduplicate_media": true,
+    "no_loops_or_repeated_media_counted": true,
+    "no_relaxation_without_user_approval": true,
+    "required_unique_downloaded_seconds": 120,
+    "same_video_from_multiple_sources_counts_once": true,
+    "sources_required": [
+      "Steam app 1853440"
+    ],
+    "youtube_bot_check_or_failed_download_must_not_count": true
+  },
+  "platforms": [
+    "PC (Steam/Epic Games Store/Xbox on PC, lançamento em 28/01/2027; demo gratuita na Steam até 06/01/2027)",
+    "Xbox Series X|S (28/01/2027, Game Pass Ultimate no dia 1)",
+    "PlayStation 5 (28/01/2027)",
+    "Nintendo Switch 2 (edição especial em 28/01/2027)"
+  ],
+  "posting_date_youtube": "2027-01-03",
+  "posting_schedule": {
+    "date": "2027-01-03",
+    "items": [
+      "master",
+      "short_1",
+      "short_2",
+      "short_3"
+    ],
+    "master_time_brasilia": "06:00",
+    "privacy": "private",
+    "publish_mode": "scheduled",
+    "shorts_time_brasilia": "06:00",
+    "time_brasilia": "06:00",
+    "timezone": "America/Sao_Paulo"
+  },
+  "price_policy": [
+    "Preços oficiais em dólar: Standard US$ 54,99 e Deluxe US$ 69,99, pré-venda digital com 10% off até 28/01/2027 (US$ 49,49 / US$ 62,99); preço em reais conferir nas lojas oficiais, não inventar."
+  ],
+  "primary_source": "https://www.kalypsomedia.com/post/tropico-7-faq-1",
+  "production_authorized": true,
+  "production_blocked": false,
+  "production_media_policy": {
+    "deduplicate_media": true,
+    "do_not_use_youtube_download_fallbacks": false,
+    "exclude_unverified_or_non_official_footage": true,
+    "no_topic_switch": true,
+    "use_only_audited_video_urls": true
+  },
+  "publisher": "Kalypso Media",
+  "release_date": "2027-01-28",
+  "release_type": "Lançamento completo em 28/01/2027 no PC (Steam/Epic/Xbox on PC), Xbox Series X|S, PlayStation 5 e Nintendo Switch 2, com Xbox Game Pass Ultimate e PC Game Pass no dia 1; Deluxe com acesso 48h antes a partir de 26/01/2027; demo gratuita na Steam até 06/01/2027; postagem 03/01/2027",
+  "script_blocks": [
+    "Domingo, dia 3 de janeiro de 2027, e o Radar traz um aviso com prazo curto para quem curte construir cidade e mandar no país inteiro: a demo gratuita de Tropico 7 fica disponível na Steam só até o dia 6 de janeiro, ou seja, faltam apenas três dias para testar o jogo sem pagar nada. E o lançamento completo já tem data fechada pela Kalypso Media: 28 de janeiro de 2027, com estreia no PC, nos consoles e, de quebra, no Game Pass logo no primeiro dia para os assinantes dos planos certos.",
+    "Vamos por partes, começando pelas plataformas confirmadas no FAQ oficial da Kalypso: Tropico 7 chega em 28 de janeiro ao PC pela Steam e pela Epic Games Store, ao Xbox on PC, ao Xbox Series X e S, ao PlayStation 5 e também ao Nintendo Switch 2, numa edição especial com controles de mouse dos Joy-Con 2 e suporte ao GameChat. No catálogo da Microsoft, ele entra no lançamento para quem assina o Xbox Game Pass Ultimate ou o PC Game Pass, então muita gente vai poder jogar sem comprar a cópia avulsa.",
+    "Para quem prefere garantir a própria cópia, os preços oficiais em dólar são estes: a edição padrão custa 54 dólares e 99 centavos, e a Deluxe sai por 69 dólares e 99. Na pré-venda digital rola um desconto de 10 por cento até o dia do lançamento, derrubando os valores para 49,49 e 62,99 nas lojas conferidas. O preço em reais você confere direto na sua loja antes de fechar, porque eu não vou inventar conversão aqui. A Deluxe ainda libera o acesso 48 horas antes, a partir de 26 de janeiro, com itens cosméticos, compêndio digital e trilha sonora.",
+    "E o que muda em relação ao Tropico 6? A maior novidade é a terraformação, inédita na série: agora dá para achatar montanhas, cavar lagos, criar praias e até levantar ilhas novas inteiras para expandir o arquipélago do seu jeito. Os mapas estão até quatro vezes maiores, a campanha passa por cinco mapas com a rival Victoria Guerra no encalço de El Presidente, são dez missões de cenário no lançamento, mais de quarenta mapas prontos, quatro eras, mais de cem pesquisas e oito facções reunidas num conselho para você negociar, ou esmagar, cara a cara.",
+    "Dois avisos práticos antes de você se empolgar. Primeiro: o multiplayer não entra no lançamento; a Kalypso diz que ele está planejado como atualização gratuita posterior, sem data fechada por enquanto. Segundo: no PC, o requisito mínimo pede Windows 11, 16 gigabytes de memória, placa de vídeo com 6 gigabytes de VRAM, no nível de uma RTX 2060 ou RX 5600 XT, e 40 gigabytes de espaço livre. A boa notícia para o Brasil é que o português brasileiro está confirmado na interface e nas legendas, embora sem dublagem.",
+    "Fechando o resumo para você se programar: a demo gratuita de Tropico 7 sai do ar depois do dia 6 de janeiro, então quem quer testar no PC precisa correr nesta semana. O lançamento completo é em 28 de janeiro de 2027, com Game Pass Ultimate e PC Game Pass no dia um, edição Deluxe jogável desde o dia 26 e o horário exato de desbloqueio ainda sem confirmação oficial, então nada de inventar hora por aqui. Agora me conta nos comentários: você vai testar a demo, esperar no Game Pass ou já garantiu a Deluxe?"
+  ],
+  "short_hooks": [
+    "Demo grátis do Tropico 7 acaba dia 6: corre pra testar?",
+    "Tropico 7 no Game Pass dia 1: quais planos entram?",
+    "Mover montanha no Tropico 7? A terraformação explicada"
+  ],
+  "source_urls": [
+    "https://www.kalypsomedia.com/post/tropico-7-faq-1",
+    "https://store.steampowered.com/app/1853440/",
+    "https://www.xbox.com/en-US/games/store/-/9NC52QL9MR6N",
+    "https://www.xbox.com/en-US/games/store/-/9NTXB42WJHZB"
+  ],
+  "status": "APPROVED_FOR_PRODUCTION",
+  "steam_app_id": 1853440,
+  "title": "Tropico 7 chega dia 28 de janeiro no Game Pass: demo grátis até dia 6",
+  "video_labels": {
+    "https://video.akamai.steamstatic.com/store_trailers/1853440/122213045/151f6fed296ffe8df4e7a1fe39acaeefc5166a04/1792160038/hls_264_master.m3u8?t=1792418566": "Tropico 7 - video oficial Steam 1",
+    "https://video.akamai.steamstatic.com/store_trailers/1853440/1189878277/7a3bafb8388fd96aa5a2c36689557b280afbb7ff/1792070607/hls_264_master.m3u8?t=1792134371": "Tropico 7 - video oficial Steam 2",
+    "https://video.akamai.steamstatic.com/store_trailers/1853440/1189512977/461c397a99c3221f32afa77b283095cc3940b55d/1787566727/hls_264_master.m3u8?t=1794989906": "Tropico 7 - video oficial Steam 3"
+  },
+  "video_roles": {
+    "https://video.akamai.steamstatic.com/store_trailers/1853440/122213045/151f6fed296ffe8df4e7a1fe39acaeefc5166a04/1792160038/hls_264_master.m3u8?t=1792418566": "official_game_trailer",
+    "https://video.akamai.steamstatic.com/store_trailers/1853440/1189878277/7a3bafb8388fd96aa5a2c36689557b280afbb7ff/1792070607/hls_264_master.m3u8?t=1792134371": "official_game_trailer",
+    "https://video.akamai.steamstatic.com/store_trailers/1853440/1189512977/461c397a99c3221f32afa77b283095cc3940b55d/1787566727/hls_264_master.m3u8?t=1794989906": "official_game_trailer"
+  },
+  "video_urls": [
+    "https://video.akamai.steamstatic.com/store_trailers/1853440/122213045/151f6fed296ffe8df4e7a1fe39acaeefc5166a04/1792160038/hls_264_master.m3u8?t=1792418566",
+    "https://video.akamai.steamstatic.com/store_trailers/1853440/1189878277/7a3bafb8388fd96aa5a2c36689557b280afbb7ff/1792070607/hls_264_master.m3u8?t=1792134371",
+    "https://video.akamai.steamstatic.com/store_trailers/1853440/1189512977/461c397a99c3221f32afa77b283095cc3940b55d/1787566727/hls_264_master.m3u8?t=1794989906"
+  ]
+}
