@@ -1,11 +1,29 @@
 {
   "channel": "https://www.youtube.com/@Radardosgamesbr",
   "shorts_url": "https://www.youtube.com/@Radardosgamesbr/shorts",
-  "updated_at": "2027-01-01T11:50:19.953864+00:00",
-  "total_discovered": 337,
-  "ready_for_tiktok": 129,
+  "updated_at": "2027-01-02T14:42:53.776244+00:00",
+  "total_discovered": 340,
+  "ready_for_tiktok": 132,
   "waiting_media": [],
   "items": [
+    {
+      "youtube_id": "XJnImrH1QCE",
+      "youtube_url": "https://www.youtube.com/shorts/XJnImrH1QCE",
+      "title": "Titan Quest II no PS5 e Xbox: quando libera e quanto custa?",
+      "status": "approved"
+    },
+    {
+      "youtube_id": "U2-AeaMpV44",
+      "youtube_url": "https://www.youtube.com/shorts/U2-AeaMpV44",
+      "title": "Jogar Titan Quest II 4 dias antes nos consoles? A pré-venda",
+      "status": "approved"
+    },
+    {
+      "youtube_id": "ZGEEaewbS4Q",
+      "youtube_url": "https://www.youtube.com/shorts/ZGEEaewbS4Q",
+      "title": "Tartaruga cósmica grátis no Titan Quest II? O bônus explicado",
+      "status": "approved"
+    },
     {
       "youtube_id": "t4Ryrx755G4",
       "youtube_url": "https://www.youtube.com/shorts/t4Ryrx755G4",
