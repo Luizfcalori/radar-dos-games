@@ -1084,6 +1084,9 @@ def main():
     elif forced_topic_slug == ascii_slug("Tropico 7"):
         # Lock Tropico 7 launch/Game Pass production to its approved official-media audit and manual editorial brief.
         manual = load_manual_brief("production/manual-brief-tropico-7-lancamento-game-pass-2027-01-03.json")
+    elif forced_topic_slug == ascii_slug("Danganronpa 2x2"):
+        # Lock Danganronpa 2x2 launch production to its approved official-media audit and manual editorial brief.
+        manual = load_manual_brief("production/manual-brief-danganronpa-2x2-lancamento-2027-01-04.json")
     
     elif forced_topic_slug == ascii_slug("Nioh 3"):
         # Lock Nioh 3 production to the approved Bloody Insurrection brief and audited media set.
