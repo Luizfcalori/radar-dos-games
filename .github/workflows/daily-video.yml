@@ -439,7 +439,19 @@ jobs:
           src = matches[0]
           shutil.copyfile(src / "voice.mp3", "output/voice.mp3")
           shutil.copyfile(src / "voice-timings.json", "output/voice-timings.json")
-          print(f"Voz injetada (Fe Todo Dia) aplicada de {src}")
+          # Shorts V4 consomem o audio por paragrafo
+          # (output/voice_segments/segment_XX.mp3): materializar os
+          # segmentos a partir do voice.mp3 injetado + timings reais.
+          import json, subprocess
+          timings = json.loads(Path("output/voice-timings.json").read_text(encoding="utf-8"))
+          seg_dir = Path("output/voice_segments"); seg_dir.mkdir(parents=True, exist_ok=True)
+          for seg in timings.get("segments") or []:
+              dest = Path(str(seg.get("file") or seg_dir / f"segment_{int(seg['index']):02d}.mp3"))
+              dest.parent.mkdir(parents=True, exist_ok=True)
+              subprocess.run(["ffmpeg", "-y", "-v", "error", "-ss", str(seg["start"]),
+                              "-t", str(seg["duration"]), "-i", "output/voice.mp3",
+                              "-vn", "-c:a", "libmp3lame", "-q:a", "2", str(dest)], check=True)
+          print(f"Voz injetada (Fe Todo Dia) aplicada de {src} com {len(timings.get('segments') or [])} segmentos")
           PY
 
       - name: Diretor por frase Premium V4 Director Cut
@@ -774,3 +786,4 @@ jobs:
 # [run-production] TOPIC=Tropico 7 — lançamento 28/01/2027 e demo grátis até 06/01; postagem 03/01/2027; Master 06:00 e 3 Shorts 06:00 Brasília; 1 Master + exatamente 3 Shorts; voz Thalita; importar os 3 Shorts no TikTok Helper
 # [run-production] TOPIC=Danganronpa 2x2 — lançamento 14/01/2027 com dois modos; postagem 04/01/2027; Master 06:00 e 3 Shorts 06:00 Brasília; 1 Master + exatamente 3 Shorts; voz do Fé Todo Dia injetada; importar os 3 Shorts no TikTok Helper
 # [run-production] TOPIC=Danganronpa 2x2 — lançamento 14/01/2027 com dois modos; postagem 04/01/2027; Master 06:00 e 3 Shorts 06:00 Brasília; 1 Master + exatamente 3 Shorts; voz do Fé Todo Dia injetada; importar os 3 Shorts no TikTok Helper; retry script final sem ponto final
+# [run-production] TOPIC=Danganronpa 2x2 — lançamento 14/01/2027 com dois modos; postagem 04/01/2027; Master 06:00 e 3 Shorts 06:00 Brasília; 1 Master + exatamente 3 Shorts; voz do Fé Todo Dia injetada; importar os 3 Shorts no TikTok Helper; retry segmentos de voz dos Shorts
