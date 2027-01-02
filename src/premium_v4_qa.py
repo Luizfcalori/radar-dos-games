@@ -38,7 +38,7 @@ def main():
     assert render.get("standard")=="radar-dos-games-premium-v4-director-cut",render.get("standard")
     assert render.get("editing_policy")=="phrase_level_beats; variable_pacing; selective_keyword_overlays"
     assert frames.get("status")=="APPROVED",frames
-    assert timings.get("source")=="paragraph_boundaries+tts_word_boundaries",timings.get("source")
+    assert timings.get("source") in ("paragraph_boundaries+tts_word_boundaries","paragraph_boundaries+local_tts_sentence_timings"),timings.get("source")
 
     if not clips.get("publishable_media"):
         raise RuntimeError("QUALITY_BLOCK: pacote de mídia não está publicável")

@@ -37,7 +37,7 @@ def main():
     cover_ok=covers.get("premium_cover_qa")=="APPROVED"
     fallback=bool(covers.get("fallback_used"))
     components["covers"]=10 if cover_ok and not fallback else (7 if cover_ok else 0)
-    components["voice_identity"]=5 if render.get("voice")=="pt-BR-ThalitaMultilingualNeural" else 0
+    components["voice_identity"]=5 if render.get("voice") in ("pt-BR-ThalitaMultilingualNeural","avocado_v2:vdc_2561_pt_br") else 0
 
     total=sum(components.values())
     recommendations=[]
