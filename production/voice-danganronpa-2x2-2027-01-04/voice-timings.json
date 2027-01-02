@@ -1,0 +1,824 @@
+{
+  "voice": "avocado_v2:vdc_2561_pt_br",
+  "segments": [
+    {
+      "index": 1,
+      "start": 0.0,
+      "end": 34.84,
+      "duration": 34.84,
+      "text": "Segunda-feira, dia 4 de janeiro de 2027, e o Radar traz um retorno bem aguardado pelos fãs de mistério: Danganronpa 2x2 já tem data fechada pela Spike Chunsoft, 14 de janeiro de 2027, faltando só dez dias para o lançamento. Não é um relançamento qualquer: o pacote traz duas versões da história de Danganronpa 2, a original repaginada e um cenário totalmente novo, com outras vítimas, outros culpados e outros truques para você desvendar.",
+      "file": "output/voice_segments/segment_01.mp3"
+    },
+    {
+      "index": 2,
+      "start": 34.84,
+      "end": 71.56,
+      "duration": 36.72,
+      "text": "Vamos às plataformas confirmadas no anúncio oficial: Danganronpa 2x2 chega em 14 de janeiro ao Nintendo Switch 2, ao Nintendo Switch, ao PlayStation 5, ao Xbox Series X e S e ao PC, pela Steam e pela Epic Games Store. Um detalhe que confunde muita gente: a página da Steam mostra dia 13 de janeiro, mas a data oficial da Spike Chunsoft e da Nintendo é dia 14, então trate o dia 13 como diferença de fuso da loja, sem horário de desbloqueio confirmado para o Brasil.",
+      "file": "output/voice_segments/segment_02.mp3"
+    },
+    {
+      "index": 3,
+      "start": 71.56,
+      "end": 110.72,
+      "duration": 39.16,
+      "text": "E o que exatamente vem dentro do jogo? No modo Original, você revive a história de Danganronpa 2: Goodbye Despair com visuais refeitos e apresentação atualizada para os consoles de hoje. Já o modo Slayhem usa a mesma ilha Jabberwock e o mesmo elenco da Academia Pico da Esperança, mas um incidente muda tudo: a trama é outra, com volume de conteúdo igual ou até maior que o do jogo original, segundo a própria Spike Chunsoft. Os dois modos ficam liberados desde o começo, sem precisar terminar um para abrir o outro.",
+      "file": "output/voice_segments/segment_03.mp3"
+    },
+    {
+      "index": 4,
+      "start": 110.72,
+      "end": 153.84,
+      "duration": 43.12,
+      "text": "Para quem nunca jogou, a fórmula é a seguinte: o urso Monokuma, que se diz diretor da escola, prende os estudantes numa viagem escolar que vira um jogo de vida ou morte. Quando um assassinato acontece, você investiga a cena, conversa com os colegas e depois encara o Class Trial, o julgamento em que é preciso rebater contradições em debates de alta velocidade para expor o culpado. A novidade do Slayhem é poder debater ao lado dos outros estudantes durante esses julgamentos. E a série não é pequena: a Spike Chunsoft fala em mais de dez milhões de cópias acumuladas no mundo todo.",
+      "file": "output/voice_segments/segment_04.mp3"
+    },
+    {
+      "index": 5,
+      "start": 153.84,
+      "end": 210.48,
+      "duration": 56.64,
+      "text": "Agora os preços e os avisos práticos. A edição padrão custa 59 dólares e 99 centavos, e na Steam brasileira ela aparece por 184 reais e 99 centavos. A Digital Deluxe sai por 79,99 dólares, ou 244,99 na Steam do Brasil, com um aplicativo extra que traz modo foto, galerias de arte, personagens e trilha, além de uma versão especial de julgamento. Quem garante a pré-venda digital leva o conjunto Jabberwock Souvenir, com cem Monocoins e três itens colecionáveis para a galeria. Para colecionador, o pacote Psycho Tropical Vacation custa 139,99 dólares, com cópia física de Switch 2, Switch ou PS5, chapéu reversível, figuras do Monokuma e da Monomi, trilha sonora e caixa especial.",
+      "file": "output/voice_segments/segment_05.mp3"
+    },
+    {
+      "index": 6,
+      "start": 210.48,
+      "end": 272.4,
+      "duration": 61.92,
+      "text": "Dois pontos finais antes de você decidir. Primeiro, o aviso mais importante para o Brasil: não há português brasileiro confirmado, nem em texto nem em voz; os idiomas são japonês e inglês, com chinês simplificado e tradicional nas versões de PC e Xbox. Segundo, no computador ele pede Windows 11, processador no nível de um Core i5-10500 ou Ryzen 5 2600X, 8 gigabytes de memória, placa com 6 gigabytes de VRAM, como uma GTX 1660, e 30 gigabytes de espaço, com SSD recomendado. Resumindo: Danganronpa 2x2 lança em 14 de janeiro de 2027, com dois modos completos desde o primeiro minuto. E aí, você vai começar pelo Original ou direto pelo Slayhem? Conta nos comentários, se inscreva no Radar dos Games e ative o sininho para não perder os próximos lançamentos.",
+      "file": "output/voice_segments/segment_06.mp3"
+    }
+  ],
+  "phrases": [
+    {
+      "paragraph": 1,
+      "sentence": 1,
+      "start": 0.0,
+      "end": 0.929,
+      "duration": 0.929,
+      "text": "Segunda-feira,",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 1,
+      "sentence": 2,
+      "start": 0.929,
+      "end": 3.716,
+      "duration": 2.787,
+      "text": "dia 4 de janeiro de 2027,",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 1,
+      "sentence": 3,
+      "start": 3.716,
+      "end": 9.291,
+      "duration": 5.574,
+      "text": "e o Radar traz um retorno bem aguardado pelos fãs de mistério:",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 1,
+      "sentence": 4,
+      "start": 9.291,
+      "end": 13.471,
+      "duration": 4.181,
+      "text": "Danganronpa 2x2 já tem data fechada pela Spike Chunsoft,",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 1,
+      "sentence": 5,
+      "start": 13.471,
+      "end": 15.794,
+      "duration": 2.323,
+      "text": "14 de janeiro de 2027,",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 1,
+      "sentence": 6,
+      "start": 15.794,
+      "end": 19.046,
+      "duration": 3.252,
+      "text": "faltando só dez dias para o lançamento.",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 1,
+      "sentence": 7,
+      "start": 19.046,
+      "end": 21.369,
+      "duration": 2.323,
+      "text": "Não é um relançamento qualquer:",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 1,
+      "sentence": 8,
+      "start": 21.369,
+      "end": 26.014,
+      "duration": 4.645,
+      "text": "o pacote traz duas versões da história de Danganronpa 2,",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 1,
+      "sentence": 9,
+      "start": 26.014,
+      "end": 29.73,
+      "duration": 3.716,
+      "text": "a original repaginada e um cenário totalmente novo,",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 1,
+      "sentence": 10,
+      "start": 29.73,
+      "end": 31.124,
+      "duration": 1.394,
+      "text": "com outras vítimas,",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 1,
+      "sentence": 11,
+      "start": 31.124,
+      "end": 34.84,
+      "duration": 3.716,
+      "text": "outros culpados e outros truques para você desvendar.",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 2,
+      "sentence": 1,
+      "start": 34.84,
+      "end": 37.794,
+      "duration": 2.954,
+      "text": "Vamos às plataformas confirmadas no anúncio oficial:",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 2,
+      "sentence": 2,
+      "start": 37.794,
+      "end": 42.437,
+      "duration": 4.643,
+      "text": "Danganronpa 2x2 chega em 14 de janeiro ao Nintendo Switch 2,",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 2,
+      "sentence": 3,
+      "start": 42.437,
+      "end": 43.703,
+      "duration": 1.266,
+      "text": "ao Nintendo Switch,",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 2,
+      "sentence": 4,
+      "start": 43.703,
+      "end": 44.97,
+      "duration": 1.266,
+      "text": "ao PlayStation 5,",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 2,
+      "sentence": 5,
+      "start": 44.97,
+      "end": 48.768,
+      "duration": 3.799,
+      "text": "ao Xbox Series X e S e ao PC,",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 2,
+      "sentence": 6,
+      "start": 48.768,
+      "end": 51.723,
+      "duration": 2.954,
+      "text": "pela Steam e pela Epic Games Store.",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 2,
+      "sentence": 7,
+      "start": 51.723,
+      "end": 54.255,
+      "duration": 2.532,
+      "text": "Um detalhe que confunde muita gente:",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 2,
+      "sentence": 8,
+      "start": 54.255,
+      "end": 58.054,
+      "duration": 3.799,
+      "text": "a página da Steam mostra dia 13 de janeiro,",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 2,
+      "sentence": 9,
+      "start": 58.054,
+      "end": 63.541,
+      "duration": 5.487,
+      "text": "mas a data oficial da Spike Chunsoft e da Nintendo é dia 14,",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 2,
+      "sentence": 10,
+      "start": 63.541,
+      "end": 68.183,
+      "duration": 4.643,
+      "text": "então trate o dia 13 como diferença de fuso da loja,",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 2,
+      "sentence": 11,
+      "start": 68.183,
+      "end": 71.56,
+      "duration": 3.377,
+      "text": "sem horário de desbloqueio confirmado para o Brasil.",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 3,
+      "sentence": 1,
+      "start": 71.56,
+      "end": 74.965,
+      "duration": 3.405,
+      "text": "E o que exatamente vem dentro do jogo?",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 3,
+      "sentence": 2,
+      "start": 74.965,
+      "end": 76.242,
+      "duration": 1.277,
+      "text": "No modo Original,",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 3,
+      "sentence": 3,
+      "start": 76.242,
+      "end": 79.222,
+      "duration": 2.98,
+      "text": "você revive a história de Danganronpa 2:",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 3,
+      "sentence": 4,
+      "start": 79.222,
+      "end": 84.755,
+      "duration": 5.533,
+      "text": "Goodbye Despair com visuais refeitos e apresentação atualizada para os consoles de hoje.",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 3,
+      "sentence": 5,
+      "start": 84.755,
+      "end": 92.417,
+      "duration": 7.662,
+      "text": "Já o modo Slayhem usa a mesma ilha Jabberwock e o mesmo elenco da Academia Pico da Esperança,",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 3,
+      "sentence": 6,
+      "start": 92.417,
+      "end": 94.545,
+      "duration": 2.128,
+      "text": "mas um incidente muda tudo:",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 3,
+      "sentence": 7,
+      "start": 94.545,
+      "end": 96.248,
+      "duration": 1.703,
+      "text": "a trama é outra,",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 3,
+      "sentence": 8,
+      "start": 96.248,
+      "end": 101.781,
+      "duration": 5.533,
+      "text": "com volume de conteúdo igual ou até maior que o do jogo original,",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 3,
+      "sentence": 9,
+      "start": 101.781,
+      "end": 103.91,
+      "duration": 2.128,
+      "text": "segundo a própria Spike Chunsoft.",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 3,
+      "sentence": 10,
+      "start": 103.91,
+      "end": 107.315,
+      "duration": 3.405,
+      "text": "Os dois modos ficam liberados desde o começo,",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 3,
+      "sentence": 11,
+      "start": 107.315,
+      "end": 110.72,
+      "duration": 3.405,
+      "text": "sem precisar terminar um para abrir o outro.",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 4,
+      "sentence": 1,
+      "start": 110.72,
+      "end": 112.395,
+      "duration": 1.675,
+      "text": "Para quem nunca jogou,",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 4,
+      "sentence": 2,
+      "start": 112.395,
+      "end": 114.488,
+      "duration": 2.093,
+      "text": "a fórmula é a seguinte:",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 4,
+      "sentence": 3,
+      "start": 114.488,
+      "end": 115.744,
+      "duration": 1.256,
+      "text": "o urso Monokuma,",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 4,
+      "sentence": 4,
+      "start": 115.744,
+      "end": 118.256,
+      "duration": 2.512,
+      "text": "que se diz diretor da escola,",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 4,
+      "sentence": 5,
+      "start": 118.256,
+      "end": 124.117,
+      "duration": 5.861,
+      "text": "prende os estudantes numa viagem escolar que vira um jogo de vida ou morte.",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 4,
+      "sentence": 6,
+      "start": 124.117,
+      "end": 125.791,
+      "duration": 1.675,
+      "text": "Quando um assassinato acontece,",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 4,
+      "sentence": 7,
+      "start": 125.791,
+      "end": 127.466,
+      "duration": 1.675,
+      "text": "você investiga a cena,",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 4,
+      "sentence": 8,
+      "start": 127.466,
+      "end": 131.652,
+      "duration": 4.186,
+      "text": "conversa com os colegas e depois encara o Class Trial,",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 4,
+      "sentence": 9,
+      "start": 131.652,
+      "end": 138.769,
+      "duration": 7.117,
+      "text": "o julgamento em que é preciso rebater contradições em debates de alta velocidade para expor o culpado.",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 4,
+      "sentence": 10,
+      "start": 138.769,
+      "end": 145.049,
+      "duration": 6.28,
+      "text": "A novidade do Slayhem é poder debater ao lado dos outros estudantes durante esses julgamentos.",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 4,
+      "sentence": 11,
+      "start": 145.049,
+      "end": 147.56,
+      "duration": 2.512,
+      "text": "E a série não é pequena:",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 4,
+      "sentence": 12,
+      "start": 147.56,
+      "end": 153.84,
+      "duration": 6.28,
+      "text": "a Spike Chunsoft fala em mais de dez milhões de cópias acumuladas no mundo todo.",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 5,
+      "sentence": 1,
+      "start": 153.84,
+      "end": 157.2,
+      "duration": 3.36,
+      "text": "Agora os preços e os avisos práticos.",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 5,
+      "sentence": 2,
+      "start": 157.2,
+      "end": 161.52,
+      "duration": 4.32,
+      "text": "A edição padrão custa 59 dólares e 99 centavos,",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 5,
+      "sentence": 3,
+      "start": 161.52,
+      "end": 167.28,
+      "duration": 5.76,
+      "text": "e na Steam brasileira ela aparece por 184 reais e 99 centavos.",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 5,
+      "sentence": 4,
+      "start": 167.28,
+      "end": 171.12,
+      "duration": 3.84,
+      "text": "A Digital Deluxe sai por 79,99 dólares,",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 5,
+      "sentence": 5,
+      "start": 171.12,
+      "end": 174.48,
+      "duration": 3.36,
+      "text": "ou 244,99 na Steam do Brasil,",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 5,
+      "sentence": 6,
+      "start": 174.48,
+      "end": 178.32,
+      "duration": 3.84,
+      "text": "com um aplicativo extra que traz modo foto,",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 5,
+      "sentence": 7,
+      "start": 178.32,
+      "end": 179.76,
+      "duration": 1.44,
+      "text": "galerias de arte,",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 5,
+      "sentence": 8,
+      "start": 179.76,
+      "end": 181.2,
+      "duration": 1.44,
+      "text": "personagens e trilha,",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 5,
+      "sentence": 9,
+      "start": 181.2,
+      "end": 184.56,
+      "duration": 3.36,
+      "text": "além de uma versão especial de julgamento.",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 5,
+      "sentence": 10,
+      "start": 184.56,
+      "end": 189.84,
+      "duration": 5.28,
+      "text": "Quem garante a pré-venda digital leva o conjunto Jabberwock Souvenir,",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 5,
+      "sentence": 11,
+      "start": 189.84,
+      "end": 194.64,
+      "duration": 4.8,
+      "text": "com cem Monocoins e três itens colecionáveis para a galeria.",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 5,
+      "sentence": 12,
+      "start": 194.64,
+      "end": 195.6,
+      "duration": 0.96,
+      "text": "Para colecionador,",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 5,
+      "sentence": 13,
+      "start": 195.6,
+      "end": 199.92,
+      "duration": 4.32,
+      "text": "o pacote Psycho Tropical Vacation custa 139,99 dólares,",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 5,
+      "sentence": 14,
+      "start": 199.92,
+      "end": 202.8,
+      "duration": 2.88,
+      "text": "com cópia física de Switch 2,",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 5,
+      "sentence": 15,
+      "start": 202.8,
+      "end": 204.24,
+      "duration": 1.44,
+      "text": "Switch ou PS5,",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 5,
+      "sentence": 16,
+      "start": 204.24,
+      "end": 205.2,
+      "duration": 0.96,
+      "text": "chapéu reversível,",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 5,
+      "sentence": 17,
+      "start": 205.2,
+      "end": 208.08,
+      "duration": 2.88,
+      "text": "figuras do Monokuma e da Monomi,",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 5,
+      "sentence": 18,
+      "start": 208.08,
+      "end": 210.48,
+      "duration": 2.4,
+      "text": "trilha sonora e caixa especial.",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 6,
+      "sentence": 1,
+      "start": 210.48,
+      "end": 213.764,
+      "duration": 3.284,
+      "text": "Dois pontos finais antes de você decidir.",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 6,
+      "sentence": 2,
+      "start": 213.764,
+      "end": 214.233,
+      "duration": 0.469,
+      "text": "Primeiro,",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 6,
+      "sentence": 3,
+      "start": 214.233,
+      "end": 217.516,
+      "duration": 3.284,
+      "text": "o aviso mais importante para o Brasil:",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 6,
+      "sentence": 4,
+      "start": 217.516,
+      "end": 219.862,
+      "duration": 2.345,
+      "text": "não há português brasileiro confirmado,",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 6,
+      "sentence": 5,
+      "start": 219.862,
+      "end": 222.676,
+      "duration": 2.815,
+      "text": "nem em texto nem em voz;",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 6,
+      "sentence": 6,
+      "start": 222.676,
+      "end": 225.491,
+      "duration": 2.815,
+      "text": "os idiomas são japonês e inglês,",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 6,
+      "sentence": 7,
+      "start": 225.491,
+      "end": 230.651,
+      "duration": 5.16,
+      "text": "com chinês simplificado e tradicional nas versões de PC e Xbox.",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 6,
+      "sentence": 8,
+      "start": 230.651,
+      "end": 231.12,
+      "duration": 0.469,
+      "text": "Segundo,",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 6,
+      "sentence": 9,
+      "start": 231.12,
+      "end": 233.935,
+      "duration": 2.815,
+      "text": "no computador ele pede Windows 11,",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 6,
+      "sentence": 10,
+      "start": 233.935,
+      "end": 239.564,
+      "duration": 5.629,
+      "text": "processador no nível de um Core i5-10500 ou Ryzen 5 2600X,",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 6,
+      "sentence": 11,
+      "start": 239.564,
+      "end": 241.44,
+      "duration": 1.876,
+      "text": "8 gigabytes de memória,",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 6,
+      "sentence": 12,
+      "start": 241.44,
+      "end": 244.255,
+      "duration": 2.815,
+      "text": "placa com 6 gigabytes de VRAM,",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 6,
+      "sentence": 13,
+      "start": 244.255,
+      "end": 246.131,
+      "duration": 1.876,
+      "text": "como uma GTX 1660,",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 6,
+      "sentence": 14,
+      "start": 246.131,
+      "end": 248.476,
+      "duration": 2.345,
+      "text": "e 30 gigabytes de espaço,",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 6,
+      "sentence": 15,
+      "start": 248.476,
+      "end": 249.884,
+      "duration": 1.407,
+      "text": "com SSD recomendado.",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 6,
+      "sentence": 16,
+      "start": 249.884,
+      "end": 250.353,
+      "duration": 0.469,
+      "text": "Resumindo:",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 6,
+      "sentence": 17,
+      "start": 250.353,
+      "end": 254.575,
+      "duration": 4.222,
+      "text": "Danganronpa 2x2 lança em 14 de janeiro de 2027,",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 6,
+      "sentence": 18,
+      "start": 254.575,
+      "end": 258.327,
+      "duration": 3.753,
+      "text": "com dois modos completos desde o primeiro minuto.",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 6,
+      "sentence": 19,
+      "start": 258.327,
+      "end": 259.265,
+      "duration": 0.938,
+      "text": "E aí,",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 6,
+      "sentence": 20,
+      "start": 259.265,
+      "end": 263.487,
+      "duration": 4.222,
+      "text": "você vai começar pelo Original ou direto pelo Slayhem?",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 6,
+      "sentence": 21,
+      "start": 263.487,
+      "end": 264.895,
+      "duration": 1.407,
+      "text": "Conta nos comentários,",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    },
+    {
+      "paragraph": 6,
+      "sentence": 22,
+      "start": 264.895,
+      "end": 272.4,
+      "duration": 7.505,
+      "text": "se inscreva no Radar dos Games e ative o sininho para não perder os próximos lançamentos.",
+      "timing_evidence": "local_tts_paragraph_proportional"
+    }
+  ],
+  "duration": 272.4,
+  "source": "paragraph_boundaries+local_tts_sentence_timings",
+  "pronunciation_policy": "LOCAL_TTS_FE_TODO_DIA_V1",
+  "editorial_revision": "natural_script+cross_scene_dedupe+varied_cta+no_canned_expansion"
+}
