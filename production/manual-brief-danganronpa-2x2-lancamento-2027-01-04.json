@@ -1,0 +1,138 @@
+{
+  "allow_same_source_role_fallback": true,
+  "approved_for_publish": true,
+  "audit_evidence": {
+    "counted_assets": 2,
+    "decision": "APPROVED",
+    "deduplicated": true,
+    "ffprobe_validated": true,
+    "head_sha": "dd88ba5",
+    "note": "Auditoria oficial Danganronpa 2x2 APPROVED com 147.567s unicos no runner (run 52937278199, 31/12/2026, plano B da auditoria Tropico 7): 2 trailers oficiais HLS da Steam app 3751230 contados (Introduction Trailer English + Teaser Trailer English; duracoes reconferidas em 02/01/2027 via ffprobe: 99.6s + 47.8s, 1920x1080). Pagina da loja nao contou como asset; nenhum idioma duplicado.",
+    "run_id": 52937278199,
+    "source_breakdown_seconds": {
+      "Steam app 3751230 Introduction Trailer (English)": 99.6,
+      "Steam app 3751230 Teaser Trailer (English)": 47.8
+    },
+    "total_unique_validated_seconds": 147.567
+  },
+  "blocked_video_urls": [],
+  "blocking_reason": null,
+  "confirmed_facts": [
+    "Spike Chunsoft oficial (anuncio de 09/09/2026, consultado 02/01/2027): Danganronpa 2x2 lancamento na America do Norte e Europa em 14/01/2027 para Nintendo Switch 2, Nintendo Switch, PlayStation 5, Xbox Series X|S e PC via Steam e Epic Games Store; modo Original repagina a historia de 2012 de Danganronpa 2: Goodbye Despair e modo Slayhem traz cenario novo com historia completamente diferente, ambos disponiveis desde o inicio; pacote Psycho Tropical Vacation com copia fisica Switch 2/Switch/PS5 ou card com chave Steam, chapeu reversivel, figuras Monokuma e Monomi, trilha sonora e caixa; serie com mais de 10 milhoes de copias acumuladas.",
+    "Pagina oficial Danganronpa 2x2 (Spike Chunsoft, consultado 02/01/2027): lancamento 14/01/2027, Standard US$ 59,99, Psycho Tropical Vacation Package US$ 139,99, genero Visual Novel/Adventure, 1 jogador, texto japones/ingles e voz japones/ingles (versao ocidental PC/Xbox tambem chines simplificado/tradicional em texto); Slayhem com vitimas, culpados e truques diferentes e volume igual ou maior que o original; bonus de pre-venda digital Jabberwock Souvenir Set com 100 Monocoins e 3 itens colecionaveis; desenvolvedora Gemdrops, supervisao Kazutaka Kodaka (Tookyo Games); PC minimo Windows 11 64-bit, Core i5-10500 ou Ryzen 5 2600X, 8 GB RAM, GTX 1660 6GB ou RX 5600 XT 6GB em Full HD, 30 GB (40 GB com o app Digital Deluxe), SSD recomendado.",
+    "Steam oficial (app 3751230, consultado 02/01/2027): pagina mostra 13/01/2027 (diferenca de fuso da loja; data oficial Spike/Nintendo e 14/01/2027, horario de desbloqueio no Brasil nao confirmado); preco BR R$ 184,99 padrao e R$ 244,99 Digital Deluxe com bonus de pre-compra; preco US US$ 59,99 / US$ 79,99; idiomas ingles e japones com audio completo, chines simplificado e tradicional sem audio; sem portugues brasileiro; Gemdrops, Inc. / Spike Chunsoft Co., Ltd.",
+    "Nintendo oficial (Direct 09/09/2026 e eShop, consultado 02/01/2027): Danganronpa 2x2 lanca para Nintendo Switch 2 e Nintendo Switch em 14/01/2027, com cenario original visualmente aprimorado e historia nova Slayhem no mesmo cenario e elenco; no Slayhem e possivel debater com outros estudantes nos Class Trials; Digital Deluxe App com Photo Studio, galerias de arte, personagens e som, e Special Trial Version."
+  ],
+  "content_id": "manual-danganronpa-2x2-lancamento-2027-01-04",
+  "developer": "Gemdrops, Inc.",
+  "do_not_switch_topic": true,
+  "editorial_framing": "Postagem 04/01/2027: Danganronpa 2x2 lanca em 14/01/2027 (Switch 2, Switch, PS5, Xbox Series X|S, PC Steam/Epic) com dois modos completos desde o inicio (Original repaginado + Slayhem inedito), Standard US$ 59,99 / R$ 184,99 na Steam BR e sem portugues brasileiro. Tema travado em 01/01 por pauta buscavel (franquia conhecida de misterio/visual novel, remake expandido com cenario novo a 10 dias da postagem).",
+  "editorial_rules": [
+    "Enquadrar 14/01/2027 como data oficial de lancamento (Spike Chunsoft/Nintendo); a Steam mostra 13/01/2027 por fuso da loja e o horario de desbloqueio no Brasil nao esta confirmado — nao inventar.",
+    "Precos oficiais: Standard US$ 59,99 e R$ 184,99 na Steam BR; Digital Deluxe US$ 79,99 e R$ 244,99 na Steam BR; Psycho Tropical Vacation Package US$ 139,99. Nao inventar preco de outras lojas.",
+    "Sem portugues brasileiro em texto ou voz (japones/ingles; chines simplificado/tradicional em texto no PC/Xbox) — avisar com destaque.",
+    "Dois modos liberados desde o inicio: Original repaginado e Slayhem com historia nova de volume igual ou maior; nao tratar como remaster simples.",
+    "Usar fontes oficiais (Spike Chunsoft, pagina oficial Danganronpa, Steam app 3751230, Nintendo); nenhuma fonte isolada basta. Nao enumerar paginas com varios jogos como fonte de midia."
+  ],
+  "game": "Danganronpa 2x2",
+  "headline": "Danganronpa 2x2 chega dia 14 de janeiro com dois modos: preço e plataformas",
+  "locked_topic": true,
+  "master_prompt_authorized": true,
+  "media_source_urls": [
+    "https://store.steampowered.com/app/3751230/"
+  ],
+  "minimum_unique_video_seconds": 120,
+  "minimum_video_assets": 2,
+  "notes": [
+    "Tema travado 01/01/2027 (pauta buscavel); auditoria oficial aprovada em 31/12/2026 no run 52937278199 (147.567s unicos, trailers oficiais Steam app 3751230). Producao 02/01/2027 pela tarefa fixa, 100% Muse sem ChatGPT.",
+    "VOZ NOVA (ordem do Luiz em 01/01/2027): narracao gerada localmente com a voz do Fe Todo Dia (avocado_v2:vdc_2561_pt_br), paragrafo a paragrafo com timings reais, injetada via production/voice-danganronpa-2x2-2027-01-04/ (voice.mp3 + voice-timings.json + script.txt com SHA conferido no workflow). Nunca voltar para a Thalita em silencio.",
+    "Agendar Master privado para 04/01/2027 as 06:00 e exatamente 3 Shorts privados para 04/01/2027 as 06:00, America/Sao_Paulo (regra fixa do Luiz de 18/12/2026: sempre 06:00).",
+    "Nao publicar direto em Instagram, Facebook ou TikTok; redes pela tarefa radar-redes-automatico e TikTok Helper recebe apenas os 3 Shorts aprovados na fila, sem auto-publicacao."
+  ],
+  "official_media_policy": {
+    "count_only_runner_downloads_validated_by_ffprobe": true,
+    "deduplicate_by_content_sha256": true,
+    "deduplicate_media": true,
+    "no_loops_or_repeated_media_counted": true,
+    "no_relaxation_without_user_approval": true,
+    "required_unique_downloaded_seconds": 120,
+    "same_video_from_multiple_sources_counts_once": true,
+    "sources_required": [
+      "Steam app 3751230"
+    ],
+    "youtube_bot_check_or_failed_download_must_not_count": true
+  },
+  "platforms": [
+    "Nintendo Switch 2 (14/01/2027)",
+    "Nintendo Switch (14/01/2027)",
+    "PlayStation 5 (14/01/2027)",
+    "Xbox Series X|S (14/01/2027)",
+    "PC via Steam e Epic Games Store (14/01/2027 oficial; Steam mostra 13/01 por fuso)"
+  ],
+  "posting_date_youtube": "2027-01-04",
+  "posting_schedule": {
+    "date": "2027-01-04",
+    "items": [
+      "master",
+      "short_1",
+      "short_2",
+      "short_3"
+    ],
+    "master_time_brasilia": "06:00",
+    "privacy": "private",
+    "publish_mode": "scheduled",
+    "shorts_time_brasilia": "06:00",
+    "time_brasilia": "06:00",
+    "timezone": "America/Sao_Paulo"
+  },
+  "price_policy": [
+    "Precos oficiais: Standard US$ 59,99 / R$ 184,99 na Steam BR; Digital Deluxe US$ 79,99 / R$ 244,99 na Steam BR; Psycho Tropical Vacation Package US$ 139,99; preco em outras lojas conferir na loja, nao inventar."
+  ],
+  "primary_source": "https://www.spike-chunsoft.com/news/danganronpa-2x2-scheduled-for-release-in-north-america-and-europe/",
+  "production_authorized": true,
+  "production_blocked": false,
+  "production_media_policy": {
+    "deduplicate_media": true,
+    "do_not_use_youtube_download_fallbacks": false,
+    "exclude_unverified_or_non_official_footage": true,
+    "no_topic_switch": true,
+    "use_only_audited_video_urls": true
+  },
+  "publisher": "Spike Chunsoft Co., Ltd.",
+  "release_date": "2027-01-14",
+  "release_type": "Lancamento em 14/01/2027 para Nintendo Switch 2, Nintendo Switch, PlayStation 5, Xbox Series X|S e PC (Steam/Epic Games Store), com modos Original e Slayhem liberados desde o inicio; Steam mostra 13/01/2027 por fuso; postagem 04/01/2027",
+  "script_blocks": [
+    "Segunda-feira, dia 4 de janeiro de 2027, e o Radar traz um retorno bem aguardado pelos fãs de mistério: Danganronpa 2x2 já tem data fechada pela Spike Chunsoft, 14 de janeiro de 2027, faltando só dez dias para o lançamento. Não é um relançamento qualquer: o pacote traz duas versões da história de Danganronpa 2, a original repaginada e um cenário totalmente novo, com outras vítimas, outros culpados e outros truques para você desvendar.",
+    "Vamos às plataformas confirmadas no anúncio oficial: Danganronpa 2x2 chega em 14 de janeiro ao Nintendo Switch 2, ao Nintendo Switch, ao PlayStation 5, ao Xbox Series X e S e ao PC, pela Steam e pela Epic Games Store. Um detalhe que confunde muita gente: a página da Steam mostra dia 13 de janeiro, mas a data oficial da Spike Chunsoft e da Nintendo é dia 14, então trate o dia 13 como diferença de fuso da loja, sem horário de desbloqueio confirmado para o Brasil.",
+    "E o que exatamente vem dentro do jogo? No modo Original, você revive a história de Danganronpa 2: Goodbye Despair com visuais refeitos e apresentação atualizada para os consoles de hoje. Já o modo Slayhem usa a mesma ilha Jabberwock e o mesmo elenco da Academia Pico da Esperança, mas um incidente muda tudo: a trama é outra, com volume de conteúdo igual ou até maior que o do jogo original, segundo a própria Spike Chunsoft. Os dois modos ficam liberados desde o começo, sem precisar terminar um para abrir o outro.",
+    "Para quem nunca jogou, a fórmula é a seguinte: o urso Monokuma, que se diz diretor da escola, prende os estudantes numa viagem escolar que vira um jogo de vida ou morte. Quando um assassinato acontece, você investiga a cena, conversa com os colegas e depois encara o Class Trial, o julgamento em que é preciso rebater contradições em debates de alta velocidade para expor o culpado. A novidade do Slayhem é poder debater ao lado dos outros estudantes durante esses julgamentos. E a série não é pequena: a Spike Chunsoft fala em mais de dez milhões de cópias acumuladas no mundo todo.",
+    "Agora os preços e os avisos práticos. A edição padrão custa 59 dólares e 99 centavos, e na Steam brasileira ela aparece por 184 reais e 99 centavos. A Digital Deluxe sai por 79,99 dólares, ou 244,99 na Steam do Brasil, com um aplicativo extra que traz modo foto, galerias de arte, personagens e trilha, além de uma versão especial de julgamento. Quem garante a pré-venda digital leva o conjunto Jabberwock Souvenir, com cem Monocoins e três itens colecionáveis para a galeria. Para colecionador, o pacote Psycho Tropical Vacation custa 139,99 dólares, com cópia física de Switch 2, Switch ou PS5, chapéu reversível, figuras do Monokuma e da Monomi, trilha sonora e caixa especial.",
+    "Dois pontos finais antes de você decidir. Primeiro, o aviso mais importante para o Brasil: não há português brasileiro confirmado, nem em texto nem em voz; os idiomas são japonês e inglês, com chinês simplificado e tradicional nas versões de PC e Xbox. Segundo, no computador ele pede Windows 11, processador no nível de um Core i5-10500 ou Ryzen 5 2600X, 8 gigabytes de memória, placa com 6 gigabytes de VRAM, como uma GTX 1660, e 30 gigabytes de espaço, com SSD recomendado. Resumindo: Danganronpa 2x2 lança em 14 de janeiro de 2027, com dois modos completos desde o primeiro minuto. E aí, você vai começar pelo Original ou direto pelo Slayhem? Conta nos comentários, se inscreva no Radar dos Games e ative o sininho para não perder os próximos lançamentos."
+  ],
+  "short_hooks": [
+    "Danganronpa 2x2 tem DOIS jogos em um? Original x Slayhem",
+    "Sem português no Danganronpa 2x2? O aviso antes de comprar",
+    "Danganronpa 2x2 dia 13 ou 14 de janeiro? A data explicada"
+  ],
+  "source_urls": [
+    "https://www.spike-chunsoft.com/news/danganronpa-2x2-scheduled-for-release-in-north-america-and-europe/",
+    "https://www.danganronpa.com/pages/2x2/en/",
+    "https://store.steampowered.com/app/3751230/",
+    "https://www.nintendo.com/jp/nintendo-direct/description/20260909_en-US.html"
+  ],
+  "status": "APPROVED_FOR_PRODUCTION",
+  "steam_app_id": 3751230,
+  "title": "Danganronpa 2x2 chega dia 14 de janeiro com dois modos: preço e plataformas",
+  "video_labels": {
+    "https://video.akamai.steamstatic.com/store_trailers/3751230/1642899568/f7858d30fd8f6661238bcc234c898da3164c7e0b/1788924730/hls_264_master.m3u8?t=1796264047": "Danganronpa 2x2 - Introduction Trailer oficial Steam (English)",
+    "https://video.akamai.steamstatic.com/store_trailers/3751230/567090473/1166cc33d157f582c24d0677a2c5ddbc33581411/1757050948/hls_264_master.m3u8?t=1757685588": "Danganronpa 2x2 - Teaser Trailer oficial Steam (English)"
+  },
+  "video_roles": {
+    "https://video.akamai.steamstatic.com/store_trailers/3751230/1642899568/f7858d30fd8f6661238bcc234c898da3164c7e0b/1788924730/hls_264_master.m3u8?t=1796264047": "official_game_trailer",
+    "https://video.akamai.steamstatic.com/store_trailers/3751230/567090473/1166cc33d157f582c24d0677a2c5ddbc33581411/1757050948/hls_264_master.m3u8?t=1757685588": "official_game_trailer"
+  },
+  "video_urls": [
+    "https://video.akamai.steamstatic.com/store_trailers/3751230/1642899568/f7858d30fd8f6661238bcc234c898da3164c7e0b/1788924730/hls_264_master.m3u8?t=1796264047",
+    "https://video.akamai.steamstatic.com/store_trailers/3751230/567090473/1166cc33d157f582c24d0677a2c5ddbc33581411/1757050948/hls_264_master.m3u8?t=1757685588"
+  ]
+}
