@@ -98,6 +98,7 @@ on:
       - "production/manual-brief-forza-horizon-6-estreia-ps5-2027-01-01.json"
       - "production/manual-brief-titan-quest-ii-1-0-consoles-2027-01-02.json"
       - "production/manual-brief-tropico-7-lancamento-game-pass-2027-01-03.json"
+      - "production/manual-brief-danganronpa-2x2-lancamento-2027-01-04.json"
       - "production/manual-brief-professor-layton-and-the-new-world-of-steam-2026-12-05.json"
       - "production/manual-brief-warframe-tau-2026-12-05.json"
       - "production/manual-brief-the-blood-of-dawnwalker-2026-10-23.json"
@@ -299,7 +300,7 @@ jobs:
 
       - name: Escolher pauta e montar roteiro/plano automaticamente
         env:
-          RADAR_TOPIC: "${{ github.event.inputs.topic || 'Tropico 7' }}"
+          RADAR_TOPIC: "${{ github.event.inputs.topic || 'Danganronpa 2x2' }}"
           RADAR_IGNORE_MANUAL_BRIEF: "${{ (contains(github.event.head_commit.message, 'TOPIC=Schedule I') || contains(github.event.head_commit.message, 'TOPIC=STAGE TOUR') || contains(github.event.head_commit.message, 'TOPIC=Metaphor: ReFantazio') || contains(github.event.head_commit.message, 'TOPIC=Marvel Rivals') || contains(github.event.head_commit.message, 'TOPIC=Warhammer 40,000: Dawn of War IV') || contains(github.event.head_commit.message, 'TOPIC=Monster Hunter Wilds') || contains(github.event.head_commit.message, 'TOPIC=DERELIKT') || contains(github.event.head_commit.message, 'TOPIC=Roblox Rivals') || contains(github.event.head_commit.message, 'TOPIC=Roblox') || contains(github.event.head_commit.message, 'TOPIC=Apex Legends') || contains(github.event.head_commit.message, 'TOPIC=Where Winds Meet') || (contains(github.event.head_commit.message, 'TOPIC=DOOM: The Dark Ages') || contains(github.event.head_commit.message, 'TOPIC=Attack on Titan 3') || contains(github.event.head_commit.message, 'TOPIC=The Witcher 4') || contains(github.event.head_commit.message, 'TOPIC=ROB RUN'))) && '0' || (github.event_name == 'push' && (startsWith(github.event.head_commit.message, '[run-only]') || startsWith(github.event.head_commit.message, '[run-private]')) && '1' || '0') }}"
           PUBLISH_PRIVACY: ${{ (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && (inputs.publish || inputs.private_upload)) || (github.event_name == 'push' && startsWith(github.event.head_commit.message, '[run-production] TOPIC=')) || (github.event_name == 'push' && startsWith(github.event.head_commit.message, '[run-private] TOPIC='))) && 'private' || 'unlisted' }}
         run: python src/auto_daily.py
@@ -322,7 +323,7 @@ jobs:
       - name: Aplicar agenda nativa do YouTube
         if: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.publish) || (github.event_name == 'push' && startsWith(github.event.head_commit.message, '[run-production] TOPIC=')) }}
         env:
-          RADAR_SCHEDULE_DATE: "2027-01-03"
+          RADAR_SCHEDULE_DATE: "2027-01-04"
         run: |
           python - <<'PY'
           import json
@@ -335,7 +336,7 @@ jobs:
           import os
           from datetime import date
           requested_date = os.getenv('RADAR_SCHEDULE_DATE', '').strip()
-          if requested_date in ('2026-12-21', '2026-12-22', '2026-12-23', '2026-12-24', '2026-12-25', '2026-12-26', '2026-12-27', '2026-12-28', '2026-12-29', '2026-12-30', '2026-12-31', '2027-01-01', '2027-01-02', '2027-01-03'):
+          if requested_date in ('2026-12-21', '2026-12-22', '2026-12-23', '2026-12-24', '2026-12-25', '2026-12-26', '2026-12-27', '2026-12-28', '2026-12-29', '2026-12-30', '2026-12-31', '2027-01-01', '2027-01-02', '2027-01-03', '2027-01-04'):
             # Regra fixa do Luiz: Master 06:00 e 3 Shorts 06:00 Brasília (America/Sao_Paulo), nunca 16:00.
             slots = {
                 'master-youtube.json': time(6, 0),
@@ -419,12 +420,26 @@ jobs:
               raise SystemExit(f"QUALITY_BLOCK: roteiro do Master tem {words} palavras; mínimo editorial 450 para evitar narração insuficiente")
           PY
 
-      - name: Narrar após decupagem com a voz Thalita PT-BR
+      - name: Narrar após decupagem com a voz do Fé Todo Dia (injeção local, ordem do Luiz 01/01/2027)
         run: |
-          python src/voice.py output/auto-script.txt output/voice.mp3 \
-            --voice pt-BR-ThalitaMultilingualNeural \
-            --prepared \
-            --segments-json output/voice-timings.json
+          python - <<'PY'
+          import hashlib, shutil
+          from pathlib import Path
+          # Voz do Radar desde 02/01/2027: mesma voz do Fe Todo Dia
+          # (avocado_v2:vdc_2561_pt_br), gerada localmente paragrafo a
+          # paragrafo e injetada em production/voice-*/ com o roteiro
+          # exato (script.txt). Sem injecao correspondente ao roteiro
+          # final, bloqueia: nunca voltar para a Thalita em silencio.
+          digest = hashlib.sha256(Path("output/auto-script.txt").read_bytes()).hexdigest()
+          matches = [c.parent for c in sorted(Path("production").glob("voice-*/script.txt"))
+                     if hashlib.sha256(c.read_bytes()).hexdigest() == digest]
+          if len(matches) != 1:
+              raise SystemExit(f"QUALITY_BLOCK: injecao de voz do Fe Todo Dia ausente ou ambigua para o roteiro final ({matches}); producao bloqueada para nao usar a voz antiga")
+          src = matches[0]
+          shutil.copyfile(src / "voice.mp3", "output/voice.mp3")
+          shutil.copyfile(src / "voice-timings.json", "output/voice-timings.json")
+          print(f"Voz injetada (Fe Todo Dia) aplicada de {src}")
+          PY
 
       - name: Diretor por frase Premium V4 Director Cut
         run: python src/director_v4.py output/auto-media-plan.json output/clips.json
@@ -503,8 +518,8 @@ jobs:
           assert int(pro.get("pro_score") or 0) >= 85, pro
           assert qa["card_style"]["shadow_attached_to_text"] is True
           assert qa["framing_policy"] == "full_source_visible; blurred_background_fill; no_destructive_crop"
-          assert qa["voice"] == "pt-BR-ThalitaMultilingualNeural"
-          assert qa["semantic_timing_source"] == "paragraph_boundaries+tts_word_boundaries"
+          assert qa["voice"] in ("pt-BR-ThalitaMultilingualNeural", "avocado_v2:vdc_2561_pt_br"), qa["voice"]
+          assert qa["semantic_timing_source"] in ("paragraph_boundaries+tts_word_boundaries", "paragraph_boundaries+local_tts_sentence_timings"), qa["semantic_timing_source"]
           assert len(qa["scenes"]) >= 1
           from PIL import Image
           thumb = Path("output/thumbnail.jpg")
@@ -533,7 +548,7 @@ jobs:
               "master_seconds": round(md, 2),
               "master": "1920x1080@30",
               "shorts": report,
-              "voice": "pt-BR-ThalitaMultilingualNeural",
+              "voice": qa.get("voice"),
               "premium_cover_generation": cover_qa.get("premium_cover_generation"),
               "premium_cover_qa": cover_qa.get("premium_cover_qa"),
               "cover_fallback_used": bool(cover_qa.get("fallback_used")),
